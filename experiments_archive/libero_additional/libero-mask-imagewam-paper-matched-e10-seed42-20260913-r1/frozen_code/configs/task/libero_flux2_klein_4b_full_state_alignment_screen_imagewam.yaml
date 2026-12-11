@@ -1,0 +1,28 @@
+# @package _global_
+
+defaults:
+  - libero_flux2_klein_4b_base_imagewam
+  - override /model: full_state_alignment_imagewam_flux2_klein_4b
+  - _self_
+
+
+max_steps: 2500
+save_every: 500
+eval_every: 0
+keep_latest_state_only: true
+save_training_state: true
+warmup_steps: 100
+full_state_alignment_learning_rate: 1.0e-4
+resume: null
+
+model:
+  mask_enabled: false
+
+wandb:
+  enabled: false
+  project: geoeffect-imagewam
+  name: libero_full_state_alignment_screen
+
+tensorboard:
+  enabled: false
+

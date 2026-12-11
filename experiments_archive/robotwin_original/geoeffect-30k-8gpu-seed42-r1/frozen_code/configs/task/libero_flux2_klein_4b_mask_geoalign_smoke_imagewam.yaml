@@ -1,0 +1,53 @@
+# @package _global_
+
+defaults:
+  - override /data: libero_target3d_pair
+  - override /model: mask_geoalign_imagewam_flux2_klein_4b
+  - _self_
+
+
+data:
+  train:
+    require_text_cache: false
+    qwen_text_cache_dir: ???
+    qwen_context_len: 512
+    qwen_text_cache_format: qwen3_flux2
+    val_set_proportion: 0.05
+    val_split_level: episode
+
+batch_size: 8
+num_workers: 24
+prefetch_factor: 2
+persistent_workers: true
+
+learning_rate: 5.0e-5
+action_learning_rate: 5.0e-5
+video_learning_rate: 5.0e-5
+geometry_alignment_learning_rate: 1.0e-4
+proprio_learning_rate: 5.0e-5
+num_epochs: 100
+max_steps: 500
+warmup_steps: 25
+log_every: 10
+log_window_aggregation_enabled: true
+save_every: 500
+eval_every: 0
+keep_latest_state_only: true
+
+gradient_accumulation_steps: 1
+weight_decay: 1.0e-2
+mixed_precision: bf16
+resume: null
+
+model:
+  proprio_dim: ${data.train.processor.proprio_output_dim}
+  mask_dropout_prob: 0.5
+
+wandb:
+  enabled: false
+  mode: offline
+  project: mask-imagewam
+  name: mask_geoalign_smoke
+
+tensorboard:
+  enabled: true

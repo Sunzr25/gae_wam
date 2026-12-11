@@ -1,0 +1,28 @@
+{
+    "run_id": "target3d-v2-rg-heldout-smoke-20260802-v2",
+    "ckpt": "/data/user/gae_wam/ImageWAM/runs/target3d/libero/target3d-v2-libero-seed42/checkpoints/weights/step_008000.pt",
+    "config": "libero_flux2_klein_4b_target3d_v2_imagewam",
+    "suite_stats": {
+        "libero_spatial": {
+            "total_tasks": 1,
+            "total_trials": 1,
+            "total_successes": 1,
+            "total_time": 99.59173679351807,
+            "max_time": 99.59173679351807
+        }
+    },
+    "task_results": {
+        "libero_spatial_0": {
+            "success_rate": 100.0,
+            "duration": 99.59173679351807,
+            "total_episodes": 1,
+            "successes": 1,
+            "task_description": "pick up the black bowl between the plate and the ramekin and place it on the plate"
+        }
+    },
+    "overall": {
+        "average_success_rate": 100.0,
+        "total_time": 99.59173679351807,
+        "average_task_time": 99.59173679351807
+    }
+}

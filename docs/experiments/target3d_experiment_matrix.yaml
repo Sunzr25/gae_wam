@@ -1,0 +1,156 @@
+schema_version: target3d_experiment_matrix_v1
+execution_policy:
+  default_execute: false
+  explicit_execute_env: TARGET3D_EXECUTE=true
+  scheduler_submission: external
+  automatic_retries: 0
+  maximum_j4_retry_attempt: 1
+
+shared:
+  model_family: flux2-klein-4b
+  mixed_precision: bf16
+  action_loss_weight: 1.0
+  future_rgb_loss_weight: 0.5
+  qwen_context_length: 512
+  resume_env: RESUME
+  pretrained_norm_stats_env: PRETRAINED_NORM_STATS
+  output_template: "${OUTPUT_ROOT}/target3d/${suite}/${run_id}"
+
+jobs:
+  smoke:
+    launcher: scripts/flux2/run_target3d_smoke.sh
+    suite_default: libero
+    allocation: 1xA800-80GB
+    steps_default: 10
+    seed_default: 42
+    batch_size_default: 1
+  warmup:
+    launcher: scripts/flux2/run_target3d_warmup.sh
+    suite_default: libero
+    allocation: 1xA800-80GB
+    steps_default: 1000
+    seed_default: 42
+    batch_size_default: 2
+    completed_no_pseudo_probe:
+      steps: 100
+      status: passed
+      run_id: warmup100-libero-target3d-no-pseudo-20260728
+  j1:
+    launcher: scripts/flux2/run_target3d_j1_libero.sh
+    suite: libero
+    task: libero_flux2_klein_4b_target3d_imagewam
+    allocation: 8x80GB
+    process_layout: 8_distributed
+    steps: 30000
+    seed: 42
+    require_pseudo_depth: true
+  j2:
+    launcher: scripts/flux2/run_target3d_j2_robotwin.sh
+    suite: robotwin
+    task: robotwin_flux2_klein_4b_target3d_imagewam
+    allocation: 8x80GB
+    process_layout: 8_distributed
+    steps: 30000
+    seed: 42
+  j3:
+    launcher: scripts/flux2/run_target3d_j3_ablations.sh
+    suite: libero
+    allocation: 8x80GB
+    process_layout: 8_independent_single_gpu
+    steps_each: 5000
+    require_pseudo_depth: true
+    reason: full3d arms share the allocation with the no-pseudo arm
+    experiments:
+      - gpu_slot: 0
+        id: target2d
+        task: libero_flux2_klein_4b_target2d_imagewam
+        seed_offset: 0
+        geometry: 2d
+        future_tokens: true
+      - gpu_slot: 1
+        id: coarse3d
+        task: libero_flux2_klein_4b_coarse_3d_imagewam
+        seed_offset: 1
+        geometry: ray_triangulation
+        deformable_refinement_layers: 0
+      - gpu_slot: 2
+        id: current_only3d
+        task: libero_flux2_klein_4b_current_only_3d_imagewam
+        seed_offset: 2
+        geometry: deformable_3d
+        future_tokens: false
+      - gpu_slot: 3
+        id: full3d
+        task: libero_flux2_klein_4b_target3d_imagewam
+        seed_offset: 3
+        geometry: deformable_3d
+        future_tokens: true
+      - gpu_slot: 4
+        id: full3d_no_pseudo
+        task: libero_flux2_klein_4b_target3d_no_pseudo_imagewam
+        seed_offset: 4
+        pseudo_depth_aux: false
+      - gpu_slot: 5
+        id: full3d_no_mask_projection
+        task: libero_flux2_klein_4b_target3d_no_mask_projection_imagewam
+        seed_offset: 5
+        mask_projection_aux: false
+      - gpu_slot: 6
+        id: full3d_no_initial_mask
+        task: libero_flux2_klein_4b_target3d_no_initial_mask_imagewam
+        seed_offset: 6
+        initial_mask_input_probability: 0.0
+      - gpu_slot: 7
+        id: full3d_efficient_strict
+        task: libero_flux2_klein_4b_target3d_efficient_imagewam
+        seed_offset: 7
+        geometry: coarse_3d_runtime
+        future_tokens: false_at_runtime
+        view_feature_size: [8, 8]
+        shared_visual_projection: true
+        target_kv_layer_stride: 100
+        target_kv_active_global_layers: [0]
+  j4:
+    launcher: scripts/flux2/run_target3d_j4_retry_eval.sh
+    allocation: 8x80GB
+    actions:
+      eval:
+        action_env: J4_ACTION=eval
+        libero_episodes_per_task: 10
+        robotwin_episodes_per_task: 50
+      retry:
+        action_env: J4_ACTION=retry
+        requires_resume: true
+        maximum_explicit_attempt: 1
+
+paper_ablations:
+  A:
+    id: imagewam
+    source: existing_checkpoint
+  B:
+    id: mask_imagewam_legacy
+    source: existing_checkpoint
+  C:
+    id: target2d_future
+    task: libero_flux2_klein_4b_target2d_imagewam
+  D:
+    id: coarse3d
+    task: libero_flux2_klein_4b_coarse_3d_imagewam
+  E:
+    id: deformable_current_only3d
+    task: libero_flux2_klein_4b_current_only_3d_imagewam
+  F:
+    id: full_current_future3d
+    task: libero_flux2_klein_4b_target3d_imagewam
+  G:
+    id: full3d_no_pseudo
+    task: libero_flux2_klein_4b_target3d_no_pseudo_imagewam
+  H:
+    id: full3d_no_mask_projection
+    task: libero_flux2_klein_4b_target3d_no_mask_projection_imagewam
+  I:
+    id: full3d_no_initial_mask
+    task: libero_flux2_klein_4b_target3d_no_initial_mask_imagewam
+  J:
+    id: full3d_efficient_strict
+    task: libero_flux2_klein_4b_target3d_efficient_imagewam

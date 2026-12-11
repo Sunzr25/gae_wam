@@ -1,0 +1,91 @@
+{
+  "contract": {
+    "checkpoint": "/data/user/mask3dimagewam/runs/robotwin-h-tuning-clean-20260917/e1_balanced-seed42-sched30000-stop30000-r1/checkpoints/weights/step_030000.pt",
+    "seed": 43,
+    "eval_num_episodes": 100,
+    "instruction_type": "unseen",
+    "action_horizon": 16,
+    "replan_steps": 16,
+    "num_inference_steps": 10,
+    "robotwin_camera_layout": "compact_288x256",
+    "eval_seed_manifest": null,
+    "eval_seed_manifest_sha256": null,
+    "task_configs": {
+      "clean": "demo_clean"
+    }
+  },
+  "phases": [
+    "clean"
+  ],
+  "per_task": [
+    {
+      "task_name": "open_microwave",
+      "clean_success_rate": 0.44,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "hanging_mug",
+      "clean_success_rate": 0.47,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "handover_block",
+      "clean_success_rate": 0.32,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "place_bread_basket",
+      "clean_success_rate": 0.85,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "shake_bottle",
+      "clean_success_rate": 1.0,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "place_burger_fries",
+      "clean_success_rate": 1.0,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "scan_object",
+      "clean_success_rate": 0.86,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "lift_pot",
+      "clean_success_rate": 0.96,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "move_stapler_pad",
+      "clean_success_rate": 0.37,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "place_a2b_right",
+      "clean_success_rate": 0.54,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "place_object_scale",
+      "clean_success_rate": 0.75,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "rotate_qrcode",
+      "clean_success_rate": 0.79,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "turn_switch",
+      "clean_success_rate": 0.51,
+      "random_success_rate": null
+    }
+  ],
+  "overall": {
+    "clean_mean_success_rate": 0.6815384615384616,
+    "random_mean_success_rate": null
+  }
+}

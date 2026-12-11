@@ -1,0 +1,16 @@
+# Mechanism-screen task set, selected from tasks on which the historical
+# 30k ImageWAM evaluation was not perfect.  Evaluation uses disjoint absolute
+# trials 25--49; this list is an enrichment screen, not the final benchmark.
+libero_10,2
+libero_10,4
+libero_10,6
+libero_10,7
+libero_10,9
+libero_goal,2
+libero_object,1
+libero_object,3
+libero_object,9
+libero_spatial,0
+libero_spatial,4
+libero_spatial,5
+libero_spatial,8

@@ -1,0 +1,98 @@
+{
+  "format": "robotwin_geoproof_fourway_v1",
+  "status": "preregistered",
+  "purpose": "Test whether high-coverage native three-view geometry improves Mask+GeoAlign and the strongest historical Target3D relative to matched ImageWAM controls.",
+  "dataset": {
+    "source": "lerobot/robotwin_unified",
+    "variant": "official_clean",
+    "task_stride": 550,
+    "episodes_per_task": 50,
+    "task_indices": [0, 1, 8, 17, 41],
+    "task_names": [
+      "adjust_bottle",
+      "beat_block_hammer",
+      "handover_block",
+      "open_microwave",
+      "scan_object"
+    ],
+    "target_policy": "all_manipulated_task_objects_no_robot_arm_gripper_or_receptacle",
+    "val_set_proportion": 0.1,
+    "val_split_level": "episode"
+  },
+  "geometry_teacher": {
+    "masks": "same-trajectory simulator-native target actor segmentation",
+    "camera_calibration": "exact official raw per-frame intrinsic_cv and extrinsic_cv",
+    "views": ["head", "left_wrist", "right_wrist"],
+    "contains_sensor_depth": false,
+    "contains_simulator_object_pose": false,
+    "construction": "three-view visual hull with any supported camera pair",
+    "inference_contract": "no sensor depth and no simulator object pose",
+    "quality_gate": {
+      "sample_frames": 2048,
+      "seed": 42,
+      "libero_reference_row_valid_fraction": 0.3008,
+      "min_row_valid_fraction": 0.5,
+      "min_mean_points_per_row": 4.0
+    }
+  },
+  "arms": [
+    {
+      "id": "imagewam",
+      "task_config": "robotwin_flux2_klein_4b_matched_clean_imagewam",
+      "extra_supervision": "none"
+    },
+    {
+      "id": "mask_imagewam",
+      "task_config": "robotwin_flux2_klein_4b_mask_clean_imagewam",
+      "extra_supervision": "target-only mask prediction"
+    },
+    {
+      "id": "target3d_v54_imagewam",
+      "task_config": "robotwin_flux2_klein_4b_target3d_v54_geometry_contrast_imagewam",
+      "extra_supervision": "historical strongest complete Target3D V5.4"
+    },
+    {
+      "id": "geoalign_imagewam",
+      "task_config": "robotwin_flux2_klein_4b_mask_geoalign_clean_imagewam",
+      "extra_supervision": "training-only visual-hull feature alignment"
+    }
+  ],
+  "training": {
+    "steps": 500,
+    "seed": 42,
+    "num_gpus": 8,
+    "micro_batch_per_gpu": 6,
+    "gradient_accumulation_steps": 8,
+    "effective_global_batch": 384,
+    "main_learning_rate": 5e-05,
+    "video_learning_rate": 1e-05,
+    "action_learning_rate": 5e-05,
+    "new_module_learning_rate": 0.0001,
+    "warmup_steps": 25,
+    "save_training_state": false,
+    "augmentation": "photometric_only_no_crop_no_rotation",
+    "common_initialization": "released RoboTwin FLUX.2 Klein 4B ImageWAM checkpoint"
+  },
+  "closed_loop_screen": {
+    "enabled": true,
+    "phase": "clean",
+    "episodes_per_task": 5,
+    "seed": 42,
+    "action_horizon": 16,
+    "replan_steps": 16,
+    "num_inference_steps": 10,
+    "mask_provider": "none",
+    "purpose": "paired low-cost policy-success screening, not a final benchmark estimate"
+  },
+  "decision": {
+    "screening_claim": "mechanism signal only, not a full RoboTwin benchmark claim",
+    "primary_comparison": "each 3D arm versus matched Mask-ImageWAM",
+    "required_before_long_run": [
+      "teacher row coverage and point count materially exceed LIBERO",
+      "geometry objective learns without numerical instability",
+      "held-out cross-view edit metric is non-inferior to Mask-ImageWAM",
+      "action branch shows correct-over-shuffled geometry sensitivity for Target3D"
+    ],
+    "closed_loop_followup": "matched clean seeds on the same five tasks before any 30k expansion"
+  }
+}

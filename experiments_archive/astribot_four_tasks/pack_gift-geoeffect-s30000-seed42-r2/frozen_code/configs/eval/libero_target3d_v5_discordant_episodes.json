@@ -1,0 +1,38 @@
+[
+  {
+    "task_suite": "libero_10",
+    "task_id": 4,
+    "trial": 14,
+    "observed_relation": "target3d_rescue"
+  },
+  {
+    "task_suite": "libero_10",
+    "task_id": 4,
+    "trial": 15,
+    "observed_relation": "target3d_harm"
+  },
+  {
+    "task_suite": "libero_10",
+    "task_id": 8,
+    "trial": 16,
+    "observed_relation": "target3d_rescue"
+  },
+  {
+    "task_suite": "libero_10",
+    "task_id": 8,
+    "trial": 17,
+    "observed_relation": "v5_common_failure"
+  },
+  {
+    "task_suite": "libero_10",
+    "task_id": 9,
+    "trial": 16,
+    "observed_relation": "target3d_rescue"
+  },
+  {
+    "task_suite": "libero_goal",
+    "task_id": 9,
+    "trial": 16,
+    "observed_relation": "target3d_harm"
+  }
+]

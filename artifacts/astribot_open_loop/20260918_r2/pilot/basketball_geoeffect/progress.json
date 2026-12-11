@@ -1,0 +1,17 @@
+{
+  "job": "basketball_geoeffect",
+  "phase": "pilot",
+  "started_utc": "2026-09-18T08:52:07.552836+00:00",
+  "state": "complete",
+  "frames_done": 3,
+  "expected_frames": 3,
+  "robot_connected": false,
+  "episode_number": 0,
+  "episode_index": 0,
+  "updated_utc": "2026-09-18T08:52:52.037227+00:00",
+  "elapsed_seconds": 42.593350261449814,
+  "mean_inference_seconds": 0.7555403709411621,
+  "invalid_predictions": 0,
+  "episodes_done": 1,
+  "wall_seconds": 44.480088979005814
+}

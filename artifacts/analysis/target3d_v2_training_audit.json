@@ -1,0 +1,54 @@
+{
+  "run": "/data/user/gae_wam/ImageWAM/runs/target3d/libero/target3d-v2-libero-seed42",
+  "checkpoint": "checkpoints/weights/step_008000.pt",
+  "status": "warn",
+  "records": 800,
+  "last_step": 8000,
+  "execution": {
+    "state": "completed",
+    "exit_code": 0,
+    "start_time_utc": "2026-08-01T06:41:27Z",
+    "end_time_utc": "2026-08-01T12:06:17Z",
+    "fatal_errors_found": false
+  },
+  "initial_10_to_500": {
+    "loss_action": 0.069268,
+    "teacher_projection_error_normalized": 0.151558,
+    "teacher_reference_error_m": 0.117542,
+    "mask_near_reference_fraction": 0.59838,
+    "triangulation_fallback_fraction": 0.264066,
+    "trust_region_saturation_fraction": 0.040664,
+    "action_geometry_decode_weighted_loss": 0.004022,
+    "shuffled_action_loss_gap": -0.0012
+  },
+  "tail_7510_to_8000": {
+    "loss_action": 0.040112,
+    "teacher_projection_error_normalized": 0.065952,
+    "teacher_reference_error_m": 0.04969,
+    "mask_near_reference_fraction": 0.63346,
+    "triangulation_fallback_fraction": 0.354068,
+    "trust_region_saturation_fraction": 0.0,
+    "action_geometry_decode_weighted_loss": 0.00072,
+    "utilization_decode_valid_fraction": 0.284688,
+    "shuffled_action_loss_gap": 0.00014,
+    "effective_kv_gate_mean": 0.0495,
+    "effective_film_rms_mean": 0.049618
+  },
+  "passed": [
+    "bounded Target-KV path remains active",
+    "fixed-strength FiLM path remains active",
+    "target-relative geometry is encoded",
+    "teacher forcing is released",
+    "cross-view projection error is below 0.10",
+    "teacher reference error is below 8 cm",
+    "reference no longer seeks the trust-region boundary",
+    "action hidden state decodes target-relative geometry"
+  ],
+  "warnings": [
+    "utilization teacher coverage is 28.47%, below the 50% target",
+    "mask-near fraction is 63.35%, below the 70% target",
+    "triangulation fallback is 35.41%, above the 30% target",
+    "shuffled-target loss gap is 0.00014, far below the 0.005 causal-use target"
+  ],
+  "conclusion": "Geometry learning succeeded, and the conditioning route cannot collapse to zero, but target-specific action use remains below the planned causal threshold."
+}

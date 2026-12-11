@@ -1,0 +1,8 @@
+defaults:
+  - mask_geoeffect_imagewam_flux2_klein_4b
+  - _self_
+
+
+geometric_effect:
+  teacher:
+    enable_3d: false

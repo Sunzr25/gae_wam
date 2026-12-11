@@ -1,0 +1,1251 @@
+{
+  "checked_utc": "2026-09-19T11:30:54.141654+00:00",
+  "stamp": "20260919T113054Z",
+  "source": {
+    "e0": {
+      "checkpoint": "/data/user/mask3dimagewam/runs/robotwin-h-tuning-clean-20260917/e0_reference-seed42-sched30000-stop6000-r1/checkpoints/weights/step_006000.pt",
+      "packet": "/data/user/mask3dimagewam/runs/robotwin-h-dev-eval-20260917/e0-remaining-20260918-r2/evaluation",
+      "training_seed": 42,
+      "evaluation_seed": 42,
+      "step": 6000,
+      "scheduler_horizon": 30000,
+      "global_geo_weight": 0.02,
+      "agreement_weight": 0.5,
+      "action_lr": 0.0001,
+      "video_lr": 0.0001,
+      "base_lr": 0.0001
+    },
+    "e1": {
+      "checkpoint": "/data/user/mask3dimagewam/runs/robotwin-h-tuning-clean-20260917/e1_balanced-seed42-sched30000-stop6000-r1/checkpoints/weights/step_006000.pt",
+      "packet": "/data/user/mask3dimagewam/runs/robotwin-h-dev-eval-20260917/e1-remaining-20260918-r2/evaluation",
+      "training_seed": 42,
+      "evaluation_seed": 42,
+      "step": 6000,
+      "scheduler_horizon": 30000,
+      "global_geo_weight": 0.01,
+      "agreement_weight": 0.5,
+      "action_lr": 0.0001,
+      "video_lr": 0.00003,
+      "base_lr": 0.0001
+    },
+    "e3": {
+      "checkpoint": "/data/user/mask3dimagewam/runs/robotwin-h-tuning-clean-20260917/e3_weakagree-seed42-sched30000-stop6000-r1/checkpoints/weights/step_006000.pt",
+      "packet": "/data/user/mask3dimagewam/runs/robotwin-h-dev-eval-20260917/e3-dev10-4shards-20260919-r1/evaluation",
+      "training_seed": 42,
+      "evaluation_seed": 42,
+      "step": 6000,
+      "scheduler_horizon": 30000,
+      "global_geo_weight": 0.01,
+      "agreement_weight": 0.25,
+      "action_lr": 0.0001,
+      "video_lr": 0.00003,
+      "base_lr": 0.0001
+    }
+  },
+  "coverage": {
+    "e0": {
+      "clean": {
+        "valid": 490,
+        "technical_missing": 0,
+        "success": 207,
+        "complete_tasks": 47,
+        "technical_episodes": []
+      },
+      "random": {
+        "valid": 497,
+        "technical_missing": 3,
+        "success": 55,
+        "complete_tasks": 50,
+        "technical_episodes": [
+          {
+            "task": "dump_bin_bigbin",
+            "episode_idx": 1,
+            "seed": 7100002
+          },
+          {
+            "task": "dump_bin_bigbin",
+            "episode_idx": 4,
+            "seed": 7100010
+          },
+          {
+            "task": "dump_bin_bigbin",
+            "episode_idx": 9,
+            "seed": 7100021
+          }
+        ]
+      }
+    },
+    "e1": {
+      "clean": {
+        "valid": 474,
+        "technical_missing": 0,
+        "success": 173,
+        "complete_tasks": 45,
+        "technical_episodes": []
+      },
+      "random": {
+        "valid": 497,
+        "technical_missing": 3,
+        "success": 39,
+        "complete_tasks": 50,
+        "technical_episodes": [
+          {
+            "task": "dump_bin_bigbin",
+            "episode_idx": 1,
+            "seed": 7100002
+          },
+          {
+            "task": "dump_bin_bigbin",
+            "episode_idx": 4,
+            "seed": 7100010
+          },
+          {
+            "task": "dump_bin_bigbin",
+            "episode_idx": 9,
+            "seed": 7100021
+          }
+        ]
+      }
+    },
+    "e3": {
+      "clean": {
+        "valid": 191,
+        "technical_missing": 0,
+        "success": 80,
+        "complete_tasks": 10,
+        "technical_episodes": []
+      },
+      "random": {
+        "valid": 381,
+        "technical_missing": 3,
+        "success": 41,
+        "complete_tasks": 29,
+        "technical_episodes": [
+          {
+            "task": "dump_bin_bigbin",
+            "episode_idx": 1,
+            "seed": 7100002
+          },
+          {
+            "task": "dump_bin_bigbin",
+            "episode_idx": 4,
+            "seed": 7100010
+          },
+          {
+            "task": "dump_bin_bigbin",
+            "episode_idx": 9,
+            "seed": 7100021
+          }
+        ]
+      }
+    }
+  },
+  "matched_completed_rollouts": {
+    "clean": {
+      "N": 191,
+      "tasks": 27,
+      "success": {
+        "e0": 84,
+        "e1": 70,
+        "e3": 80
+      },
+      "success_percent": {
+        "e0": 43.97905759162304,
+        "e1": 36.64921465968586,
+        "e3": 41.8848167539267
+      },
+      "e3_minus": {
+        "e0": {
+          "n10": 17,
+          "n01": 21,
+          "net": -4,
+          "delta_pp": -2.094240837696335
+        },
+        "e1": {
+          "n10": 22,
+          "n01": 12,
+          "net": 10,
+          "delta_pp": 5.2356020942408374
+        }
+      },
+      "per_task": [
+        {
+          "task": "blocks_ranking_rgb",
+          "N": 10,
+          "e0": 2,
+          "e1": 3,
+          "e3": 4,
+          "delta_vs_e1": 1,
+          "delta_vs_e0": 2
+        },
+        {
+          "task": "blocks_ranking_size",
+          "N": 6,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "grab_roller",
+          "N": 10,
+          "e0": 10,
+          "e1": 10,
+          "e3": 10,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "handover_block",
+          "N": 10,
+          "e0": 3,
+          "e1": 2,
+          "e3": 4,
+          "delta_vs_e1": 2,
+          "delta_vs_e0": 1
+        },
+        {
+          "task": "handover_mic",
+          "N": 7,
+          "e0": 5,
+          "e1": 3,
+          "e3": 2,
+          "delta_vs_e1": -1,
+          "delta_vs_e0": -3
+        },
+        {
+          "task": "hanging_mug",
+          "N": 8,
+          "e0": 3,
+          "e1": 1,
+          "e3": 2,
+          "delta_vs_e1": 1,
+          "delta_vs_e0": -1
+        },
+        {
+          "task": "lift_pot",
+          "N": 6,
+          "e0": 4,
+          "e1": 0,
+          "e3": 1,
+          "delta_vs_e1": 1,
+          "delta_vs_e0": -3
+        },
+        {
+          "task": "move_playingcard_away",
+          "N": 3,
+          "e0": 0,
+          "e1": 1,
+          "e3": 1,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 1
+        },
+        {
+          "task": "move_stapler_pad",
+          "N": 5,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "open_laptop",
+          "N": 10,
+          "e0": 6,
+          "e1": 8,
+          "e3": 7,
+          "delta_vs_e1": -1,
+          "delta_vs_e0": 1
+        },
+        {
+          "task": "open_microwave",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "place_a2b_left",
+          "N": 2,
+          "e0": 1,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": -1
+        },
+        {
+          "task": "place_a2b_right",
+          "N": 5,
+          "e0": 0,
+          "e1": 0,
+          "e3": 1,
+          "delta_vs_e1": 1,
+          "delta_vs_e0": 1
+        },
+        {
+          "task": "place_bread_basket",
+          "N": 10,
+          "e0": 6,
+          "e1": 4,
+          "e3": 6,
+          "delta_vs_e1": 2,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "place_bread_skillet",
+          "N": 7,
+          "e0": 5,
+          "e1": 2,
+          "e3": 3,
+          "delta_vs_e1": 1,
+          "delta_vs_e0": -2
+        },
+        {
+          "task": "place_burger_fries",
+          "N": 10,
+          "e0": 8,
+          "e1": 6,
+          "e3": 8,
+          "delta_vs_e1": 2,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "place_object_scale",
+          "N": 3,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "place_shoe",
+          "N": 5,
+          "e0": 0,
+          "e1": 2,
+          "e3": 1,
+          "delta_vs_e1": -1,
+          "delta_vs_e0": 1
+        },
+        {
+          "task": "put_bottles_dustbin",
+          "N": 10,
+          "e0": 2,
+          "e1": 0,
+          "e3": 2,
+          "delta_vs_e1": 2,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "put_object_cabinet",
+          "N": 5,
+          "e0": 1,
+          "e1": 2,
+          "e3": 2,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 1
+        },
+        {
+          "task": "rotate_qrcode",
+          "N": 3,
+          "e0": 1,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": -1
+        },
+        {
+          "task": "scan_object",
+          "N": 8,
+          "e0": 1,
+          "e1": 1,
+          "e3": 0,
+          "delta_vs_e1": -1,
+          "delta_vs_e0": -1
+        },
+        {
+          "task": "shake_bottle",
+          "N": 10,
+          "e0": 10,
+          "e1": 10,
+          "e3": 10,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "stack_blocks_three",
+          "N": 8,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "stack_bowls_three",
+          "N": 9,
+          "e0": 5,
+          "e1": 5,
+          "e3": 7,
+          "delta_vs_e1": 2,
+          "delta_vs_e0": 2
+        },
+        {
+          "task": "stack_bowls_two",
+          "N": 10,
+          "e0": 10,
+          "e1": 10,
+          "e3": 9,
+          "delta_vs_e1": -1,
+          "delta_vs_e0": -1
+        },
+        {
+          "task": "turn_switch",
+          "N": 1,
+          "e0": 1,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": -1
+        }
+      ]
+    },
+    "random": {
+      "N": 381,
+      "tasks": 42,
+      "success": {
+        "e0": 43,
+        "e1": 32,
+        "e3": 41
+      },
+      "success_percent": {
+        "e0": 11.286089238845145,
+        "e1": 8.398950131233596,
+        "e3": 10.761154855643044
+      },
+      "e3_minus": {
+        "e0": {
+          "n10": 12,
+          "n01": 14,
+          "net": -2,
+          "delta_pp": -0.5249343832020997
+        },
+        "e1": {
+          "n10": 13,
+          "n01": 4,
+          "net": 9,
+          "delta_pp": 2.3622047244094486
+        }
+      },
+      "per_task": [
+        {
+          "task": "adjust_bottle",
+          "N": 10,
+          "e0": 0,
+          "e1": 1,
+          "e3": 1,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 1
+        },
+        {
+          "task": "beat_block_hammer",
+          "N": 7,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "N": 6,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "blocks_ranking_size",
+          "N": 6,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "click_alarmclock",
+          "N": 8,
+          "e0": 6,
+          "e1": 3,
+          "e3": 3,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": -3
+        },
+        {
+          "task": "dump_bin_bigbin",
+          "N": 7,
+          "e0": 3,
+          "e1": 3,
+          "e3": 2,
+          "delta_vs_e1": -1,
+          "delta_vs_e0": -1
+        },
+        {
+          "task": "grab_roller",
+          "N": 10,
+          "e0": 0,
+          "e1": 1,
+          "e3": 2,
+          "delta_vs_e1": 1,
+          "delta_vs_e0": 2
+        },
+        {
+          "task": "handover_block",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "handover_mic",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "hanging_mug",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "lift_pot",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "move_can_pot",
+          "N": 4,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "move_playingcard_away",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "move_stapler_pad",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "open_laptop",
+          "N": 10,
+          "e0": 0,
+          "e1": 1,
+          "e3": 1,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 1
+        },
+        {
+          "task": "open_microwave",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 1,
+          "delta_vs_e1": 1,
+          "delta_vs_e0": 1
+        },
+        {
+          "task": "place_a2b_left",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "place_a2b_right",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 1,
+          "delta_vs_e1": 1,
+          "delta_vs_e0": 1
+        },
+        {
+          "task": "place_bread_basket",
+          "N": 10,
+          "e0": 1,
+          "e1": 1,
+          "e3": 1,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "place_bread_skillet",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "place_burger_fries",
+          "N": 10,
+          "e0": 1,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": -1
+        },
+        {
+          "task": "place_can_basket",
+          "N": 9,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "place_cans_plasticbox",
+          "N": 9,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "place_dual_shoes",
+          "N": 9,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "place_empty_cup",
+          "N": 10,
+          "e0": 2,
+          "e1": 0,
+          "e3": 1,
+          "delta_vs_e1": 1,
+          "delta_vs_e0": -1
+        },
+        {
+          "task": "place_mouse_pad",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "place_object_basket",
+          "N": 7,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "place_object_scale",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 1,
+          "delta_vs_e1": 1,
+          "delta_vs_e0": 1
+        },
+        {
+          "task": "place_shoe",
+          "N": 10,
+          "e0": 1,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": -1
+        },
+        {
+          "task": "press_stapler",
+          "N": 10,
+          "e0": 6,
+          "e1": 1,
+          "e3": 3,
+          "delta_vs_e1": 2,
+          "delta_vs_e0": -3
+        },
+        {
+          "task": "put_bottles_dustbin",
+          "N": 8,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "put_object_cabinet",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "rotate_qrcode",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "scan_object",
+          "N": 10,
+          "e0": 1,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": -1
+        },
+        {
+          "task": "shake_bottle",
+          "N": 10,
+          "e0": 10,
+          "e1": 9,
+          "e3": 10,
+          "delta_vs_e1": 1,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "shake_bottle_horizontally",
+          "N": 10,
+          "e0": 10,
+          "e1": 10,
+          "e3": 9,
+          "delta_vs_e1": -1,
+          "delta_vs_e0": -1
+        },
+        {
+          "task": "stack_blocks_three",
+          "N": 7,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "stack_blocks_two",
+          "N": 8,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "stack_bowls_three",
+          "N": 6,
+          "e0": 0,
+          "e1": 0,
+          "e3": 1,
+          "delta_vs_e1": 1,
+          "delta_vs_e0": 1
+        },
+        {
+          "task": "stack_bowls_two",
+          "N": 10,
+          "e0": 1,
+          "e1": 2,
+          "e3": 3,
+          "delta_vs_e1": 1,
+          "delta_vs_e0": 2
+        },
+        {
+          "task": "stamp_seal",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "turn_switch",
+          "N": 10,
+          "e0": 1,
+          "e1": 0,
+          "e3": 1,
+          "delta_vs_e1": 1,
+          "delta_vs_e0": 0
+        }
+      ]
+    }
+  },
+  "matched_completed_tasks": {
+    "clean": {
+      "N": 100,
+      "tasks": 10,
+      "success": {
+        "e0": 57,
+        "e1": 53,
+        "e3": 60
+      },
+      "success_percent": {
+        "e0": 57,
+        "e1": 53,
+        "e3": 60
+      },
+      "e3_minus": {
+        "e0": {
+          "n10": 9,
+          "n01": 6,
+          "net": 3,
+          "delta_pp": 3
+        },
+        "e1": {
+          "n10": 13,
+          "n01": 6,
+          "net": 7,
+          "delta_pp": 7
+        }
+      },
+      "per_task": [
+        {
+          "task": "blocks_ranking_rgb",
+          "N": 10,
+          "e0": 2,
+          "e1": 3,
+          "e3": 4,
+          "delta_vs_e1": 1,
+          "delta_vs_e0": 2
+        },
+        {
+          "task": "grab_roller",
+          "N": 10,
+          "e0": 10,
+          "e1": 10,
+          "e3": 10,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "handover_block",
+          "N": 10,
+          "e0": 3,
+          "e1": 2,
+          "e3": 4,
+          "delta_vs_e1": 2,
+          "delta_vs_e0": 1
+        },
+        {
+          "task": "open_laptop",
+          "N": 10,
+          "e0": 6,
+          "e1": 8,
+          "e3": 7,
+          "delta_vs_e1": -1,
+          "delta_vs_e0": 1
+        },
+        {
+          "task": "open_microwave",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "place_bread_basket",
+          "N": 10,
+          "e0": 6,
+          "e1": 4,
+          "e3": 6,
+          "delta_vs_e1": 2,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "place_burger_fries",
+          "N": 10,
+          "e0": 8,
+          "e1": 6,
+          "e3": 8,
+          "delta_vs_e1": 2,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "put_bottles_dustbin",
+          "N": 10,
+          "e0": 2,
+          "e1": 0,
+          "e3": 2,
+          "delta_vs_e1": 2,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "shake_bottle",
+          "N": 10,
+          "e0": 10,
+          "e1": 10,
+          "e3": 10,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "stack_bowls_two",
+          "N": 10,
+          "e0": 10,
+          "e1": 10,
+          "e3": 9,
+          "delta_vs_e1": -1,
+          "delta_vs_e0": -1
+        }
+      ]
+    },
+    "random": {
+      "N": 287,
+      "tasks": 29,
+      "success": {
+        "e0": 37,
+        "e1": 29,
+        "e3": 37
+      },
+      "success_percent": {
+        "e0": 12.89198606271777,
+        "e1": 10.104529616724738,
+        "e3": 12.89198606271777
+      },
+      "e3_minus": {
+        "e0": {
+          "n10": 11,
+          "n01": 11,
+          "net": 0,
+          "delta_pp": 0
+        },
+        "e1": {
+          "n10": 11,
+          "n01": 3,
+          "net": 8,
+          "delta_pp": 2.7874564459930316
+        }
+      },
+      "per_task": [
+        {
+          "task": "adjust_bottle",
+          "N": 10,
+          "e0": 0,
+          "e1": 1,
+          "e3": 1,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 1
+        },
+        {
+          "task": "dump_bin_bigbin",
+          "N": 7,
+          "e0": 3,
+          "e1": 3,
+          "e3": 2,
+          "delta_vs_e1": -1,
+          "delta_vs_e0": -1
+        },
+        {
+          "task": "grab_roller",
+          "N": 10,
+          "e0": 0,
+          "e1": 1,
+          "e3": 2,
+          "delta_vs_e1": 1,
+          "delta_vs_e0": 2
+        },
+        {
+          "task": "handover_block",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "handover_mic",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "hanging_mug",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "lift_pot",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "move_playingcard_away",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "move_stapler_pad",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "open_laptop",
+          "N": 10,
+          "e0": 0,
+          "e1": 1,
+          "e3": 1,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 1
+        },
+        {
+          "task": "open_microwave",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 1,
+          "delta_vs_e1": 1,
+          "delta_vs_e0": 1
+        },
+        {
+          "task": "place_a2b_left",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "place_a2b_right",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 1,
+          "delta_vs_e1": 1,
+          "delta_vs_e0": 1
+        },
+        {
+          "task": "place_bread_basket",
+          "N": 10,
+          "e0": 1,
+          "e1": 1,
+          "e3": 1,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "place_bread_skillet",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "place_burger_fries",
+          "N": 10,
+          "e0": 1,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": -1
+        },
+        {
+          "task": "place_empty_cup",
+          "N": 10,
+          "e0": 2,
+          "e1": 0,
+          "e3": 1,
+          "delta_vs_e1": 1,
+          "delta_vs_e0": -1
+        },
+        {
+          "task": "place_mouse_pad",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "place_object_scale",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 1,
+          "delta_vs_e1": 1,
+          "delta_vs_e0": 1
+        },
+        {
+          "task": "place_shoe",
+          "N": 10,
+          "e0": 1,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": -1
+        },
+        {
+          "task": "press_stapler",
+          "N": 10,
+          "e0": 6,
+          "e1": 1,
+          "e3": 3,
+          "delta_vs_e1": 2,
+          "delta_vs_e0": -3
+        },
+        {
+          "task": "put_object_cabinet",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "rotate_qrcode",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "scan_object",
+          "N": 10,
+          "e0": 1,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": -1
+        },
+        {
+          "task": "shake_bottle",
+          "N": 10,
+          "e0": 10,
+          "e1": 9,
+          "e3": 10,
+          "delta_vs_e1": 1,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "shake_bottle_horizontally",
+          "N": 10,
+          "e0": 10,
+          "e1": 10,
+          "e3": 9,
+          "delta_vs_e1": -1,
+          "delta_vs_e0": -1
+        },
+        {
+          "task": "stack_bowls_two",
+          "N": 10,
+          "e0": 1,
+          "e1": 2,
+          "e3": 3,
+          "delta_vs_e1": 1,
+          "delta_vs_e0": 2
+        },
+        {
+          "task": "stamp_seal",
+          "N": 10,
+          "e0": 0,
+          "e1": 0,
+          "e3": 0,
+          "delta_vs_e1": 0,
+          "delta_vs_e0": 0
+        },
+        {
+          "task": "turn_switch",
+          "N": 10,
+          "e0": 1,
+          "e1": 0,
+          "e3": 1,
+          "delta_vs_e1": 1,
+          "delta_vs_e0": 0
+        }
+      ]
+    }
+  },
+  "validation": {
+    "fixed_panels_identical": true,
+    "normalized_deployment_configs_identical": true,
+    "normalization_identical": true,
+    "worker_checkpoint_and_manifest_receipts_checked": true,
+    "duplicate_keys": false
+  },
+  "limitations": [
+    "Ongoing evaluations: available/common tasks are not a random representative sample.",
+    "Actual initial RGB/state equality not checked in this read-only report.",
+    "All comparisons here use 6000-step checkpoints, not E1 full30k."
+  ]
+}

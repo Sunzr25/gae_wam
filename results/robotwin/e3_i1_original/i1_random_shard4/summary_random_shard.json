@@ -1,0 +1,90 @@
+{
+  "N": 1200,
+  "success": 171,
+  "per_task": [
+    {
+      "phase": "random",
+      "task": "blocks_ranking_size",
+      "N": 100,
+      "success": 2,
+      "success_rate": 0.02
+    },
+    {
+      "phase": "random",
+      "task": "stack_bowls_three",
+      "N": 100,
+      "success": 17,
+      "success_rate": 0.17
+    },
+    {
+      "phase": "random",
+      "task": "stack_blocks_two",
+      "N": 100,
+      "success": 3,
+      "success_rate": 0.03
+    },
+    {
+      "phase": "random",
+      "task": "place_object_basket",
+      "N": 100,
+      "success": 6,
+      "success_rate": 0.06
+    },
+    {
+      "phase": "random",
+      "task": "dump_bin_bigbin",
+      "N": 100,
+      "success": 65,
+      "success_rate": 0.65
+    },
+    {
+      "phase": "random",
+      "task": "place_dual_shoes",
+      "N": 100,
+      "success": 3,
+      "success_rate": 0.03
+    },
+    {
+      "phase": "random",
+      "task": "beat_block_hammer",
+      "N": 100,
+      "success": 7,
+      "success_rate": 0.07
+    },
+    {
+      "phase": "random",
+      "task": "click_bell",
+      "N": 100,
+      "success": 30,
+      "success_rate": 0.3
+    },
+    {
+      "phase": "random",
+      "task": "move_pillbottle_pad",
+      "N": 100,
+      "success": 3,
+      "success_rate": 0.03
+    },
+    {
+      "phase": "random",
+      "task": "pick_dual_bottles",
+      "N": 100,
+      "success": 35,
+      "success_rate": 0.35
+    },
+    {
+      "phase": "random",
+      "task": "place_fan",
+      "N": 100,
+      "success": 0,
+      "success_rate": 0.0
+    },
+    {
+      "phase": "random",
+      "task": "place_phone_stand",
+      "N": 100,
+      "success": 0,
+      "success_rate": 0.0
+    }
+  ]
+}

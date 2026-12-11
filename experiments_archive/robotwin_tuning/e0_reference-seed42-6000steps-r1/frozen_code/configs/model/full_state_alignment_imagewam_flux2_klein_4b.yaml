@@ -1,0 +1,27 @@
+defaults:
+  - imagewam_flux2_klein_4b_base
+  - _self_
+
+
+full_state_alignment:
+  enabled: true
+  architecture_version: full_vae_latent_transition_v1
+  target_space: flux2_vae_latent
+
+
+  state_grid: [8, 16]
+  hidden_dim: 256
+  num_heads: 4
+  num_layers: 2
+
+  edit_weight: 1.0
+  action_weight: 1.0
+  agreement_weight: 0.5
+  huber_beta: 0.10
+  global_weighted_mean_enabled: true
+
+
+  loss_weight: 0.02
+  min_training_sigma: 0.05
+  max_training_sigma: 0.90
+  noise_weight_mode: uniform_in_band

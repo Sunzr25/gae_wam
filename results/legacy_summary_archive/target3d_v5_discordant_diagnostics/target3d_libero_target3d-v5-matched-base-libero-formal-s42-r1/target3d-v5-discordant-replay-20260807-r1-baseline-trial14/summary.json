@@ -1,0 +1,28 @@
+{
+    "run_id": "target3d-v5-discordant-replay-20260807-r1-baseline-trial14",
+    "ckpt": "/data/user/gae_wam/ImageWAM/runs/target3d/libero/target3d-v5-matched-base-libero-formal-s42-r1/checkpoints/weights/step_030000.pt",
+    "config": "libero_flux2_klein_4b_target3d_v5_matched_base_imagewam",
+    "suite_stats": {
+        "libero_10": {
+            "total_tasks": 1,
+            "total_trials": 2,
+            "total_successes": 2,
+            "total_time": 132.28024673461914,
+            "max_time": 132.28024673461914
+        }
+    },
+    "task_results": {
+        "libero_10_4": {
+            "success_rate": 100.0,
+            "duration": 132.28024673461914,
+            "total_episodes": 2,
+            "successes": 2,
+            "task_description": "put the white mug on the left plate and put the yellow and white mug on the right plate"
+        }
+    },
+    "overall": {
+        "average_success_rate": 100.0,
+        "total_time": 132.28024673461914,
+        "average_task_time": 132.28024673461914
+    }
+}

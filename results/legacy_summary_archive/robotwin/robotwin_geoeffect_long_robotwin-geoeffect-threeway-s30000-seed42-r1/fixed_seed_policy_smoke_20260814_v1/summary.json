@@ -1,0 +1,31 @@
+{
+  "contract": {
+    "checkpoint": "/data/user/gae_wam/ImageWAM/runs/robotwin_geoeffect_long/robotwin-geoeffect-threeway-s30000-seed42-r1/gae_wam/checkpoints/weights/step_002500.pt",
+    "seed": 42,
+    "eval_num_episodes": 1,
+    "instruction_type": "unseen",
+    "action_horizon": 16,
+    "replan_steps": 16,
+    "num_inference_steps": 2,
+    "robotwin_camera_layout": "compact_288x256",
+    "eval_seed_manifest": "/tmp/geoeffect-seed-smoke-fixed.WyA2se/manifest.json",
+    "eval_seed_manifest_sha256": "8a88ae6924da04d8ea01a3c5f66ff1f7f84077daea9b4aad78545239b092005e",
+    "task_configs": {
+      "clean": "demo_clean"
+    }
+  },
+  "phases": [
+    "clean"
+  ],
+  "per_task": [
+    {
+      "task_name": "adjust_bottle",
+      "clean_success_rate": null,
+      "random_success_rate": null
+    }
+  ],
+  "overall": {
+    "clean_mean_success_rate": null,
+    "random_mean_success_rate": null
+  }
+}

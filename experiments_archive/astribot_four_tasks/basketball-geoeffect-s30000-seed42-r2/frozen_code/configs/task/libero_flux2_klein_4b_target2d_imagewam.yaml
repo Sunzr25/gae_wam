@@ -1,0 +1,9 @@
+# @package _global_
+
+defaults:
+  - libero_flux2_klein_4b_target3d_imagewam
+  - override /model: target2d_imagewam_flux2_klein_4b
+  - _self_
+
+wandb:
+  name: libero_flux2_klein_4b_target2d

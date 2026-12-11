@@ -1,0 +1,15 @@
+# @package _global_
+
+defaults:
+  - libero_flux2_klein_4b_geoeffect_screen_base_imagewam
+  - override /model: geoeffect_2d_imagewam_flux2_klein_4b
+  - _self_
+
+geometric_effect_learning_rate: 1.0e-4
+
+model:
+  proprio_dim: ${data.train.processor.proprio_output_dim}
+
+wandb:
+  name: libero_geoeffect_2d_screen
+

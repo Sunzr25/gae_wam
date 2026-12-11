@@ -1,0 +1,97 @@
+{
+  "N": 1300,
+  "success": 988,
+  "per_task": [
+    {
+      "phase": "clean",
+      "task": "put_bottles_dustbin",
+      "N": 100,
+      "success": 70,
+      "success_rate": 0.7
+    },
+    {
+      "phase": "clean",
+      "task": "stack_bowls_two",
+      "N": 100,
+      "success": 93,
+      "success_rate": 0.93
+    },
+    {
+      "phase": "clean",
+      "task": "open_laptop",
+      "N": 100,
+      "success": 76,
+      "success_rate": 0.76
+    },
+    {
+      "phase": "clean",
+      "task": "put_object_cabinet",
+      "N": 100,
+      "success": 47,
+      "success_rate": 0.47
+    },
+    {
+      "phase": "clean",
+      "task": "handover_mic",
+      "N": 100,
+      "success": 96,
+      "success_rate": 0.96
+    },
+    {
+      "phase": "clean",
+      "task": "place_bread_skillet",
+      "N": 100,
+      "success": 85,
+      "success_rate": 0.85
+    },
+    {
+      "phase": "clean",
+      "task": "place_shoe",
+      "N": 100,
+      "success": 79,
+      "success_rate": 0.79
+    },
+    {
+      "phase": "clean",
+      "task": "grab_roller",
+      "N": 100,
+      "success": 100,
+      "success_rate": 1.0
+    },
+    {
+      "phase": "clean",
+      "task": "move_playingcard_away",
+      "N": 100,
+      "success": 94,
+      "success_rate": 0.94
+    },
+    {
+      "phase": "clean",
+      "task": "place_a2b_left",
+      "N": 100,
+      "success": 62,
+      "success_rate": 0.62
+    },
+    {
+      "phase": "clean",
+      "task": "place_mouse_pad",
+      "N": 100,
+      "success": 55,
+      "success_rate": 0.55
+    },
+    {
+      "phase": "clean",
+      "task": "press_stapler",
+      "N": 100,
+      "success": 66,
+      "success_rate": 0.66
+    },
+    {
+      "phase": "clean",
+      "task": "stamp_seal",
+      "N": 100,
+      "success": 65,
+      "success_rate": 0.65
+    }
+  ]
+}

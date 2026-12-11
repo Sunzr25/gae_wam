@@ -1,0 +1,440 @@
+{
+  "captured_utc": "2026-09-15T02:57:14.864829+00:00",
+  "calculation_utc": "2026-09-15T02:57:15.740776+00:00",
+  "clean": {
+    "imagewam_success": 4122,
+    "effectwam_success": 4199,
+    "N_per_method": 5000,
+    "wins": 23,
+    "ties": 11,
+    "losses": 16
+  },
+  "effect_random_live": {
+    "N": 3345,
+    "success": 428,
+    "complete_tasks": 30,
+    "active_tasks": 8,
+    "not_started_tasks": 12
+  },
+  "same_completed_tasks_clean": {
+    "N_per_method": 3000,
+    "imagewam_success": 2473,
+    "effectwam_success": 2546
+  },
+  "random_completed": {
+    "tasks": 30,
+    "N_per_method": 3000,
+    "imagewam_success": 455,
+    "effectwam_success": 391,
+    "imagewam_rate_pct": 15.166666666666666,
+    "effectwam_rate_pct": 13.033333333333333,
+    "net_success": -64,
+    "delta_pp": -2.1333333333333333,
+    "wins": 9,
+    "ties": 3,
+    "losses": 18,
+    "positive_task_delta_sum": 33,
+    "negative_task_delta_sum": -97
+  },
+  "groups": {
+    "movable_target": {
+      "tasks": 27,
+      "N_per_method": 2700,
+      "imagewam_success": 344,
+      "effectwam_success": 323,
+      "imagewam_rate_pct": 12.74074074074074,
+      "effectwam_rate_pct": 11.962962962962964,
+      "net_success": -21,
+      "delta_pp": -0.7777777777777778,
+      "wins": 9,
+      "ties": 3,
+      "losses": 15,
+      "positive_task_delta_sum": 33,
+      "negative_task_delta_sum": -54,
+      "total_tasks": 44,
+      "remaining_tasks": 17
+    },
+    "static_contact": {
+      "tasks": 2,
+      "N_per_method": 200,
+      "imagewam_success": 99,
+      "effectwam_success": 61,
+      "imagewam_rate_pct": 49.5,
+      "effectwam_rate_pct": 30.5,
+      "net_success": -38,
+      "delta_pp": -19.0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 2,
+      "positive_task_delta_sum": 0,
+      "negative_task_delta_sum": -38,
+      "total_tasks": 3,
+      "remaining_tasks": 1
+    },
+    "fixed_base_articulated": {
+      "tasks": 1,
+      "N_per_method": 100,
+      "imagewam_success": 12,
+      "effectwam_success": 7,
+      "imagewam_rate_pct": 12.0,
+      "effectwam_rate_pct": 7.0,
+      "net_success": -5,
+      "delta_pp": -5.0,
+      "wins": 0,
+      "ties": 0,
+      "losses": 1,
+      "positive_task_delta_sum": 0,
+      "negative_task_delta_sum": -5,
+      "total_tasks": 3,
+      "remaining_tasks": 2
+    }
+  },
+  "incomplete_tasks_thresholds": {
+    "imagewam_final_random_success": 916,
+    "clean_net_success": 77,
+    "effect_random_for_average_tie": 839,
+    "effect_random_for_average_strict_win": 840,
+    "effect_random_for_random_strict_win": 917,
+    "incomplete_tasks": 20,
+    "imagewam_success_on_incomplete_tasks": 461,
+    "effect_success_on_incomplete_tasks_for_average_strict_win": 449,
+    "effect_success_on_incomplete_tasks_for_random_strict_win": 526,
+    "incomplete_tasks_net_for_average_tie": -13,
+    "incomplete_tasks_net_for_random_strict_win": 65
+  },
+  "descriptive_scenarios": [
+    {
+      "remaining_task_net_success_assumed": 20,
+      "effect_final_random_success": 872,
+      "effect_final_random_pct": 17.44,
+      "effect_average_pct": 50.71,
+      "average_delta_pp": 0.33
+    },
+    {
+      "remaining_task_net_success_assumed": 0,
+      "effect_final_random_success": 852,
+      "effect_final_random_pct": 17.04,
+      "effect_average_pct": 50.51,
+      "average_delta_pp": 0.13
+    },
+    {
+      "remaining_task_net_success_assumed": -13,
+      "effect_final_random_success": 839,
+      "effect_final_random_pct": 16.78,
+      "effect_average_pct": 50.38,
+      "average_delta_pp": 0.0
+    },
+    {
+      "remaining_task_net_success_assumed": -25,
+      "effect_final_random_success": 827,
+      "effect_final_random_pct": 16.54,
+      "effect_average_pct": 50.26,
+      "average_delta_pp": -0.12
+    },
+    {
+      "remaining_task_net_success_assumed": -40,
+      "effect_final_random_success": 812,
+      "effect_final_random_pct": 16.24,
+      "effect_average_pct": 50.11,
+      "average_delta_pp": -0.27
+    }
+  ],
+  "group_mean_scenario": {
+    "net_success": -106.22222222222211,
+    "delta_pp": -2.124444444444442
+  },
+  "pairing": {
+    "clean": {
+      "tasks": 50,
+      "common_scene_seed": 4692,
+      "common_seed_and_instruction": 170,
+      "failure_counts": {
+        "imagewam": 878,
+        "effectwam": 801
+      },
+      "failure_at_step_limit": {
+        "imagewam": 878,
+        "effectwam": 801
+      },
+      "strictly_paired": false,
+      "note": "Even shared seed+instruction does not certify identical initial RGB/randomization history."
+    },
+    "random": {
+      "tasks": 30,
+      "common_scene_seed": 2845,
+      "common_seed_and_instruction": 109,
+      "failure_counts": {
+        "imagewam": 2545,
+        "effectwam": 2609
+      },
+      "failure_at_step_limit": {
+        "imagewam": 2545,
+        "effectwam": 2609
+      },
+      "strictly_paired": false,
+      "note": "Even shared seed+instruction does not certify identical initial RGB/randomization history."
+    }
+  },
+  "training_states": {
+    "imagewam": {
+      "path": "/data/user/mask3dimagewam/runs/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1/checkpoints/state/step_030000/trainer_state.json",
+      "state": {
+        "global_step": 30000,
+        "epoch": 21,
+        "batch_in_epoch": 720,
+        "step_tag": "step_030000",
+        "checkpoint_kind": "standard",
+        "scheduler_horizon": 30000,
+        "scheduler_last_epoch": 30000,
+        "optimizer_group_lrs": [
+          1.0000000000000002e-06,
+          1.0000000000000002e-06,
+          1.0000000000000002e-06
+        ],
+        "world_size": 8,
+        "batch_size_per_rank": 12,
+        "gradient_accumulation_steps": 4,
+        "seed": 42,
+        "train_dataset_size": 545062,
+        "geoeffect_exposure": {
+          "nominal": 0.0,
+          "lr_weighted_head": 0.0,
+          "lr_weighted_backbone": 0.0
+        }
+      }
+    },
+    "effectwam": {
+      "path": "/data/user/mask3dimagewam/runs/robotwin-partial-training-20260909/geoeffect-30k-8gpu-seed42-r1/checkpoints/state/step_030000/trainer_state.json",
+      "state": {
+        "global_step": 30000,
+        "epoch": 21,
+        "batch_in_epoch": 720,
+        "step_tag": "step_030000",
+        "checkpoint_kind": "standard",
+        "scheduler_horizon": 30000,
+        "scheduler_last_epoch": 30000,
+        "optimizer_group_lrs": [
+          1.0000000000000002e-06,
+          1.0000000000000002e-06,
+          1.0000000000000002e-06,
+          1.0000000000000002e-06
+        ],
+        "world_size": 8,
+        "batch_size_per_rank": 12,
+        "gradient_accumulation_steps": 4,
+        "seed": 42,
+        "train_dataset_size": 545062,
+        "geoeffect_exposure": {
+          "nominal": 599.0099999997452,
+          "lr_weighted_head": 0.030283770104000147,
+          "lr_weighted_backbone": 0.030283770104000147
+        }
+      }
+    }
+  },
+  "training_config_diff": [
+    {
+      "key": ".data.train.dataset_dirs",
+      "imagewam": [
+        "/tmp/robotwin-v3-clean30k-imagewam.stAFmp/robotwin_unified"
+      ],
+      "effectwam": [
+        "/tmp/robotwin-partial30k.szgooH/robotwin_unified"
+      ]
+    },
+    {
+      "key": ".data.train.processor.geometry_required",
+      "imagewam": null,
+      "effectwam": true
+    },
+    {
+      "key": ".data.train.processor.geometry_sidecar_dir",
+      "imagewam": null,
+      "effectwam": "/tmp/robotwin-partial30k.szgooH/geometry_sidecar"
+    },
+    {
+      "key": ".data.train.processor.mask_required",
+      "imagewam": null,
+      "effectwam": true
+    },
+    {
+      "key": ".data.train.processor.mask_sidecar_dir",
+      "imagewam": null,
+      "effectwam": "/tmp/robotwin-partial30k.szgooH/mask_sidecar"
+    },
+    {
+      "key": ".data.train.processor.mask_sidecar_format",
+      "imagewam": null,
+      "effectwam": "packed_frames_subset_v1"
+    },
+    {
+      "key": ".data.train.processor.sidecar_index_key",
+      "imagewam": null,
+      "effectwam": "index"
+    },
+    {
+      "key": ".data.train.qwen_text_cache_dir",
+      "imagewam": "/tmp/robotwin-v3-clean30k-imagewam.stAFmp/qwen128",
+      "effectwam": "/tmp/robotwin-partial30k.szgooH/qwen128"
+    },
+    {
+      "key": ".data.val.dataset_dirs",
+      "imagewam": [
+        "/tmp/robotwin-v3-clean30k-imagewam.stAFmp/robotwin_unified"
+      ],
+      "effectwam": [
+        "/tmp/robotwin-partial30k.szgooH/robotwin_unified"
+      ]
+    },
+    {
+      "key": ".data.val.processor.geometry_required",
+      "imagewam": null,
+      "effectwam": true
+    },
+    {
+      "key": ".data.val.processor.geometry_sidecar_dir",
+      "imagewam": null,
+      "effectwam": "/tmp/robotwin-partial30k.szgooH/geometry_sidecar"
+    },
+    {
+      "key": ".data.val.processor.mask_required",
+      "imagewam": null,
+      "effectwam": true
+    },
+    {
+      "key": ".data.val.processor.mask_sidecar_dir",
+      "imagewam": null,
+      "effectwam": "/tmp/robotwin-partial30k.szgooH/mask_sidecar"
+    },
+    {
+      "key": ".data.val.processor.mask_sidecar_format",
+      "imagewam": null,
+      "effectwam": "packed_frames_subset_v1"
+    },
+    {
+      "key": ".data.val.processor.sidecar_index_key",
+      "imagewam": null,
+      "effectwam": "index"
+    },
+    {
+      "key": ".data.val.qwen_text_cache_dir",
+      "imagewam": "/tmp/robotwin-v3-clean30k-imagewam.stAFmp/qwen128",
+      "effectwam": "/tmp/robotwin-partial30k.szgooH/qwen128"
+    },
+    {
+      "key": ".geometric_effect_learning_rate",
+      "imagewam": null,
+      "effectwam": 0.0001
+    },
+    {
+      "key": ".model.geometric_effect",
+      "imagewam": null,
+      "effectwam": {
+        "enabled": true,
+        "min_views": 2,
+        "geo_loss": {
+          "mode": "current"
+        },
+        "teacher_3d": {
+          "version": "v1"
+        },
+        "teacher": {
+          "max_views": 3,
+          "enable_3d": true,
+          "xyz_scale": [
+            0.2,
+            0.2,
+            0.2
+          ],
+          "min_mask_fraction": 0.0001,
+          "log_area_clip": 2.0,
+          "num_points": 8,
+          "ray_seeds": 16,
+          "depth_candidates": 64,
+          "depth_min": 0.1,
+          "depth_max": 2.0,
+          "mask_support_threshold": 0.1,
+          "foreground_threshold": 0.01,
+          "min_points_per_row": 2,
+          "parallax_sine_scale": 0.1,
+          "fallback_world_center": [
+            0.0,
+            0.0,
+            0.5
+          ]
+        },
+        "alignment": {
+          "mode": "current_symmetric",
+          "architecture_version": "conditional_difference_rms_v1",
+          "hidden_dim": 256,
+          "edit_weight": 1.0,
+          "action_weight": 1.0,
+          "agreement_weight": 0.5,
+          "shuffled_action_weight": 0.0,
+          "shuffled_action_margin": 0.05,
+          "shuffled_target_min_distance": 0.05,
+          "huber_beta": 0.1,
+          "detach_context": true,
+          "global_weighted_mean_enabled": true
+        },
+        "training": {
+          "coupling_schedule": "joint",
+          "stage1_ratio": 0.2,
+          "stage2_ratio": 0.3,
+          "stage3_ratio": 0.5
+        },
+        "view_effect": {
+          "orientation": false
+        },
+        "image_loss": {
+          "handoff": false
+        },
+        "loss_weight": 0.02,
+        "loss_start_step": 0,
+        "loss_ramp_steps": 100,
+        "min_training_sigma": 0.05,
+        "max_training_sigma": 0.9,
+        "noise_weight_mode": "uniform_in_band"
+      }
+    },
+    {
+      "key": ".output_dir",
+      "imagewam": "/data/user/mask3dimagewam/runs/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1",
+      "effectwam": "/data/user/mask3dimagewam/runs/robotwin-partial-training-20260909/geoeffect-30k-8gpu-seed42-r1"
+    },
+    {
+      "key": ".wandb.name",
+      "imagewam": "robotwin_v3_clean_imagewam_30k_8gpu_seed42_20260908",
+      "effectwam": "robotwin_v3_clean_geoeffect_partial_cup_retry_30k_8gpu_seed42_20260909"
+    }
+  ],
+  "teacher": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-empty-cup-retry-20260909-r1/teacher_audit.json",
+    "overall": {
+      "sampled_windows": 4096,
+      "usable_2d_fraction": 0.913330078125,
+      "usable_2d_windows": 3741,
+      "usable_3d_fraction": 0.753173828125,
+      "usable_3d_windows": 3085
+    },
+    "limitation": "Native sidecar resolution, before stochastic image augmentation/noise-band weighting; not measured training-step yield",
+    "accounting": {
+      "accepted_episode_cameras": 7435,
+      "accounted_fraction": 1.0,
+      "excluded_episode_cameras": 65,
+      "pending_episode_cameras": 0,
+      "training_episodes_retained": 2500
+    },
+    "blockers": [
+      "place_empty_cup: below existing single-frame teacher floor"
+    ],
+    "every_task_sampled": true
+  },
+  "limitations": [
+    "Post-hoc decomposition; not preregistered.",
+    "Same task set, not strictly matched rollout seeds/instructions.",
+    "One training seed; unfinished tasks are not a random sample.",
+    "Linear scenarios are not winning probabilities or confidence intervals.",
+    "No causal mechanism, training overfitting, paired p-value or winning probability inferred."
+  ]
+}

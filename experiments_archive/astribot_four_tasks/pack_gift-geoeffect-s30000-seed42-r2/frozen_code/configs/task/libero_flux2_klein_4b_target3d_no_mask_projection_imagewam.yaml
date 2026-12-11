@@ -1,0 +1,15 @@
+# @package _global_
+
+defaults:
+  - libero_flux2_klein_4b_target3d_imagewam
+  - _self_
+
+model:
+  target_module:
+    mask_projection_aux: false
+    loss_weights:
+      current_mask_projection: 0.0
+      future_mask_projection: 0.0
+
+wandb:
+  name: libero_flux2_klein_4b_target3d_no_mask_projection

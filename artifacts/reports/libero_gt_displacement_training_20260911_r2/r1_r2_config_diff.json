@@ -1,0 +1,12 @@
+[
+  {
+    "key": "output_dir",
+    "parent": "/data/user/gae_wam/ImageWAM/runs/libero-geoeffect-gt-displacement-e10-lw0p02-seed42-r1",
+    "child": "/data/user/gae_wam/ImageWAM/runs/libero-geoeffect-gt-displacement-e10-lw0p02-seed42-r2"
+  },
+  {
+    "key": "wandb.name",
+    "parent": "libero_geoeffect_gt_displacement_e10_seed42_r1",
+    "child": "libero_geoeffect_gt_displacement_e10_seed42_r2"
+  }
+]

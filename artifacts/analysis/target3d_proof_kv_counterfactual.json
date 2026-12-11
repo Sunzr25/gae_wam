@@ -1,0 +1,39 @@
+{
+  "checkpoint": "/data/user/gae_wam/ImageWAM/runs/target3d/libero/target3d-proof-libero-seed42/checkpoints/weights/step_026000.pt",
+  "protocol": {
+    "same_checkpoint": true,
+    "same_real_input": true,
+    "same_noise_seed": 42,
+    "num_inference_steps": 10,
+    "comparison": "Target3D enabled versus target module disabled",
+    "inference_uses_masks": false,
+    "inference_uses_depth": false
+  },
+  "samples": [
+    {
+      "sample_index": 0,
+      "max_abs_action_delta": 0.00390625,
+      "mean_abs_action_delta": 0.00048773628077469766,
+      "relative_l2_action_delta": 0.0020878834184259176,
+      "target_confidence_mean": 0.5,
+      "fallback_fraction": 0.0
+    },
+    {
+      "sample_index": 100000,
+      "max_abs_action_delta": 0.0078125,
+      "mean_abs_action_delta": 0.0007149832672439516,
+      "relative_l2_action_delta": 0.0031060981564223766,
+      "target_confidence_mean": 0.5000000596046448,
+      "fallback_fraction": 0.0
+    },
+    {
+      "sample_index": 250000,
+      "max_abs_action_delta": 0.0078125,
+      "mean_abs_action_delta": 0.0009332384215667844,
+      "relative_l2_action_delta": 0.004190345760434866,
+      "target_confidence_mean": 0.12500004470348358,
+      "fallback_fraction": 1.0
+    }
+  ],
+  "conclusion": "The final learned Target3D path changes action outputs by only 0.21% to 0.42% in relative L2 on these samples, consistent with active Target-KV gates collapsing close to zero."
+}

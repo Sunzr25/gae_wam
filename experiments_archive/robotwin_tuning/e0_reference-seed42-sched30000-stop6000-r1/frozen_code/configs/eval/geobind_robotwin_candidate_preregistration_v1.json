@@ -1,0 +1,38 @@
+{
+  "format": "robotwin2_geobind_candidate_preregistration_v1",
+  "protocol_id": "geobind_robotwin_initial_state_layout_response_v1",
+  "primary_tasks": [
+    "beat_block_hammer",
+    "handover_block",
+    "place_cans_plasticbox",
+    "put_object_cabinet"
+  ],
+  "candidate_seed_schedule": {
+    "kind": "integer_range",
+    "start": 0,
+    "stop_exclusive": 100,
+    "step": 1
+  },
+  "minimum_successful_seeds_per_task": 20,
+  "selection_population": "jointly_feasible_base_sham_m_g_successful_seed_principal_stratum",
+  "required_branches": [
+    "base",
+    "sham_replan",
+    "m_shift",
+    "g_shift"
+  ],
+  "optional_stress_branch": "mirror_lr",
+  "optional_stress_affects_core_completeness": false,
+  "task_config": "demo_clean_role_pair_pilot",
+  "requested_translation_m": 0.04,
+  "action_horizon": 16,
+  "expert_action_offset": 1,
+  "alignment_progress_bins": [
+    1,
+    5,
+    8
+  ],
+  "primary_estimand": "initial_state_layout_response",
+  "primary_positive_signal_gate": "m_shift",
+  "frame0_no_sign_diagnostic": "g_shift"
+}

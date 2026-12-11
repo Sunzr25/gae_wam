@@ -1,0 +1,87 @@
+{
+  "scope": "Current-code toy audit, not verified historical 4B initialization",
+  "records": [
+    {
+      "mode": "valid",
+      "loss_difference_error": 4.1258317651227117e-08,
+      "gradient_error": 0.0,
+      "cross_parent_gradient_error": 0.0,
+      "parameter_sha256": "3c0608873741c3138ae205e00f2d95d57d3b0327443bacf0872002c1d34deefd",
+      "initialization_rng_equal": true,
+      "edit_ground_gradient_norm": 0.013836538419127464,
+      "action_ground_gradient_norm": 0.013877534307539463,
+      "context_and_teacher_detached": true,
+      "native_image_action_losses_retained": true
+    },
+    {
+      "mode": "partial",
+      "loss_difference_error": 3.0337105272337794e-08,
+      "gradient_error": 0.0,
+      "cross_parent_gradient_error": 0.0,
+      "parameter_sha256": "3c0608873741c3138ae205e00f2d95d57d3b0327443bacf0872002c1d34deefd",
+      "initialization_rng_equal": true,
+      "edit_ground_gradient_norm": 0.010552552528679371,
+      "action_ground_gradient_norm": 0.013470863923430443,
+      "context_and_teacher_detached": true,
+      "native_image_action_losses_retained": true
+    },
+    {
+      "mode": "all_invalid",
+      "loss_difference_error": 0.0,
+      "gradient_error": 0.0,
+      "cross_parent_gradient_error": 0.0,
+      "parameter_sha256": "3c0608873741c3138ae205e00f2d95d57d3b0327443bacf0872002c1d34deefd",
+      "initialization_rng_equal": true,
+      "edit_ground_gradient_norm": 0.0,
+      "action_ground_gradient_norm": 0.0,
+      "context_and_teacher_detached": true,
+      "native_image_action_losses_retained": true
+    },
+    {
+      "mode": "zero_noise",
+      "loss_difference_error": 0.0,
+      "gradient_error": 0.0,
+      "cross_parent_gradient_error": 0.0,
+      "parameter_sha256": "3c0608873741c3138ae205e00f2d95d57d3b0327443bacf0872002c1d34deefd",
+      "initialization_rng_equal": true,
+      "edit_ground_gradient_norm": 0.0,
+      "action_ground_gradient_norm": 0.0,
+      "context_and_teacher_detached": true,
+      "native_image_action_losses_retained": true
+    },
+    {
+      "mode": "nonfinite_weights",
+      "loss_difference_error": 4.774483386427164e-08,
+      "gradient_error": 0.0,
+      "cross_parent_gradient_error": 0.0,
+      "parameter_sha256": "3c0608873741c3138ae205e00f2d95d57d3b0327443bacf0872002c1d34deefd",
+      "initialization_rng_equal": true,
+      "edit_ground_gradient_norm": 0.013994468376040459,
+      "action_ground_gradient_norm": 0.014186234213411808,
+      "context_and_teacher_detached": true,
+      "native_image_action_losses_retained": true
+    },
+    {
+      "mode": "already_zero",
+      "loss_difference_error": 0.0,
+      "gradient_error": 0.0,
+      "cross_parent_gradient_error": 0.0,
+      "parameter_sha256": "3c0608873741c3138ae205e00f2d95d57d3b0327443bacf0872002c1d34deefd",
+      "initialization_rng_equal": true,
+      "edit_ground_gradient_norm": 0.013836538419127464,
+      "action_ground_gradient_norm": 0.013877534307539463,
+      "context_and_teacher_detached": true,
+      "native_image_action_losses_retained": true
+    },
+    {
+      "mode": "nonfinite_teacher_value",
+      "outcome": "raises_ValueError_not_finite_loss",
+      "message": "targets.values must contain only finite values."
+    },
+    {
+      "mode": "nonfinite_teacher_value",
+      "outcome": "raises_ValueError_not_finite_loss",
+      "message": "targets.values must contain only finite values."
+    }
+  ]
+}

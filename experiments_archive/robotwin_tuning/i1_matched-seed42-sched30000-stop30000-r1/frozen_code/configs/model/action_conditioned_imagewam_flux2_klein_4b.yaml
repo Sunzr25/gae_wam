@@ -1,0 +1,10 @@
+defaults:
+  - imagewam_flux2_klein_4b_base
+  - _self_
+
+
+action_conditioned_edit:
+  enabled: true
+  architecture_version: clean_action_kv_v1
+  clean_action_timestep: 0.0
+

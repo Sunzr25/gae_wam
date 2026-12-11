@@ -1,0 +1,26 @@
+defaults:
+  - mask_imagewam_flux2_klein_4b
+  - _self_
+
+
+cross_view_fusion:
+  enabled: true
+  fusion_type: target_epipolar_attention_v1
+
+  block_type: single
+  layer: 9
+  view_layout: auto
+  robotwin_layout: robotwin
+  view_feature_size: [14, 14]
+
+  attention_dim: 256
+  num_heads: 4
+  use_ray_encoding: true
+  epipolar_threshold_px: 24.0
+  geometry_temperature_px: 8.0
+  mask_threshold: 0.05
+  max_candidates: 32
+  min_camera_baseline: 1.0e-4
+
+
+  residual_strength: 1.0

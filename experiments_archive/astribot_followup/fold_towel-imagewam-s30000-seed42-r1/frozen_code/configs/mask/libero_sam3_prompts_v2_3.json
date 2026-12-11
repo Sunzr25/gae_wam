@@ -1,0 +1,2132 @@
+{
+  "open the middle drawer of the cabinet": {
+    "external": [
+      {
+        "aliases": [
+          "black drawer handle",
+          "drawer handle"
+        ],
+        "max_area_ratio": 0.05,
+        "min_area_ratio": 0.0001,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "drawer_handle"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "black drawer handle",
+          "drawer handle"
+        ],
+        "max_area_ratio": 0.15,
+        "min_area_ratio": 0.0001,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "drawer_handle"
+      }
+    ]
+  },
+  "open the top drawer and put the bowl inside": {
+    "external": [
+      {
+        "aliases": [
+          "black drawer handle",
+          "drawer handle"
+        ],
+        "max_area_ratio": 0.05,
+        "min_area_ratio": 0.0001,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "drawer_handle"
+      },
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl"
+        ],
+        "max_area_ratio": 0.25,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "black drawer handle",
+          "drawer handle"
+        ],
+        "max_area_ratio": 0.15,
+        "min_area_ratio": 0.0001,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "drawer_handle"
+      },
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl"
+        ],
+        "max_area_ratio": 0.55,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      }
+    ]
+  },
+  "pick up the alphabet soup and place it in the basket": {
+    "external": [
+      {
+        "aliases": [
+          "red alphabet soup can",
+          "alphabet soup can",
+          {
+            "selection": "max_motion",
+            "text": "can"
+          }
+        ],
+        "max_area_ratio": 0.08,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "alphabet_soup"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "red alphabet soup can",
+          "alphabet soup can",
+          {
+            "selection": "max_area",
+            "text": "can"
+          }
+        ],
+        "max_area_ratio": 0.18,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "alphabet_soup"
+      }
+    ]
+  },
+  "pick up the bbq sauce and place it in the basket": {
+    "external": [
+      {
+        "aliases": [
+          "brown barbecue sauce bottle",
+          "barbecue sauce bottle",
+          {
+            "selection": "max_motion",
+            "text": "bottle"
+          }
+        ],
+        "max_area_ratio": 0.08,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "barbecue_sauce"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "brown barbecue sauce bottle",
+          "barbecue sauce bottle",
+          {
+            "selection": "max_area",
+            "text": "bottle"
+          }
+        ],
+        "max_area_ratio": 0.18,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "barbecue_sauce"
+      }
+    ]
+  },
+  "pick up the black bowl between the plate and the ramekin and place it on the plate": {
+    "external": [
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl",
+          {
+            "selection": "max_motion",
+            "text": "bowl"
+          }
+        ],
+        "max_area_ratio": 0.25,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl",
+          {
+            "selection": "max_area",
+            "text": "bowl"
+          }
+        ],
+        "max_area_ratio": 0.55,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      }
+    ]
+  },
+  "pick up the black bowl from table center and place it on the plate": {
+    "external": [
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl"
+        ],
+        "max_area_ratio": 0.25,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl"
+        ],
+        "max_area_ratio": 0.55,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      }
+    ]
+  },
+  "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate": {
+    "external": [
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl",
+          {
+            "selection": "max_motion",
+            "text": "bowl"
+          }
+        ],
+        "max_area_ratio": 0.25,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl",
+          {
+            "selection": "max_area",
+            "text": "bowl"
+          }
+        ],
+        "max_area_ratio": 0.55,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      }
+    ]
+  },
+  "pick up the black bowl next to the cookie box and place it on the plate": {
+    "external": [
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl",
+          {
+            "selection": "max_motion",
+            "text": "bowl"
+          }
+        ],
+        "max_area_ratio": 0.25,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl",
+          {
+            "selection": "max_area",
+            "text": "bowl"
+          }
+        ],
+        "max_area_ratio": 0.55,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      }
+    ]
+  },
+  "pick up the black bowl next to the plate and place it on the plate": {
+    "external": [
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl",
+          {
+            "selection": "max_motion",
+            "text": "bowl"
+          }
+        ],
+        "max_area_ratio": 0.25,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl",
+          {
+            "selection": "max_area",
+            "text": "bowl"
+          }
+        ],
+        "max_area_ratio": 0.55,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      }
+    ]
+  },
+  "pick up the black bowl next to the ramekin and place it on the plate": {
+    "external": [
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl"
+        ],
+        "max_area_ratio": 0.25,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl"
+        ],
+        "max_area_ratio": 0.55,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      }
+    ]
+  },
+  "pick up the black bowl on the cookie box and place it on the plate": {
+    "external": [
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl"
+        ],
+        "max_area_ratio": 0.25,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl"
+        ],
+        "max_area_ratio": 0.55,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      }
+    ]
+  },
+  "pick up the black bowl on the ramekin and place it on the plate": {
+    "external": [
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl",
+          {
+            "selection": "max_motion",
+            "text": "bowl"
+          }
+        ],
+        "max_area_ratio": 0.25,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl",
+          {
+            "selection": "max_area",
+            "text": "bowl"
+          }
+        ],
+        "max_area_ratio": 0.55,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      }
+    ]
+  },
+  "pick up the black bowl on the stove and place it on the plate": {
+    "external": [
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl",
+          {
+            "selection": "max_motion",
+            "text": "bowl"
+          }
+        ],
+        "max_area_ratio": 0.25,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl",
+          {
+            "selection": "max_area",
+            "text": "bowl"
+          }
+        ],
+        "max_area_ratio": 0.55,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      }
+    ]
+  },
+  "pick up the black bowl on the wooden cabinet and place it on the plate": {
+    "external": [
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl",
+          {
+            "selection": "max_motion",
+            "text": "bowl"
+          }
+        ],
+        "max_area_ratio": 0.25,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl",
+          {
+            "selection": "max_area",
+            "text": "bowl"
+          }
+        ],
+        "max_area_ratio": 0.55,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      }
+    ]
+  },
+  "pick up the book and place it in the back compartment of the caddy": {
+    "external": [
+      {
+        "aliases": [
+          "black hardcover book",
+          "book"
+        ],
+        "max_area_ratio": 0.15,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "book"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "black hardcover book",
+          "book"
+        ],
+        "max_area_ratio": 0.3,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "book"
+      }
+    ]
+  },
+  "pick up the butter and place it in the basket": {
+    "external": [
+      {
+        "aliases": [
+          "red butter box",
+          "butter box",
+          {
+            "selection": "max_motion",
+            "text": "box"
+          }
+        ],
+        "max_area_ratio": 0.08,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "butter"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "red butter box",
+          "butter box",
+          {
+            "selection": "max_area",
+            "text": "box"
+          }
+        ],
+        "max_area_ratio": 0.18,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "butter"
+      }
+    ]
+  },
+  "pick up the chocolate pudding and place it in the basket": {
+    "external": [
+      {
+        "aliases": [
+          "brown chocolate pudding box",
+          "chocolate pudding box",
+          {
+            "selection": "max_motion",
+            "text": "brown box"
+          }
+        ],
+        "max_area_ratio": 0.08,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "chocolate_pudding"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "brown chocolate pudding box",
+          "chocolate pudding box",
+          {
+            "selection": "max_area",
+            "text": "brown box"
+          }
+        ],
+        "max_area_ratio": 0.18,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "chocolate_pudding"
+      }
+    ]
+  },
+  "pick up the cream cheese and place it in the basket": {
+    "external": [
+      {
+        "aliases": [
+          "blue cream cheese box",
+          "cream cheese box",
+          {
+            "selection": "max_motion",
+            "text": "blue box"
+          }
+        ],
+        "max_area_ratio": 0.08,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "cream_cheese"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "blue cream cheese box",
+          "cream cheese box",
+          {
+            "selection": "max_area",
+            "text": "blue box"
+          }
+        ],
+        "max_area_ratio": 0.18,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "cream_cheese"
+      }
+    ]
+  },
+  "pick up the ketchup and place it in the basket": {
+    "external": [
+      {
+        "aliases": [
+          "red ketchup bottle",
+          "ketchup bottle",
+          {
+            "selection": "max_motion",
+            "text": "bottle"
+          }
+        ],
+        "max_area_ratio": 0.08,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "ketchup"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "red ketchup bottle",
+          "ketchup bottle",
+          {
+            "selection": "max_area",
+            "text": "bottle"
+          }
+        ],
+        "max_area_ratio": 0.18,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "ketchup"
+      }
+    ]
+  },
+  "pick up the milk and place it in the basket": {
+    "external": [
+      {
+        "aliases": [
+          "red and white milk carton",
+          "milk carton"
+        ],
+        "max_area_ratio": 0.08,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "milk_carton"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "red and white milk carton",
+          "milk carton"
+        ],
+        "max_area_ratio": 0.18,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "milk_carton"
+      }
+    ]
+  },
+  "pick up the orange juice and place it in the basket": {
+    "external": [
+      {
+        "aliases": [
+          "orange juice carton",
+          "orange and white juice carton"
+        ],
+        "max_area_ratio": 0.08,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "orange_juice"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "orange juice carton",
+          "orange and white juice carton"
+        ],
+        "max_area_ratio": 0.18,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "orange_juice"
+      }
+    ]
+  },
+  "pick up the salad dressing and place it in the basket": {
+    "external": [
+      {
+        "aliases": [
+          "green salad dressing bottle",
+          "salad dressing bottle"
+        ],
+        "max_area_ratio": 0.08,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "salad_dressing"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "green salad dressing bottle",
+          "salad dressing bottle"
+        ],
+        "max_area_ratio": 0.18,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "salad_dressing"
+      }
+    ]
+  },
+  "pick up the tomato sauce and place it in the basket": {
+    "external": [
+      {
+        "aliases": [
+          "red tomato sauce can",
+          "tomato sauce can"
+        ],
+        "max_area_ratio": 0.08,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "tomato_sauce"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "red tomato sauce can",
+          "tomato sauce can"
+        ],
+        "max_area_ratio": 0.18,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "tomato_sauce"
+      }
+    ]
+  },
+  "push the plate to the front of the stove": {
+    "external": [
+      {
+        "aliases": [
+          "white plate with red rings",
+          "white ceramic plate",
+          "plate"
+        ],
+        "max_area_ratio": 0.6,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "plate"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "white plate with red rings",
+          "white ceramic plate",
+          "plate"
+        ],
+        "max_area_ratio": 0.6,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "plate"
+      }
+    ]
+  },
+  "put both moka pots on the stove": {
+    "external": [
+      {
+        "aliases": [
+          "stovetop espresso maker",
+          "moka pot",
+          {
+            "selection": "top2_motion",
+            "text": "silver metal coffee maker"
+          },
+          {
+            "selection": "top2_motion",
+            "text": "silver coffee maker"
+          },
+          {
+            "selection": "top2_motion",
+            "text": "metal coffee pot"
+          }
+        ],
+        "max_area_ratio": 0.15,
+        "min_area_ratio": 0.0002,
+        "min_instances": 2,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "top2_balanced",
+        "target": "moka_pots"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "stovetop espresso maker",
+          "moka pot",
+          {
+            "selection": "top2_area",
+            "text": "silver metal coffee maker"
+          },
+          {
+            "selection": "top2_area",
+            "text": "silver coffee maker"
+          },
+          {
+            "selection": "top2_area",
+            "text": "metal coffee pot"
+          }
+        ],
+        "max_area_ratio": 0.3,
+        "min_area_ratio": 0.0002,
+        "min_instances": 2,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "top2_balanced",
+        "target": "moka_pots"
+      }
+    ]
+  },
+  "put both the alphabet soup and the cream cheese box in the basket": {
+    "external": [
+      {
+        "aliases": [
+          "red alphabet soup can",
+          "alphabet soup can",
+          {
+            "selection": "max_motion",
+            "text": "can"
+          }
+        ],
+        "max_area_ratio": 0.08,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "alphabet_soup"
+      },
+      {
+        "aliases": [
+          "blue cream cheese box",
+          "cream cheese box",
+          {
+            "selection": "max_motion",
+            "text": "blue box"
+          }
+        ],
+        "max_area_ratio": 0.08,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "cream_cheese"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "red alphabet soup can",
+          "alphabet soup can",
+          {
+            "selection": "max_area",
+            "text": "can"
+          }
+        ],
+        "max_area_ratio": 0.18,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "alphabet_soup"
+      },
+      {
+        "aliases": [
+          "blue cream cheese box",
+          "cream cheese box",
+          {
+            "selection": "max_area",
+            "text": "blue box"
+          }
+        ],
+        "max_area_ratio": 0.18,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "cream_cheese"
+      }
+    ]
+  },
+  "put both the alphabet soup and the tomato sauce in the basket": {
+    "external": [
+      {
+        "aliases": [
+          "red alphabet soup can",
+          "alphabet soup can"
+        ],
+        "max_area_ratio": 0.08,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "alphabet_soup"
+      },
+      {
+        "aliases": [
+          "red tomato sauce bottle",
+          {
+            "selection": "max_motion",
+            "text": "tomato sauce bottle"
+          }
+        ],
+        "max_area_ratio": 0.08,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "tomato_sauce"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "red alphabet soup can",
+          "alphabet soup can"
+        ],
+        "max_area_ratio": 0.18,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "alphabet_soup"
+      },
+      {
+        "aliases": [
+          "red tomato sauce bottle",
+          {
+            "selection": "max_area",
+            "text": "tomato sauce bottle"
+          }
+        ],
+        "max_area_ratio": 0.18,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "tomato_sauce"
+      }
+    ]
+  },
+  "put both the cream cheese box and the butter in the basket": {
+    "external": [
+      {
+        "aliases": [
+          {
+            "seed_fractions": [
+              0.0,
+              0.25,
+              0.5,
+              0.75
+            ],
+            "selection": "top2_motion",
+            "text": "box"
+          },
+          {
+            "seed_fractions": [
+              0.0,
+              0.25,
+              0.5,
+              0.75
+            ],
+            "selection": "top2_balanced",
+            "text": "box"
+          }
+        ],
+        "max_area_ratio": 0.08,
+        "min_area_ratio": 0.0002,
+        "min_instances": 2,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "top2_motion",
+        "target": "cream_cheese_and_butter"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          {
+            "seed_fractions": [
+              0.0,
+              0.25,
+              0.5,
+              0.75
+            ],
+            "selection": "top2_motion",
+            "text": "box"
+          },
+          {
+            "seed_fractions": [
+              0.0,
+              0.25,
+              0.5,
+              0.75
+            ],
+            "selection": "top2_balanced",
+            "text": "box"
+          }
+        ],
+        "max_area_ratio": 0.18,
+        "min_area_ratio": 0.0002,
+        "min_instances": 2,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "top2_motion",
+        "target": "cream_cheese_and_butter"
+      }
+    ]
+  },
+  "put the black bowl in the bottom drawer of the cabinet and close it": {
+    "external": [
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl"
+        ],
+        "max_area_ratio": 0.25,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "min_valid_fraction": 0.75,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      },
+      {
+        "aliases": [
+          "bottom drawer handle",
+          "bottom cabinet drawer"
+        ],
+        "max_area_ratio": 0.6,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "bottom_drawer"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl"
+        ],
+        "max_area_ratio": 0.55,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "min_valid_fraction": 0.75,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      },
+      {
+        "aliases": [
+          "bottom drawer handle",
+          "bottom cabinet drawer"
+        ],
+        "max_area_ratio": 0.6,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "bottom_drawer"
+      }
+    ]
+  },
+  "put the bowl on the plate": {
+    "external": [
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl"
+        ],
+        "max_area_ratio": 0.25,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl"
+        ],
+        "max_area_ratio": 0.55,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      }
+    ]
+  },
+  "put the bowl on the stove": {
+    "external": [
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl"
+        ],
+        "max_area_ratio": 0.25,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl"
+        ],
+        "max_area_ratio": 0.55,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      }
+    ]
+  },
+  "put the bowl on top of the cabinet": {
+    "external": [
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl"
+        ],
+        "max_area_ratio": 0.25,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "black ceramic bowl",
+          "black bowl"
+        ],
+        "max_area_ratio": 0.55,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "black_bowl"
+      }
+    ]
+  },
+  "put the cream cheese in the bowl": {
+    "external": [
+      {
+        "aliases": [
+          "blue cream cheese box",
+          "cream cheese box"
+        ],
+        "max_area_ratio": 0.08,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "cream_cheese"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "blue cream cheese box",
+          "cream cheese box"
+        ],
+        "max_area_ratio": 0.18,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "cream_cheese"
+      }
+    ]
+  },
+  "put the white mug on the left plate and put the yellow and white mug on the right plate": {
+    "external": [
+      {
+        "aliases": [
+          "plain white mug",
+          "white mug"
+        ],
+        "max_area_ratio": 0.15,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "white_mug"
+      },
+      {
+        "aliases": [
+          "yellow and white striped mug",
+          "yellow and white mug"
+        ],
+        "max_area_ratio": 0.15,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "yellow_white_mug"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "plain white mug",
+          "white mug"
+        ],
+        "max_area_ratio": 0.3,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "white_mug"
+      },
+      {
+        "aliases": [
+          "yellow and white striped mug",
+          "yellow and white mug"
+        ],
+        "max_area_ratio": 0.3,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "yellow_white_mug"
+      }
+    ]
+  },
+  "put the white mug on the plate and put the chocolate pudding to the right of the plate": {
+    "external": [
+      {
+        "aliases": [
+          "plain white mug",
+          "white mug",
+          {
+            "selection": "max_motion",
+            "text": "mug"
+          }
+        ],
+        "max_area_ratio": 0.15,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "white_mug"
+      },
+      {
+        "aliases": [
+          "brown chocolate pudding box",
+          "chocolate pudding box",
+          {
+            "selection": "max_motion",
+            "text": "brown box"
+          }
+        ],
+        "max_area_ratio": 0.08,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "chocolate_pudding"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "plain white mug",
+          "white mug",
+          {
+            "selection": "max_area",
+            "text": "mug"
+          }
+        ],
+        "max_area_ratio": 0.3,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "white_mug"
+      },
+      {
+        "aliases": [
+          "brown chocolate pudding box",
+          "chocolate pudding box",
+          {
+            "selection": "max_area",
+            "text": "brown box"
+          }
+        ],
+        "max_area_ratio": 0.18,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "chocolate_pudding"
+      }
+    ]
+  },
+  "put the wine bottle on the rack": {
+    "external": [
+      {
+        "aliases": [
+          "dark wine bottle",
+          "wine bottle"
+        ],
+        "max_area_ratio": 0.15,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "wine_bottle"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "dark wine bottle",
+          "wine bottle"
+        ],
+        "max_area_ratio": 0.3,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "wine_bottle"
+      }
+    ]
+  },
+  "put the wine bottle on top of the cabinet": {
+    "external": [
+      {
+        "aliases": [
+          "dark wine bottle",
+          "wine bottle"
+        ],
+        "max_area_ratio": 0.15,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "wine_bottle"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "dark wine bottle",
+          "wine bottle"
+        ],
+        "max_area_ratio": 0.3,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "wine_bottle"
+      }
+    ]
+  },
+  "put the yellow and white mug in the microwave and close it": {
+    "external": [
+      {
+        "aliases": [
+          "yellow and white striped mug",
+          "yellow and white mug",
+          {
+            "selection": "max_motion",
+            "text": "mug"
+          }
+        ],
+        "max_area_ratio": 0.15,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "yellow_white_mug"
+      },
+      {
+        "aliases": [
+          "black microwave door",
+          "microwave door"
+        ],
+        "max_area_ratio": 0.6,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "microwave_door"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "yellow and white striped mug",
+          "yellow and white mug",
+          {
+            "selection": "max_area",
+            "text": "mug"
+          }
+        ],
+        "max_area_ratio": 0.3,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "yellow_white_mug"
+      },
+      {
+        "aliases": [
+          "black microwave door",
+          "microwave door"
+        ],
+        "max_area_ratio": 0.6,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "microwave_door"
+      }
+    ]
+  },
+  "turn on the stove": {
+    "external": [
+      {
+        "aliases": [
+          {
+            "selection": "max_area",
+            "text": "black knob"
+          },
+          "round black stove control knob",
+          "black stove knob"
+        ],
+        "max_area_ratio": 0.05,
+        "min_area_ratio": 0.0001,
+        "min_instances": 1,
+        "min_valid_fraction": 0.75,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "stove_knob"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          {
+            "selection": "max_area",
+            "text": "black knob"
+          },
+          "round black stove control knob",
+          "black stove knob"
+        ],
+        "max_area_ratio": 0.4,
+        "min_area_ratio": 0.0001,
+        "min_instances": 1,
+        "min_valid_fraction": 0.75,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "stove_knob"
+      }
+    ]
+  },
+  "turn on the stove and put the moka pot on it": {
+    "external": [
+      {
+        "aliases": [
+          "round black stove control knob",
+          "black stove knob",
+          "black knob"
+        ],
+        "max_area_ratio": 0.05,
+        "min_area_ratio": 0.0001,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "stove_knob"
+      },
+      {
+        "aliases": [
+          "stovetop espresso maker",
+          "moka pot",
+          {
+            "selection": "balanced",
+            "text": "silver metal coffee maker"
+          },
+          {
+            "selection": "balanced",
+            "text": "silver coffee maker"
+          },
+          {
+            "selection": "balanced",
+            "text": "metal coffee pot"
+          },
+          {
+            "selection": "max_motion",
+            "text": "coffee pot"
+          }
+        ],
+        "max_area_ratio": 0.15,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "moka_pot"
+      }
+    ],
+    "wrist": [
+      {
+        "aliases": [
+          "round black stove control knob",
+          "black stove knob",
+          "black knob"
+        ],
+        "max_area_ratio": 0.15,
+        "min_area_ratio": 0.0001,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "stove_knob"
+      },
+      {
+        "aliases": [
+          "stovetop espresso maker",
+          "moka pot",
+          {
+            "selection": "balanced",
+            "text": "silver metal coffee maker"
+          },
+          {
+            "selection": "balanced",
+            "text": "silver coffee maker"
+          },
+          {
+            "selection": "balanced",
+            "text": "metal coffee pot"
+          },
+          {
+            "selection": "max_area",
+            "text": "coffee pot"
+          }
+        ],
+        "max_area_ratio": 0.3,
+        "min_area_ratio": 0.0002,
+        "min_instances": 1,
+        "seed_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75
+        ],
+        "selection": "balanced",
+        "target": "moka_pot"
+      }
+    ]
+  }
+}

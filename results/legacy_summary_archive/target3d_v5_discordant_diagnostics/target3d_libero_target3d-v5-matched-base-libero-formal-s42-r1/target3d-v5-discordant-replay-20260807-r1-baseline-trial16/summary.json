@@ -1,0 +1,49 @@
+{
+    "run_id": "target3d-v5-discordant-replay-20260807-r1-baseline-trial16",
+    "ckpt": "/data/user/gae_wam/ImageWAM/runs/target3d/libero/target3d-v5-matched-base-libero-formal-s42-r1/checkpoints/weights/step_030000.pt",
+    "config": "libero_flux2_klein_4b_target3d_v5_matched_base_imagewam",
+    "suite_stats": {
+        "libero_goal": {
+            "total_tasks": 1,
+            "total_trials": 4,
+            "total_successes": 4,
+            "total_time": 203.6307828426361,
+            "max_time": 203.6307828426361
+        },
+        "libero_10": {
+            "total_tasks": 2,
+            "total_trials": 8,
+            "total_successes": 8,
+            "total_time": 653.9208648204803,
+            "max_time": 416.44934844970703
+        }
+    },
+    "task_results": {
+        "libero_goal_9": {
+            "success_rate": 100.0,
+            "duration": 203.6307828426361,
+            "total_episodes": 4,
+            "successes": 4,
+            "task_description": "put the wine bottle on the rack"
+        },
+        "libero_10_8": {
+            "success_rate": 100.0,
+            "duration": 416.44934844970703,
+            "total_episodes": 4,
+            "successes": 4,
+            "task_description": "put both moka pots on the stove"
+        },
+        "libero_10_9": {
+            "success_rate": 100.0,
+            "duration": 237.47151637077332,
+            "total_episodes": 4,
+            "successes": 4,
+            "task_description": "put the yellow and white mug in the microwave and close it"
+        }
+    },
+    "overall": {
+        "average_success_rate": 100.0,
+        "total_time": 857.5516476631165,
+        "average_task_time": 285.8505492210388
+    }
+}

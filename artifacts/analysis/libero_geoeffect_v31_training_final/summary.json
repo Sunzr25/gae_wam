@@ -1,0 +1,77 @@
+{
+  "V1 from-start": {
+    "name": "V1 from-start",
+    "log": "/data/user/gae_wam/ImageWAM/runs/libero-geoeffect-paper-matched-e10-lw0p02-seed42-r1/logs/train.log",
+    "observed_step": 34720,
+    "expected_step": 34720,
+    "final_window_start": 33720,
+    "final_window_metrics": {
+      "edit_to_teacher": 0.029850495049504957,
+      "action_to_teacher": 0.04612673267326734,
+      "geo_2d_edit": null,
+      "geo_2d_action": null,
+      "geo_3d_edit": null,
+      "geo_3d_action": null,
+      "matched_vs_shuffled_action_gap": 0.09014455445544557,
+      "edit_action_disagreement": 0.05358712871287133,
+      "three_d_valid_ratio": 0.18551980198019796,
+      "three_d_effective_weight": 1.3014297029702973
+    },
+    "exposure": {
+      "nominal": 693.5000000000207,
+      "lr_weighted_head": 0.03504895525999991,
+      "lr_weighted_backbone": 0.03504895525999991,
+      "source": "offline_logged_step_integral"
+    }
+  },
+  "V3 hard-off staged": {
+    "name": "V3 hard-off staged",
+    "log": "/data/user/gae_wam/ImageWAM/runs/libero-geoeffect-v3-staged-v1teacher-e10-lw0p02-seed42-r1/logs/train.log",
+    "observed_step": 34720,
+    "expected_step": 34720,
+    "final_window_start": 33720,
+    "final_window_metrics": {
+      "edit_to_teacher": 0.03445643564356436,
+      "action_to_teacher": 0.05024554455445545,
+      "geo_2d_edit": 0.03202376237623763,
+      "geo_2d_action": 0.048995049504950476,
+      "geo_3d_edit": 0.057981188118811866,
+      "geo_3d_action": 0.062410891089108946,
+      "matched_vs_shuffled_action_gap": 0.08967920792079209,
+      "edit_action_disagreement": 0.02868712871287128,
+      "three_d_valid_ratio": 0.19009900990099013,
+      "three_d_effective_weight": 1.4512970297029693
+    },
+    "exposure": {
+      "nominal": 486.15899999998044,
+      "lr_weighted_head": 0.017036638200000023,
+      "lr_weighted_backbone": 0.017036638200000023,
+      "source": "offline_logged_step_integral"
+    }
+  },
+  "V3.1 gradient-coupling": {
+    "name": "V3.1 gradient-coupling",
+    "log": "/data/user/gae_wam/ImageWAM/runs/libero-geoeffect-v3-1-gradient-coupling-e10-lw0p02-seed42-r1/logs/train.log",
+    "observed_step": 34720,
+    "expected_step": 34720,
+    "final_window_start": 33720,
+    "final_window_metrics": {
+      "edit_to_teacher": 0.03168415841584158,
+      "action_to_teacher": 0.046947524752475246,
+      "geo_2d_edit": 0.029171287128712874,
+      "geo_2d_action": 0.045681188118811875,
+      "geo_3d_edit": 0.0559782178217822,
+      "geo_3d_action": 0.05829900990099013,
+      "matched_vs_shuffled_action_gap": 0.09317722772277232,
+      "edit_action_disagreement": 0.02687227722772278,
+      "three_d_valid_ratio": 0.18861386138613861,
+      "three_d_effective_weight": 1.4545128712871287
+    },
+    "exposure": {
+      "nominal": 694.4,
+      "lr_weighted_head": 0.0351,
+      "lr_weighted_backbone": 0.0264,
+      "source": "exact_trainer_accumulator"
+    }
+  }
+}

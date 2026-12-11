@@ -1,0 +1,24 @@
+{
+  "profile": "basketball",
+  "method": "imagewam",
+  "unprivileged": true,
+  "command": [
+    "runuser",
+    "-u",
+    "nobody",
+    "--",
+    "env",
+    "CUDA_VISIBLE_DEVICES=",
+    "PYTHONDONTWRITEBYTECODE=1",
+    "bash",
+    "/data/user/mask3dimagewam/maskimagewam/scripts/flux2/run_astribot_imagewam_server.sh",
+    "preflight",
+    "--profile",
+    "basketball",
+    "--run-dir",
+    "/data/user/mask3dimagewam/runs/astribot-four-single-30k-20260910-r1/basketball-imagewam-s30000-seed42-r2"
+  ],
+  "returncode": 0,
+  "stdout": "{\n  \"ready\": true,\n  \"blockers\": [],\n  \"profile\": \"basketball\",\n  \"method\": \"ImageWAM\",\n  \"checkpoint\": \"/data/user/mask3dimagewam/runs/astribot-four-single-30k-20260910-r1/basketball-imagewam-s30000-seed42-r2/checkpoints/weights/step_030000.pt\",\n  \"step\": 30000,\n  \"state_dim\": 34,\n  \"action_shape\": [\n    16,\n    34\n  ],\n  \"action_fps\": 30,\n  \"video_size\": [\n    288,\n    320\n  ],\n  \"qwen_context\": 512,\n  \"prompts\": [\n    \"put the toy basketball in toy basket frame\"\n  ],\n  \"mask_or_teacher_at_runtime\": false,\n  \"output_postprocessing\": {\n    \"gripper_indices\": [\n      18,\n      28\n    ],\n    \"gripper_bounds\": [\n      0.0,\n      100.0\n    ],\n    \"torso_lateral_projection\": {\n      \"frame\": \"chassis\",\n      \"index\": 1,\n      \"normal\": [\n        -3.6732051032495328e-06,\n        0.9999999999932536,\n        1.349240164039145e-11\n      ],\n      \"offset\": -1.2663345315228267e-06\n    }\n  },\n  \"gpu_model_tested\": false,\n  \"robot_connected\": false,\n  \"websockets_version\": \"16.1\"\n}\n",
+  "stderr": ""
+}

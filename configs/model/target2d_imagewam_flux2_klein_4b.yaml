@@ -1,0 +1,7 @@
+defaults:
+  - target3d_imagewam_flux2_klein_4b
+  - _self_
+
+target_module:
+  mode: target_2d
+

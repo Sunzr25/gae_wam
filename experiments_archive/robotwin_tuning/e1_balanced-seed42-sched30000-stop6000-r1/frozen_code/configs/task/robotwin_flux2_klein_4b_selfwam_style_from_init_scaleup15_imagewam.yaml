@@ -1,0 +1,18 @@
+# @package _global_
+
+
+defaults:
+  - robotwin_flux2_klein_4b_from_init_scaleup15_imagewam
+  - override /model: action_conditioned_imagewam_flux2_klein_4b
+  - _self_
+
+model:
+  proprio_dim: ${data.train.processor.proprio_output_dim}
+
+wandb:
+  enabled: false
+  project: selfwam-style-imagewam
+  name: robotwin_flux2_klein_4b_selfwam_style_from_init_scaleup15
+
+tensorboard:
+  enabled: false

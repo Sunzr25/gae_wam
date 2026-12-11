@@ -1,0 +1,40 @@
+defaults:
+  - target3d_v4_reliability_imagewam_flux2_klein_4b
+  - _self_
+
+target_module:
+
+
+  predict_future_tokens: false
+  runtime_predict_future_tokens: false
+  joint_target3d_stream_enabled: true
+  joint_stream_runtime_enabled: true
+  joint_stream_num_layers: 2
+  joint_stream_num_heads: 4
+  max_views: 3
+  joint_stream_workspace_scale: [0.5, 0.5, 0.5]
+  joint_stream_preserve_current_offset_max: 0.01
+  joint_stream_detach_current_condition: false
+  joint_stream_teacher_method: visual_hull
+
+
+  joint_stream_projection_distance_size: 32
+  joint_stream_projection_distance_scale: 0.20
+
+
+  target_kv_pad_missing_future: false
+
+
+  joint_stream_loss_weights:
+    joint_flow: 0.10
+    joint_causal_state: 0.10
+    joint_token_state: 0.05
+    joint_confidence: 0.02
+    joint_uncertainty: 0.005
+    joint_future_mask_projection: 0.02
+
+
+  loss_weights:
+    future_mask_projection: 0.0
+    future_reference_to_mask: 0.0
+    future_reference_frustum: 0.0

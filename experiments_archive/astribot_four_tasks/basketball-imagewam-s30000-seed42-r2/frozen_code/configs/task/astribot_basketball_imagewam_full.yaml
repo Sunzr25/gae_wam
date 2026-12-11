@@ -1,0 +1,9 @@
+# @package _global_
+defaults:
+  - astribot_single_task_imagewam_base
+  - _self_
+data:
+  train:
+    dataset_dirs:
+      - /data/user/mask3dimagewam/data/astribot_four_tasks_full_v1/sources/basketball/root-000
+      - /data/user/mask3dimagewam/data/astribot_four_tasks_full_v1/sources/basketball/root-001

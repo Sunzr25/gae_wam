@@ -1,0 +1,13 @@
+defaults:
+  - target3d_v3_reliability_imagewam_flux2_klein_4b
+  - _self_
+
+target_module:
+
+
+  num_agent_anchors: 2
+  require_agent_position: true
+  workspace_center: [0.0, 0.0, 0.75]
+  workspace_anchor_radius: 0.06
+  view_layout: robotwin
+  robotwin_layout: compact_288x256

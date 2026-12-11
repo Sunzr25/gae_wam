@@ -1,0 +1,9 @@
+defaults:
+  - robotwin_omnigen2_clean
+  - _self_
+
+
+train:
+  video_augmentation:
+    random_resized_crop: null
+    rotate: null

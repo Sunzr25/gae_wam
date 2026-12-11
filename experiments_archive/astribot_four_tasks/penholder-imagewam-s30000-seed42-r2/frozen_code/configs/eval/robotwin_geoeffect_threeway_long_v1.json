@@ -1,0 +1,94 @@
+{
+  "format": "robotwin_geoeffect_threeway_long_v1",
+  "status": "preregistered",
+  "purpose": "Test whether the tied 500-step RoboTwin screen is explained by insufficient optimization rather than by the absence of a useful Mask or 3D geometric-effect signal.",
+  "dataset": {
+    "source": "lerobot/robotwin_unified",
+    "variant": "official_clean",
+    "task_stride": 550,
+    "episodes_per_task": 50,
+    "task_indices": [0, 1, 8, 17, 41],
+    "task_names": [
+      "adjust_bottle",
+      "beat_block_hammer",
+      "handover_block",
+      "open_microwave",
+      "scan_object"
+    ],
+    "val_set_proportion": 0.1,
+    "val_split_level": "episode",
+    "augmentation": "photometric_only_no_crop_no_rotation"
+  },
+  "arms": [
+    {
+      "id": "imagewam",
+      "task_config": "robotwin_flux2_klein_4b_matched_clean_imagewam",
+      "extra_supervision": "none"
+    },
+    {
+      "id": "mask_imagewam",
+      "task_config": "robotwin_flux2_klein_4b_mask_clean_imagewam",
+      "extra_supervision": "target-only current/future mask prediction"
+    },
+    {
+      "id": "geoeffect_imagewam",
+      "task_config": "robotwin_flux2_klein_4b_mask_geoeffect_clean_imagewam",
+      "extra_supervision": "Mask plus training-only 2D/3D geometric-effect binding"
+    }
+  ],
+  "training": {
+    "steps": 30000,
+    "seed": 42,
+    "num_gpus": 8,
+    "micro_batch_per_gpu": 6,
+    "gradient_accumulation_steps": 8,
+    "effective_global_batch": 384,
+    "main_learning_rate": 0.00005,
+    "action_learning_rate": 0.00005,
+    "video_learning_rate": 0.00001,
+    "proprio_learning_rate": 0.00005,
+    "new_module_learning_rate": 0.0001,
+    "scheduler": "cosine",
+    "warmup_steps": 1500,
+    "num_epochs_cap": 300,
+    "save_every": 2500,
+    "save_training_state": true,
+    "keep_latest_state_only": true,
+    "common_initialization": "released RoboTwin FLUX.2 Klein 4B ImageWAM checkpoint",
+    "short_checkpoint_warm_start": false
+  },
+  "endpoint_evaluation": {
+    "geometry_eligible_samples": 128,
+    "selection_seed": 42,
+    "num_inference_steps": 10,
+    "primary_provider": "none",
+    "oracle_provider": "dataset_for_mask_arms_only"
+  },
+  "closed_loop_evaluation": {
+    "phase": "clean",
+    "episodes_per_task": 20,
+    "seed": 42,
+    "action_horizon": 16,
+    "replan_steps": 16,
+    "num_inference_steps": 10,
+    "camera_layout": "compact_288x256",
+    "primary_statistic": "paired success delta on the exact per-task seed intersection",
+    "minimum_matched_fraction_per_task": 0.75
+  },
+  "comparisons": {
+    "primary": "geoeffect_imagewam_minus_mask_imagewam",
+    "secondary": "mask_imagewam_minus_imagewam",
+    "interpretation": "The primary comparison isolates 3D geometric-effect binding; the secondary comparison isolates Mask-ImageWAM. Unmatched eligibility seeds are reported but excluded from paired deltas."
+  },
+  "open_microwave_note": {
+    "frozen_diagnosis": "The 500-step models all showed the same partial-open/contact-loss/recovery-failure pattern.",
+    "not_changed_for_this_run": [
+      "success threshold",
+      "action horizon",
+      "replan steps",
+      "expert behavior",
+      "training demonstrations"
+    ],
+    "reason": "Change only optimization length before attributing the failure to contact control or representation design."
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "N": 1300,
+  "success": 897,
+  "per_task": [
+    {
+      "phase": "clean",
+      "task": "open_microwave",
+      "N": 100,
+      "success": 53,
+      "success_rate": 0.53
+    },
+    {
+      "phase": "clean",
+      "task": "hanging_mug",
+      "N": 100,
+      "success": 37,
+      "success_rate": 0.37
+    },
+    {
+      "phase": "clean",
+      "task": "handover_block",
+      "N": 100,
+      "success": 45,
+      "success_rate": 0.45
+    },
+    {
+      "phase": "clean",
+      "task": "place_bread_basket",
+      "N": 100,
+      "success": 91,
+      "success_rate": 0.91
+    },
+    {
+      "phase": "clean",
+      "task": "shake_bottle",
+      "N": 100,
+      "success": 100,
+      "success_rate": 1.0
+    },
+    {
+      "phase": "clean",
+      "task": "place_burger_fries",
+      "N": 100,
+      "success": 97,
+      "success_rate": 0.97
+    },
+    {
+      "phase": "clean",
+      "task": "scan_object",
+      "N": 100,
+      "success": 80,
+      "success_rate": 0.8
+    },
+    {
+      "phase": "clean",
+      "task": "lift_pot",
+      "N": 100,
+      "success": 95,
+      "success_rate": 0.95
+    },
+    {
+      "phase": "clean",
+      "task": "move_stapler_pad",
+      "N": 100,
+      "success": 32,
+      "success_rate": 0.32
+    },
+    {
+      "phase": "clean",
+      "task": "place_a2b_right",
+      "N": 100,
+      "success": 47,
+      "success_rate": 0.47
+    },
+    {
+      "phase": "clean",
+      "task": "place_object_scale",
+      "N": 100,
+      "success": 75,
+      "success_rate": 0.75
+    },
+    {
+      "phase": "clean",
+      "task": "rotate_qrcode",
+      "N": 100,
+      "success": 89,
+      "success_rate": 0.89
+    },
+    {
+      "phase": "clean",
+      "task": "turn_switch",
+      "N": 100,
+      "success": 56,
+      "success_rate": 0.56
+    }
+  ]
+}

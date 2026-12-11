@@ -1,0 +1,33 @@
+defaults:
+  - geoeffect_v3_staged_v1teacher_imagewam_flux2_klein_4b
+  - _self_
+
+
+geometric_effect:
+  loss_weight: 0.02
+
+  teacher_3d:
+    version: v1
+
+  geo_loss:
+    mode: full_grounded_alignment
+
+  alignment:
+    mode: none
+
+  gradient_routing:
+    mode: full
+
+  training:
+    coupling_schedule: joint
+    geo_schedule: gradient_coupling_staged
+    stage1_ratio: 0.10
+    coupling_ramp_ratio: 0.10
+    save_shared_prefix_checkpoint: true
+    control_after_shared_prefix: false
+
+  view_effect:
+    orientation: false
+
+  image_loss:
+    handoff: false

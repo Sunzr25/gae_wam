@@ -1,0 +1,12 @@
+defaults:
+  - robotwin_target3d
+  - _self_
+
+
+train:
+  video_augmentation:
+    geometry_consistent_spatial: true
+    random_resized_crop:
+      scale: [0.96, 1.0]
+      ratio: preserve
+    rotate: null

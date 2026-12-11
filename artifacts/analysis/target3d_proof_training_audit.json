@@ -1,0 +1,62 @@
+{
+  "log": "/data/user/gae_wam/ImageWAM/runs/target3d/libero/target3d-proof-libero-seed42/launcher.log",
+  "records": 2600,
+  "last_step": 26000,
+  "status": "warn",
+  "checks": [
+    {
+      "name": "initial_gate_active",
+      "status": "pass",
+      "value": 0.028944,
+      "expectation": "0.01 <= mean gate <= 0.10"
+    },
+    {
+      "name": "explicit_geometry_present",
+      "status": "pass",
+      "value": 15.996695999999996,
+      "expectation": "geometry embedding norm > 0"
+    },
+    {
+      "name": "teacher_forcing_initial",
+      "status": "pass",
+      "value": 1.0,
+      "expectation": "teacher forcing >= 0.9 before step 500"
+    },
+    {
+      "name": "teacher_forcing_released",
+      "status": "pass",
+      "value": 0.0,
+      "expectation": "teacher forcing <= 0.1 after step 5500"
+    },
+    {
+      "name": "attention_learns_foreground",
+      "status": "pass",
+      "value": 4.297100277264325,
+      "expectation": "tail/initial foreground mass >= 1.5"
+    },
+    {
+      "name": "reference_near_mask",
+      "status": "warn",
+      "value": 0.6128540000000001,
+      "expectation": "mask-near reference fraction >= 0.70"
+    },
+    {
+      "name": "target_gate_noncollapsed",
+      "status": "warn",
+      "value": 0.0001999999999999999,
+      "expectation": "0.005 <= tail gate <= 0.20"
+    },
+    {
+      "name": "trust_region_not_saturated",
+      "status": "warn",
+      "value": 1.0,
+      "expectation": "trust-region saturation <= 0.35"
+    },
+    {
+      "name": "action_loss_vs_baseline",
+      "status": "pending",
+      "value": null,
+      "expectation": "matched baseline must reach a comparable training budget; observed step 4830 vs proof step 26000"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# @package _global_
+
+defaults:
+  - robotwin_flux2_klein_4b_base_imagewam
+  - override /data: robotwin_matched_clean
+  - _self_
+
+
+batch_size: 6
+gradient_accumulation_steps: 8
+learning_rate: 1.0e-4
+max_steps: 30000
+num_epochs: 100
+save_every: 1000
+eval_every: 500
+keep_latest_state_only: true
+
+wandb:
+  name: robotwin_flux2_klein_4b_matched_clean_imagewam

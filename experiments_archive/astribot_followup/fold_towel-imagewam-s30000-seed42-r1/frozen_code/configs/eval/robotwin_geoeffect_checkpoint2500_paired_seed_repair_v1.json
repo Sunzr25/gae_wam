@@ -1,0 +1,60 @@
+{
+  "format": "robotwin_geoeffect_checkpoint2500_paired_seed_repair_v1",
+  "status": "preregistered_before_repair_run",
+  "parent_protocol": "configs/eval/robotwin_geoeffect_threeway_checkpoint2500_v1.json",
+  "parent_protocol_sha256": "fbfb8359fa34bd9ba0260db1ad288320712aed3ea9f86189147916a408ce4078",
+  "observed_failure": {
+    "stage": "final_paired_comparison",
+    "task": "open_microwave",
+    "matched_count": 14,
+    "episodes_per_arm": 20,
+    "matched_fraction": 0.7,
+    "required_fraction": 0.75,
+    "interpretation": "Both policy evaluations completed, but independent expert-check planner stochasticity produced different eligible scene seeds. No final comparison was accepted."
+  },
+  "repair_scope": {
+    "retrain_models": false,
+    "rerun_endpoint": false,
+    "reuse_step_2500_checkpoints": true,
+    "reuse_existing_endpoint_reports": true,
+    "rerun_closed_loop_for_both_arms": true,
+    "lower_matching_threshold": false
+  },
+  "seed_selection": {
+    "method": "official_expert_play_once",
+    "reads_policy_checkpoint": false,
+    "reads_policy_outputs": false,
+    "task_config": "demo_clean",
+    "tasks": [
+      "adjust_bottle",
+      "beat_block_hammer",
+      "handover_block",
+      "open_microwave",
+      "scan_object"
+    ],
+    "episodes_per_task": 20,
+    "candidate_start_inclusive": 4400000,
+    "maximum_candidates_per_task": 400,
+    "instruction_type": "unseen",
+    "instruction_selection_seed": 42,
+    "candidate_denominator_required": true
+  },
+  "replay_contract": {
+    "same_ordered_seed_list_for_every_arm": true,
+    "rerun_expert_planner_during_policy_rollout": false,
+    "instruction_frozen_with_seed": true,
+    "fixed_seed_setup_failure": "fail_closed_without_substitution",
+    "required_exact_seed_fraction": 1.0
+  },
+  "evaluation_contract": {
+    "arms": ["imagewam", "geoeffect_imagewam"],
+    "phase": "clean",
+    "episodes_per_task": 20,
+    "action_horizon": 16,
+    "replan_steps": 16,
+    "num_inference_steps": 10,
+    "camera_layout": "compact_288x256",
+    "model_seed": 42
+  },
+  "interpretation_guard": "This repair changes only scene-seed selection and pairing. It must not be described as an additional independent model run or used to tune model hyperparameters."
+}

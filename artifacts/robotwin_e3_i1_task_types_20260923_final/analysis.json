@@ -1,0 +1,1404 @@
+{
+  "overall": {
+    "clean": {
+      "tasks": 50,
+      "N_per_method": 5000,
+      "e3_success": 4072,
+      "i1_success": 4010,
+      "e3_pct": 81.44,
+      "i1_pct": 80.2,
+      "delta_pp": 1.24,
+      "net_success": 62,
+      "e3_wins": 24,
+      "i1_wins": 15,
+      "ties": 11,
+      "positive_task_delta_sum": 124,
+      "negative_task_delta_sum": -62,
+      "contribution_to_overall_pp": 1.24
+    },
+    "random": {
+      "tasks": 50,
+      "N_per_method": 5000,
+      "e3_success": 651,
+      "i1_success": 666,
+      "e3_pct": 13.02,
+      "i1_pct": 13.32,
+      "delta_pp": -0.3,
+      "net_success": -15,
+      "e3_wins": 13,
+      "i1_wins": 23,
+      "ties": 14,
+      "positive_task_delta_sum": 44,
+      "negative_task_delta_sum": -59,
+      "contribution_to_overall_pp": -0.3
+    },
+    "average": {
+      "tasks": 50,
+      "N_per_method": 10000,
+      "e3_success": 4723,
+      "i1_success": 4676,
+      "e3_pct": 47.23,
+      "i1_pct": 46.76,
+      "delta_pp": 0.47,
+      "net_success": 47,
+      "e3_wins": 24,
+      "i1_wins": 19,
+      "ties": 7,
+      "positive_task_delta_sum": 133,
+      "negative_task_delta_sum": -86,
+      "contribution_to_overall_pp": 0.47
+    }
+  },
+  "category": [
+    {
+      "group": "grasp_pose",
+      "phase": "clean",
+      "tasks": 6,
+      "N_per_method": 600,
+      "e3_success": 559,
+      "i1_success": 565,
+      "e3_pct": 93.16666666666667,
+      "i1_pct": 94.16666666666667,
+      "delta_pp": -1.0,
+      "net_success": -6,
+      "e3_wins": 1,
+      "i1_wins": 2,
+      "ties": 3,
+      "positive_task_delta_sum": 3,
+      "negative_task_delta_sum": -9,
+      "contribution_to_overall_pp": -0.12
+    },
+    {
+      "group": "grasp_pose",
+      "phase": "random",
+      "tasks": 6,
+      "N_per_method": 600,
+      "e3_success": 88,
+      "i1_success": 92,
+      "e3_pct": 14.666666666666666,
+      "i1_pct": 15.333333333333334,
+      "delta_pp": -0.6666666666666666,
+      "net_success": -4,
+      "e3_wins": 1,
+      "i1_wins": 3,
+      "ties": 2,
+      "positive_task_delta_sum": 1,
+      "negative_task_delta_sum": -5,
+      "contribution_to_overall_pp": -0.08
+    },
+    {
+      "group": "grasp_pose",
+      "phase": "average",
+      "tasks": 6,
+      "N_per_method": 1200,
+      "e3_success": 647,
+      "i1_success": 657,
+      "e3_pct": 53.916666666666664,
+      "i1_pct": 54.75,
+      "delta_pp": -0.8333333333333334,
+      "net_success": -10,
+      "e3_wins": 1,
+      "i1_wins": 3,
+      "ties": 2,
+      "positive_task_delta_sum": 1,
+      "negative_task_delta_sum": -11,
+      "contribution_to_overall_pp": -0.1
+    },
+    {
+      "group": "transport_place",
+      "phase": "clean",
+      "tasks": 24,
+      "N_per_method": 2400,
+      "e3_success": 1852,
+      "i1_success": 1791,
+      "e3_pct": 77.16666666666667,
+      "i1_pct": 74.625,
+      "delta_pp": 2.5416666666666665,
+      "net_success": 61,
+      "e3_wins": 12,
+      "i1_wins": 7,
+      "ties": 5,
+      "positive_task_delta_sum": 85,
+      "negative_task_delta_sum": -24,
+      "contribution_to_overall_pp": 1.22
+    },
+    {
+      "group": "transport_place",
+      "phase": "random",
+      "tasks": 24,
+      "N_per_method": 2400,
+      "e3_success": 175,
+      "i1_success": 181,
+      "e3_pct": 7.291666666666667,
+      "i1_pct": 7.541666666666667,
+      "delta_pp": -0.25,
+      "net_success": -6,
+      "e3_wins": 7,
+      "i1_wins": 8,
+      "ties": 9,
+      "positive_task_delta_sum": 16,
+      "negative_task_delta_sum": -22,
+      "contribution_to_overall_pp": -0.12
+    },
+    {
+      "group": "transport_place",
+      "phase": "average",
+      "tasks": 24,
+      "N_per_method": 4800,
+      "e3_success": 2027,
+      "i1_success": 1972,
+      "e3_pct": 42.229166666666664,
+      "i1_pct": 41.083333333333336,
+      "delta_pp": 1.1458333333333333,
+      "net_success": 55,
+      "e3_wins": 12,
+      "i1_wins": 7,
+      "ties": 5,
+      "positive_task_delta_sum": 86,
+      "negative_task_delta_sum": -31,
+      "contribution_to_overall_pp": 0.55
+    },
+    {
+      "group": "stack_rank",
+      "phase": "clean",
+      "tasks": 6,
+      "N_per_method": 600,
+      "e3_success": 546,
+      "i1_success": 529,
+      "e3_pct": 91.0,
+      "i1_pct": 88.16666666666667,
+      "delta_pp": 2.8333333333333335,
+      "net_success": 17,
+      "e3_wins": 5,
+      "i1_wins": 1,
+      "ties": 0,
+      "positive_task_delta_sum": 20,
+      "negative_task_delta_sum": -3,
+      "contribution_to_overall_pp": 0.34
+    },
+    {
+      "group": "stack_rank",
+      "phase": "random",
+      "tasks": 6,
+      "N_per_method": 600,
+      "e3_success": 43,
+      "i1_success": 45,
+      "e3_pct": 7.166666666666667,
+      "i1_pct": 7.5,
+      "delta_pp": -0.3333333333333333,
+      "net_success": -2,
+      "e3_wins": 1,
+      "i1_wins": 3,
+      "ties": 2,
+      "positive_task_delta_sum": 4,
+      "negative_task_delta_sum": -6,
+      "contribution_to_overall_pp": -0.04
+    },
+    {
+      "group": "stack_rank",
+      "phase": "average",
+      "tasks": 6,
+      "N_per_method": 1200,
+      "e3_success": 589,
+      "i1_success": 574,
+      "e3_pct": 49.083333333333336,
+      "i1_pct": 47.833333333333336,
+      "delta_pp": 1.25,
+      "net_success": 15,
+      "e3_wins": 5,
+      "i1_wins": 1,
+      "ties": 0,
+      "positive_task_delta_sum": 19,
+      "negative_task_delta_sum": -4,
+      "contribution_to_overall_pp": 0.15
+    },
+    {
+      "group": "handover",
+      "phase": "clean",
+      "tasks": 2,
+      "N_per_method": 200,
+      "e3_success": 148,
+      "i1_success": 141,
+      "e3_pct": 74.0,
+      "i1_pct": 70.5,
+      "delta_pp": 3.5,
+      "net_success": 7,
+      "e3_wins": 2,
+      "i1_wins": 0,
+      "ties": 0,
+      "positive_task_delta_sum": 7,
+      "negative_task_delta_sum": 0,
+      "contribution_to_overall_pp": 0.14
+    },
+    {
+      "group": "handover",
+      "phase": "random",
+      "tasks": 2,
+      "N_per_method": 200,
+      "e3_success": 4,
+      "i1_success": 9,
+      "e3_pct": 2.0,
+      "i1_pct": 4.5,
+      "delta_pp": -2.5,
+      "net_success": -5,
+      "e3_wins": 0,
+      "i1_wins": 2,
+      "ties": 0,
+      "positive_task_delta_sum": 0,
+      "negative_task_delta_sum": -5,
+      "contribution_to_overall_pp": -0.1
+    },
+    {
+      "group": "handover",
+      "phase": "average",
+      "tasks": 2,
+      "N_per_method": 400,
+      "e3_success": 152,
+      "i1_success": 150,
+      "e3_pct": 38.0,
+      "i1_pct": 37.5,
+      "delta_pp": 0.5,
+      "net_success": 2,
+      "e3_wins": 1,
+      "i1_wins": 1,
+      "ties": 0,
+      "positive_task_delta_sum": 3,
+      "negative_task_delta_sum": -1,
+      "contribution_to_overall_pp": 0.02
+    },
+    {
+      "group": "shake",
+      "phase": "clean",
+      "tasks": 2,
+      "N_per_method": 200,
+      "e3_success": 200,
+      "i1_success": 200,
+      "e3_pct": 100.0,
+      "i1_pct": 100.0,
+      "delta_pp": 0.0,
+      "net_success": 0,
+      "e3_wins": 0,
+      "i1_wins": 0,
+      "ties": 2,
+      "positive_task_delta_sum": 0,
+      "negative_task_delta_sum": 0,
+      "contribution_to_overall_pp": 0.0
+    },
+    {
+      "group": "shake",
+      "phase": "random",
+      "tasks": 2,
+      "N_per_method": 200,
+      "e3_success": 164,
+      "i1_success": 159,
+      "e3_pct": 82.0,
+      "i1_pct": 79.5,
+      "delta_pp": 2.5,
+      "net_success": 5,
+      "e3_wins": 2,
+      "i1_wins": 0,
+      "ties": 0,
+      "positive_task_delta_sum": 5,
+      "negative_task_delta_sum": 0,
+      "contribution_to_overall_pp": 0.1
+    },
+    {
+      "group": "shake",
+      "phase": "average",
+      "tasks": 2,
+      "N_per_method": 400,
+      "e3_success": 364,
+      "i1_success": 359,
+      "e3_pct": 91.0,
+      "i1_pct": 89.75,
+      "delta_pp": 1.25,
+      "net_success": 5,
+      "e3_wins": 2,
+      "i1_wins": 0,
+      "ties": 0,
+      "positive_task_delta_sum": 5,
+      "negative_task_delta_sum": 0,
+      "contribution_to_overall_pp": 0.05
+    },
+    {
+      "group": "pour",
+      "phase": "clean",
+      "tasks": 1,
+      "N_per_method": 100,
+      "e3_success": 88,
+      "i1_success": 92,
+      "e3_pct": 88.0,
+      "i1_pct": 92.0,
+      "delta_pp": -4.0,
+      "net_success": -4,
+      "e3_wins": 0,
+      "i1_wins": 1,
+      "ties": 0,
+      "positive_task_delta_sum": 0,
+      "negative_task_delta_sum": -4,
+      "contribution_to_overall_pp": -0.08
+    },
+    {
+      "group": "pour",
+      "phase": "random",
+      "tasks": 1,
+      "N_per_method": 100,
+      "e3_success": 82,
+      "i1_success": 65,
+      "e3_pct": 82.0,
+      "i1_pct": 65.0,
+      "delta_pp": 17.0,
+      "net_success": 17,
+      "e3_wins": 1,
+      "i1_wins": 0,
+      "ties": 0,
+      "positive_task_delta_sum": 17,
+      "negative_task_delta_sum": 0,
+      "contribution_to_overall_pp": 0.34
+    },
+    {
+      "group": "pour",
+      "phase": "average",
+      "tasks": 1,
+      "N_per_method": 200,
+      "e3_success": 170,
+      "i1_success": 157,
+      "e3_pct": 85.0,
+      "i1_pct": 78.5,
+      "delta_pp": 6.5,
+      "net_success": 13,
+      "e3_wins": 1,
+      "i1_wins": 0,
+      "ties": 0,
+      "positive_task_delta_sum": 13,
+      "negative_task_delta_sum": 0,
+      "contribution_to_overall_pp": 0.13
+    },
+    {
+      "group": "tool",
+      "phase": "clean",
+      "tasks": 3,
+      "N_per_method": 300,
+      "e3_success": 241,
+      "i1_success": 243,
+      "e3_pct": 80.33333333333333,
+      "i1_pct": 81.0,
+      "delta_pp": -0.6666666666666666,
+      "net_success": -2,
+      "e3_wins": 1,
+      "i1_wins": 2,
+      "ties": 0,
+      "positive_task_delta_sum": 2,
+      "negative_task_delta_sum": -4,
+      "contribution_to_overall_pp": -0.04
+    },
+    {
+      "group": "tool",
+      "phase": "random",
+      "tasks": 3,
+      "N_per_method": 300,
+      "e3_success": 18,
+      "i1_success": 25,
+      "e3_pct": 6.0,
+      "i1_pct": 8.333333333333334,
+      "delta_pp": -2.3333333333333335,
+      "net_success": -7,
+      "e3_wins": 0,
+      "i1_wins": 3,
+      "ties": 0,
+      "positive_task_delta_sum": 0,
+      "negative_task_delta_sum": -7,
+      "contribution_to_overall_pp": -0.14
+    },
+    {
+      "group": "tool",
+      "phase": "average",
+      "tasks": 3,
+      "N_per_method": 600,
+      "e3_success": 259,
+      "i1_success": 268,
+      "e3_pct": 43.166666666666664,
+      "i1_pct": 44.666666666666664,
+      "delta_pp": -1.5,
+      "net_success": -9,
+      "e3_wins": 0,
+      "i1_wins": 3,
+      "ties": 0,
+      "positive_task_delta_sum": 0,
+      "negative_task_delta_sum": -9,
+      "contribution_to_overall_pp": -0.09
+    },
+    {
+      "group": "contact",
+      "phase": "clean",
+      "tasks": 3,
+      "N_per_method": 300,
+      "e3_success": 270,
+      "i1_success": 264,
+      "e3_pct": 90.0,
+      "i1_pct": 88.0,
+      "delta_pp": 2.0,
+      "net_success": 6,
+      "e3_wins": 2,
+      "i1_wins": 0,
+      "ties": 1,
+      "positive_task_delta_sum": 6,
+      "negative_task_delta_sum": 0,
+      "contribution_to_overall_pp": 0.12
+    },
+    {
+      "group": "contact",
+      "phase": "random",
+      "tasks": 3,
+      "N_per_method": 300,
+      "e3_success": 62,
+      "i1_success": 67,
+      "e3_pct": 20.666666666666668,
+      "i1_pct": 22.333333333333332,
+      "delta_pp": -1.6666666666666667,
+      "net_success": -5,
+      "e3_wins": 1,
+      "i1_wins": 1,
+      "ties": 1,
+      "positive_task_delta_sum": 1,
+      "negative_task_delta_sum": -6,
+      "contribution_to_overall_pp": -0.1
+    },
+    {
+      "group": "contact",
+      "phase": "average",
+      "tasks": 3,
+      "N_per_method": 600,
+      "e3_success": 332,
+      "i1_success": 331,
+      "e3_pct": 55.333333333333336,
+      "i1_pct": 55.166666666666664,
+      "delta_pp": 0.16666666666666666,
+      "net_success": 1,
+      "e3_wins": 2,
+      "i1_wins": 1,
+      "ties": 0,
+      "positive_task_delta_sum": 6,
+      "negative_task_delta_sum": -5,
+      "contribution_to_overall_pp": 0.01
+    },
+    {
+      "group": "articulated",
+      "phase": "clean",
+      "tasks": 3,
+      "N_per_method": 300,
+      "e3_success": 168,
+      "i1_success": 185,
+      "e3_pct": 56.0,
+      "i1_pct": 61.666666666666664,
+      "delta_pp": -5.666666666666667,
+      "net_success": -17,
+      "e3_wins": 1,
+      "i1_wins": 2,
+      "ties": 0,
+      "positive_task_delta_sum": 1,
+      "negative_task_delta_sum": -18,
+      "contribution_to_overall_pp": -0.34
+    },
+    {
+      "group": "articulated",
+      "phase": "random",
+      "tasks": 3,
+      "N_per_method": 300,
+      "e3_success": 15,
+      "i1_success": 23,
+      "e3_pct": 5.0,
+      "i1_pct": 7.666666666666667,
+      "delta_pp": -2.6666666666666665,
+      "net_success": -8,
+      "e3_wins": 0,
+      "i1_wins": 3,
+      "ties": 0,
+      "positive_task_delta_sum": 0,
+      "negative_task_delta_sum": -8,
+      "contribution_to_overall_pp": -0.16
+    },
+    {
+      "group": "articulated",
+      "phase": "average",
+      "tasks": 3,
+      "N_per_method": 600,
+      "e3_success": 183,
+      "i1_success": 208,
+      "e3_pct": 30.5,
+      "i1_pct": 34.666666666666664,
+      "delta_pp": -4.166666666666667,
+      "net_success": -25,
+      "e3_wins": 0,
+      "i1_wins": 3,
+      "ties": 0,
+      "positive_task_delta_sum": 0,
+      "negative_task_delta_sum": -25,
+      "contribution_to_overall_pp": -0.25
+    }
+  ],
+  "motion_group": [
+    {
+      "group": "movable_target",
+      "phase": "clean",
+      "tasks": 44,
+      "N_per_method": 4400,
+      "e3_success": 3634,
+      "i1_success": 3561,
+      "e3_pct": 82.5909090909091,
+      "i1_pct": 80.93181818181819,
+      "delta_pp": 1.6590909090909092,
+      "net_success": 73,
+      "e3_wins": 21,
+      "i1_wins": 13,
+      "ties": 10,
+      "positive_task_delta_sum": 117,
+      "negative_task_delta_sum": -44,
+      "contribution_to_overall_pp": 1.46
+    },
+    {
+      "group": "movable_target",
+      "phase": "random",
+      "tasks": 44,
+      "N_per_method": 4400,
+      "e3_success": 574,
+      "i1_success": 576,
+      "e3_pct": 13.045454545454545,
+      "i1_pct": 13.090909090909092,
+      "delta_pp": -0.045454545454545456,
+      "net_success": -2,
+      "e3_wins": 12,
+      "i1_wins": 19,
+      "ties": 13,
+      "positive_task_delta_sum": 43,
+      "negative_task_delta_sum": -45,
+      "contribution_to_overall_pp": -0.04
+    },
+    {
+      "group": "movable_target",
+      "phase": "average",
+      "tasks": 44,
+      "N_per_method": 8800,
+      "e3_success": 4208,
+      "i1_success": 4137,
+      "e3_pct": 47.81818181818182,
+      "i1_pct": 47.01136363636363,
+      "delta_pp": 0.8068181818181818,
+      "net_success": 71,
+      "e3_wins": 22,
+      "i1_wins": 15,
+      "ties": 7,
+      "positive_task_delta_sum": 127,
+      "negative_task_delta_sum": -56,
+      "contribution_to_overall_pp": 0.71
+    },
+    {
+      "group": "static_contact",
+      "phase": "clean",
+      "tasks": 3,
+      "N_per_method": 300,
+      "e3_success": 270,
+      "i1_success": 264,
+      "e3_pct": 90.0,
+      "i1_pct": 88.0,
+      "delta_pp": 2.0,
+      "net_success": 6,
+      "e3_wins": 2,
+      "i1_wins": 0,
+      "ties": 1,
+      "positive_task_delta_sum": 6,
+      "negative_task_delta_sum": 0,
+      "contribution_to_overall_pp": 0.12
+    },
+    {
+      "group": "static_contact",
+      "phase": "random",
+      "tasks": 3,
+      "N_per_method": 300,
+      "e3_success": 62,
+      "i1_success": 67,
+      "e3_pct": 20.666666666666668,
+      "i1_pct": 22.333333333333332,
+      "delta_pp": -1.6666666666666667,
+      "net_success": -5,
+      "e3_wins": 1,
+      "i1_wins": 1,
+      "ties": 1,
+      "positive_task_delta_sum": 1,
+      "negative_task_delta_sum": -6,
+      "contribution_to_overall_pp": -0.1
+    },
+    {
+      "group": "static_contact",
+      "phase": "average",
+      "tasks": 3,
+      "N_per_method": 600,
+      "e3_success": 332,
+      "i1_success": 331,
+      "e3_pct": 55.333333333333336,
+      "i1_pct": 55.166666666666664,
+      "delta_pp": 0.16666666666666666,
+      "net_success": 1,
+      "e3_wins": 2,
+      "i1_wins": 1,
+      "ties": 0,
+      "positive_task_delta_sum": 6,
+      "negative_task_delta_sum": -5,
+      "contribution_to_overall_pp": 0.01
+    },
+    {
+      "group": "fixed_base_articulated",
+      "phase": "clean",
+      "tasks": 3,
+      "N_per_method": 300,
+      "e3_success": 168,
+      "i1_success": 185,
+      "e3_pct": 56.0,
+      "i1_pct": 61.666666666666664,
+      "delta_pp": -5.666666666666667,
+      "net_success": -17,
+      "e3_wins": 1,
+      "i1_wins": 2,
+      "ties": 0,
+      "positive_task_delta_sum": 1,
+      "negative_task_delta_sum": -18,
+      "contribution_to_overall_pp": -0.34
+    },
+    {
+      "group": "fixed_base_articulated",
+      "phase": "random",
+      "tasks": 3,
+      "N_per_method": 300,
+      "e3_success": 15,
+      "i1_success": 23,
+      "e3_pct": 5.0,
+      "i1_pct": 7.666666666666667,
+      "delta_pp": -2.6666666666666665,
+      "net_success": -8,
+      "e3_wins": 0,
+      "i1_wins": 3,
+      "ties": 0,
+      "positive_task_delta_sum": 0,
+      "negative_task_delta_sum": -8,
+      "contribution_to_overall_pp": -0.16
+    },
+    {
+      "group": "fixed_base_articulated",
+      "phase": "average",
+      "tasks": 3,
+      "N_per_method": 600,
+      "e3_success": 183,
+      "i1_success": 208,
+      "e3_pct": 30.5,
+      "i1_pct": 34.666666666666664,
+      "delta_pp": -4.166666666666667,
+      "net_success": -25,
+      "e3_wins": 0,
+      "i1_wins": 3,
+      "ties": 0,
+      "positive_task_delta_sum": 0,
+      "negative_task_delta_sum": -25,
+      "contribution_to_overall_pp": -0.25
+    }
+  ],
+  "step_budget_group": [
+    {
+      "group": "400",
+      "phase": "clean",
+      "tasks": 24,
+      "N_per_method": 2400,
+      "e3_success": 1944,
+      "i1_success": 1941,
+      "e3_pct": 81.0,
+      "i1_pct": 80.875,
+      "delta_pp": 0.125,
+      "net_success": 3,
+      "e3_wins": 8,
+      "i1_wins": 9,
+      "ties": 7,
+      "positive_task_delta_sum": 39,
+      "negative_task_delta_sum": -36,
+      "contribution_to_overall_pp": 0.06
+    },
+    {
+      "group": "400",
+      "phase": "random",
+      "tasks": 24,
+      "N_per_method": 2400,
+      "e3_success": 246,
+      "i1_success": 272,
+      "e3_pct": 10.25,
+      "i1_pct": 11.333333333333334,
+      "delta_pp": -1.0833333333333333,
+      "net_success": -26,
+      "e3_wins": 6,
+      "i1_wins": 11,
+      "ties": 7,
+      "positive_task_delta_sum": 9,
+      "negative_task_delta_sum": -35,
+      "contribution_to_overall_pp": -0.52
+    },
+    {
+      "group": "400",
+      "phase": "average",
+      "tasks": 24,
+      "N_per_method": 4800,
+      "e3_success": 2190,
+      "i1_success": 2213,
+      "e3_pct": 45.625,
+      "i1_pct": 46.104166666666664,
+      "delta_pp": -0.4791666666666667,
+      "net_success": -23,
+      "e3_wins": 7,
+      "i1_wins": 11,
+      "ties": 6,
+      "positive_task_delta_sum": 37,
+      "negative_task_delta_sum": -60,
+      "contribution_to_overall_pp": -0.23
+    },
+    {
+      "group": "500-700",
+      "phase": "clean",
+      "tasks": 15,
+      "N_per_method": 1500,
+      "e3_success": 1272,
+      "i1_success": 1238,
+      "e3_pct": 84.8,
+      "i1_pct": 82.53333333333333,
+      "delta_pp": 2.2666666666666666,
+      "net_success": 34,
+      "e3_wins": 8,
+      "i1_wins": 4,
+      "ties": 3,
+      "positive_task_delta_sum": 51,
+      "negative_task_delta_sum": -17,
+      "contribution_to_overall_pp": 0.68
+    },
+    {
+      "group": "500-700",
+      "phase": "random",
+      "tasks": 15,
+      "N_per_method": 1500,
+      "e3_success": 318,
+      "i1_success": 298,
+      "e3_pct": 21.2,
+      "i1_pct": 19.866666666666667,
+      "delta_pp": 1.3333333333333333,
+      "net_success": 20,
+      "e3_wins": 6,
+      "i1_wins": 4,
+      "ties": 5,
+      "positive_task_delta_sum": 31,
+      "negative_task_delta_sum": -11,
+      "contribution_to_overall_pp": 0.4
+    },
+    {
+      "group": "500-700",
+      "phase": "average",
+      "tasks": 15,
+      "N_per_method": 3000,
+      "e3_success": 1590,
+      "i1_success": 1536,
+      "e3_pct": 53.0,
+      "i1_pct": 51.2,
+      "delta_pp": 1.8,
+      "net_success": 54,
+      "e3_wins": 9,
+      "i1_wins": 5,
+      "ties": 1,
+      "positive_task_delta_sum": 67,
+      "negative_task_delta_sum": -13,
+      "contribution_to_overall_pp": 0.54
+    },
+    {
+      "group": "800-1700",
+      "phase": "clean",
+      "tasks": 11,
+      "N_per_method": 1100,
+      "e3_success": 856,
+      "i1_success": 831,
+      "e3_pct": 77.81818181818181,
+      "i1_pct": 75.54545454545455,
+      "delta_pp": 2.272727272727273,
+      "net_success": 25,
+      "e3_wins": 8,
+      "i1_wins": 2,
+      "ties": 1,
+      "positive_task_delta_sum": 34,
+      "negative_task_delta_sum": -9,
+      "contribution_to_overall_pp": 0.5
+    },
+    {
+      "group": "800-1700",
+      "phase": "random",
+      "tasks": 11,
+      "N_per_method": 1100,
+      "e3_success": 87,
+      "i1_success": 96,
+      "e3_pct": 7.909090909090909,
+      "i1_pct": 8.727272727272727,
+      "delta_pp": -0.8181818181818182,
+      "net_success": -9,
+      "e3_wins": 1,
+      "i1_wins": 8,
+      "ties": 2,
+      "positive_task_delta_sum": 4,
+      "negative_task_delta_sum": -13,
+      "contribution_to_overall_pp": -0.18
+    },
+    {
+      "group": "800-1700",
+      "phase": "average",
+      "tasks": 11,
+      "N_per_method": 2200,
+      "e3_success": 943,
+      "i1_success": 927,
+      "e3_pct": 42.86363636363637,
+      "i1_pct": 42.13636363636363,
+      "delta_pp": 0.7272727272727273,
+      "net_success": 16,
+      "e3_wins": 8,
+      "i1_wins": 3,
+      "ties": 0,
+      "positive_task_delta_sum": 29,
+      "negative_task_delta_sum": -13,
+      "contribution_to_overall_pp": 0.16
+    }
+  ],
+  "concentration": {
+    "clean": {
+      "gains": [
+        {
+          "task": "place_object_basket",
+          "delta_pp": 29
+        },
+        {
+          "task": "stack_bowls_three",
+          "delta_pp": 8
+        },
+        {
+          "task": "place_fan",
+          "delta_pp": 7
+        },
+        {
+          "task": "blocks_ranking_size",
+          "delta_pp": 6
+        },
+        {
+          "task": "hanging_mug",
+          "delta_pp": 6
+        },
+        {
+          "task": "place_a2b_left",
+          "delta_pp": 6
+        },
+        {
+          "task": "place_a2b_right",
+          "delta_pp": 6
+        },
+        {
+          "task": "place_phone_stand",
+          "delta_pp": 6
+        },
+        {
+          "task": "move_stapler_pad",
+          "delta_pp": 5
+        },
+        {
+          "task": "place_can_basket",
+          "delta_pp": 5
+        },
+        {
+          "task": "press_stapler",
+          "delta_pp": 5
+        },
+        {
+          "task": "handover_block",
+          "delta_pp": 4
+        },
+        {
+          "task": "place_shoe",
+          "delta_pp": 4
+        },
+        {
+          "task": "put_bottles_dustbin",
+          "delta_pp": 4
+        },
+        {
+          "task": "put_object_cabinet",
+          "delta_pp": 4
+        },
+        {
+          "task": "handover_mic",
+          "delta_pp": 3
+        },
+        {
+          "task": "pick_dual_bottles",
+          "delta_pp": 3
+        },
+        {
+          "task": "place_burger_fries",
+          "delta_pp": 3
+        },
+        {
+          "task": "stack_blocks_three",
+          "delta_pp": 3
+        },
+        {
+          "task": "scan_object",
+          "delta_pp": 2
+        },
+        {
+          "task": "stack_bowls_two",
+          "delta_pp": 2
+        },
+        {
+          "task": "click_bell",
+          "delta_pp": 1
+        },
+        {
+          "task": "open_laptop",
+          "delta_pp": 1
+        },
+        {
+          "task": "stack_blocks_two",
+          "delta_pp": 1
+        }
+      ],
+      "losses": [
+        {
+          "task": "turn_switch",
+          "delta_pp": -12
+        },
+        {
+          "task": "place_dual_shoes",
+          "delta_pp": -9
+        },
+        {
+          "task": "rotate_qrcode",
+          "delta_pp": -6
+        },
+        {
+          "task": "open_microwave",
+          "delta_pp": -6
+        },
+        {
+          "task": "place_object_scale",
+          "delta_pp": -5
+        },
+        {
+          "task": "dump_bin_bigbin",
+          "delta_pp": -4
+        },
+        {
+          "task": "place_object_stand",
+          "delta_pp": -3
+        },
+        {
+          "task": "place_bread_skillet",
+          "delta_pp": -3
+        },
+        {
+          "task": "pick_diverse_bottles",
+          "delta_pp": -3
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "delta_pp": -3
+        },
+        {
+          "task": "stamp_seal",
+          "delta_pp": -2
+        },
+        {
+          "task": "move_can_pot",
+          "delta_pp": -2
+        },
+        {
+          "task": "beat_block_hammer",
+          "delta_pp": -2
+        },
+        {
+          "task": "place_mouse_pad",
+          "delta_pp": -1
+        },
+        {
+          "task": "place_bread_basket",
+          "delta_pp": -1
+        }
+      ]
+    },
+    "random": {
+      "gains": [
+        {
+          "task": "dump_bin_bigbin",
+          "delta_pp": 17
+        },
+        {
+          "task": "place_a2b_right",
+          "delta_pp": 4
+        },
+        {
+          "task": "place_bread_skillet",
+          "delta_pp": 4
+        },
+        {
+          "task": "stack_bowls_two",
+          "delta_pp": 4
+        },
+        {
+          "task": "place_can_basket",
+          "delta_pp": 3
+        },
+        {
+          "task": "shake_bottle",
+          "delta_pp": 3
+        },
+        {
+          "task": "place_shoe",
+          "delta_pp": 2
+        },
+        {
+          "task": "shake_bottle_horizontally",
+          "delta_pp": 2
+        },
+        {
+          "task": "click_alarmclock",
+          "delta_pp": 1
+        },
+        {
+          "task": "grab_roller",
+          "delta_pp": 1
+        },
+        {
+          "task": "place_fan",
+          "delta_pp": 1
+        },
+        {
+          "task": "place_mouse_pad",
+          "delta_pp": 1
+        },
+        {
+          "task": "place_phone_stand",
+          "delta_pp": 1
+        }
+      ],
+      "losses": [
+        {
+          "task": "place_container_plate",
+          "delta_pp": -8
+        },
+        {
+          "task": "place_a2b_left",
+          "delta_pp": -6
+        },
+        {
+          "task": "click_bell",
+          "delta_pp": -6
+        },
+        {
+          "task": "turn_switch",
+          "delta_pp": -4
+        },
+        {
+          "task": "handover_mic",
+          "delta_pp": -4
+        },
+        {
+          "task": "stack_bowls_three",
+          "delta_pp": -3
+        },
+        {
+          "task": "scan_object",
+          "delta_pp": -3
+        },
+        {
+          "task": "pick_dual_bottles",
+          "delta_pp": -3
+        },
+        {
+          "task": "beat_block_hammer",
+          "delta_pp": -3
+        },
+        {
+          "task": "place_object_basket",
+          "delta_pp": -2
+        },
+        {
+          "task": "open_microwave",
+          "delta_pp": -2
+        },
+        {
+          "task": "open_laptop",
+          "delta_pp": -2
+        },
+        {
+          "task": "hanging_mug",
+          "delta_pp": -2
+        },
+        {
+          "task": "blocks_ranking_size",
+          "delta_pp": -2
+        },
+        {
+          "task": "stamp_seal",
+          "delta_pp": -1
+        },
+        {
+          "task": "put_bottles_dustbin",
+          "delta_pp": -1
+        },
+        {
+          "task": "place_object_stand",
+          "delta_pp": -1
+        },
+        {
+          "task": "place_object_scale",
+          "delta_pp": -1
+        },
+        {
+          "task": "place_cans_plasticbox",
+          "delta_pp": -1
+        },
+        {
+          "task": "pick_diverse_bottles",
+          "delta_pp": -1
+        },
+        {
+          "task": "handover_block",
+          "delta_pp": -1
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "delta_pp": -1
+        },
+        {
+          "task": "adjust_bottle",
+          "delta_pp": -1
+        }
+      ]
+    },
+    "average": {
+      "gains": [
+        {
+          "task": "place_object_basket",
+          "delta_pp": 13.5
+        },
+        {
+          "task": "dump_bin_bigbin",
+          "delta_pp": 6.5
+        },
+        {
+          "task": "place_a2b_right",
+          "delta_pp": 5.0
+        },
+        {
+          "task": "place_can_basket",
+          "delta_pp": 4.0
+        },
+        {
+          "task": "place_fan",
+          "delta_pp": 4.0
+        },
+        {
+          "task": "place_phone_stand",
+          "delta_pp": 3.5
+        },
+        {
+          "task": "place_shoe",
+          "delta_pp": 3.0
+        },
+        {
+          "task": "stack_bowls_two",
+          "delta_pp": 3.0
+        },
+        {
+          "task": "move_stapler_pad",
+          "delta_pp": 2.5
+        },
+        {
+          "task": "press_stapler",
+          "delta_pp": 2.5
+        },
+        {
+          "task": "stack_bowls_three",
+          "delta_pp": 2.5
+        },
+        {
+          "task": "blocks_ranking_size",
+          "delta_pp": 2.0
+        },
+        {
+          "task": "hanging_mug",
+          "delta_pp": 2.0
+        },
+        {
+          "task": "put_object_cabinet",
+          "delta_pp": 2.0
+        },
+        {
+          "task": "handover_block",
+          "delta_pp": 1.5
+        },
+        {
+          "task": "place_burger_fries",
+          "delta_pp": 1.5
+        },
+        {
+          "task": "put_bottles_dustbin",
+          "delta_pp": 1.5
+        },
+        {
+          "task": "shake_bottle",
+          "delta_pp": 1.5
+        },
+        {
+          "task": "stack_blocks_three",
+          "delta_pp": 1.5
+        },
+        {
+          "task": "shake_bottle_horizontally",
+          "delta_pp": 1.0
+        },
+        {
+          "task": "click_alarmclock",
+          "delta_pp": 0.5
+        },
+        {
+          "task": "grab_roller",
+          "delta_pp": 0.5
+        },
+        {
+          "task": "place_bread_skillet",
+          "delta_pp": 0.5
+        },
+        {
+          "task": "stack_blocks_two",
+          "delta_pp": 0.5
+        }
+      ],
+      "losses": [
+        {
+          "task": "turn_switch",
+          "delta_pp": -8.0
+        },
+        {
+          "task": "place_dual_shoes",
+          "delta_pp": -4.5
+        },
+        {
+          "task": "place_container_plate",
+          "delta_pp": -4.0
+        },
+        {
+          "task": "open_microwave",
+          "delta_pp": -4.0
+        },
+        {
+          "task": "rotate_qrcode",
+          "delta_pp": -3.0
+        },
+        {
+          "task": "place_object_scale",
+          "delta_pp": -3.0
+        },
+        {
+          "task": "click_bell",
+          "delta_pp": -2.5
+        },
+        {
+          "task": "beat_block_hammer",
+          "delta_pp": -2.5
+        },
+        {
+          "task": "place_object_stand",
+          "delta_pp": -2.0
+        },
+        {
+          "task": "pick_diverse_bottles",
+          "delta_pp": -2.0
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "delta_pp": -2.0
+        },
+        {
+          "task": "stamp_seal",
+          "delta_pp": -1.5
+        },
+        {
+          "task": "move_can_pot",
+          "delta_pp": -1.0
+        },
+        {
+          "task": "scan_object",
+          "delta_pp": -0.5
+        },
+        {
+          "task": "place_cans_plasticbox",
+          "delta_pp": -0.5
+        },
+        {
+          "task": "place_bread_basket",
+          "delta_pp": -0.5
+        },
+        {
+          "task": "open_laptop",
+          "delta_pp": -0.5
+        },
+        {
+          "task": "handover_mic",
+          "delta_pp": -0.5
+        },
+        {
+          "task": "adjust_bottle",
+          "delta_pp": -0.5
+        }
+      ]
+    }
+  },
+  "sensitivity_not_main_results": {
+    "clean_without_place_object_basket": {
+      "tasks": 49,
+      "N_per_method": 4900,
+      "e3_success": 3990,
+      "i1_success": 3957,
+      "e3_pct": 81.42857142857143,
+      "i1_pct": 80.75510204081633,
+      "delta_pp": 0.673469387755102,
+      "net_success": 33,
+      "e3_wins": 23,
+      "i1_wins": 15,
+      "ties": 11,
+      "positive_task_delta_sum": 95,
+      "negative_task_delta_sum": -62,
+      "contribution_to_overall_pp": 0.66
+    },
+    "random_without_dump_bin_bigbin": {
+      "tasks": 49,
+      "N_per_method": 4900,
+      "e3_success": 569,
+      "i1_success": 601,
+      "e3_pct": 11.612244897959183,
+      "i1_pct": 12.26530612244898,
+      "delta_pp": -0.6530612244897959,
+      "net_success": -32,
+      "e3_wins": 12,
+      "i1_wins": 23,
+      "ties": 14,
+      "positive_task_delta_sum": 27,
+      "negative_task_delta_sum": -59,
+      "contribution_to_overall_pp": -0.64
+    }
+  },
+  "random_floor": {
+    "e3": 28,
+    "i1": 25
+  },
+  "transition_counts": {
+    "clean_win_random_win": 6,
+    "clean_win_random_loss": 12,
+    "clean_loss_random_win": 3,
+    "clean_loss_random_loss": 8
+  }
+}

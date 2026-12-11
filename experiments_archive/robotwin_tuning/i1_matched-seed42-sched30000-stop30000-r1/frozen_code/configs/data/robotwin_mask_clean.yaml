@@ -1,0 +1,21 @@
+defaults:
+  - robotwin_omnigen2_clean
+  - _self_
+
+
+train:
+  video_augmentation:
+    random_resized_crop: null
+    rotate: null
+  processor:
+    mask_sidecar_dir: ???
+    mask_required: true
+    mask_sidecar_format: packed_frames_subset_v1
+    sidecar_index_key: index
+
+val:
+  processor:
+    mask_sidecar_dir: ${data.train.processor.mask_sidecar_dir}
+    mask_required: true
+    mask_sidecar_format: packed_frames_subset_v1
+    sidecar_index_key: index

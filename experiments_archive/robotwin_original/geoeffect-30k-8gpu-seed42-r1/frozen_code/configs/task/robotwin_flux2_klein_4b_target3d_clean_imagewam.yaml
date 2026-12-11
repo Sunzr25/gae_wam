@@ -1,0 +1,10 @@
+# @package _global_
+
+defaults:
+  - robotwin_flux2_klein_4b_target3d_imagewam
+  - override /data: robotwin_target3d_clean
+  - _self_
+
+
+wandb:
+  name: robotwin_flux2_klein_4b_target3d_clean

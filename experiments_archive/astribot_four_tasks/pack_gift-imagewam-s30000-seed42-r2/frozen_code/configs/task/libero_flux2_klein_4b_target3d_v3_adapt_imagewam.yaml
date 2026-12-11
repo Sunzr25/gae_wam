@@ -1,0 +1,25 @@
+# @package _global_
+
+defaults:
+  - libero_flux2_klein_4b_target3d_v2_imagewam
+  - override /model: target3d_v3_reliability_imagewam_flux2_klein_4b
+  - _self_
+
+
+max_steps: 2000
+learning_rate: 2.0e-5
+action_learning_rate: 2.0e-5
+video_learning_rate: 5.0e-6
+target_learning_rate: 1.0e-4
+warmup_steps: 200
+save_every: 500
+
+model:
+  target_module:
+
+
+    teacher_forcing_start_ratio: 0.0
+    teacher_forcing_end_ratio: 0.0
+
+wandb:
+  name: libero_flux2_klein_4b_target3d_v3_adapt

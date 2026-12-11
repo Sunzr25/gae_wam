@@ -1,0 +1,90 @@
+{
+  "N": 1200,
+  "success": 202,
+  "per_task": [
+    {
+      "phase": "random",
+      "task": "blocks_ranking_rgb",
+      "N": 100,
+      "success": 1,
+      "success_rate": 0.01
+    },
+    {
+      "phase": "random",
+      "task": "stack_blocks_three",
+      "N": 100,
+      "success": 4,
+      "success_rate": 0.04
+    },
+    {
+      "phase": "random",
+      "task": "place_cans_plasticbox",
+      "N": 100,
+      "success": 2,
+      "success_rate": 0.02
+    },
+    {
+      "phase": "random",
+      "task": "place_can_basket",
+      "N": 100,
+      "success": 6,
+      "success_rate": 0.06
+    },
+    {
+      "phase": "random",
+      "task": "shake_bottle_horizontally",
+      "N": 100,
+      "success": 78,
+      "success_rate": 0.78
+    },
+    {
+      "phase": "random",
+      "task": "place_empty_cup",
+      "N": 100,
+      "success": 4,
+      "success_rate": 0.04
+    },
+    {
+      "phase": "random",
+      "task": "adjust_bottle",
+      "N": 100,
+      "success": 21,
+      "success_rate": 0.21
+    },
+    {
+      "phase": "random",
+      "task": "click_alarmclock",
+      "N": 100,
+      "success": 20,
+      "success_rate": 0.2
+    },
+    {
+      "phase": "random",
+      "task": "move_can_pot",
+      "N": 100,
+      "success": 1,
+      "success_rate": 0.01
+    },
+    {
+      "phase": "random",
+      "task": "pick_diverse_bottles",
+      "N": 100,
+      "success": 24,
+      "success_rate": 0.24
+    },
+    {
+      "phase": "random",
+      "task": "place_container_plate",
+      "N": 100,
+      "success": 27,
+      "success_rate": 0.27
+    },
+    {
+      "phase": "random",
+      "task": "place_object_stand",
+      "N": 100,
+      "success": 14,
+      "success_rate": 0.14
+    }
+  ]
+}

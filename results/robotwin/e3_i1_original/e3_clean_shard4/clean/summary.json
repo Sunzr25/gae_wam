@@ -1,0 +1,86 @@
+{
+  "contract": {
+    "checkpoint": "/data/user/mask3dimagewam/runs/robotwin-h-tuning-clean-20260917/e3_weakagree-seed42-sched30000-stop30000-r1/checkpoints/weights/step_030000.pt",
+    "seed": 42,
+    "eval_num_episodes": 100,
+    "instruction_type": "unseen",
+    "action_horizon": 16,
+    "replan_steps": 16,
+    "num_inference_steps": 10,
+    "robotwin_camera_layout": "compact_288x256",
+    "eval_seed_manifest": null,
+    "eval_seed_manifest_sha256": null,
+    "task_configs": {
+      "clean": "demo_clean"
+    }
+  },
+  "phases": [
+    "clean"
+  ],
+  "per_task": [
+    {
+      "task_name": "blocks_ranking_size",
+      "clean_success_rate": 0.75,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "stack_bowls_three",
+      "clean_success_rate": 0.84,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "stack_blocks_two",
+      "clean_success_rate": 1.0,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "place_object_basket",
+      "clean_success_rate": 0.82,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "dump_bin_bigbin",
+      "clean_success_rate": 0.88,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "place_dual_shoes",
+      "clean_success_rate": 0.67,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "beat_block_hammer",
+      "clean_success_rate": 0.96,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "click_bell",
+      "clean_success_rate": 1.0,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "move_pillbottle_pad",
+      "clean_success_rate": 0.91,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "pick_dual_bottles",
+      "clean_success_rate": 0.98,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "place_fan",
+      "clean_success_rate": 0.82,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "place_phone_stand",
+      "clean_success_rate": 0.94,
+      "random_success_rate": null
+    }
+  ],
+  "overall": {
+    "clean_mean_success_rate": 0.8808333333333334,
+    "random_mean_success_rate": null
+  }
+}

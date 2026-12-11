@@ -1,0 +1,52 @@
+{
+  "profile": "fold_towel",
+  "method": "geoeffect",
+  "run": "/data/user/mask3dimagewam/runs/astribot-four-single-30k-20260910-r1/fold_towel-geoeffect-s30000-seed42-r2",
+  "checkpoint": "/data/user/mask3dimagewam/runs/astribot-four-single-30k-20260910-r1/fold_towel-geoeffect-s30000-seed42-r2/checkpoints/weights/step_030000.pt",
+  "training_seed": 42,
+  "checkpoint_step": 30000,
+  "frames": 14394,
+  "evaluation_seed": 20260918,
+  "protocol": {
+    "position_cm": [
+      1.0,
+      2.0,
+      5.0
+    ],
+    "rotation_deg": [
+      5.0,
+      10.0,
+      15.0
+    ],
+    "gripper_units": 10.0,
+    "joint_position_cm": 2.0,
+    "joint_rotation_deg": 10.0,
+    "gripper_scale": [
+      0.0,
+      100.0
+    ],
+    "reported_steps": [
+      1,
+      4,
+      8,
+      16
+    ],
+    "moving_window": {
+      "position_cm": 1.0,
+      "rotation_deg": 5.0,
+      "gripper_units": 10.0
+    },
+    "motion_definition": "Any demonstrated arm/gripper changes by the threshold within the valid 16-command window relative to its first GT command.",
+    "joint_definition": "Both arms simultaneously within 2 cm and 10 degrees, both grippers within 10/100; not a collision or safety certificate.",
+    "time_alignment": "prediction slot k=0..15 targets command[t+k]; padded tail excluded",
+    "invalid_predictions": "Count as incorrect; never remove from accuracy denominators.",
+    "scope": "Open-loop imitation agreement on existing validation trajectories, not independent test-set accuracy, closed-loop success or safety approval."
+  },
+  "frozen_module": "/data/user/mask3dimagewam/runs/astribot-four-single-30k-20260910-r1/fold_towel-geoeffect-s30000-seed42-r2/code/src/gae_wam/__init__.py",
+  "torch_version": "2.6.0+cu126",
+  "gpu": "NVIDIA A800-SXM4-80GB",
+  "cuda_visible_devices": "3",
+  "load_seconds": 41.55133347213268,
+  "training_started": false,
+  "robot_connected": false
+}

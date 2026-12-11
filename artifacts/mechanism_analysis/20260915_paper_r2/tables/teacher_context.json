@@ -1,0 +1,17 @@
+{
+  "source_report": "/data/user/mask3dimagewam/maskimagewam/artifacts/reports/robotwin_result_diagnosis_20260915_r1/analysis.json",
+  "source_csv": "/data/user/mask3dimagewam/maskimagewam/artifacts/reports/robotwin_result_diagnosis_20260915_r1/per_task.csv",
+  "captured_utc": "2026-09-15T02:57:14.864829+00:00",
+  "sampled_windows": 4096,
+  "spearman_descriptive_only": {
+    "2d": 0.06113314122742335,
+    "3d": -0.076181667679203
+  },
+  "N_tasks": 50,
+  "limitations": [
+    "Uses complete CLEAN task rates only; unfinished Random results are not used in this figure.",
+    "Availability is not displacement accuracy or actual augmented training-step yield.",
+    "Observational cross-task correlation, not a causal mechanism test.",
+    "Single training seed; existing target-physics categories are exploratory."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "episodes": {
+    "train": 749,
+    "validation": 50
+  },
+  "frames": {
+    "train": 301732,
+    "validation": 18349
+  },
+  "steps_per_epoch": 4715,
+  "prompts": [
+    "clean the pens on the table",
+    "put the brushes and pens into the good luck pen holder"
+  ],
+  "action_dim": 34,
+  "horizon": 16,
+  "action_fps": 30,
+  "video_size": [
+    288,
+    320
+  ],
+  "mask_used": false,
+  "teacher_used": false,
+  "normalization": "Train-only valid relative action targets; q01/q99"
+}

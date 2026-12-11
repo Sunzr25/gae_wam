@@ -1,0 +1,203 @@
+{
+  "format": "robotwin_geoeffect_scaleup15_threeway_epoch5_v1",
+  "status": "preregistered_before_training",
+  "created_utc": "2026-08-18T12:45:00Z",
+  "purpose": "Run the preregistered fixed-epoch-5 three-arm comparison on the 15-task RoboTwin development panel after the exact 750-episode sidecar passes its strict audit.",
+  "parent_scaleup_protocol": "configs/eval/robotwin_geoeffect_scaleup_v1.json",
+  "parent_scaleup_protocol_sha256": "1066fa7a1573268ec78be2cabca94fd3f4ee5262508f4408cccdcb53d1744d99",
+  "sidecar_protocol": "configs/eval/robotwin_geoeffect_scaleup15_sidecars_v1.json",
+  "sidecar_protocol_sha256": "859dc2c0ed463a84b74cd6256dcb8bc6d7d8844a10b3b59a49b354f245616072",
+  "dataset": {
+    "source": "/data/user/gae_wam/ImageWAM/data/robotwin2.0/robotwin_unified",
+    "variant": "official_clean",
+    "task_stride": 550,
+    "episodes_per_task": 50,
+    "task_indices": [0, 1, 3, 6, 8, 11, 17, 19, 26, 28, 35, 37, 41, 44, 46],
+    "task_names": [
+      "adjust_bottle",
+      "beat_block_hammer",
+      "blocks_ranking_size",
+      "dump_bin_bigbin",
+      "handover_block",
+      "lift_pot",
+      "open_microwave",
+      "pick_dual_bottles",
+      "place_cans_plasticbox",
+      "place_dual_shoes",
+      "place_phone_stand",
+      "press_stapler",
+      "scan_object",
+      "stack_blocks_three",
+      "stack_bowls_three"
+    ],
+    "expected_episodes": 750,
+    "expected_train_windows": 173990,
+    "val_set_proportion": 0.1,
+    "val_split_level": "episode",
+    "augmentation": "photometric_only_no_crop_no_rotation",
+    "normalization": {
+      "path": "/data/user/gae_wam/ImageWAM/data/robotwin2.0/imagewam_prepared/dataset_stats_clean.json",
+      "sha256": "83927834bbeadd6a244ee0ab6a916264b3050dd5f0d2356b19a8faf2c5763e2c",
+      "policy": "shared official-clean normalization retained to preserve released-checkpoint action scaling"
+    },
+    "qwen_cache": {
+      "path": "/data/user/gae_wam/ImageWAM/data/robotwin2.0/imagewam_prepared/flux2_qwen3_cache_4b_len512_compact",
+      "context_len": 512,
+      "format": "qwen3_flux2",
+      "coverage_must_pass_before_training": true
+    }
+  },
+  "sidecars": {
+    "audit": "/data/user/mask3dimagewam/maskimagewam/artifacts/robotwin_geoeffect/scaleup15_sidecars_v1/sidecar_audit.json",
+    "mask_root": "/data/user/gae_wam/ImageWAM/data/robotwin2.0/imagewam_prepared/robotwin_native_target_masks_geoeffect_scaleup15_clean_v1",
+    "geometry_root": "/data/user/gae_wam/ImageWAM/data/robotwin2.0/imagewam_prepared/robotwin_target_geometry_geoeffect_scaleup15_clean_v1",
+    "required_audit_status": "PASS",
+    "required_episode_count": 750,
+    "contains_sensor_depth": false,
+    "contains_simulator_object_pose": false
+  },
+  "initialization": {
+    "imagewam_release": {
+      "path": "/data/user/gae_wam/ImageWAM/checkpoints/imagewam_release/robotwin/flux2_klein_4b/model.pt",
+      "size_bytes": 9035500409,
+      "sha256": "f405b144f14bfb7a82ad6e4fea70d266b5526c9bb4e1e985a6e03f0c18da50f1"
+    },
+    "action_init": {
+      "path": "/data/user/gae_wam/ImageWAM/checkpoints/action_dit_flux2_4b_robotwin_init.pt",
+      "size_bytes": 2559638730,
+      "sha256": "da9495a1288c8b745229a3e0a1ab0d7a1293cbcc853fb573d1494ca417ba3ebf"
+    },
+    "flux2": {
+      "path": "/data/user/gae_wam/ImageWAM/checkpoints/flux2/FLUX.2-klein-base-4B/flux-2-klein-base-4b.safetensors",
+      "size_bytes": 7751105712,
+      "sha256": "9c5fed22b76baea749d88fc2abe3ad53245e7b21a0d353a762665eea00043b92"
+    },
+    "autoencoder": {
+      "path": "/data/user/gae_wam/ImageWAM/checkpoints/flux2/FLUX.2-dev/ae.safetensors",
+      "size_bytes": 168118694,
+      "sha256": "9f2d132dda8134e554fbe68deb1af94cdaa3f1d85f4557ca4a31b3474051fd03"
+    },
+    "short_checkpoint_warm_start": false
+  },
+  "arms": [
+    {
+      "id": "imagewam",
+      "task_config": "robotwin_flux2_klein_4b_matched_clean_imagewam",
+      "extra_supervision": "none"
+    },
+    {
+      "id": "mask_imagewam",
+      "task_config": "robotwin_flux2_klein_4b_mask_clean_imagewam",
+      "extra_supervision": "target-only current/future mask prediction"
+    },
+    {
+      "id": "geoeffect_imagewam",
+      "task_config": "robotwin_flux2_klein_4b_mask_geoeffect_clean_imagewam",
+      "extra_supervision": "Mask plus training-only 2D/3D geometric-effect binding"
+    }
+  ],
+  "training": {
+    "data_epochs": 5,
+    "optimizer_steps_per_epoch": 454,
+    "steps": 2270,
+    "checkpoint_steps": [454, 908, 1362, 1816, 2270],
+    "primary_checkpoint_step": 2270,
+    "checkpoint_selection_policy": "fixed epoch-5 checkpoint for every arm; no rollout metric may select a different checkpoint",
+    "seed": 42,
+    "num_gpus": 8,
+    "micro_batch_per_gpu": 6,
+    "gradient_accumulation_steps": 8,
+    "effective_global_batch": 384,
+    "main_learning_rate": 0.00005,
+    "action_learning_rate": 0.00005,
+    "video_learning_rate": 0.00001,
+    "proprio_learning_rate": 0.00005,
+    "new_module_learning_rate": 0.0001,
+    "scheduler": "cosine",
+    "warmup_steps": 113,
+    "save_every": 454,
+    "save_training_state": true,
+    "keep_latest_state_only": true,
+    "same_episode_split": true,
+    "same_sample_seed": true,
+    "same_photometric_augmentation": true,
+    "arm_order": ["imagewam", "mask_imagewam", "geoeffect_imagewam"]
+  },
+  "evaluation": {
+    "task_names": [
+      "adjust_bottle",
+      "beat_block_hammer",
+      "blocks_ranking_size",
+      "dump_bin_bigbin",
+      "handover_block",
+      "lift_pot",
+      "open_microwave",
+      "pick_dual_bottles",
+      "place_cans_plasticbox",
+      "place_dual_shoes",
+      "place_phone_stand",
+      "press_stapler",
+      "scan_object",
+      "stack_blocks_three",
+      "stack_bowls_three"
+    ],
+    "phases": {
+      "clean": "demo_clean",
+      "random": "demo_randomized"
+    },
+    "episodes_per_task": 20,
+    "instruction_type": "unseen",
+    "instruction_seed": 42,
+    "model_seed": 42,
+    "action_horizon": 16,
+    "replan_steps": 16,
+    "num_inference_steps": 10,
+    "camera_layout": "compact_288x256",
+    "clean_seed_manifest": {
+      "path": "/data/user/gae_wam/ImageWAM/runs/robotwin_geoeffect_long/robotwin-geoeffect-threeway-s30000-seed42-r1/step2500_scaleup15_closed_loop_v1_r1/seed_manifest/robotwin_expert_eval_seeds_v1.json",
+      "sha256": "83d10207689039069d7d478d504300d2b82b3c9c78f619c0d44e271cb5ec6a37"
+    },
+    "random_seed_selection": {
+      "task_config": "demo_randomized",
+      "candidate_start_inclusive": 5800000,
+      "maximum_candidates_per_task": 1200,
+      "reads_policy_checkpoint": false,
+      "reads_policy_outputs": false,
+      "candidate_denominator_required": true
+    },
+    "replay_contract": {
+      "same_ordered_seed_list_for_every_arm": true,
+      "rerun_expert_planner_during_policy_rollout": false,
+      "instruction_frozen_with_seed": true,
+      "fixed_seed_setup_failure": "fail_closed_without_substitution",
+      "required_exact_seed_fraction": 1.0
+    },
+    "statistics": [
+      "task_macro_success_rate",
+      "paired_wins_losses_ties",
+      "task_cluster_bootstrap_confidence_interval",
+      "exact_mcnemar"
+    ]
+  },
+  "comparisons": {
+    "primary": "geoeffect_imagewam_minus_mask_imagewam",
+    "secondary": "mask_imagewam_minus_imagewam",
+    "total_effect": "geoeffect_imagewam_minus_imagewam",
+    "report_clean_and_random_separately": true,
+    "joint_phase_summary_is_secondary": true
+  },
+  "run_layout": {
+    "output_root": "/data/user/gae_wam/ImageWAM/runs/robotwin_geoeffect_scaleup15",
+    "run_id": "robotwin-geoeffect-scaleup15-epoch5-seed42-r1",
+    "checkpoint_tag": "step_002270"
+  },
+  "guardrails": {
+    "sidecar_audit_must_pass_before_seed_selection_or_training": true,
+    "no_task_exclusion": true,
+    "no_arm_specific_data_or_augmentation": true,
+    "no_checkpoint_selection_from_rollout": true,
+    "no_sam_depth_or_geometry_model_at_inference": true,
+    "failure_of_one_arm_or_phase_blocks_final_comparison": true,
+    "screening_step2500_results_do_not_modify_this_protocol": true
+  }
+}

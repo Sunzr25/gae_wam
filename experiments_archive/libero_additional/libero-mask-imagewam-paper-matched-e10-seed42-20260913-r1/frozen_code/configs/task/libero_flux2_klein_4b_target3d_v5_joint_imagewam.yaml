@@ -1,0 +1,31 @@
+# @package _global_
+
+defaults:
+  - libero_flux2_klein_4b_target3d_v2_imagewam
+  - override /model: target3d_v5_joint_imagewam_flux2_klein_4b
+  - _self_
+
+
+batch_size: 6
+max_steps: 30000
+warmup_steps: 500
+action_learning_rate: 5.0e-5
+video_learning_rate: 1.0e-5
+target_learning_rate: 1.0e-4
+save_every: 2000
+eval_every: 0
+resume: null
+
+model:
+  target_module:
+    workspace_center: [-0.25, 0.0, 0.5]
+    joint_stream_workspace_scale: [0.5, 0.5, 0.4]
+
+
+    teacher_forcing_start_ratio: 0.0
+    teacher_forcing_end_ratio: 0.0
+
+wandb:
+  enabled: false
+  name: libero_flux2_klein_4b_target3d_v5_joint
+

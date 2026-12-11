@@ -1,0 +1,110 @@
+# @package _global_
+
+defaults:
+  - _self_
+  - data: null
+  - model: null
+  - task: null
+
+
+output_dir: ./runs/train/${now:%Y-%m-%d}_${now:%H-%M-%S}
+
+
+batch_size: 2
+num_workers: 4
+prefetch_factor: null      
+persistent_workers: false  
+
+
+lr_scheduler_type: "cosine"
+learning_rate: 1.0e-4
+
+action_learning_rate: null
+video_learning_rate: null
+target_learning_rate: null
+target_action_learning_rate: null
+geometry_alignment_learning_rate: null
+cross_view_fusion_learning_rate: null
+geometric_effect_learning_rate: null
+full_state_alignment_learning_rate: null
+proprio_learning_rate: null
+warmup_steps: null          
+num_epochs: 1
+max_steps: null
+
+
+max_wall_time_seconds: null
+
+
+stop_after_steps: null
+
+
+stop_after_shared_prefix: false
+log_every: 10
+
+
+log_window_aggregation_enabled: false
+save_every: 100
+keep_latest_state_only: false  
+
+
+save_training_state: true
+eval_every: 50
+eval_num_inference_steps: 10
+eval_num_samples: 1
+rank_timer_every: 10
+rank_timer_sync_cuda: true
+
+
+qwen_cache_batch_size: 32
+qwen_cache_overwrite: false
+qwen_cache_save_workers: 8
+qwen_cache_compact: false
+flux2_qwen3_model_spec: null
+
+
+precache_arrow: true
+precache_num_workers: 4
+build_lerobot_meta_cache: true
+build_norm_stats: true
+precache_fuse_norm_stats: true
+force_rebuild_norm_stats: false
+norm_stats_use_arrow_cache: true
+norm_stats_bulk_read_arrow: true
+norm_stats_cache_enabled: true
+norm_stats_cache_dir: null
+precache_profile: false
+precache_profile_min_sec: 0.0
+
+
+gradient_accumulation_steps: 1
+mixed_precision: "bf16" 
+seed: 42
+max_grad_norm: 1.0
+weight_decay: 0.0
+resume: null
+
+
+target_component_resume: null
+
+
+wandb:
+  enabled: true
+  workspace: arisilin
+  project: imagewam
+  name: train
+  group: null
+  mode: online
+
+
+tensorboard:
+  enabled: true
+  log_dir: null  
+  flush_secs: 30
+
+hydra:
+  job:
+    chdir: false
+  run:
+    dir: .
+  output_subdir: null

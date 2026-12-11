@@ -1,0 +1,12 @@
+defaults:
+  - geoeffect_imagewam_flux2_klein_4b
+  - _self_
+
+
+geometric_effect:
+  teacher:
+    enable_3d: true
+    three_d_cycle_consistency_scale: 0.20
+    three_d_cycle_min_confidence: 0.10
+    three_d_cycle_min_views: 2
+

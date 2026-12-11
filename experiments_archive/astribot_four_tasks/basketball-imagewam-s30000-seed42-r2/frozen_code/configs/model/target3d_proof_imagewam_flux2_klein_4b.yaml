@@ -1,0 +1,68 @@
+defaults:
+  - target3d_imagewam_flux2_klein_4b
+  - _self_
+
+target_module:
+
+
+  geometry_embedding_enabled: true
+  geometry_position_scale: [0.5, 0.5, 0.5]
+
+
+  use_initial_mask_prompt: false
+  teacher_reference_enabled: true
+  teacher_reference_method: visual_hull
+  teacher_reference_scale: 0.05
+  teacher_depth_min: 0.10
+  teacher_depth_max: 2.00
+  teacher_depth_candidates: 64
+  teacher_ray_seeds: 8
+  teacher_mask_support_threshold: 0.10
+  teacher_forcing_start_step: 2000
+  teacher_forcing_end_step: 5000
+  teacher_forcing_start_ratio: 1.0
+  teacher_forcing_end_ratio: 0.0
+
+
+  detach_target_backbone_features: true
+  freeze_video_backbone: false
+
+
+  attention_token_offset_scale: 0.0
+  total_trust_radius: 0.015
+  min_update_range: 0.002
+  max_update_range: 0.02
+
+
+  predict_future_tokens: false
+  runtime_predict_future_tokens: false
+  mask_projection_aux: false
+
+
+  target_kv_active_layers: [4, 9, 14, 19, 24]
+  target_kv_initial_gate: 0.03
+  target_kv_normalize_residual: true
+  target_kv_pad_missing_future: false
+
+
+  camera_dropout: 0.0
+  initial_mask_dropout: 1.0
+  pseudo_depth_dropout: 0.0
+  temporal_state_augmentation_prob: 0.25
+  repulsion_distance: 0.02
+
+
+  loss_weights:
+    attention_mask_alignment: 0.01
+    teacher_reference: 0.01
+    current_mask_projection: 0.0
+    future_mask_projection: 0.0
+    cross_view_consistency: 0.01
+    current_reference_to_mask: 0.02
+    future_reference_to_mask: 0.0
+    current_reference_frustum: 0.01
+    future_reference_frustum: 0.0
+    pseudo_depth_prior: 0.01
+    token_repulsion: 0.0
+    reference_regularization: 0.005
+    uncertainty_calibration: 0.0

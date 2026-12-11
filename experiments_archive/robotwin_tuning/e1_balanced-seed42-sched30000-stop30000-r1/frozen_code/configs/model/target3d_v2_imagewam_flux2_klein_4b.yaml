@@ -1,0 +1,65 @@
+defaults:
+  - target3d_proof_imagewam_flux2_klein_4b
+  - _self_
+
+target_module:
+
+
+  rebuild_action_tokens: true
+  detach_action_geometry: true
+  geometry_embedding_enabled: false
+  action_geometry_embedding_enabled: true
+  relative_geometry_enabled: true
+  relative_geometry_scale: [0.25, 0.25, 0.25]
+  require_agent_position: true
+
+
+  teacher_projection_scale: 0.05
+  teacher_projection_sigma: 0.06
+  teacher_forcing_start_step: 2000
+  teacher_forcing_end_step: 6000
+
+
+  target_kv_active_layers: [4, 9, 14]
+  target_kv_gate_min: 0.03
+  target_kv_gate_max: 0.08
+  target_kv_initial_gate: 0.05
+  target_kv_normalize_residual: true
+  target_film_enabled: true
+  target_film_strength: 0.05
+
+
+  target_reliability_gate_enabled: false
+  target_reliability_low: 0.20
+  target_reliability_high: 0.55
+  target_reliability_floor: 0.0
+  target_reliability_apply_to_kv: true
+  target_reliability_apply_to_film: true
+
+
+  utilization_decoder_enabled: true
+  utilization_decode_target_scale: 0.25
+  utilization_decode_weight: 0.02
+
+
+  utilization_shuffle_start_step: 500
+  utilization_shuffle_every: 2
+  utilization_shuffle_batch_size: 1
+  utilization_shuffle_margin: 0.01
+  utilization_shuffle_weight: 0.10
+
+  loss_weights:
+    attention_mask_alignment: 0.01
+    teacher_reference: 0.01
+    teacher_projection_correspondence: 0.005
+    current_mask_projection: 0.0
+    future_mask_projection: 0.0
+    cross_view_consistency: 0.01
+    current_reference_to_mask: 0.02
+    future_reference_to_mask: 0.0
+    current_reference_frustum: 0.01
+    future_reference_frustum: 0.0
+    pseudo_depth_prior: 0.005
+    token_repulsion: 0.0
+    reference_regularization: 0.01
+    uncertainty_calibration: 0.0

@@ -1,0 +1,28 @@
+{
+    "run_id": "target3d-v54-geometry-contrast-smoke1000-libero-seed42-r1-paired-core-trials13-14-off",
+    "ckpt": "/data/user/gae_wam/ImageWAM/runs/target3d/libero/target3d-v54-geometry-contrast-smoke1000-libero-seed42-r1/checkpoints/weights/step_001000.pt",
+    "config": "libero_flux2_klein_4b_target3d_v54_geometry_contrast_imagewam",
+    "suite_stats": {
+        "libero_spatial": {
+            "total_tasks": 1,
+            "total_trials": 2,
+            "total_successes": 2,
+            "total_time": 131.51129984855652,
+            "max_time": 131.51129984855652
+        }
+    },
+    "task_results": {
+        "libero_spatial_0": {
+            "success_rate": 100.0,
+            "duration": 131.51129984855652,
+            "total_episodes": 2,
+            "successes": 2,
+            "task_description": "pick up the black bowl between the plate and the ramekin and place it on the plate"
+        }
+    },
+    "overall": {
+        "average_success_rate": 100.0,
+        "total_time": 131.51129984855652,
+        "average_task_time": 131.51129984855652
+    }
+}

@@ -1,0 +1,35 @@
+# @package _global_
+
+
+defaults:
+  - robotwin_flux2_klein_4b_from_init_scaleup15_s15000_imagewam
+  - override /data: robotwin_target3d_clean
+  - override /model: geoeffect_imagewam_flux2_klein_4b
+  - _self_
+
+geometric_effect_learning_rate: 1.0e-4
+
+model:
+  proprio_dim: ${data.train.processor.proprio_output_dim}
+
+data:
+  train:
+    val_set_proportion: 0.01
+    val_split_level: episode
+    video_augmentation:
+      geometry_consistent_spatial: true
+      random_resized_crop:
+        scale: [0.95, 1.0]
+        ratio: preserve
+      rotate: null
+  val:
+    val_set_proportion: 0.01
+    val_split_level: episode
+
+wandb:
+  enabled: false
+  project: geoeffect-imagewam
+  name: robotwin_flux2_klein_4b_geoeffect_from_init_scaleup15_s15000
+
+tensorboard:
+  enabled: false

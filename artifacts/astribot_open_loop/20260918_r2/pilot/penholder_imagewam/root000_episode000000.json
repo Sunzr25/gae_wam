@@ -1,0 +1,29 @@
+{
+  "source": {
+    "profile": "penholder",
+    "root": "/data/user/mask3dimagewam/data/astribot_four_tasks_full_v1/sources/penholder/root-000",
+    "episode_index": 0,
+    "global_episode": 0,
+    "frames": 404,
+    "task": "put the brushes and pens into the good luck pen holder",
+    "root_index": 0,
+    "original_root": "/data/user/lumo1-sft/penholder/20250915_Grab_pen_holder_s1_26",
+    "split": "validation",
+    "rgb_file": "validation/root000_episode000000_rgb.npy",
+    "state_action_file": "validation/root000_episode000000_state_action.npz",
+    "roundtrip_max_abs": 1.000047240573565e-07
+  },
+  "parquet": "/data/user/mask3dimagewam/data/astribot_four_tasks_full_v1/sources/penholder/root-000/data/chunk-000/episode_000000.parquet",
+  "videos": [
+    "/data/user/mask3dimagewam/data/astribot_four_tasks_full_v1/sources/penholder/root-000/videos/chunk-000/images_dict.head.rgb/episode_000000.mp4",
+    "/data/user/mask3dimagewam/data/astribot_four_tasks_full_v1/sources/penholder/root-000/videos/chunk-000/images_dict.left.rgb/episode_000000.mp4",
+    "/data/user/mask3dimagewam/data/astribot_four_tasks_full_v1/sources/penholder/root-000/videos/chunk-000/images_dict.right.rgb/episode_000000.mp4"
+  ],
+  "arrays": "/data/user/mask3dimagewam/maskimagewam/artifacts/astribot_open_loop/20260918_r2/pilot/penholder_imagewam/root000_episode000000.npz",
+  "frame_selection": [
+    0,
+    202,
+    388
+  ],
+  "prediction_type": "action-only full denoising from noise; no future GT inputs"
+}

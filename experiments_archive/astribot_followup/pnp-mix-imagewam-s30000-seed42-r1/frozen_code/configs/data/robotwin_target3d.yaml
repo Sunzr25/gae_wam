@@ -1,0 +1,40 @@
+defaults:
+
+
+  - robotwin_omnigen2
+  - _self_
+
+train:
+  endpoint_frames_only: true
+  require_text_cache: false
+  qwen_text_cache_dir: ???
+  qwen_context_len: 512
+  qwen_text_cache_format: qwen3_flux2
+
+
+  video_augmentation:
+    random_resized_crop: null
+    rotate: null
+  processor:
+    mask_sidecar_dir: ???
+    mask_required: true
+    mask_sidecar_format: packed_frames_subset_v1
+
+
+    sidecar_index_key: index
+    geometry_sidecar_dir: ???
+    geometry_required: true
+
+val:
+  endpoint_frames_only: true
+  require_text_cache: false
+  qwen_text_cache_dir: ???
+  qwen_context_len: 512
+  qwen_text_cache_format: qwen3_flux2
+  processor:
+    mask_sidecar_dir: ${data.train.processor.mask_sidecar_dir}
+    mask_required: true
+    mask_sidecar_format: packed_frames_subset_v1
+    sidecar_index_key: index
+    geometry_sidecar_dir: ${data.train.processor.geometry_sidecar_dir}
+    geometry_required: true

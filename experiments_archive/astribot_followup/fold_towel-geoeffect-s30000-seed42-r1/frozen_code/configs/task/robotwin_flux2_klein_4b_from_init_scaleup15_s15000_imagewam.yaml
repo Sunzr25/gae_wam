@@ -1,0 +1,15 @@
+# @package _global_
+
+
+defaults:
+  - robotwin_flux2_klein_4b_from_init_scaleup15_imagewam
+  - _self_
+
+num_epochs: 100
+max_steps: 15000
+save_every: 2500
+
+wandb:
+  enabled: false
+  project: imagewam
+  name: robotwin_flux2_klein_4b_from_init_scaleup15_s15000

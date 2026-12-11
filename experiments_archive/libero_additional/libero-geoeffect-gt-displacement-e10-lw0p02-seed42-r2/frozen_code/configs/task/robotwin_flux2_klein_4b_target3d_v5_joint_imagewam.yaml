@@ -1,0 +1,22 @@
+# @package _global_
+
+defaults:
+  - robotwin_flux2_klein_4b_target3d_imagewam
+  - override /model: target3d_v5_joint_robotwin_imagewam_flux2_klein_4b
+  - _self_
+
+batch_size: 6
+max_steps: 30000
+save_every: 2000
+eval_every: 0
+resume: null
+
+model:
+  target_module:
+    teacher_forcing_start_ratio: 0.0
+    teacher_forcing_end_ratio: 0.0
+
+wandb:
+  enabled: false
+  name: robotwin_flux2_klein_4b_target3d_v5_joint
+

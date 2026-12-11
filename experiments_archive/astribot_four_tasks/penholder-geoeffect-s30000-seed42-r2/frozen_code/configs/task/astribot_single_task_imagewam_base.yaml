@@ -1,0 +1,26 @@
+# @package _global_
+defaults:
+  - astribot_basketball_imagewam_pilot
+  - _self_
+
+output_dir: ${oc.env:ASTRIBOT_RUN_DIR}
+num_epochs: ${oc.env:ASTRIBOT_EPOCHS,10}
+max_steps: ${oc.env:ASTRIBOT_MAX_STEPS}
+max_wall_time_seconds: null
+
+save_every: 10000
+eval_every: 10000
+keep_latest_state_only: true
+save_training_state: true
+data:
+  train:
+    _target_: gae_wam.datasets.astribot_single_task.AstribotSingleTaskDataset
+    prepared_root: ${oc.env:ASTRIBOT_PREPARED_ROOT}
+    pretrained_norm_stats: ${output_dir}/assets/dataset_stats.json
+    override_instruction: null
+    qwen_text_cache_dir: ${output_dir}/assets/qwen512
+  val:
+    _target_: gae_wam.datasets.astribot_single_task.AstribotSingleTaskDataset
+    override_instruction: null
+wandb:
+  name: astribot_single_task_imagewam

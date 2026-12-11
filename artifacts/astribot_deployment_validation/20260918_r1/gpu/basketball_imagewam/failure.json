@@ -1,0 +1,6 @@
+{
+  "error": "ModuleNotFoundError(\"No module named 'websockets'\")",
+  "training_started": false,
+  "robot_connected": false,
+  "hardware_commands_sent": 0
+}

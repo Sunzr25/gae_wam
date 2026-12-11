@@ -1,0 +1,12 @@
+# @package _global_
+defaults:
+  - astribot_pack_gift_imagewam_full
+  - _self_
+
+
+max_steps: 30000
+num_epochs: ${oc.env:ASTRIBOT_EPOCHS}
+save_every: 5000
+eval_every: 5000
+wandb:
+  name: astribot_pack_gift_imagewam_30k_seed42

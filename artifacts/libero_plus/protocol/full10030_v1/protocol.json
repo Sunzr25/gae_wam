@@ -1,0 +1,39 @@
+{
+  "format": "libero_plus_protocol_v1",
+  "benchmark": "LIBERO-Plus",
+  "official_repository": "https://github.com/sylvestf/LIBERO-plus.git",
+  "repository_commit": "4976dc30028e805ff8094b55501d532c48fec182",
+  "task_id_convention": "zero-based benchmark index; official classification id = task_id + 1",
+  "suite_order": [
+    "libero_10",
+    "libero_goal",
+    "libero_spatial",
+    "libero_object"
+  ],
+  "tasks": 10030,
+  "tasks_by_suite": {
+    "libero_10": 2519,
+    "libero_goal": 2591,
+    "libero_spatial": 2402,
+    "libero_object": 2518
+  },
+  "tasks_by_category": {
+    "Background Textures": 1076,
+    "Camera Viewpoints": 1599,
+    "Language Instructions": 1537,
+    "Light Conditions": 1142,
+    "Objects Layout": 1525,
+    "Robot Initial States": 1550,
+    "Sensor Noise": 1601
+  },
+  "tasks_by_difficulty": {
+    "1": 1644,
+    "2": 2202,
+    "3": 2094,
+    "4": 1886,
+    "5": 2083,
+    "unlabelled": 121
+  },
+  "trials_per_task": 1,
+  "episodes_per_arm": 10030
+}

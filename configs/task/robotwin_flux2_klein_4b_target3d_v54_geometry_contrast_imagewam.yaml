@@ -1,0 +1,15 @@
+# @package _global_
+
+defaults:
+  - robotwin_flux2_klein_4b_target3d_v51_residual_clean_imagewam
+  - override /model: target3d_v54_geometry_contrast_robotwin_imagewam_flux2_klein_4b
+  - _self_
+
+log_window_aggregation_enabled: true
+
+wandb:
+  enabled: false
+  name: robotwin_flux2_klein_4b_target3d_v54_geometry_contrast
+
+tensorboard:
+  enabled: false

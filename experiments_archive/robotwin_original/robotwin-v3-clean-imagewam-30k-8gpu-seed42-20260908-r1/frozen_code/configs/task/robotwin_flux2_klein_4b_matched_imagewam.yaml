@@ -1,0 +1,6 @@
+# @package _global_
+
+
+defaults:
+  - robotwin_flux2_klein_4b_matched_clean_imagewam
+  - _self_

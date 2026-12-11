@@ -1,0 +1,42 @@
+defaults:
+  - mask_epipolar_fusion_imagewam_flux2_klein_4b
+  - _self_
+
+
+cross_view_fusion:
+  fusion_type: target_epipolar_attention_v2
+
+
+  view_feature_size: [16, 16]
+
+
+  mask_pooling_mode: max
+  mask_threshold: 0.02
+  max_candidates: 48
+
+
+  max_relative_residual: 0.02
+
+  correspondence_supervision:
+    enabled: true
+    teacher_type: mask_visual_hull_projection_v1
+    supervision_ignores_mask_prompt_dropout: true
+    loss_weight: 0.02
+    loss_start_step: 0
+    loss_ramp_steps: 25
+    global_weighted_mean_enabled: true
+
+
+    hard_negative_margin: 0.20
+    hard_negative_weight: 0.25
+
+    num_points: 12
+    ray_seeds: 24
+    depth_candidates: 64
+    depth_min: 0.10
+    depth_max: 2.00
+    mask_support_threshold: 0.10
+    foreground_threshold: 0.01
+    min_points_per_row: 2
+    parallax_sine_scale: 0.10
+    fallback_world_center: [0.0, 0.0, 0.5]

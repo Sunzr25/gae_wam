@@ -1,0 +1,9 @@
+# @package _global_
+
+defaults:
+  - robotwin_flux2_klein_4b_mask_geoeffect_clean_imagewam
+  - override /model: mask_geoeffect_2d_imagewam_flux2_klein_4b
+  - _self_
+
+wandb:
+  name: robotwin_flux2_klein_4b_mask_geoeffect_2d_clean

@@ -1,0 +1,38 @@
+{
+  "checkpoint": "/data/user/gae_wam/ImageWAM/runs/libero-geoeffect-paper-matched-e10-lw0p02-seed42-r1/checkpoints/weights/step_034720.pt",
+  "checkpoint_load_audit": {
+    "source": "mot",
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "proprio_encoder": "loaded_strict"
+  },
+  "equivalence_checks": [
+    {
+      "identity_id": "libero_10__task00__active_manipulation__s1",
+      "phase": "active_manipulation",
+      "max_abs_action_error": 0.0,
+      "exact_equal": true
+    },
+    {
+      "identity_id": "libero_10__task00__contact_onset__s1",
+      "phase": "contact_onset",
+      "max_abs_action_error": 0.0,
+      "exact_equal": true
+    },
+    {
+      "identity_id": "libero_10__task00__no_effect_approach__s1",
+      "phase": "no_effect_approach",
+      "max_abs_action_error": 0.0,
+      "exact_equal": true
+    },
+    {
+      "identity_id": "libero_10__task00__placement_late_effect__s1",
+      "phase": "placement_late_effect",
+      "max_abs_action_error": 0.0,
+      "exact_equal": true
+    }
+  ],
+  "peak_allocated_gib": 9.815524578094482,
+  "elapsed_seconds": 65.61181421903893,
+  "samples": 160
+}

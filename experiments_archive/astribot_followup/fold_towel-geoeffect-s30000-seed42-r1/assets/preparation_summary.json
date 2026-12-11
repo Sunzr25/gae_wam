@@ -1,0 +1,24 @@
+{
+  "episodes": {
+    "train": 928,
+    "validation": 50
+  },
+  "frames": {
+    "train": 266022,
+    "validation": 14394
+  },
+  "steps_per_epoch": 4157,
+  "prompts": [
+    "fold towel"
+  ],
+  "action_dim": 34,
+  "horizon": 16,
+  "action_fps": 30,
+  "video_size": [
+    288,
+    320
+  ],
+  "mask_used": false,
+  "teacher_used": false,
+  "normalization": "Train-only valid relative action targets; q01/q99"
+}

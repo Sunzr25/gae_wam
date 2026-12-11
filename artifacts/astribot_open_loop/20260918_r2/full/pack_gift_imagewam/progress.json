@@ -1,0 +1,17 @@
+{
+  "job": "pack_gift_imagewam",
+  "phase": "full",
+  "started_utc": "2026-09-18T08:54:21.112236+00:00",
+  "state": "complete",
+  "frames_done": 17029,
+  "expected_frames": 17029,
+  "robot_connected": false,
+  "episode_number": 49,
+  "episode_index": 189,
+  "updated_utc": "2026-09-18T10:06:07.621421+00:00",
+  "elapsed_seconds": 4298.309054531157,
+  "mean_inference_seconds": 0.24798013001505068,
+  "invalid_predictions": 0,
+  "episodes_done": 50,
+  "wall_seconds": 4306.502137184143
+}

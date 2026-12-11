@@ -1,0 +1,6 @@
+{
+  "step": 30000,
+  "final_weights": "/data/user/mask3dimagewam/runs/astribot-four-single-30k-20260910-r1/penholder-imagewam-s30000-seed42-r2/checkpoints/weights/step_030000.pt",
+  "optimizer_state_released": true,
+  "completed_run_resumable": false
+}

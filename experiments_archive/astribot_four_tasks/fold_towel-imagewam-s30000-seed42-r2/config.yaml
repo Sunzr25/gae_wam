@@ -1,0 +1,144 @@
+output_dir: /data/user/mask3dimagewam/runs/astribot-four-single-30k-20260910-r1/fold_towel-imagewam-s30000-seed42-r2
+batch_size: 8
+num_workers: 4
+prefetch_factor: 2
+persistent_workers: true
+lr_scheduler_type: cosine
+learning_rate: 5.0e-05
+action_learning_rate: 5.0e-05
+video_learning_rate: 1.0e-05
+target_learning_rate: null
+target_action_learning_rate: null
+geometry_alignment_learning_rate: null
+cross_view_fusion_learning_rate: null
+geometric_effect_learning_rate: null
+full_state_alignment_learning_rate: null
+proprio_learning_rate: 5.0e-05
+warmup_steps: 500
+num_epochs: '8'
+max_steps: 30000
+max_wall_time_seconds: null
+stop_after_steps: null
+stop_after_shared_prefix: false
+log_every: 10
+log_window_aggregation_enabled: true
+save_every: 5000
+keep_latest_state_only: true
+save_training_state: true
+eval_every: 5000
+eval_num_inference_steps: 10
+eval_num_samples: 8
+rank_timer_every: 10
+rank_timer_sync_cuda: true
+qwen_cache_batch_size: 32
+qwen_cache_overwrite: false
+qwen_cache_save_workers: 8
+qwen_cache_compact: false
+flux2_qwen3_model_spec: null
+precache_arrow: false
+precache_num_workers: 4
+build_lerobot_meta_cache: false
+build_norm_stats: false
+precache_fuse_norm_stats: true
+force_rebuild_norm_stats: false
+norm_stats_use_arrow_cache: true
+norm_stats_bulk_read_arrow: true
+norm_stats_cache_enabled: true
+norm_stats_cache_dir: null
+precache_profile: false
+precache_profile_min_sec: 0.0
+gradient_accumulation_steps: 1
+mixed_precision: bf16
+seed: 42
+max_grad_norm: 1.0
+weight_decay: 0.01
+resume: null
+target_component_resume: null
+wandb:
+  enabled: false
+  workspace: arisilin
+  project: imagewam
+  name: astribot_fold_towel_imagewam_30k_seed42
+  group: null
+  mode: online
+tensorboard:
+  enabled: true
+  log_dir: null
+  flush_secs: 30
+model:
+  _target_: gae_wam.runtime.create_imagewam_flux2_klein
+  flux2_src_path: /data/user/gae_wam/ImageWAM/third_party/flux2
+  flux2_model_path: /data/user/gae_wam/ImageWAM/checkpoints/flux2/FLUX.2-klein-base-4B/flux-2-klein-base-4b.safetensors
+  ae_model_path: /data/user/gae_wam/ImageWAM/checkpoints/flux2/FLUX.2-dev/ae.safetensors
+  variant: klein-base-4b
+  qwen3_model_spec: /data/user/gae_wam/ImageWAM/checkpoints/qwen/Qwen3-4B
+  qwen_context_len: 512
+  load_text_encoder: false
+  proprio_dim: 34
+  mot_checkpoint_mixed_attn: true
+  mot_gqa_implementation: repeat
+  mot_force_flash_attention: false
+  pack_proprio_after_text: true
+  action_dit_pretrained_path: null
+  flux2_lora_config:
+    enabled: false
+    rank: 16
+    alpha: 16.0
+    dropout: 0.0
+    save_lora_merged: false
+    save_trainable_only: false
+    target_suffixes:
+    - qkv
+    - proj
+    - linear1
+    - linear2
+    - img_mlp.0
+    - img_mlp.2
+    - txt_mlp.0
+    - txt_mlp.2
+  action_dit_config:
+    action_dim: 34
+    hidden_dim: 1024
+    num_heads: 24
+    attn_head_dim: 128
+    num_layers_double: 5
+    num_layers_single: 20
+    mlp_ratio: 4.0
+    max_action_horizon: 64
+    use_gradient_checkpointing: true
+  video_scheduler:
+    train_shift: 5.0
+    infer_shift: 5.0
+    num_train_timesteps: 1000
+  action_scheduler:
+    train_shift: 5.0
+    infer_shift: 5.0
+    num_train_timesteps: 1000
+  loss:
+    lambda_video: 0.5
+    lambda_action: 1.0
+  mask_enabled: false
+data:
+  train:
+    _target_: gae_wam.datasets.astribot_single_task.AstribotSingleTaskDataset
+    prepared_root: /tmp/astribot-30k-fold_towel-imagewam-d9uoN6dG
+    split: train
+    pretrained_norm_stats: /data/user/mask3dimagewam/runs/astribot-four-single-30k-20260910-r1/fold_towel-imagewam-s30000-seed42-r2/assets/dataset_stats.json
+    is_training_set: true
+    augment: true
+    dataset_dirs:
+    - /data/user/mask3dimagewam/data/astribot_four_tasks_full_v1/sources/fold_towel/root-000
+    - /data/user/mask3dimagewam/data/astribot_four_tasks_full_v1/sources/fold_towel/root-001
+    override_instruction: null
+    qwen_text_cache_dir: /data/user/mask3dimagewam/runs/astribot-four-single-30k-20260910-r1/fold_towel-imagewam-s30000-seed42-r2/assets/qwen512
+    qwen_context_len: 512
+  val:
+    _target_: gae_wam.datasets.astribot_single_task.AstribotSingleTaskDataset
+    prepared_root: /tmp/astribot-30k-fold_towel-imagewam-d9uoN6dG
+    split: validation
+    pretrained_norm_stats: /data/user/mask3dimagewam/runs/astribot-four-single-30k-20260910-r1/fold_towel-imagewam-s30000-seed42-r2/assets/dataset_stats.json
+    is_training_set: false
+    augment: false
+    qwen_text_cache_dir: /data/user/mask3dimagewam/runs/astribot-four-single-30k-20260910-r1/fold_towel-imagewam-s30000-seed42-r2/assets/qwen512
+    qwen_context_len: 512
+    override_instruction: null

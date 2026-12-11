@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+/build/
+/dist/
+
+# Model / data artefacts (not shipped in this archive)
+/checkpoints/
+/runs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+/data/
+
+# Local config and secrets
+.env
+.env.*
+*.local.yaml
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

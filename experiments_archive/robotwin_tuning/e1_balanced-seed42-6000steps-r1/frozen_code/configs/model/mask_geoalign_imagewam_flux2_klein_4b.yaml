@@ -1,0 +1,46 @@
+defaults:
+  - mask_imagewam_flux2_klein_4b
+  - _self_
+
+
+geometry_alignment:
+  enabled: true
+  teacher_type: mask_visual_hull_fourier_v1
+
+  capture_block_type: single
+  capture_layer: 9
+  view_layout: auto
+  robotwin_layout: robotwin
+  view_feature_size: [14, 14]
+
+  num_points: 8
+  ray_seeds: 16
+  depth_candidates: 64
+  depth_min: 0.10
+  depth_max: 2.00
+  mask_support_threshold: 0.10
+  foreground_threshold: 0.01
+  min_points_per_row: 2
+  parallax_sine_scale: 0.10
+  fallback_world_center: [0.0, 0.0, 0.5]
+
+  fourier_frequencies: 4
+  fourier_include_input: true
+  fourier_center_camera0: [0.0, 0.0, 1.0]
+  fourier_scale_camera0: [1.0, 1.0, 1.0]
+
+  projector_hidden_dim: 256
+  angular_weight: 1.0
+  scale_weight: 0.05
+  correspondence_weight: 0.25
+  scale_huber_beta: 0.25
+
+
+  global_weighted_mean_enabled: true
+
+
+  loss_weight: 0.02
+  loss_start_step: 0
+  loss_ramp_steps: 100
+  clean_weight_power: 1.0
+  max_training_sigma: 0.90

@@ -1,0 +1,434 @@
+{
+  "blockers": [
+    {
+      "action": "Produce or configure the missing RoboTwin nonidle filter asset.",
+      "id": "robotwin_nonidle_filter",
+      "scope": "robotwin"
+    },
+    {
+      "action": "Produce or configure the missing RoboTwin action init asset.",
+      "id": "robotwin_action_init",
+      "scope": "robotwin"
+    },
+    {
+      "action": "Produce or configure the missing RoboTwin qwen cache asset.",
+      "id": "robotwin_qwen_cache",
+      "scope": "robotwin"
+    },
+    {
+      "action": "Produce or configure the missing RoboTwin target masks asset.",
+      "id": "robotwin_target_masks",
+      "scope": "robotwin"
+    },
+    {
+      "action": "Produce or configure the missing RoboTwin geometry asset.",
+      "id": "robotwin_geometry",
+      "scope": "robotwin"
+    },
+    {
+      "action": "Request an 8-GPU allocation after asset gates pass; queue state is external.",
+      "id": "eight_gpu_allocation",
+      "scope": "j1_j2_j3_j4"
+    }
+  ],
+  "environment": {
+    "configured_python": "/data/user/mask3dimagewam/.target3d_venv/bin/python",
+    "env_file": "/data/user/mask3dimagewam/maskimagewam/.env.local",
+    "gpu": {
+      "devices": [
+        "GPU 0: NVIDIA A800-SXM4-80GB (UUID: GPU-e9213389-ac73-65a5-b561-de03d1f2fae4)"
+      ],
+      "status": "pass",
+      "visible_count": 1
+    },
+    "python_candidates": [
+      {
+        "accelerate_cli": "/data/user/mask3dimagewam/.target3d_venv/bin/accelerate",
+        "accelerate_cli_exists": true,
+        "executable": true,
+        "missing_modules": [],
+        "path": "/data/user/mask3dimagewam/.target3d_venv/bin/python",
+        "status": "pass",
+        "version": "3.11.11"
+      },
+      {
+        "accelerate_cli": "/opt/conda/bin/accelerate",
+        "accelerate_cli_exists": false,
+        "executable": true,
+        "missing_modules": [
+          "accelerate",
+          "deepspeed",
+          "hydra",
+          "omegaconf",
+          "safetensors",
+          "transformers"
+        ],
+        "path": "/opt/conda/bin/python",
+        "reason": "training_dependencies_incomplete",
+        "status": "fail",
+        "version": "3.11.11"
+      },
+      {
+        "accelerate_cli": "/opt/conda/envs/astribot_simu/bin/accelerate",
+        "accelerate_cli_exists": false,
+        "executable": true,
+        "missing_modules": [
+          "torch",
+          "torchvision",
+          "accelerate",
+          "deepspeed",
+          "hydra",
+          "omegaconf",
+          "safetensors",
+          "transformers",
+          "yaml",
+          "numpy"
+        ],
+        "path": "/opt/conda/envs/astribot_simu/bin/python",
+        "reason": "training_dependencies_incomplete",
+        "status": "fail",
+        "version": "3.10.20"
+      },
+      {
+        "accelerate_cli": "/opt/conda/envs/openpi_zrs/bin/accelerate",
+        "accelerate_cli_exists": false,
+        "executable": true,
+        "missing_modules": [
+          "torch",
+          "torchvision",
+          "accelerate",
+          "deepspeed",
+          "hydra",
+          "omegaconf",
+          "safetensors",
+          "transformers",
+          "yaml",
+          "numpy"
+        ],
+        "path": "/opt/conda/envs/openpi_zrs/bin/python",
+        "reason": "training_dependencies_incomplete",
+        "status": "fail",
+        "version": "3.10.20"
+      },
+      {
+        "accelerate_cli": "/opt/conda/envs/openpi_zrs311/bin/accelerate",
+        "accelerate_cli_exists": false,
+        "executable": true,
+        "missing_modules": [
+          "torch",
+          "torchvision",
+          "accelerate",
+          "deepspeed",
+          "hydra",
+          "omegaconf",
+          "safetensors",
+          "transformers"
+        ],
+        "path": "/opt/conda/envs/openpi_zrs311/bin/python",
+        "reason": "training_dependencies_incomplete",
+        "status": "fail",
+        "version": "3.11.15"
+      }
+    ],
+    "usable_training_python": "/data/user/mask3dimagewam/.target3d_venv/bin/python"
+  },
+  "external_dependencies": {
+    "eight_gpu_queue": "external_not_checked",
+    "libero_wrist_calibration": "required_for_geometry_sidecar",
+    "robotwin_collection_geometry": "required_for_geometry_sidecar"
+  },
+  "gates": {
+    "eight_gpu_allocation_visible": false,
+    "libero_assets_ready": true,
+    "libero_j1_ready_in_current_allocation": false,
+    "libero_no_pseudo_assets_ready": true,
+    "libero_no_pseudo_smoke_ready": true,
+    "libero_smoke_ready": true,
+    "robotwin_assets_ready": false,
+    "robotwin_j2_ready_in_current_allocation": false,
+    "single_gpu_visible": true,
+    "training_environment_ready": true
+  },
+  "generated_at_utc": "2026-07-28T12:10:42.209957+00:00",
+  "launcher_plan_audit": [
+    {
+      "id": "smoke",
+      "launcher": "scripts/flux2/run_target3d_smoke.sh",
+      "mode": "plan_only",
+      "returncode": 0,
+      "status": "pass",
+      "tail": [
+        "[target3d:norm-stats] reuse=/data/user/gae_wam/ImageWAM/runs/target3d/libero/warmup100-libero-target3d-no-pseudo-20260728/dataset_stats.json",
+        "[target3d:qwen] files=40 minimum=1",
+        "[target3d:sidecars] frames=277713 cameras=2 pseudo_depth=yes",
+        "[target3d:pseudo-depth] required=true",
+        "[target3d:python] interpreter=/data/user/mask3dimagewam/.target3d_venv/bin/python modules=ok",
+        "[target3d:gpus] visible=1 expected=1",
+        "[target3d:plan] libero/smoke-libero-seed42; set TARGET3D_EXECUTE=true to start it explicitly.",
+        "+ env PATH=/data/user/mask3dimagewam/.target3d_venv/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/opt/conda/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin PYTHON_BIN=/data/user/mask3dimagewam/.target3d_venv/bin/python RUN_ID=smoke-libero-seed42 TASK=libero_flux2_klein_4b_target3d_imagewam ZERO_STAGE=1 bash scripts/flux2/train_flux2_klein_imagewam.sh 1 data.train.qwen_text_cache_dir=/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/flux2_qwen3_cache_4b_len512 data.train.processor.mask_sidecar_dir=/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_sam3_masks_v2_2_final_8gpu/merged data.train.processor.geometry_sidecar_dir=/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_target_geometry_v1_pseudo model.flux2_model_path=/data/user/gae_wam/ImageWAM/checkpoints/flux2/FLUX.2-klein-base-4B/flux-2-klein-base-4b.safetensors model.ae_model_path=/data/user/gae_wam/ImageWAM/checkpoints/flux2/FLUX.2-dev/ae.safetensors model.qwen3_model_spec=/data/user/gae_wam/ImageWAM/checkpoints/qwen/Qwen3-4B model.action_dit_pretrained_path=/data/user/gae_wam/ImageWAM/checkpoints/action_dit_flux2_4b_libero_init.pt max_steps=10 seed=42 resume=null output_dir=/data/user/gae_wam/ImageWAM/runs/target3d/libero/smoke-libero-seed42 wandb.name=smoke-libero-seed42 wandb.group=target3d-libero data.train.dataset_dirs=\\[/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_spatial_no_noops_lerobot\\,/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_object_no_noops_lerobot\\,/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_goal_no_noops_lerobot\\,/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_10_no_noops_lerobot\\] data.train.pretrained_norm_stats=/data/user/gae_wam/ImageWAM/runs/target3d/libero/warmup100-libero-target3d-no-pseudo-20260728/dataset_stats.json batch_size=1 num_workers=2 prefetch_factor=1 persistent_workers=false log_every=1 save_every=10 eval_every=10 wandb.enabled=false tensorboard.enabled=false"
+      ]
+    },
+    {
+      "id": "warmup",
+      "launcher": "scripts/flux2/run_target3d_warmup.sh",
+      "mode": "plan_only",
+      "returncode": 0,
+      "status": "pass",
+      "tail": [
+        "[target3d:norm-stats] reuse=/data/user/gae_wam/ImageWAM/runs/target3d/libero/warmup100-libero-target3d-no-pseudo-20260728/dataset_stats.json",
+        "[target3d:qwen] files=40 minimum=1",
+        "[target3d:sidecars] frames=277713 cameras=2 pseudo_depth=yes",
+        "[target3d:pseudo-depth] required=true",
+        "[target3d:python] interpreter=/data/user/mask3dimagewam/.target3d_venv/bin/python modules=ok",
+        "[target3d:gpus] visible=1 expected=1",
+        "[target3d:plan] libero/warmup-libero-seed42; set TARGET3D_EXECUTE=true to start it explicitly.",
+        "+ env PATH=/data/user/mask3dimagewam/.target3d_venv/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/opt/conda/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin PYTHON_BIN=/data/user/mask3dimagewam/.target3d_venv/bin/python RUN_ID=warmup-libero-seed42 TASK=libero_flux2_klein_4b_target3d_imagewam ZERO_STAGE=1 bash scripts/flux2/train_flux2_klein_imagewam.sh 1 data.train.qwen_text_cache_dir=/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/flux2_qwen3_cache_4b_len512 data.train.processor.mask_sidecar_dir=/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_sam3_masks_v2_2_final_8gpu/merged data.train.processor.geometry_sidecar_dir=/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_target_geometry_v1_pseudo model.flux2_model_path=/data/user/gae_wam/ImageWAM/checkpoints/flux2/FLUX.2-klein-base-4B/flux-2-klein-base-4b.safetensors model.ae_model_path=/data/user/gae_wam/ImageWAM/checkpoints/flux2/FLUX.2-dev/ae.safetensors model.qwen3_model_spec=/data/user/gae_wam/ImageWAM/checkpoints/qwen/Qwen3-4B model.action_dit_pretrained_path=/data/user/gae_wam/ImageWAM/checkpoints/action_dit_flux2_4b_libero_init.pt max_steps=1000 seed=42 resume=null output_dir=/data/user/gae_wam/ImageWAM/runs/target3d/libero/warmup-libero-seed42 wandb.name=warmup-libero-seed42 wandb.group=target3d-libero data.train.dataset_dirs=\\[/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_spatial_no_noops_lerobot\\,/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_object_no_noops_lerobot\\,/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_goal_no_noops_lerobot\\,/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_10_no_noops_lerobot\\] data.train.pretrained_norm_stats=/data/user/gae_wam/ImageWAM/runs/target3d/libero/warmup100-libero-target3d-no-pseudo-20260728/dataset_stats.json batch_size=2 num_workers=2 prefetch_factor=1 persistent_workers=false log_every=1 save_every=1000 eval_every=1000 wandb.enabled=false tensorboard.enabled=false"
+      ]
+    },
+    {
+      "id": "j1",
+      "launcher": "scripts/flux2/run_target3d_j1_libero.sh",
+      "mode": "plan_only",
+      "returncode": 0,
+      "status": "pass",
+      "tail": [
+        "[target3d:qwen] files=40 minimum=40",
+        "[target3d:sidecars] frames=277713 cameras=2 pseudo_depth=yes",
+        "[target3d:pseudo-depth] required=true",
+        "[target3d:python] interpreter=/data/user/mask3dimagewam/.target3d_venv/bin/python modules=ok",
+        "[target3d:gpus] visible=1 expected=8",
+        "[target3d:plan] libero/j1-libero-full-seed42; set TARGET3D_EXECUTE=true to start it explicitly.",
+        "+ env PATH=/data/user/mask3dimagewam/.target3d_venv/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/opt/conda/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin PYTHON_BIN=/data/user/mask3dimagewam/.target3d_venv/bin/python RUN_ID=j1-libero-full-seed42 TASK=libero_flux2_klein_4b_target3d_imagewam ZERO_STAGE=1 bash scripts/flux2/train_flux2_klein_imagewam.sh 8 data.train.qwen_text_cache_dir=/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/flux2_qwen3_cache_4b_len512 data.train.processor.mask_sidecar_dir=/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_sam3_masks_v2_2_final_8gpu/merged data.train.processor.geometry_sidecar_dir=/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_target_geometry_v1_pseudo model.flux2_model_path=/data/user/gae_wam/ImageWAM/checkpoints/flux2/FLUX.2-klein-base-4B/flux-2-klein-base-4b.safetensors model.ae_model_path=/data/user/gae_wam/ImageWAM/checkpoints/flux2/FLUX.2-dev/ae.safetensors model.qwen3_model_spec=/data/user/gae_wam/ImageWAM/checkpoints/qwen/Qwen3-4B model.action_dit_pretrained_path=/data/user/gae_wam/ImageWAM/checkpoints/action_dit_flux2_4b_libero_init.pt max_steps=30000 seed=42 resume=null output_dir=/data/user/gae_wam/ImageWAM/runs/target3d/libero/j1-libero-full-seed42 wandb.name=j1-libero-full-seed42 wandb.group=target3d-libero data.train.dataset_dirs=\\[/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_spatial_no_noops_lerobot\\,/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_object_no_noops_lerobot\\,/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_goal_no_noops_lerobot\\,/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_10_no_noops_lerobot\\] data.train.pretrained_norm_stats=/data/user/gae_wam/ImageWAM/runs/target3d/libero/warmup100-libero-target3d-no-pseudo-20260728/dataset_stats.json save_every=1000 eval_every=500 keep_latest_state_only=true ",
+        "[target3d:warning] GPU mismatch is tolerated only while printing the plan."
+      ]
+    },
+    {
+      "id": "j2",
+      "launcher": "scripts/flux2/run_target3d_j2_robotwin.sh",
+      "mode": "plan_only",
+      "returncode": 2,
+      "status": "blocked",
+      "tail": [
+        "[target3d:error] NONIDLE_FILTER_PATH is not a file: /data/user/gae_wam/ImageWAM/data/robotwin2.0/nonidle_ranges.json"
+      ]
+    },
+    {
+      "id": "j3",
+      "launcher": "scripts/flux2/run_target3d_j3_ablations.sh",
+      "mode": "plan_only",
+      "returncode": 0,
+      "status": "pass",
+      "tail": [
+        "+ env PATH=/data/user/mask3dimagewam/.target3d_venv/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/opt/conda/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin PYTHON_BIN=/data/user/mask3dimagewam/.target3d_venv/bin/python RUN_ID=j3-20260728-121042-full3d_no_pseudo-seed46 TASK=libero_flux2_klein_4b_target3d_no_pseudo_imagewam ZERO_STAGE=1 bash scripts/flux2/train_flux2_klein_imagewam.sh 1 data.train.qwen_text_cache_dir=/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/flux2_qwen3_cache_4b_len512 data.train.processor.mask_sidecar_dir=/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_sam3_masks_v2_2_final_8gpu/merged data.train.processor.geometry_sidecar_dir=/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_target_geometry_v1_pseudo model.flux2_model_path=/data/user/gae_wam/ImageWAM/checkpoints/flux2/FLUX.2-klein-base-4B/flux-2-klein-base-4b.safetensors model.ae_model_path=/data/user/gae_wam/ImageWAM/checkpoints/flux2/FLUX.2-dev/ae.safetensors model.qwen3_model_spec=/data/user/gae_wam/ImageWAM/checkpoints/qwen/Qwen3-4B model.action_dit_pretrained_path=/data/user/gae_wam/ImageWAM/checkpoints/action_dit_flux2_4b_libero_init.pt max_steps=5000 seed=46 resume=null output_dir=/data/user/gae_wam/ImageWAM/runs/target3d/libero/j3-20260728-121042-full3d_no_pseudo-seed46 wandb.name=j3-20260728-121042-full3d_no_pseudo-seed46 wandb.group=target3d-libero data.train.dataset_dirs=\\[/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_spatial_no_noops_lerobot\\,/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_object_no_noops_lerobot\\,/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_goal_no_noops_lerobot\\,/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_10_no_noops_lerobot\\] data.train.pretrained_norm_stats=/data/user/gae_wam/ImageWAM/runs/target3d/libero/warmup100-libero-target3d-no-pseudo-20260728/dataset_stats.json batch_size=2 num_workers=4 save_every=1000 eval_every=500 keep_latest_state_only=true ",
+        "[target3d:plan] libero/j3-20260728-121042-full3d_no_mask_projection-seed47; set TARGET3D_EXECUTE=true to start it explicitly.",
+        "+ env PATH=/data/user/mask3dimagewam/.target3d_venv/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/opt/conda/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin PYTHON_BIN=/data/user/mask3dimagewam/.target3d_venv/bin/python RUN_ID=j3-20260728-121042-full3d_no_mask_projection-seed47 TASK=libero_flux2_klein_4b_target3d_no_mask_projection_imagewam ZERO_STAGE=1 bash scripts/flux2/train_flux2_klein_imagewam.sh 1 data.train.qwen_text_cache_dir=/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/flux2_qwen3_cache_4b_len512 data.train.processor.mask_sidecar_dir=/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_sam3_masks_v2_2_final_8gpu/merged data.train.processor.geometry_sidecar_dir=/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_target_geometry_v1_pseudo model.flux2_model_path=/data/user/gae_wam/ImageWAM/checkpoints/flux2/FLUX.2-klein-base-4B/flux-2-klein-base-4b.safetensors model.ae_model_path=/data/user/gae_wam/ImageWAM/checkpoints/flux2/FLUX.2-dev/ae.safetensors model.qwen3_model_spec=/data/user/gae_wam/ImageWAM/checkpoints/qwen/Qwen3-4B model.action_dit_pretrained_path=/data/user/gae_wam/ImageWAM/checkpoints/action_dit_flux2_4b_libero_init.pt max_steps=5000 seed=47 resume=null output_dir=/data/user/gae_wam/ImageWAM/runs/target3d/libero/j3-20260728-121042-full3d_no_mask_projection-seed47 wandb.name=j3-20260728-121042-full3d_no_mask_projection-seed47 wandb.group=target3d-libero data.train.dataset_dirs=\\[/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_spatial_no_noops_lerobot\\,/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_object_no_noops_lerobot\\,/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_goal_no_noops_lerobot\\,/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_10_no_noops_lerobot\\] data.train.pretrained_norm_stats=/data/user/gae_wam/ImageWAM/runs/target3d/libero/warmup100-libero-target3d-no-pseudo-20260728/dataset_stats.json batch_size=2 num_workers=4 save_every=1000 eval_every=500 keep_latest_state_only=true ",
+        "[target3d:plan] libero/j3-20260728-121042-full3d_no_initial_mask-seed48; set TARGET3D_EXECUTE=true to start it explicitly.",
+        "+ env PATH=/data/user/mask3dimagewam/.target3d_venv/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/opt/conda/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin PYTHON_BIN=/data/user/mask3dimagewam/.target3d_venv/bin/python RUN_ID=j3-20260728-121042-full3d_no_initial_mask-seed48 TASK=libero_flux2_klein_4b_target3d_no_initial_mask_imagewam ZERO_STAGE=1 bash scripts/flux2/train_flux2_klein_imagewam.sh 1 data.train.qwen_text_cache_dir=/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/flux2_qwen3_cache_4b_len512 data.train.processor.mask_sidecar_dir=/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_sam3_masks_v2_2_final_8gpu/merged data.train.processor.geometry_sidecar_dir=/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_target_geometry_v1_pseudo model.flux2_model_path=/data/user/gae_wam/ImageWAM/checkpoints/flux2/FLUX.2-klein-base-4B/flux-2-klein-base-4b.safetensors model.ae_model_path=/data/user/gae_wam/ImageWAM/checkpoints/flux2/FLUX.2-dev/ae.safetensors model.qwen3_model_spec=/data/user/gae_wam/ImageWAM/checkpoints/qwen/Qwen3-4B model.action_dit_pretrained_path=/data/user/gae_wam/ImageWAM/checkpoints/action_dit_flux2_4b_libero_init.pt max_steps=5000 seed=48 resume=null output_dir=/data/user/gae_wam/ImageWAM/runs/target3d/libero/j3-20260728-121042-full3d_no_initial_mask-seed48 wandb.name=j3-20260728-121042-full3d_no_initial_mask-seed48 wandb.group=target3d-libero data.train.dataset_dirs=\\[/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_spatial_no_noops_lerobot\\,/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_object_no_noops_lerobot\\,/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_goal_no_noops_lerobot\\,/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_10_no_noops_lerobot\\] data.train.pretrained_norm_stats=/data/user/gae_wam/ImageWAM/runs/target3d/libero/warmup100-libero-target3d-no-pseudo-20260728/dataset_stats.json batch_size=2 num_workers=4 save_every=1000 eval_every=500 keep_latest_state_only=true ",
+        "[target3d:plan] libero/j3-20260728-121042-full3d_efficient_strict-seed49; set TARGET3D_EXECUTE=true to start it explicitly.",
+        "+ env PATH=/data/user/mask3dimagewam/.target3d_venv/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/opt/conda/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin PYTHON_BIN=/data/user/mask3dimagewam/.target3d_venv/bin/python RUN_ID=j3-20260728-121042-full3d_efficient_strict-seed49 TASK=libero_flux2_klein_4b_target3d_efficient_imagewam ZERO_STAGE=1 bash scripts/flux2/train_flux2_klein_imagewam.sh 1 data.train.qwen_text_cache_dir=/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/flux2_qwen3_cache_4b_len512 data.train.processor.mask_sidecar_dir=/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_sam3_masks_v2_2_final_8gpu/merged data.train.processor.geometry_sidecar_dir=/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_target_geometry_v1_pseudo model.flux2_model_path=/data/user/gae_wam/ImageWAM/checkpoints/flux2/FLUX.2-klein-base-4B/flux-2-klein-base-4b.safetensors model.ae_model_path=/data/user/gae_wam/ImageWAM/checkpoints/flux2/FLUX.2-dev/ae.safetensors model.qwen3_model_spec=/data/user/gae_wam/ImageWAM/checkpoints/qwen/Qwen3-4B model.action_dit_pretrained_path=/data/user/gae_wam/ImageWAM/checkpoints/action_dit_flux2_4b_libero_init.pt max_steps=5000 seed=49 resume=null output_dir=/data/user/gae_wam/ImageWAM/runs/target3d/libero/j3-20260728-121042-full3d_efficient_strict-seed49 wandb.name=j3-20260728-121042-full3d_efficient_strict-seed49 wandb.group=target3d-libero data.train.dataset_dirs=\\[/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_spatial_no_noops_lerobot\\,/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_object_no_noops_lerobot\\,/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_goal_no_noops_lerobot\\,/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_10_no_noops_lerobot\\] data.train.pretrained_norm_stats=/data/user/gae_wam/ImageWAM/runs/target3d/libero/warmup100-libero-target3d-no-pseudo-20260728/dataset_stats.json batch_size=2 num_workers=4 save_every=1000 eval_every=500 keep_latest_state_only=true ",
+        "[target3d:warning] GPU mismatch is tolerated only while printing the plan."
+      ]
+    },
+    {
+      "id": "j4",
+      "launcher": "scripts/flux2/run_target3d_j4_retry_eval.sh",
+      "mode": "plan_only",
+      "returncode": 2,
+      "status": "blocked",
+      "tail": [
+        "[target3d:norm-stats] reuse=/data/user/gae_wam/ImageWAM/runs/target3d/libero/warmup100-libero-target3d-no-pseudo-20260728/dataset_stats.json",
+        "[target3d:qwen] files=40 minimum=40",
+        "[target3d:sidecars] frames=277713 cameras=2 pseudo_depth=yes",
+        "[target3d:pseudo-depth] required=true",
+        "[target3d:python] interpreter=/data/user/mask3dimagewam/.target3d_venv/bin/python modules=ok",
+        "[target3d:gpus] visible=1 expected=8",
+        "[target3d:warning] GPU mismatch is tolerated only while printing the plan.",
+        "[target3d:error] CKPT_PATH is not a file: /nonexistent/target3d-readiness-audit.pt"
+      ]
+    }
+  ],
+  "libero": {
+    "action_init": {
+      "expected_kind": "file",
+      "path": "/data/user/gae_wam/ImageWAM/checkpoints/action_dit_flux2_4b_libero_init.pt",
+      "size_bytes": 2559638939,
+      "status": "pass"
+    },
+    "datasets": {
+      "goal": {
+        "expected_kind": "directory",
+        "path": "/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_goal_no_noops_lerobot",
+        "status": "pass"
+      },
+      "libero_10": {
+        "expected_kind": "directory",
+        "path": "/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_10_no_noops_lerobot",
+        "status": "pass"
+      },
+      "object": {
+        "expected_kind": "directory",
+        "path": "/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_object_no_noops_lerobot",
+        "status": "pass"
+      },
+      "spatial": {
+        "expected_kind": "directory",
+        "path": "/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_spatial_no_noops_lerobot",
+        "status": "pass"
+      }
+    },
+    "geometry": {
+      "available_file_keys": [
+        "episode_ends",
+        "episode_starts",
+        "intrinsics",
+        "pseudo_depth",
+        "pseudo_depth_valid",
+        "view_valid",
+        "world_to_camera"
+      ],
+      "expected_cameras": 2,
+      "expected_format": "target_geometry_v1",
+      "format": "target_geometry_v1",
+      "manifest": "/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_target_geometry_v1_pseudo/manifest.json",
+      "missing_file_keys": [],
+      "missing_paths": [],
+      "num_cameras": 2,
+      "num_frames": 277713,
+      "observation_offsets": [
+        0,
+        16
+      ],
+      "root": "/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_target_geometry_v1_pseudo",
+      "sidecar_status": "complete",
+      "status": "pass"
+    },
+    "pretrained_norm_stats": {
+      "expected_kind": "file",
+      "path": "/data/user/gae_wam/ImageWAM/runs/target3d/libero/warmup100-libero-target3d-no-pseudo-20260728/dataset_stats.json",
+      "size_bytes": 22866,
+      "status": "pass"
+    },
+    "pseudo_depth": {
+      "available_file_keys": [
+        "episode_ends",
+        "episode_starts",
+        "intrinsics",
+        "pseudo_depth",
+        "pseudo_depth_valid",
+        "view_valid",
+        "world_to_camera"
+      ],
+      "required_file_keys": [
+        "pseudo_depth",
+        "pseudo_depth_valid"
+      ],
+      "status": "pass"
+    },
+    "qwen_cache": {
+      "count": 40,
+      "file_pattern": "*.qwen3_flux2_len512.pt",
+      "minimum": 40,
+      "path": "/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/flux2_qwen3_cache_4b_len512",
+      "status": "pass"
+    },
+    "target_masks": {
+      "available_file_keys": [
+        "area_ratio",
+        "confidence",
+        "episode_ends",
+        "episode_starts",
+        "episodes",
+        "masks",
+        "processed",
+        "prompt_stats",
+        "valid"
+      ],
+      "expected_cameras": 2,
+      "expected_format": "packed_frames_v1",
+      "format": "packed_frames_v1",
+      "manifest": "/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_sam3_masks_v2_2_final_8gpu/merged/manifest.json",
+      "missing_file_keys": [],
+      "missing_paths": [],
+      "num_cameras": 2,
+      "num_frames": 277713,
+      "observation_offsets": [
+        0,
+        16
+      ],
+      "root": "/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_sam3_masks_v2_2_final_8gpu/merged",
+      "sidecar_status": "complete",
+      "status": "pass"
+    }
+  },
+  "repo_root": "/data/user/mask3dimagewam/maskimagewam",
+  "robotwin": {
+    "action_init": {
+      "expected_kind": "file",
+      "path": "/data/user/gae_wam/ImageWAM/checkpoints/action_dit_flux2_4b_robotwin_init.pt",
+      "status": "fail"
+    },
+    "dataset_root": {
+      "expected_kind": "directory",
+      "path": "/data/user/gae_wam/ImageWAM/data/robotwin2.0",
+      "status": "pass"
+    },
+    "geometry": {
+      "expected_cameras": 3,
+      "expected_format": "target_geometry_v1",
+      "manifest": "/data/user/gae_wam/ImageWAM/data/robotwin2.0/target_geometry_v1/manifest.json",
+      "reason": "manifest_missing",
+      "root": "/data/user/gae_wam/ImageWAM/data/robotwin2.0/target_geometry_v1",
+      "status": "fail"
+    },
+    "nonidle_filter": {
+      "expected_kind": "file",
+      "path": "/data/user/gae_wam/ImageWAM/data/robotwin2.0/nonidle_ranges.json",
+      "status": "fail"
+    },
+    "qwen_cache": {
+      "count": 0,
+      "file_pattern": "*.qwen3_flux2_len512.pt",
+      "minimum": 1,
+      "path": "/data/user/gae_wam/ImageWAM/data/robotwin2.0/flux2_qwen3_cache_4b_len512",
+      "status": "fail"
+    },
+    "target_masks": {
+      "expected_cameras": 3,
+      "expected_format": "packed_frames_v1",
+      "manifest": "/data/user/gae_wam/ImageWAM/data/robotwin2.0/target_masks/manifest.json",
+      "reason": "manifest_missing",
+      "root": "/data/user/gae_wam/ImageWAM/data/robotwin2.0/target_masks",
+      "status": "fail"
+    }
+  },
+  "safety": {
+    "read_only_audit": true,
+    "scheduler_submitted": false,
+    "training_started": false
+  },
+  "schema_version": "target3d_readiness_v1",
+  "shared_assets": {
+    "flux2_ae": {
+      "expected_kind": "file",
+      "path": "/data/user/gae_wam/ImageWAM/checkpoints/flux2/FLUX.2-dev/ae.safetensors",
+      "size_bytes": 168118694,
+      "status": "pass"
+    },
+    "flux2_model": {
+      "expected_kind": "file",
+      "path": "/data/user/gae_wam/ImageWAM/checkpoints/flux2/FLUX.2-klein-base-4B/flux-2-klein-base-4b.safetensors",
+      "size_bytes": 7751105712,
+      "status": "pass"
+    },
+    "flux2_source": {
+      "expected_kind": "directory",
+      "path": "/data/user/gae_wam/ImageWAM/third_party/flux2",
+      "status": "pass"
+    },
+    "qwen_model": {
+      "expected_kind": "directory",
+      "path": "/data/user/gae_wam/ImageWAM/checkpoints/qwen/Qwen3-4B",
+      "status": "pass"
+    }
+  }
+}

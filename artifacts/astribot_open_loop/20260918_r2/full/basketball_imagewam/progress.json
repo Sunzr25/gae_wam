@@ -1,0 +1,17 @@
+{
+  "job": "basketball_imagewam",
+  "phase": "full",
+  "started_utc": "2026-09-18T08:54:21.077275+00:00",
+  "state": "complete",
+  "frames_done": 11187,
+  "expected_frames": 11187,
+  "robot_connected": false,
+  "episode_number": 49,
+  "episode_index": 340,
+  "updated_utc": "2026-09-18T09:41:20.828892+00:00",
+  "elapsed_seconds": 2797.525248348713,
+  "mean_inference_seconds": 0.24497691261540125,
+  "invalid_predictions": 0,
+  "episodes_done": 50,
+  "wall_seconds": 2819.746152885258
+}

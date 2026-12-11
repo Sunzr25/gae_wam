@@ -1,0 +1,33 @@
+defaults:
+  - libero_omnigen2_pair
+  - _self_
+
+train:
+  context_len: 512
+  qwen_context_len: 512
+  video_augmentation:
+    _target_: gae_wam.datasets.lerobot.transforms.image.VideoAugmentation
+    p: 0.65
+    augment_types: [corrupt_only, color_only, both, both]
+    color_jitter:
+      brightness: 0.3
+      contrast: 0.3
+      saturation: 0.25
+      hue: 0.04
+    gamma:
+      range: [0.8, 1.25]
+    gaussian_noise:
+      std: 0.015
+    random_resized_crop: null
+    rotate: null
+    exposure:
+      ev_range: [-0.25, 0.25]
+  processor:
+    mask_sidecar_dir: ???
+    mask_required: true
+    mask_sidecar_format: packed_frames_v1
+    mask_filename_template: sample_{idx:08d}.npz
+
+
+    geometry_sidecar_dir: null
+    geometry_required: false

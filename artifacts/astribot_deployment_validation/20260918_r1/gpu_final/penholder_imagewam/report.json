@@ -1,0 +1,500 @@
+{
+  "complete": true,
+  "profile": "penholder",
+  "method": "imagewam",
+  "run": "/data/user/mask3dimagewam/runs/astribot-four-single-30k-20260910-r1/penholder-imagewam-s30000-seed42-r2",
+  "checkpoint": "/data/user/mask3dimagewam/runs/astribot-four-single-30k-20260910-r1/penholder-imagewam-s30000-seed42-r2/checkpoints/weights/step_030000.pt",
+  "frozen_module": "/data/user/mask3dimagewam/runs/astribot-four-single-30k-20260910-r1/penholder-imagewam-s30000-seed42-r2/code/src/gae_wam/__init__.py",
+  "gpu": "NVIDIA A800-SXM4-80GB",
+  "cuda_visible_devices": "0",
+  "training_seed": 42,
+  "websockets_version": "16.1",
+  "websockets_source": "/data/user/mask3dimagewam/maskimagewam/artifacts/runtime/astribot-deployment-py311/websockets/__init__.py",
+  "load_seconds": 21.45125198736787,
+  "warmup_seconds": [
+    0.7858650963753462,
+    0.25539717730134726
+  ],
+  "cases": [
+    {
+      "source_npz": "/data/user/mask3dimagewam/maskimagewam/artifacts/astribot_open_loop/20260918_r2/full/penholder_imagewam/root000_episode000000.npz",
+      "frame": 0,
+      "prompt": "put the brushes and pens into the good luck pen holder",
+      "prediction_seed": 20260918,
+      "image_shapes": {
+        "cam_high": [
+          720,
+          1280,
+          3
+        ],
+        "cam_left_wrist": [
+          360,
+          640,
+          3
+        ],
+        "cam_right_wrist": [
+          360,
+          640,
+          3
+        ]
+      },
+      "local_end_to_end_seconds": 0.27477254159748554,
+      "output_shape": [
+        16,
+        34
+      ],
+      "finite": true,
+      "gripper_range": [
+        0.0,
+        0.390625
+      ],
+      "torso_plane_residual_max_m": 2.117582368135751e-22,
+      "max_abs_diff_from_saved_prediction_after_same_postprocessing": 5.532563718269046e-08,
+      "rtg": {
+        "samples": 21,
+        "control_hz": 100.0,
+        "speed_rate": 0.25,
+        "failures": [],
+        "finite": true,
+        "stub_commands": 21,
+        "raw_interpolation_failures": [
+          {
+            "dt": 0.17,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.18,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.19,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.2,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          }
+        ],
+        "raw_gripper_range": [
+          -9.527330652784192e-27,
+          7.064113707523616e-25
+        ],
+        "unchanged_other_31_dimensions": true,
+        "gripper_min": 0.0,
+        "gripper_max": 7.064113707523616e-25,
+        "torso_plane_residual_max_m": 0.0,
+        "scope": "Compiled RTG and pickle only; not physical execution, full IK or WBC."
+      }
+    },
+    {
+      "source_npz": "/data/user/mask3dimagewam/maskimagewam/artifacts/astribot_open_loop/20260918_r2/full/penholder_imagewam/root000_episode000000.npz",
+      "frame": 202,
+      "prompt": "put the brushes and pens into the good luck pen holder",
+      "prediction_seed": 20261120,
+      "image_shapes": {
+        "cam_high": [
+          720,
+          1280,
+          3
+        ],
+        "cam_left_wrist": [
+          360,
+          640,
+          3
+        ],
+        "cam_right_wrist": [
+          360,
+          640,
+          3
+        ]
+      },
+      "local_end_to_end_seconds": 0.2782149286940694,
+      "output_shape": [
+        16,
+        34
+      ],
+      "finite": true,
+      "gripper_range": [
+        0.0,
+        97.8515625
+      ],
+      "torso_plane_residual_max_m": 0.0,
+      "max_abs_diff_from_saved_prediction_after_same_postprocessing": 5.431846972214771e-08,
+      "rtg": {
+        "samples": 21,
+        "control_hz": 100.0,
+        "speed_rate": 0.25,
+        "failures": [],
+        "finite": true,
+        "stub_commands": 21,
+        "raw_interpolation_failures": [
+          {
+            "dt": 0.0,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          }
+        ],
+        "raw_gripper_range": [
+          0.0,
+          100.00053045490773
+        ],
+        "unchanged_other_31_dimensions": true,
+        "gripper_min": 0.0,
+        "gripper_max": 100.0,
+        "torso_plane_residual_max_m": 2.117582368135751e-22,
+        "scope": "Compiled RTG and pickle only; not physical execution, full IK or WBC."
+      }
+    },
+    {
+      "source_npz": "/data/user/mask3dimagewam/maskimagewam/artifacts/astribot_open_loop/20260918_r2/full/penholder_imagewam/root000_episode000000.npz",
+      "frame": 388,
+      "prompt": "put the brushes and pens into the good luck pen holder",
+      "prediction_seed": 20261306,
+      "image_shapes": {
+        "cam_high": [
+          720,
+          1280,
+          3
+        ],
+        "cam_left_wrist": [
+          360,
+          640,
+          3
+        ],
+        "cam_right_wrist": [
+          360,
+          640,
+          3
+        ]
+      },
+      "local_end_to_end_seconds": 0.27211502380669117,
+      "output_shape": [
+        16,
+        34
+      ],
+      "finite": true,
+      "gripper_range": [
+        0.0,
+        0.9765625
+      ],
+      "torso_plane_residual_max_m": 2.117582368135751e-22,
+      "max_abs_diff_from_saved_prediction_after_same_postprocessing": 5.817602777291597e-08,
+      "rtg": {
+        "samples": 21,
+        "control_hz": 100.0,
+        "speed_rate": 0.25,
+        "failures": [],
+        "finite": true,
+        "stub_commands": 21,
+        "raw_interpolation_failures": [
+          {
+            "dt": 0.0,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.17,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.18,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.19,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.2,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          }
+        ],
+        "raw_gripper_range": [
+          -0.0001904736189330153,
+          0.8930023726704507
+        ],
+        "unchanged_other_31_dimensions": true,
+        "gripper_min": 0.0,
+        "gripper_max": 0.8930023726704507,
+        "torso_plane_residual_max_m": 2.117582368135751e-22,
+        "scope": "Compiled RTG and pickle only; not physical execution, full IK or WBC."
+      }
+    },
+    {
+      "source_npz": "/data/user/mask3dimagewam/maskimagewam/artifacts/astribot_open_loop/20260918_r2/full/penholder_imagewam/root001_episode000006.npz",
+      "frame": 0,
+      "prompt": "clean the pens on the table",
+      "prediction_seed": 20266619,
+      "image_shapes": {
+        "cam_high": [
+          720,
+          1280,
+          3
+        ],
+        "cam_left_wrist": [
+          360,
+          640,
+          3
+        ],
+        "cam_right_wrist": [
+          360,
+          640,
+          3
+        ]
+      },
+      "local_end_to_end_seconds": 0.2735849739983678,
+      "output_shape": [
+        16,
+        34
+      ],
+      "finite": true,
+      "gripper_range": [
+        0.0,
+        1.171875
+      ],
+      "torso_plane_residual_max_m": 2.117582368135751e-22,
+      "max_abs_diff_from_saved_prediction_after_same_postprocessing": 5.769948629996691e-08,
+      "rtg": {
+        "samples": 21,
+        "control_hz": 100.0,
+        "speed_rate": 0.25,
+        "failures": [],
+        "finite": true,
+        "stub_commands": 21,
+        "raw_interpolation_failures": [
+          {
+            "dt": 0.0,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.01,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.02,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.03,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.04,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.05,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.06,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.07,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.08,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.09,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.1,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.11,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.12,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.13,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          }
+        ],
+        "raw_gripper_range": [
+          -9.322831373517327e-05,
+          0.33782823517158517
+        ],
+        "unchanged_other_31_dimensions": true,
+        "gripper_min": 0.0,
+        "gripper_max": 0.33782823517158517,
+        "torso_plane_residual_max_m": 0.0,
+        "scope": "Compiled RTG and pickle only; not physical execution, full IK or WBC."
+      }
+    },
+    {
+      "source_npz": "/data/user/mask3dimagewam/maskimagewam/artifacts/astribot_open_loop/20260918_r2/full/penholder_imagewam/root001_episode000006.npz",
+      "frame": 195,
+      "prompt": "clean the pens on the table",
+      "prediction_seed": 20266814,
+      "image_shapes": {
+        "cam_high": [
+          720,
+          1280,
+          3
+        ],
+        "cam_left_wrist": [
+          360,
+          640,
+          3
+        ],
+        "cam_right_wrist": [
+          360,
+          640,
+          3
+        ]
+      },
+      "local_end_to_end_seconds": 0.2744916407391429,
+      "output_shape": [
+        16,
+        34
+      ],
+      "finite": true,
+      "gripper_range": [
+        0.0,
+        98.6328125
+      ],
+      "torso_plane_residual_max_m": 2.117582368135751e-22,
+      "max_abs_diff_from_saved_prediction_after_same_postprocessing": 5.705971495295614e-08,
+      "rtg": {
+        "samples": 21,
+        "control_hz": 100.0,
+        "speed_rate": 0.25,
+        "failures": [],
+        "finite": true,
+        "stub_commands": 21,
+        "raw_interpolation_failures": [
+          {
+            "dt": 0.0,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          }
+        ],
+        "raw_gripper_range": [
+          -4.32175744876842e-05,
+          60.655353289398214
+        ],
+        "unchanged_other_31_dimensions": true,
+        "gripper_min": 0.0,
+        "gripper_max": 60.655353289398214,
+        "torso_plane_residual_max_m": 2.117582368135751e-22,
+        "scope": "Compiled RTG and pickle only; not physical execution, full IK or WBC."
+      }
+    },
+    {
+      "source_npz": "/data/user/mask3dimagewam/maskimagewam/artifacts/astribot_open_loop/20260918_r2/full/penholder_imagewam/root001_episode000006.npz",
+      "frame": 374,
+      "prompt": "clean the pens on the table",
+      "prediction_seed": 20266993,
+      "image_shapes": {
+        "cam_high": [
+          720,
+          1280,
+          3
+        ],
+        "cam_left_wrist": [
+          360,
+          640,
+          3
+        ],
+        "cam_right_wrist": [
+          360,
+          640,
+          3
+        ]
+      },
+      "local_end_to_end_seconds": 0.2775423554703593,
+      "output_shape": [
+        16,
+        34
+      ],
+      "finite": true,
+      "gripper_range": [
+        0.0,
+        0.5859375
+      ],
+      "torso_plane_residual_max_m": 0.0,
+      "max_abs_diff_from_saved_prediction_after_same_postprocessing": 5.19114442543156e-08,
+      "rtg": {
+        "samples": 21,
+        "control_hz": 100.0,
+        "speed_rate": 0.25,
+        "failures": [],
+        "finite": true,
+        "stub_commands": 21,
+        "raw_interpolation_failures": [
+          {
+            "dt": 0.0,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.01,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.02,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.03,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.04,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.05,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.06,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.07,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.08,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.09,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.1,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          }
+        ],
+        "raw_gripper_range": [
+          -0.005272858286854383,
+          0.19956496035477167
+        ],
+        "unchanged_other_31_dimensions": true,
+        "gripper_min": 0.0,
+        "gripper_max": 0.19956496035477167,
+        "torso_plane_residual_max_m": 0.0,
+        "scope": "Compiled RTG and pickle only; not physical execution, full IK or WBC."
+      }
+    }
+  ],
+  "peak_gpu_allocated_gib": 9.783710479736328,
+  "static_model_and_wire_checks_passed": true,
+  "rtg_checks_passed": true,
+  "training_started": false,
+  "robot_connected": false,
+  "hardware_commands_sent": 0,
+  "limitations": [
+    "Native ROS1/Python3.8 hardware SDK not instantiated.",
+    "Localhost latency is not the real robot network latency.",
+    "Limited fixed recorded-observation smoke, not new task success evaluation.",
+    "No complete IK/collision or live WBC validation; not cleared for unattended robot execution."
+  ]
+}

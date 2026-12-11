@@ -1,0 +1,536 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-08-02T12:25:59.290668+00:00",
+  "protocol": {
+    "modes": [
+      "target_3d",
+      "target_3d_rg"
+    ],
+    "warmup_replans": 3,
+    "measure_replans": 20,
+    "num_inference_steps": 2,
+    "action_horizon": 16,
+    "seed": 42,
+    "rand_device": "cpu",
+    "same_model_instance": true,
+    "same_checkpoint": true,
+    "same_real_sample": true,
+    "standard_inference_no_mask": true,
+    "standard_inference_no_depth": true,
+    "target_layer_stride": 1,
+    "target_layer_stride_applies_to_baseline": false,
+    "target_view_feature_size": [
+      14,
+      14
+    ],
+    "share_target_visual_projection": false,
+    "target_refine_layers": 2,
+    "predict_future_target_tokens": false,
+    "target_kv_pad_missing_future": false,
+    "target_kv_enabled": true,
+    "latency_scope": "complete infer_action_flux2 call with CUDA synchronization"
+  },
+  "paths": {
+    "config": "/data/user/gae_wam/ImageWAM/runs/target3d/libero/target3d-v2-libero-seed42/config.yaml",
+    "checkpoint": "/data/user/gae_wam/ImageWAM/runs/target3d/libero/target3d-v2-libero-seed42/checkpoints/weights/step_008000.pt",
+    "output": "/data/user/mask3dimagewam/maskimagewam/artifacts/analysis/target3d_v2_rg_latency.json"
+  },
+  "sample": {
+    "sample_index": 0,
+    "dataset_dirs": [
+      "/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_spatial_no_noops_lerobot",
+      "/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_object_no_noops_lerobot",
+      "/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_goal_no_noops_lerobot",
+      "/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_10_no_noops_lerobot"
+    ],
+    "instruction": "A video recorded from a robot's point of view executing the following instruction: pick up the black bowl between the plate and the ramekin and place it on the plate",
+    "input_image_shape": [
+      1,
+      3,
+      224,
+      448
+    ],
+    "proprio_shape": [
+      8
+    ],
+    "agent_position_world_shape": [
+      3
+    ],
+    "context_shape": [
+      512,
+      7680
+    ],
+    "num_views": 2,
+    "geometry_shapes": {
+      "camera_intrinsics_cv": [
+        2,
+        3,
+        3
+      ],
+      "world_to_camera_cv": [
+        2,
+        4,
+        4
+      ],
+      "view_valid": [
+        2
+      ],
+      "camera_image_size": [
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  "hardware": {
+    "cuda_device_name": "NVIDIA A800-SXM4-80GB",
+    "cuda_device_count": 1,
+    "cuda_capability": [
+      8,
+      0
+    ],
+    "nvidia_smi": "NVIDIA A800-SXM4-80GB, 550.90.07, 81920 MiB"
+  },
+  "software": {
+    "python": "3.11.11 | packaged by conda-forge | (main, Dec  5 2024, 14:17:24) [GCC 13.3.0]",
+    "platform": "Linux-5.15.0-88-generic-x86_64-with-glibc2.35",
+    "torch": "2.6.0+cu126",
+    "torch_cuda": "12.6",
+    "cudnn": 90501,
+    "git": {
+      "commit": "2d9774b160291c719ac048e033baa548b6ff7c05",
+      "dirty": true
+    }
+  },
+  "results": {
+    "target_3d": {
+      "count": 20,
+      "mean_ms": 126.9820931,
+      "min_ms": 123.960919,
+      "p50_ms": 125.929007,
+      "p95_ms": 132.27074515,
+      "max_ms": 135.80015,
+      "latencies_ms": [
+        135.80015,
+        125.63301,
+        130.210895,
+        125.549016,
+        132.084987,
+        126.225004,
+        129.205989,
+        129.851604,
+        126.413481,
+        125.361478,
+        125.298886,
+        125.115434,
+        126.402176,
+        124.819707,
+        124.878071,
+        126.501752,
+        126.80704,
+        125.186945,
+        124.335318,
+        123.960919
+      ],
+      "base_allocated_bytes": 9239827456,
+      "base_reserved_bytes": 9271508992,
+      "peak_allocated_bytes": 10562016768,
+      "peak_reserved_bytes": 10630463488,
+      "peak_incremental_allocated_bytes": 1322189312,
+      "peak_incremental_reserved_bytes": 1358954496,
+      "last_action_shape": [
+        16,
+        7
+      ],
+      "last_action_finite": true,
+      "last_action": [
+        [
+          0.21875,
+          0.30078125,
+          0.10546875,
+          -0.1796875,
+          0.04296875,
+          0.015625,
+          0.98046875
+        ],
+        [
+          0.2265625,
+          0.3125,
+          0.09375,
+          -0.171875,
+          0.0390625,
+          0.03125,
+          1.0
+        ],
+        [
+          0.390625,
+          0.380859375,
+          0.09375,
+          -0.205078125,
+          0.033203125,
+          0.037109375,
+          1.0
+        ],
+        [
+          0.5546875,
+          0.443359375,
+          0.1328125,
+          -0.203125,
+          0.0078125,
+          0.037109375,
+          0.984375
+        ],
+        [
+          0.6484375,
+          0.48828125,
+          0.111328125,
+          -0.19921875,
+          0.0390625,
+          0.04296875,
+          0.9921875
+        ],
+        [
+          0.74609375,
+          0.51171875,
+          0.08984375,
+          -0.1884765625,
+          0.0234375,
+          0.0234375,
+          0.9921875
+        ],
+        [
+          0.80859375,
+          0.5703125,
+          0.078125,
+          -0.203125,
+          0.0078125,
+          0.025390625,
+          0.9765625
+        ],
+        [
+          0.8203125,
+          0.57421875,
+          0.0234375,
+          -0.20703125,
+          0.00390625,
+          0.04296875,
+          0.9765625
+        ],
+        [
+          0.859375,
+          0.609375,
+          0.01904296875,
+          -0.2265625,
+          -0.01123046875,
+          0.03125,
+          0.9921875
+        ],
+        [
+          0.859375,
+          0.58203125,
+          -0.015625,
+          -0.21875,
+          -0.01953125,
+          0.03515625,
+          0.98046875
+        ],
+        [
+          0.90234375,
+          0.59765625,
+          -0.05322265625,
+          -0.21484375,
+          -0.00244140625,
+          0.033203125,
+          0.984375
+        ],
+        [
+          0.8984375,
+          0.578125,
+          -0.078125,
+          -0.220703125,
+          0.001953125,
+          0.03125,
+          0.98828125
+        ],
+        [
+          0.88671875,
+          0.5703125,
+          -0.1171875,
+          -0.212890625,
+          0.00390625,
+          0.048828125,
+          0.984375
+        ],
+        [
+          0.9140625,
+          0.5859375,
+          -0.12109375,
+          -0.1953125,
+          -0.001953125,
+          0.03125,
+          0.9765625
+        ],
+        [
+          0.90234375,
+          0.56640625,
+          -0.1796875,
+          -0.193359375,
+          0.0078125,
+          0.044921875,
+          0.98828125
+        ],
+        [
+          0.8671875,
+          0.51953125,
+          -0.234375,
+          -0.1845703125,
+          0.0,
+          0.0439453125,
+          0.99609375
+        ]
+      ],
+      "last_target_diagnostics": {
+        "previous_weight_mean": 0.3499999940395355,
+        "previous_weight_max": 0.3499999940395355,
+        "reprojection_error_mean": 0.01466163620352745,
+        "reprojection_error_max": 0.01466163620352745,
+        "temporal_drift_m_mean": 0.004018188454210758,
+        "temporal_drift_m_max": 0.004018188454210758,
+        "trust_region_ratio_mean": 0.4974936544895172,
+        "trust_region_ratio_max": 0.4974936544895172,
+        "target_kv_confidence_mean": 0.7512531876564026,
+        "target_kv_confidence_max": 0.7512531876564026,
+        "target_reliability_score_mean": 0.55859375,
+        "target_reliability_score_max": 0.55859375,
+        "target_reliability_gain_mean": 1.0,
+        "target_reliability_gain_max": 1.0,
+        "current_triangulation_valid_fraction": 1.0,
+        "previous_valid_fraction": 1.0,
+        "triangulation_fallback_fraction": 0.0,
+        "target_reliability_suppressed_fraction": 0.0
+      }
+    },
+    "target_3d_rg": {
+      "count": 20,
+      "mean_ms": 127.40306484999999,
+      "min_ms": 125.137892,
+      "p50_ms": 126.90581399999999,
+      "p95_ms": 129.72793439999998,
+      "max_ms": 133.830612,
+      "latencies_ms": [
+        133.830612,
+        125.365934,
+        125.936181,
+        125.137892,
+        129.512004,
+        128.24833,
+        126.879305,
+        127.509588,
+        128.678633,
+        128.565891,
+        128.245115,
+        126.826232,
+        126.553085,
+        126.805187,
+        125.46882,
+        129.48305,
+        126.932323,
+        127.010536,
+        125.717928,
+        125.354651
+      ],
+      "base_allocated_bytes": 9239829504,
+      "base_reserved_bytes": 9271508992,
+      "peak_allocated_bytes": 10562018816,
+      "peak_reserved_bytes": 10630463488,
+      "peak_incremental_allocated_bytes": 1322189312,
+      "peak_incremental_reserved_bytes": 1358954496,
+      "last_action_shape": [
+        16,
+        7
+      ],
+      "last_action_finite": true,
+      "last_action": [
+        [
+          0.21875,
+          0.30078125,
+          0.11328125,
+          -0.1796875,
+          0.046875,
+          0.015625,
+          0.98828125
+        ],
+        [
+          0.2265625,
+          0.30859375,
+          0.0859375,
+          -0.1728515625,
+          0.046875,
+          0.03515625,
+          1.0078125
+        ],
+        [
+          0.38671875,
+          0.380859375,
+          0.109375,
+          -0.203125,
+          0.029296875,
+          0.044921875,
+          0.98828125
+        ],
+        [
+          0.546875,
+          0.4375,
+          0.1171875,
+          -0.203125,
+          0.0078125,
+          0.041015625,
+          0.98046875
+        ],
+        [
+          0.6484375,
+          0.490234375,
+          0.1103515625,
+          -0.19921875,
+          0.0390625,
+          0.0390625,
+          0.984375
+        ],
+        [
+          0.74609375,
+          0.5078125,
+          0.087890625,
+          -0.1826171875,
+          0.0234375,
+          0.0234375,
+          0.9921875
+        ],
+        [
+          0.79296875,
+          0.5625,
+          0.0625,
+          -0.1953125,
+          0.0078125,
+          0.021484375,
+          0.96875
+        ],
+        [
+          0.82421875,
+          0.57421875,
+          0.02734375,
+          -0.20703125,
+          0.0078125,
+          0.04296875,
+          0.9765625
+        ],
+        [
+          0.84375,
+          0.60546875,
+          0.013671875,
+          -0.22265625,
+          -0.01025390625,
+          0.03125,
+          0.98828125
+        ],
+        [
+          0.859375,
+          0.58203125,
+          -0.015625,
+          -0.21875,
+          -0.01953125,
+          0.033203125,
+          0.97265625
+        ],
+        [
+          0.8984375,
+          0.59375,
+          -0.0498046875,
+          -0.212890625,
+          0.0029296875,
+          0.033203125,
+          0.98828125
+        ],
+        [
+          0.890625,
+          0.578125,
+          -0.08203125,
+          -0.2197265625,
+          0.001953125,
+          0.0234375,
+          0.984375
+        ],
+        [
+          0.8828125,
+          0.56640625,
+          -0.109375,
+          -0.208984375,
+          0.00390625,
+          0.048828125,
+          0.96875
+        ],
+        [
+          0.91015625,
+          0.5859375,
+          -0.12890625,
+          -0.1875,
+          0.0,
+          0.03125,
+          0.97265625
+        ],
+        [
+          0.90234375,
+          0.56640625,
+          -0.1796875,
+          -0.189453125,
+          0.0078125,
+          0.046875,
+          0.98046875
+        ],
+        [
+          0.8671875,
+          0.515625,
+          -0.232421875,
+          -0.1767578125,
+          0.015625,
+          0.041748046875,
+          0.98828125
+        ]
+      ],
+      "last_target_diagnostics": {
+        "previous_weight_mean": 0.3499999940395355,
+        "previous_weight_max": 0.3499999940395355,
+        "reprojection_error_mean": 0.01466163620352745,
+        "reprojection_error_max": 0.01466163620352745,
+        "temporal_drift_m_mean": 0.004018188454210758,
+        "temporal_drift_m_max": 0.004018188454210758,
+        "trust_region_ratio_mean": 0.4974936544895172,
+        "trust_region_ratio_max": 0.4974936544895172,
+        "target_kv_confidence_mean": 0.7512531876564026,
+        "target_kv_confidence_max": 0.7512531876564026,
+        "target_reliability_score_mean": 0.55859375,
+        "target_reliability_score_max": 0.55859375,
+        "target_reliability_gain_mean": 0.796875,
+        "target_reliability_gain_max": 0.796875,
+        "target_kv_rms_before_reliability_mean": 0.4667227864265442,
+        "target_kv_rms_before_reliability_max": 0.4667227864265442,
+        "target_kv_rms_after_reliability_mean": 0.37189537286758423,
+        "target_kv_rms_after_reliability_max": 0.37189537286758423,
+        "target_film_rms_before_reliability_mean": 2.243790864944458,
+        "target_film_rms_before_reliability_max": 2.243790864944458,
+        "target_film_rms_after_reliability_mean": 1.7879154682159424,
+        "target_film_rms_after_reliability_max": 1.7879154682159424,
+        "current_triangulation_valid_fraction": 1.0,
+        "previous_valid_fraction": 1.0,
+        "triangulation_fallback_fraction": 0.0,
+        "target_reliability_suppressed_fraction": 0.0
+      }
+    }
+  },
+  "action_comparisons": {
+    "target_3d_rg_vs_target_3d": {
+      "absolute_l2": 0.06059263407568395,
+      "relative_l2": 0.011069109670829516,
+      "max_abs": 0.015625
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "contract": {
+    "checkpoint": "/data/user/mask3dimagewam/runs/robotwin-h-tuning-clean-20260917/i1_matched-seed42-sched30000-stop30000-r1/checkpoints/weights/step_030000.pt",
+    "seed": 42,
+    "eval_num_episodes": 100,
+    "instruction_type": "unseen",
+    "action_horizon": 16,
+    "replan_steps": 16,
+    "num_inference_steps": 10,
+    "robotwin_camera_layout": "compact_288x256",
+    "eval_seed_manifest": null,
+    "eval_seed_manifest_sha256": null,
+    "task_configs": {
+      "clean": "demo_clean"
+    }
+  },
+  "phases": [
+    "clean"
+  ],
+  "per_task": [
+    {
+      "task_name": "put_bottles_dustbin",
+      "clean_success_rate": 0.7,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "stack_bowls_two",
+      "clean_success_rate": 0.93,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "open_laptop",
+      "clean_success_rate": 0.76,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "put_object_cabinet",
+      "clean_success_rate": 0.47,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "handover_mic",
+      "clean_success_rate": 0.96,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "place_bread_skillet",
+      "clean_success_rate": 0.85,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "place_shoe",
+      "clean_success_rate": 0.79,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "grab_roller",
+      "clean_success_rate": 1.0,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "move_playingcard_away",
+      "clean_success_rate": 0.94,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "place_a2b_left",
+      "clean_success_rate": 0.62,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "place_mouse_pad",
+      "clean_success_rate": 0.55,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "press_stapler",
+      "clean_success_rate": 0.66,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "stamp_seal",
+      "clean_success_rate": 0.65,
+      "random_success_rate": null
+    }
+  ],
+  "overall": {
+    "clean_mean_success_rate": 0.7599999999999999,
+    "random_mean_success_rate": null
+  }
+}

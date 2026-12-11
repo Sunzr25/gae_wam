@@ -1,0 +1,702 @@
+{
+  "put_bottles_dustbin": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard1/evaluation/code/third_party/RoboTwin/envs/put_bottles_dustbin.py",
+    "group": "transport_place",
+    "functions": {
+      "play_once": {
+        "line": 73,
+        "text": "def play_once(self):\n        # Sort bottles based on their x and y coordinates\n        bottle_lst = sorted(self.bottles, key=lambda x: [x.get_pose().p[0] > 0, x.get_pose().p[1]])\n\n        for i in range(self.bottle_num):\n            bottle = bottle_lst[i]\n            # Determine which arm to use based on bottle's x position\n            arm_tag = ArmTag(\"left\" if bottle.get_pose().p[0] < 0 else \"right\")\n\n            delta_dis = 0.06\n\n            # Define end position for left arm\n            left_end_action = Action(\"left\", \"move\", [-0.35, -0.1, 0.93, 0.65, -0.25, 0.25, 0.65])\n\n            if arm_tag == \"left\":\n                # Grasp the bottle with left arm\n                self.move(self.grasp_actor(bottle, arm_tag=arm_tag, pre_grasp_dis=0.1))\n                # Move left arm up\n                self.move(self.move_by_displacement(arm_tag, z=0.1))\n                # Move left arm to end position\n                self.move((ArmTag(\"left\"), [left_end_action]))\n            else:\n                # Grasp the bottle with right arm while moving left arm to origin\n                right_action = self.grasp_actor(bottle, arm_tag=arm_tag, pre_grasp_dis=0.1)\n                right_action[1][0].target_pose[2] += delta_dis\n                right_action[1][1].target_pose[2] += delta_dis\n                self.move(right_action, self.back_to_origin(\"left\"))\n                # Move right arm up\n                self.move(self.move_by_displacement(arm_tag, z=0.1))\n                # Place the bottle at middle position with right arm\n                self.move(\n                    self.place_actor(\n                        bottle,\n                        target_pose=self.right_middle_pose,\n                        arm_tag=arm_tag,\n                        functional_point_id=0,\n                        pre_dis=0.0,\n                        dis=0.0,\n                        is_open=False,\n                        constrain=\"align\",\n                    ))\n                # Grasp the bottle with left arm (adjusted height)\n                left_action = self.grasp_actor(bottle, arm_tag=\"left\", pre_grasp_dis=0.1)\n                left_action[1][0].target_pose[2] -= delta_dis\n                left_action[1][1].target_pose[2] -= delta_dis\n                self.move(left_action)\n                # Open right gripper\n                self.move(self.open_gripper(ArmTag(\"right\")))\n                # Move left arm to end position while moving right arm to origin\n                self.move((ArmTag(\"left\"), [left_end_action]), self.back_to_origin(\"right\"))\n            # Open left gripper\n            self.move(self.open_gripper(\"left\"))\n\n        self.info[\"info\"] = {\n            \"{A}\": f\"114_bottle/base{self.bottle_id[0]}\",\n            \"{B}\": f\"114_bottle/base{self.bottle_id[1]}\",\n            \"{C}\": f\"114_bottle/base{self.bottle_id[2]}\",\n            \"{D}\": f\"011_dustbin/base0\",\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 145,
+        "text": "def check_success(self):\n        taget_pose = [-0.45, 0]\n        eps = np.array([0.221, 0.325])\n        for i in range(self.bottle_num):\n            bottle_pose = self.bottles[i].get_pose().p\n            if (np.all(np.abs(bottle_pose[:2] - taget_pose) < eps) and bottle_pose[2] > 0.2 and bottle_pose[2] < 0.7):\n                continue\n            return False\n        return True"
+      }
+    }
+  },
+  "stack_bowls_two": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard1/evaluation/code/third_party/RoboTwin/envs/stack_bowls_two.py",
+    "group": "stack_rank",
+    "functions": {
+      "play_once": {
+        "line": 92,
+        "text": "def play_once(self):\n        # Initialize last arm used to None\n        self.las_arm = None\n\n        # Move bowl1 to position [0, -0.1, 0.76]\n        arm_tag1 = self.move_bowl(self.bowl1, self.bowl1_target_pose)\n        # Move bowl2 to be 0.05m above bowl1's position\n        arm_tag2 = self.move_bowl(self.bowl2, self.bowl1.get_pose().p + [0, 0, 0.05])\n\n        # Store information about the bowls and arms used in the info dictionary\n        self.info[\"info\"] = {\n            \"{A}\": f\"002_bowl/base3\",\n            \"{B}\": f\"002_bowl/base3\",\n            \"{a}\": str(arm_tag1),\n            \"{b}\": str(arm_tag2),\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 110,
+        "text": "def check_success(self):\n        bowl1_pose = self.bowl1.get_pose().p\n        bowl2_pose = self.bowl2.get_pose().p\n        bowl1_pose, bowl2_pose = sorted([bowl1_pose, bowl2_pose], key=lambda x: x[2])\n        target_height = [\n            0.74 + self.table_z_bias,\n            0.77 + self.table_z_bias,\n        ]\n        eps = 0.02\n        eps2 = 0.04\n        return (np.all(abs(bowl1_pose[:2] - bowl2_pose[:2]) < eps2)\n                and np.all(np.array([bowl1_pose[2], bowl2_pose[2]]) - target_height < eps)\n                and self.is_left_gripper_open() and self.is_right_gripper_open())"
+      }
+    }
+  },
+  "open_laptop": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard1/evaluation/code/third_party/RoboTwin/envs/open_laptop.py",
+    "group": "articulated",
+    "functions": {
+      "play_once": {
+        "line": 32,
+        "text": "def play_once(self):\n        face_prod = get_face_prod(self.laptop.get_pose().q, [1, 0, 0], [1, 0, 0])\n        arm_tag = ArmTag(\"left\" if face_prod > 0 else \"right\")\n        self.arm_tag = arm_tag\n\n        # Grasp the laptop\n        self.move(self.grasp_actor(self.laptop, arm_tag=arm_tag, pre_grasp_dis=0.08, contact_point_id=0))\n\n        for _ in range(15):\n            # Get target rotation pose\n            self.move(\n                self.grasp_actor(\n                    self.laptop,\n                    arm_tag=arm_tag,\n                    pre_grasp_dis=0.0,\n                    grasp_dis=0.0,\n                    contact_point_id=1,\n                ))\n            if not self.plan_success:\n                break\n            if self.check_success(target=0.5):\n                break\n\n        self.info[\"info\"] = {\n            \"{A}\": f\"{self.model_name}/base{self.model_id}\",\n            \"{a}\": str(arm_tag),\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 61,
+        "text": "def check_success(self, target=0.4):\n        limit = self.laptop.get_qlimits()[0]\n        qpos = self.laptop.get_qpos()\n        rotate_pose = self.laptop.get_contact_point(1)\n        tip_pose = (self.robot.get_left_tcp_pose() if self.arm_tag == \"left\" else self.robot.get_right_tcp_pose())\n        dis = np.sqrt(np.sum((np.array(tip_pose[:3]) - np.array(rotate_pose[:3]))**2))\n        return qpos[0] >= limit[0] + (limit[1] - limit[0]) * target and dis < 0.1"
+      }
+    }
+  },
+  "put_object_cabinet": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard1/evaluation/code/third_party/RoboTwin/envs/put_object_cabinet.py",
+    "group": "transport_place",
+    "functions": {
+      "play_once": {
+        "line": 84,
+        "text": "def play_once(self):\n        arm_tag = ArmTag(\"right\" if self.object.get_pose().p[0] > 0 else \"left\")\n        self.arm_tag = arm_tag\n        self.origin_z = self.object.get_pose().p[2]\n\n        # Grasp the object and grasp the drawer bar\n        self.move(self.grasp_actor(self.object, arm_tag=arm_tag, pre_grasp_dis=0.1))\n        self.move(self.grasp_actor(self.cabinet, arm_tag=arm_tag.opposite, pre_grasp_dis=0.05))\n\n        # Pull the drawer\n        for _ in range(4):\n            self.move(self.move_by_displacement(arm_tag=arm_tag.opposite, y=-0.04))\n\n        # Lift the object\n        self.move(self.move_by_displacement(arm_tag=arm_tag, z=0.15))\n\n        # Place the object into the cabinet\n        target_pose = self.cabinet.get_functional_point(0)\n        self.move(self.place_actor(\n            self.object,\n            arm_tag=arm_tag,\n            target_pose=target_pose,\n            pre_dis=0.13,\n            dis=0.1,\n        ))\n\n        self.info[\"info\"] = {\n            \"{A}\": f\"{self.selected_modelname}/base{self.selected_model_id}\",\n            \"{B}\": f\"036_cabinet/base{0}\",\n            \"{a}\": str(arm_tag),\n            \"{b}\": str(arm_tag.opposite),\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 118,
+        "text": "def check_success(self):\n        object_pose = self.object.get_pose().p\n        target_pose = self.cabinet.get_functional_point(0)\n        tag = np.all(abs(object_pose[:2] - target_pose[:2]) < np.array([0.05, 0.05]))\n        return ((object_pose[2] - self.origin_z) > 0.007 and (object_pose[2] - self.origin_z) < 0.12 and tag\n                and (self.robot.is_left_gripper_open() if self.arm_tag == \"left\" else self.robot.is_right_gripper_open()))"
+      }
+    }
+  },
+  "handover_mic": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard1/evaluation/code/third_party/RoboTwin/envs/handover_mic.py",
+    "group": "handover",
+    "functions": {
+      "play_once": {
+        "line": 40,
+        "text": "def play_once(self):\n        # Determine the arm to grasp the microphone based on its position\n        grasp_arm_tag = ArmTag(\"right\" if self.microphone.get_pose().p[0] > 0 else \"left\")\n        # The opposite arm will be used for the handover\n        handover_arm_tag = grasp_arm_tag.opposite\n\n        # Move the grasping arm to the microphone's position and grasp it\n        self.move(\n            self.grasp_actor(\n                self.microphone,\n                arm_tag=grasp_arm_tag,\n                contact_point_id=[1, 9, 10, 11, 12, 13, 14, 15],\n                pre_grasp_dis=0.1,\n            ))\n        # Move the handover arm to a position suitable for handing over the microphone\n        self.move(\n            self.move_by_displacement(\n                grasp_arm_tag,\n                z=0.12,\n                quat=(GRASP_DIRECTION_DIC[\"front_right\"]\n                      if grasp_arm_tag == \"left\" else GRASP_DIRECTION_DIC[\"front_left\"]),\n                move_axis=\"arm\",\n            ))\n        \n        # Move the handover arm to the middle position for handover\n        self.move(\n            self.place_actor(\n                self.microphone,\n                arm_tag=grasp_arm_tag,\n                target_pose=self.handover_middle_pose,\n                functional_point_id=0,\n                pre_dis=0.0,\n                dis=0.0,\n                is_open=False,\n                constrain=\"free\",\n            ))\n        # Move the handover arm to grasp the microphone from the grasping arm\n        self.move(\n            self.grasp_actor(\n                self.microphone,\n                arm_tag=handover_arm_tag,\n                contact_point_id=[0, 2, 3, 4, 5, 6, 7, 8],\n                pre_grasp_dis=0.1,\n            ))\n        # Move the grasping arm to open the gripper and lift the microphone\n        self.move(self.open_gripper(grasp_arm_tag))\n        # Move the handover arm to lift the microphone to a height of 0.98\n        self.move(\n            self.move_by_displacement(grasp_arm_tag, z=0.07, move_axis=\"arm\"),\n            self.move_by_displacement(handover_arm_tag, x=0.05 if handover_arm_tag == \"right\" else -0.05),\n        )\n\n        self.info[\"info\"] = {\n            \"{A}\": f\"018_microphone/base{self.microphone_id}\",\n            \"{a}\": str(grasp_arm_tag),\n            \"{b}\": str(handover_arm_tag),\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 99,
+        "text": "def check_success(self):\n        microphone_pose = self.microphone.get_functional_point(0)\n        contact = self.get_gripper_actor_contact_position(\"018_microphone\")\n        if len(contact) == 0:\n            return False\n        close_gripper_func = self.is_left_gripper_close if self.handover_arm_tag == \"left\" else self.is_right_gripper_close\n        open_gripper_func = self.is_left_gripper_open if self.grasp_arm_tag == \"left\" else self.is_right_gripper_open\n        tag = microphone_pose[0] < 0 if self.handover_arm_tag == \"left\" else microphone_pose[0] > 0\n        return (close_gripper_func() and open_gripper_func() and microphone_pose[2] > 0.92 and tag)"
+      }
+    }
+  },
+  "place_bread_skillet": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard1/evaluation/code/third_party/RoboTwin/envs/place_bread_skillet.py",
+    "group": "transport_place",
+    "functions": {
+      "play_once": {
+        "line": 61,
+        "text": "def play_once(self):\n        # Determine which arm to use based on skillet position (right if on positive x, left otherwise)\n        arm_tag = ArmTag(\"right\" if self.skillet.get_pose().p[0] > 0 else \"left\")\n\n        # Grasp the skillet and bread simultaneously with dual arms\n        self.move(\n            self.grasp_actor(self.skillet, arm_tag=arm_tag, pre_grasp_dis=0.07, gripper_pos=0),\n            self.grasp_actor(self.bread, arm_tag=arm_tag.opposite, pre_grasp_dis=0.07, gripper_pos=0),\n        )\n\n        # Lift both arms\n        self.move(\n            self.move_by_displacement(arm_tag=arm_tag, z=0.1, move_axis=\"arm\"),\n            self.move_by_displacement(arm_tag=arm_tag.opposite, z=0.1),\n        )\n\n        # Define a custom target pose for the skillet based on its side (left or right)\n        target_pose = self.get_arm_pose(arm_tag=arm_tag)\n        if arm_tag == \"left\":\n            # Set specific position and orientation for left arm\n            target_pose[:2] = [-0.1, -0.05]\n            target_pose[2] -= 0.05\n            target_pose[3:] = [-0.707, 0, -0.707, 0]\n        else:\n            # Set specific position and orientation for right arm\n            target_pose[:2] = [0.1, -0.05]\n            target_pose[2] -= 0.05\n            target_pose[3:] = [0, 0.707, 0, -0.707]\n\n        # Place the skillet to the defined target pose\n        self.move(self.move_to_pose(arm_tag=arm_tag, target_pose=target_pose))\n\n        # Get the functional point of the skillet as placement target for the bread\n        target_pose = self.skillet.get_functional_point(0)\n\n        # Place the bread onto the skillet\n        self.move(\n            self.place_actor(\n                self.bread,\n                target_pose=target_pose,\n                arm_tag=arm_tag.opposite,\n                constrain=\"free\",\n                pre_dis=0.05,\n                dis=0.05,\n            ))\n\n        self.info[\"info\"] = {\n            \"{A}\": f\"106_skillet/base{self.skillet_id}\",\n            \"{B}\": f\"075_bread/base{self.bread_id}\",\n            \"{a}\": str(arm_tag),\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 114,
+        "text": "def check_success(self):\n        target_pose = self.skillet.get_functional_point(0)\n        bread_pose = self.bread.get_pose().p\n        return (np.all(abs(target_pose[:2] - bread_pose[:2]) < [0.035, 0.035])\n                and target_pose[2] > 0.76 + self.table_z_bias and bread_pose[2] > 0.76 + self.table_z_bias)"
+      }
+    }
+  },
+  "place_shoe": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard1/evaluation/code/third_party/RoboTwin/envs/place_shoe.py",
+    "group": "transport_place",
+    "functions": {
+      "play_once": {
+        "line": 62,
+        "text": "def play_once(self):\n        shoe_pose = self.shoe.get_pose().p\n        arm_tag = ArmTag(\"left\" if shoe_pose[0] < 0 else \"right\")\n\n        # Grasp the shoe with specified pre-grasp distance and gripper position\n        self.move(self.grasp_actor(self.shoe, arm_tag=arm_tag, pre_grasp_dis=0.1, gripper_pos=0))\n\n        # Lift the shoe up by 0.07 meters in z-direction\n        self.move(self.move_by_displacement(arm_tag=arm_tag, z=0.07))\n\n        # Get target's functional point as target pose\n        target_pose = self.target_block.get_functional_point(0)\n        # Place the shoe on the target with alignment constraint and specified pre-placement distance\n        self.move(\n            self.place_actor(\n                self.shoe,\n                arm_tag=arm_tag,\n                target_pose=target_pose,\n                functional_point_id=0,\n                pre_dis=0.12,\n                constrain=\"align\",\n            ))\n        # Open the gripper to release the shoe\n        self.move(self.open_gripper(arm_tag=arm_tag))\n\n        self.info[\"info\"] = {\"{A}\": f\"041_shoe/base{self.shoe_id}\", \"{a}\": str(arm_tag)}\n        return self.info"
+      },
+      "check_success": {
+        "line": 90,
+        "text": "def check_success(self):\n        shoe_pose_p = np.array(self.shoe.get_pose().p)\n        shoe_pose_q = np.array(self.shoe.get_pose().q)\n        if shoe_pose_q[0] < 0:\n            shoe_pose_q *= -1\n        target_pose_p = np.array([0, -0.08])\n        target_pose_q = np.array([0.5, 0.5, -0.5, -0.5])\n        eps = np.array([0.05, 0.02, 0.07, 0.07, 0.07, 0.07])\n        return (np.all(abs(shoe_pose_p[:2] - target_pose_p) < eps[:2])\n                and np.all(abs(shoe_pose_q - target_pose_q) < eps[-4:]) and self.is_left_gripper_open()\n                and self.is_right_gripper_open())"
+      }
+    }
+  },
+  "grab_roller": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard1/evaluation/code/third_party/RoboTwin/envs/grab_roller.py",
+    "group": "grasp_pose",
+    "functions": {
+      "play_once": {
+        "line": 34,
+        "text": "def play_once(self):\n        # Initialize arm tags for left and right arms\n        left_arm_tag = ArmTag(\"left\")\n        right_arm_tag = ArmTag(\"right\")\n\n        # Grasp the roller with both arms simultaneously at different contact points\n        self.move(\n            self.grasp_actor(self.roller, left_arm_tag, pre_grasp_dis=0.08, contact_point_id=0),\n            self.grasp_actor(self.roller, right_arm_tag, pre_grasp_dis=0.08, contact_point_id=1),\n        )\n\n        # Lift the roller to height 0.85 by moving both arms upward simultaneously\n        self.move(\n            self.move_by_displacement(left_arm_tag, z=0.85 - self.roller.get_pose().p[2]),\n            self.move_by_displacement(right_arm_tag, z=0.85 - self.roller.get_pose().p[2]),\n        )\n\n        # Record information about the roller in the info dictionary\n        self.info[\"info\"] = {\"{A}\": f\"102_roller/base{self.model_id}\"}\n        return self.info"
+      },
+      "check_success": {
+        "line": 55,
+        "text": "def check_success(self):\n        roller_pose = self.roller.get_pose().p\n        return (self.is_left_gripper_close() and self.is_right_gripper_close() and roller_pose[2] > 0.8)"
+      }
+    }
+  },
+  "move_playingcard_away": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard1/evaluation/code/third_party/RoboTwin/envs/move_playingcard_away.py",
+    "group": "transport_place",
+    "functions": {
+      "play_once": {
+        "line": 45,
+        "text": "def play_once(self):\n        # Determine which arm to use based on playing cards position\n        arm_tag = ArmTag(\"right\" if self.playingcards.get_pose().p[0] > 0 else \"left\")\n\n        # Grasp the playing cards with specified arm\n        self.move(self.grasp_actor(self.playingcards, arm_tag=arm_tag, pre_grasp_dis=0.1, grasp_dis=0.01))\n        # Move the playing cards horizontally (right if right arm, left if left arm)\n        self.move(self.move_by_displacement(arm_tag, x=0.3 if arm_tag == \"right\" else -0.3))\n        # Open gripper to release the playing cards\n        self.move(self.open_gripper(arm_tag))\n\n        self.info[\"info\"] = {\n            \"{A}\": f\"081_playingcards/base{self.playingcards_id}\",\n            \"{a}\": str(arm_tag),\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 62,
+        "text": "def check_success(self):\n        playingcards_pose = self.playingcards.get_pose().p\n        edge_x = 0.23\n\n        return (np.all(abs(playingcards_pose[0]) > abs(edge_x)) and self.robot.is_left_gripper_open()\n                and self.robot.is_right_gripper_open())"
+      }
+    }
+  },
+  "place_a2b_left": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard1/evaluation/code/third_party/RoboTwin/envs/place_a2b_left.py",
+    "group": "transport_place",
+    "functions": {
+      "play_once": {
+        "line": 123,
+        "text": "def play_once(self):\n        # Determine which arm to use based on object's x position\n        arm_tag = ArmTag(\"right\" if self.object.get_pose().p[0] > 0 else \"left\")\n\n        # Grasp the object with specified arm\n        self.move(self.grasp_actor(self.object, arm_tag=arm_tag, pre_grasp_dis=0.1))\n        # Lift the object upward by 0.1 meters along z-axis using arm movement\n        self.move(self.move_by_displacement(arm_tag=arm_tag, z=0.1, move_axis=\"arm\"))\n\n        # Get target pose and adjust x position to place object to the left of target\n        target_pose = self.target_object.get_pose().p.tolist()\n        target_pose[0] -= 0.13\n\n        # Place the object at the adjusted target position\n        self.move(self.place_actor(self.object, arm_tag=arm_tag, target_pose=target_pose))\n\n        # Record task information including object IDs and used arm\n        self.info[\"info\"] = {\n            \"{A}\": f\"{self.selected_modelname_A}/base{self.selected_model_id_A}\",\n            \"{B}\": f\"{self.selected_modelname_B}/base{self.selected_model_id_B}\",\n            \"{a}\": str(arm_tag),\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 147,
+        "text": "def check_success(self):\n        object_pose = self.object.get_pose().p\n        target_pos = self.target_object.get_pose().p\n        distance = np.sqrt(np.sum((object_pose[:2] - target_pos[:2])**2))\n        return np.all(distance < 0.2 and distance > 0.08 and object_pose[0] < target_pos[0]\n                      and abs(object_pose[1] - target_pos[1]) < 0.05 and self.robot.is_left_gripper_open()\n                      and self.robot.is_right_gripper_open())"
+      }
+    }
+  },
+  "place_mouse_pad": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard1/evaluation/code/third_party/RoboTwin/envs/place_mouse_pad.py",
+    "group": "transport_place",
+    "functions": {
+      "play_once": {
+        "line": 89,
+        "text": "def play_once(self):\n        # Determine which arm to use based on mouse position (right if on right side, left otherwise)\n        arm_tag = ArmTag(\"right\" if self.mouse.get_pose().p[0] > 0 else \"left\")\n\n        # Grasp the mouse with the selected arm\n        self.move(self.grasp_actor(self.mouse, arm_tag=arm_tag, pre_grasp_dis=0.1))\n\n        # Lift the mouse upward by 0.1 meters in z-direction\n        self.move(self.move_by_displacement(arm_tag=arm_tag, z=0.1))\n\n        # Place the mouse at the target location with alignment constraint\n        self.move(\n            self.place_actor(\n                self.mouse,\n                arm_tag=arm_tag,\n                target_pose=self.target_pose,\n                constrain=\"align\",\n                pre_dis=0.07,\n                dis=0.005,\n            ))\n\n        # Record information about the objects and arm used in the task\n        self.info[\"info\"] = {\n            \"{A}\": f\"047_mouse/base{self.mouse_id}\",\n            \"{B}\": f\"{self.color_name}\",\n            \"{a}\": str(arm_tag),\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 118,
+        "text": "def check_success(self):\n        mouse_pose = self.mouse.get_pose().p\n        mouse_qpose = np.abs(self.mouse.get_pose().q)\n        target_pos = self.target.get_pose().p\n        eps1 = 0.015\n        eps2 = 0.012\n\n        return (np.all(abs(mouse_pose[:2] - target_pos[:2]) < np.array([eps1, eps2]))\n                and (np.abs(mouse_qpose[2] * mouse_qpose[3] - 0.49) < eps1\n                     or np.abs(mouse_qpose[0] * mouse_qpose[1] - 0.49) < eps1) and self.robot.is_left_gripper_open()\n                and self.robot.is_right_gripper_open())"
+      }
+    }
+  },
+  "press_stapler": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard1/evaluation/code/third_party/RoboTwin/envs/press_stapler.py",
+    "group": "contact",
+    "functions": {
+      "play_once": {
+        "line": 30,
+        "text": "def play_once(self):\n        # Determine which arm to use based on stapler's position (left if negative x, right otherwise)\n        arm_tag = ArmTag(\"left\" if self.stapler.get_pose().p[0] < 0 else \"right\")\n\n        # Move arm to the overhead position of the stapler and close the gripper\n        self.move(self.grasp_actor(self.stapler, arm_tag=arm_tag, pre_grasp_dis=0.1, grasp_dis=0.1, contact_point_id=2))\n        self.move(self.close_gripper(arm_tag=arm_tag))\n\n        # Move the stapler down slightly to press it\n        self.move(\n            self.grasp_actor(self.stapler, arm_tag=arm_tag, pre_grasp_dis=0.02, grasp_dis=0.02, contact_point_id=2))\n\n        self.info[\"info\"] = {\"{A}\": f\"048_stapler/base{self.stapler_id}\", \"{a}\": str(arm_tag)}\n        return self.info"
+      },
+      "check_success": {
+        "line": 45,
+        "text": "def check_success(self):\n        if self.stage_success_tag:\n            return True\n        stapler_pose = self.stapler.get_contact_point(2)[:3]\n        positions = self.get_gripper_actor_contact_position(\"048_stapler\")\n        eps = [0.03, 0.03]\n        for position in positions:\n            if (np.all(np.abs(position[:2] - stapler_pose[:2]) < eps) and abs(position[2] - stapler_pose[2]) < 0.03):\n                self.stage_success_tag = True\n                return True\n        return False"
+      }
+    }
+  },
+  "stamp_seal": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard1/evaluation/code/third_party/RoboTwin/envs/stamp_seal.py",
+    "group": "tool",
+    "functions": {
+      "play_once": {
+        "line": 103,
+        "text": "def play_once(self):\n        # Determine which arm to use based on seal's position (right if on positive x-axis, else left)\n        arm_tag = ArmTag(\"right\" if self.seal.get_pose().p[0] > 0 else \"left\")\n\n        # Grasp the seal with specified arm, with pre-grasp distance of 0.1\n        self.move(self.grasp_actor(self.seal, arm_tag=arm_tag, pre_grasp_dis=0.1, contact_point_id=[4, 5, 6, 7]))\n\n        # Lift the seal up by 0.05 units in z-direction\n        self.move(self.move_by_displacement(arm_tag=arm_tag, z=0.05))\n\n        # Place the seal on the target pose with auto constraint and pre-placement distance of 0.1\n        self.move(\n            self.place_actor(\n                self.seal,\n                arm_tag=arm_tag,\n                target_pose=self.target.get_pose(),\n                pre_dis=0.1,\n                constrain=\"auto\",\n            ))\n\n        # Update info dictionary with seal ID, color name and used arm tag\n        self.info[\"info\"] = {\n            \"{A}\": f\"100_seal/base{self.seal_id}\",\n            \"{B}\": f\"{self.color_name}\",\n            \"{a}\": str(arm_tag),\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 131,
+        "text": "def check_success(self):\n        seal_pose = self.seal.get_pose().p\n        target_pos = self.target.get_pose().p\n        eps1 = 0.01\n\n        return (np.all(abs(seal_pose[:2] - target_pos[:2]) < np.array([eps1, eps1]))\n                and self.robot.is_left_gripper_open() and self.robot.is_right_gripper_open())"
+      }
+    }
+  },
+  "open_microwave": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard2/evaluation/code/third_party/RoboTwin/envs/open_microwave.py",
+    "group": "articulated",
+    "functions": {
+      "play_once": {
+        "line": 31,
+        "text": "def play_once(self):\n        arm_tag = ArmTag(\"left\")\n\n        # Grasp the microwave with pre-grasp displacement\n        self.move(self.grasp_actor(self.microwave, arm_tag=arm_tag, pre_grasp_dis=0.08, contact_point_id=0))\n\n        start_qpos = self.microwave.get_qpos()[0]\n        for _ in range(50):\n            # Rotate microwave\n            self.move(\n                self.grasp_actor(\n                    self.microwave,\n                    arm_tag=arm_tag,\n                    pre_grasp_dis=0.0,\n                    grasp_dis=0.0,\n                    contact_point_id=4,\n                ))\n\n            new_qpos = self.microwave.get_qpos()[0]\n            if new_qpos - start_qpos <= 0.001:\n                break\n            start_qpos = new_qpos\n            if not self.plan_success:\n                break\n            if self.check_success(target=0.7):\n                break\n\n        if not self.check_success(target=0.7):\n            self.plan_success = True  # Try new way\n            # Open gripper\n            self.move(self.open_gripper(arm_tag=arm_tag))\n            self.move(self.move_by_displacement(arm_tag=arm_tag, y=-0.05, z=0.05))\n\n            # Grasp at contact point 1\n            self.move(self.grasp_actor(self.microwave, arm_tag=arm_tag, contact_point_id=1))\n\n            # Grasp more tightly at contact point 1\n            self.move(self.grasp_actor(\n                self.microwave,\n                arm_tag=arm_tag,\n                pre_grasp_dis=0.02,\n                contact_point_id=1,\n            ))\n\n            start_qpos = self.microwave.get_qpos()[0]\n            for _ in range(30):\n                # Rotate microwave using contact point 2\n                self.move(\n                    self.grasp_actor(\n                        self.microwave,\n                        arm_tag=arm_tag,\n                        pre_grasp_dis=0.0,\n                        grasp_dis=0.0,\n                        contact_point_id=2,\n                    ))\n\n                new_qpos = self.microwave.get_qpos()[0]\n                if new_qpos - start_qpos <= 0.001:\n                    break\n                start_qpos = new_qpos\n                if not self.plan_success:\n                    break\n                if self.check_success(target=0.7):\n                    break\n\n        self.info[\"info\"] = {\n            \"{A}\": f\"{self.model_name}/base{self.model_id}\",\n            \"{a}\": str(arm_tag),\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 102,
+        "text": "def check_success(self, target=0.6):\n        limits = self.microwave.get_qlimits()\n        qpos = self.microwave.get_qpos()\n        return qpos[0] >= limits[0][1] * target"
+      }
+    }
+  },
+  "hanging_mug": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard2/evaluation/code/third_party/RoboTwin/envs/hanging_mug.py",
+    "group": "transport_place",
+    "functions": {
+      "play_once": {
+        "line": 41,
+        "text": "def play_once(self):\n        # Initialize arm tags for grasping and hanging\n        grasp_arm_tag = ArmTag(\"left\")\n        hang_arm_tag = ArmTag(\"right\")\n\n        # Move the grasping arm to the mug's position and grasp it\n        self.move(self.grasp_actor(self.mug, arm_tag=grasp_arm_tag, pre_grasp_dis=0.05))\n        self.move(self.move_by_displacement(arm_tag=grasp_arm_tag, z=0.08))\n\n        # Move the grasping arm to a middle position before hanging\n        self.move(\n            self.place_actor(self.mug,\n                             arm_tag=grasp_arm_tag,\n                             target_pose=self.middle_pos,\n                             pre_dis=0.05,\n                             dis=0.0,\n                             constrain=\"free\"))\n        self.move(self.move_by_displacement(arm_tag=grasp_arm_tag, z=0.1))\n\n        # Grasp the mug with the hanging arm, and move the grasping arm back to its origin\n        self.move(self.back_to_origin(grasp_arm_tag),\n                  self.grasp_actor(self.mug, arm_tag=hang_arm_tag, pre_grasp_dis=0.05))\n        self.move(self.move_by_displacement(arm_tag=hang_arm_tag, z=0.1, quat=GRASP_DIRECTION_DIC['front']))\n\n        # Target pose for hanging the mug is the functional point of the rack\n        target_pose = self.rack.get_functional_point(0)\n        # Move the hanging arm to the target pose and hang the mug\n        self.move(\n            self.place_actor(self.mug,\n                             arm_tag=hang_arm_tag,\n                             target_pose=target_pose,\n                             functional_point_id=0,\n                             constrain=\"align\",\n                             pre_dis=0.05,\n                             dis=-0.05,\n                             pre_dis_axis='fp'))\n        self.move(self.move_by_displacement(arm_tag=hang_arm_tag, z=0.1, move_axis='arm'))\n        self.info[\"info\"] = {\"{A}\": f\"039_mug/base{self.mug_id}\", \"{B}\": \"040_rack/base0\"}\n        return self.info"
+      },
+      "check_success": {
+        "line": 81,
+        "text": "def check_success(self):\n        mug_function_pose = self.mug.get_functional_point(0)[:3]\n        rack_pose = self.rack.get_pose().p\n        rack_function_pose = self.rack.get_functional_point(0)[:3]\n        rack_middle_pose = (rack_pose + rack_function_pose) / 2\n        eps = 0.02\n        return (np.all(abs((mug_function_pose - rack_middle_pose)[:2]) < eps) and self.is_right_gripper_open()\n                and mug_function_pose[2] > 0.86)"
+      }
+    }
+  },
+  "handover_block": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard2/evaluation/code/third_party/RoboTwin/envs/handover_block.py",
+    "group": "handover",
+    "functions": {
+      "play_once": {
+        "line": 49,
+        "text": "def play_once(self):\n        # Determine which arm to use for grasping based on box position\n        grasp_arm_tag = ArmTag(\"left\" if self.box.get_pose().p[0] < 0 else \"right\")\n        # The other arm will be used for placing\n        place_arm_tag = grasp_arm_tag.opposite\n\n        # Grasp the box with the selected arm\n        self.move(\n            self.grasp_actor(\n                self.box,\n                arm_tag=grasp_arm_tag,\n                pre_grasp_dis=0.07,\n                grasp_dis=0.0,\n                contact_point_id=[0, 1, 2, 3],\n            ))\n        # Lift the box up\n        self.move(self.move_by_displacement(grasp_arm_tag, z=0.1))\n        # Place the box at initial position [0, 0., 0.9, 0, 1, 0, 0]\n        self.move(\n            self.place_actor(\n                self.box,\n                target_pose=self.block_middle_pose,\n                arm_tag=grasp_arm_tag,\n                functional_point_id=0,\n                pre_dis=0,\n                dis=0,\n                is_open=False,\n                constrain=\"free\",\n            ))\n\n        # Grasp the box again with the other arm (for repositioning)\n        self.move(\n            self.grasp_actor(\n                self.box,\n                arm_tag=place_arm_tag,\n                pre_grasp_dis=0.07,\n                grasp_dis=0.0,\n                contact_point_id=[4, 5, 6, 7],\n            ))\n        # Open the original grasping arm's gripper\n        self.move(self.open_gripper(grasp_arm_tag))\n        # Move the original arm up to release the box\n        self.move(self.move_by_displacement(grasp_arm_tag, z=0.1, move_axis=\"arm\"))\n        # Perform two actions simultaneously:\n        # 1. Return the original arm to its origin position\n        # 2. Place the box at the target's functional point with precise alignment\n        self.move(\n            self.back_to_origin(grasp_arm_tag),\n            self.place_actor(\n                self.box,\n                target_pose=self.target_box.get_functional_point(1, \"pose\"),\n                arm_tag=place_arm_tag,\n                functional_point_id=0,\n                pre_dis=0.05,\n                dis=0.,\n                constrain=\"align\",\n                pre_dis_axis=\"fp\",\n            ),\n        )\n\n        return self.info"
+      },
+      "check_success": {
+        "line": 111,
+        "text": "def check_success(self):\n        box_pos = self.box.get_functional_point(0, \"pose\").p\n        target_pose = self.target_box.get_functional_point(1, \"pose\").p\n        eps = [0.03, 0.03]\n        return (np.all(np.abs(box_pos[:2] - target_pose[:2]) < eps) and abs(box_pos[2] - target_pose[2]) < 0.01\n                and self.is_right_gripper_open())"
+      }
+    }
+  },
+  "place_bread_basket": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard2/evaluation/code/third_party/RoboTwin/envs/place_bread_basket.py",
+    "group": "transport_place",
+    "functions": {
+      "play_once": {
+        "line": 92,
+        "text": "def play_once(self):\n\n        def remove_bread(id, num):\n            arm_tag = ArmTag(\"right\" if self.bread[id].get_pose().p[0] > 0 else \"left\")\n\n            # Grasp the bread\n            self.move(self.grasp_actor(self.bread[id], arm_tag=arm_tag, pre_grasp_dis=0.07))\n            # Move up a little\n            self.move(self.move_by_displacement(arm_tag=arm_tag, z=0.1, move_axis=\"arm\"))\n\n            # Get bread basket's functional point as target pose\n            breadbasket_pose = self.breadbasket.get_functional_point(0)\n            # Place the bread into the bread basket\n            self.move(\n                self.place_actor(\n                    self.bread[id],\n                    arm_tag=arm_tag,\n                    target_pose=breadbasket_pose,\n                    constrain=\"free\",\n                    pre_dis=0.12,\n                ))\n            if num == 0:\n                # Move up further after placing first bread\n                self.move(self.move_by_displacement(arm_tag=arm_tag, z=0.15, move_axis=\"arm\"))\n            else:\n                # Open gripper to place the second bread\n                self.move(self.open_gripper(arm_tag=arm_tag))\n\n        def remove():\n            # Determine which bread is on the left\n            id = 0 if self.bread[0].get_pose().p[0] < 0 else 1\n\n            # Simultaneously grasp both breads with dual arms\n            self.move(\n                self.grasp_actor(self.bread[id], arm_tag=\"left\", pre_grasp_dis=0.05),\n                self.grasp_actor(self.bread[id ^ 1], arm_tag=\"right\", pre_grasp_dis=0.07),\n            )\n\n            # Lift both arms slightly after grasping\n            self.move(\n                self.move_by_displacement(arm_tag=\"left\", z=0.05, move_axis=\"arm\"),\n                self.move_by_displacement(arm_tag=\"right\", z=0.05, move_axis=\"arm\"),\n            )\n\n            breadbasket_pose = self.breadbasket.get_functional_point(0)\n            # Place first bread into the basket using left arm\n            self.move(\n                self.place_actor(\n                    self.bread[id],\n                    arm_tag=\"left\",\n                    target_pose=breadbasket_pose,\n                    constrain=\"free\",\n                    pre_dis=0.13,\n                ))\n            # Move left arm up a little\n            self.move(self.move_by_displacement(arm_tag=\"left\", z=0.1, move_axis=\"arm\"))\n\n            # Move left arm away while placing second bread with right arm, avoiding collision\n            self.move(\n                self.back_to_origin(arm_tag=\"left\"),\n                self.place_actor(\n                    self.bread[id ^ 1],\n                    arm_tag=\"right\",\n                    target_pose=breadbasket_pose,\n                    constrain=\"free\",\n                    pre_dis=0.13,\n                    dis=0.05,  # Move right arm slightly away to avoid collision\n                ),\n            )\n\n        arm_info = None\n        # Check if there's only one bread or both are on the same side\n        if (len(self.bread) <= 1 or (self.bread[0].get_pose().p[0] * self.bread[1].get_pose().p[0]) > 0):\n            if len(self.bread) == 1:\n                # Handle single bread case\n                remove_bread(0, 0)\n                arm_info = \"left\" if self.bread[0].get_pose().p[0] < 0 else \"right\"\n            else:\n                # When two breads are present but on the same side, pick the front one first\n                id = (0 if self.bread[0].get_pose().p[1] < self.bread[1].get_pose().p[1] else 1)\n                arm_info = \"left\" if self.bread[0].get_pose().p[0] < 0 else \"right\"\n                remove_bread(id, 0)\n                remove_bread(id ^ 1, 1)\n        else:\n            # Dual-arm removal when breads are on opposite sides\n            remove()\n            arm_info = \"dual\"\n\n        self.info[\"info\"] = {\n            \"{A}\": f\"076_breadbasket/base{self.basket_id}\",\n            \"{B}\": f\"075_bread/base{self.bread_id[0]}\",\n            \"{a}\": arm_info,\n        }\n        if len(self.bread) == 2:\n            self.info[\"info\"][\"{C}\"] = f\"075_bread/base{self.bread_id[1]}\"\n\n        return self.info"
+      },
+      "check_success": {
+        "line": 190,
+        "text": "def check_success(self):\n        breadbasket_pose = self.breadbasket.get_pose().p\n        eps1 = 0.05\n        check = True\n        for i in range(len(self.bread)):\n            pose = self.bread[i].get_pose().p\n            if np.all(abs(pose[:2] - breadbasket_pose[:2]) < np.array([eps1, eps1])) and (pose[2]\n                                                                                          > 0.73 + self.table_z_bias):\n                continue\n            else:\n                check = False\n\n        return (check and self.robot.is_left_gripper_open() and self.robot.is_right_gripper_open())"
+      }
+    }
+  },
+  "shake_bottle": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard2/evaluation/code/third_party/RoboTwin/envs/shake_bottle.py",
+    "group": "shake",
+    "functions": {
+      "play_once": {
+        "line": 42,
+        "text": "def play_once(self):\n        # Determine which arm to use based on bottle position\n        arm_tag = ArmTag(\"right\" if self.bottle.get_pose().p[0] > 0 else \"left\")\n\n        # Grasp the bottle with specified pre-grasp distance\n        self.move(self.grasp_actor(self.bottle, arm_tag=arm_tag, pre_grasp_dis=0.1))\n\n        # Lift the bottle up by 0.2m while rotating to target orientation\n        target_quat = [0.707, 0, 0, 0.707]\n        self.move(self.move_by_displacement(arm_tag=arm_tag, z=0.1, quat=target_quat))\n\n        # Prepare two shaking orientations by rotating around y-axis\n        quat1 = deepcopy(target_quat)\n        quat2 = deepcopy(target_quat)\n        # First shake rotation (7π/8 around y-axis)\n        y_rotation = t3d.euler.euler2quat(0, (np.pi / 8) * 7, 0)\n        rotated_q = t3d.quaternions.qmult(y_rotation, quat1)\n        quat1 = [-rotated_q[1], rotated_q[0], rotated_q[3], -rotated_q[2]]\n\n        # Second shake rotation (-7π/8 around y-axis)\n        y_rotation = t3d.euler.euler2quat(0, -7 * (np.pi / 8), 0)\n        rotated_q = t3d.quaternions.qmult(y_rotation, quat2)\n        quat2 = [-rotated_q[1], rotated_q[0], rotated_q[3], -rotated_q[2]]\n\n        # Perform shaking motion three times (alternating between two orientations)\n        for _ in range(3):\n            # Move up with first shaking orientation\n            self.move(self.move_by_displacement(arm_tag=arm_tag, z=0.05, quat=quat1))\n            # Move down with second shaking orientation\n            self.move(self.move_by_displacement(arm_tag=arm_tag, z=-0.05, quat=quat2))\n\n        # Return to original grasp orientation\n        self.move(self.move_by_displacement(arm_tag=arm_tag, quat=target_quat))\n\n        self.info[\"info\"] = {\n            \"{A}\": f\"001_bottle/base{self.bottle_id}\",\n            \"{a}\": str(arm_tag),\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 82,
+        "text": "def check_success(self):\n        bottle_pose = self.bottle.get_pose().p\n        return bottle_pose[2] > 0.8 + self.table_z_bias"
+      }
+    }
+  },
+  "place_burger_fries": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard2/evaluation/code/third_party/RoboTwin/envs/place_burger_fries.py",
+    "group": "transport_place",
+    "functions": {
+      "play_once": {
+        "line": 72,
+        "text": "def play_once(self):\n        arm_tag_left = ArmTag(\"left\")\n        arm_tag_right = ArmTag(\"right\")\n\n        # Dual grasp of hamburg and french fries\n        self.move(\n            self.grasp_actor(self.hamburg, arm_tag=arm_tag_left, pre_grasp_dis=0.1),\n            self.grasp_actor(self.frenchfries, arm_tag=arm_tag_right, pre_grasp_dis=0.1),\n        )\n\n        # Move up before placing\n        self.move(\n            self.move_by_displacement(arm_tag=arm_tag_left, z=0.1),\n            self.move_by_displacement(arm_tag=arm_tag_right, z=0.1),\n        )\n\n        # Get target poses from tray for placing\n        tray_place_pose_left = self.tray.get_functional_point(0)\n        tray_place_pose_right = self.tray.get_functional_point(1)\n\n        # Place hamburg on tray\n        self.move(\n            self.place_actor(self.hamburg,\n                             arm_tag=arm_tag_left,\n                             target_pose=tray_place_pose_left,\n                             functional_point_id=0,\n                             constrain=\"free\",\n                             pre_dis=0.1,\n                             pre_dis_axis='fp'), )\n\n        # Move up after placing\n        self.move(self.move_by_displacement(arm_tag=arm_tag_left, z=0.08), )\n\n        self.move(\n            self.place_actor(self.frenchfries,\n                             arm_tag=arm_tag_right,\n                             target_pose=tray_place_pose_right,\n                             functional_point_id=0,\n                             constrain=\"free\",\n                             pre_dis=0.1,\n                             pre_dis_axis='fp'),\n            self.back_to_origin(arm_tag=arm_tag_left),\n        )\n\n        self.move(self.move_by_displacement(arm_tag=arm_tag_right, z=0.08))\n\n        self.info['info'] = {\n            \"{A}\": f\"006_hamburg/base{self.object1_id}\",\n            \"{B}\": f\"008_tray/base{self.tray_id}\",\n            \"{C}\": f\"005_french-fries/base{self.object2_id}\",\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 125,
+        "text": "def check_success(self):\n        dis1 = np.linalg.norm(\n            self.tray.get_functional_point(0, \"pose\").p[0:2] - self.hamburg.get_functional_point(0, \"pose\").p[0:2])\n        dis2 = np.linalg.norm(\n            self.tray.get_functional_point(1, \"pose\").p[0:2] - self.frenchfries.get_functional_point(0, \"pose\").p[0:2])\n        threshold = 0.08\n        return dis1 < threshold and dis2 < threshold and self.is_left_gripper_open() and self.is_right_gripper_open()"
+      }
+    }
+  },
+  "scan_object": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard2/evaluation/code/third_party/RoboTwin/envs/scan_object.py",
+    "group": "tool",
+    "functions": {
+      "play_once": {
+        "line": 57,
+        "text": "def play_once(self):\n        scanner_arm_tag = ArmTag(\"left\" if self.scanner.get_pose().p[0] < 0 else \"right\")\n        object_arm_tag = scanner_arm_tag.opposite\n\n        # Move the scanner and object to the gripper\n        self.move(\n            self.grasp_actor(self.scanner, arm_tag=scanner_arm_tag, pre_grasp_dis=0.08),\n            self.grasp_actor(self.object, arm_tag=object_arm_tag, pre_grasp_dis=0.08),\n        )\n        self.move(\n            self.move_by_displacement(arm_tag=scanner_arm_tag, x=0.05 if scanner_arm_tag == \"right\" else -0.05, z=0.13),\n            self.move_by_displacement(arm_tag=object_arm_tag, x=0.05 if object_arm_tag == \"right\" else -0.05, z=0.13),\n        )\n        # Get object target pose and place the object\n        object_target_pose = (self.right_object_target_pose\n                              if object_arm_tag == \"right\" else self.left_object_target_pose)\n        self.move(\n            self.place_actor(\n                self.object,\n                arm_tag=object_arm_tag,\n                target_pose=object_target_pose,\n                pre_dis=0.0,\n                dis=0.0,\n                is_open=False,\n            ))\n\n        # Move the scanner to align with the object\n        self.move(\n            self.place_actor(\n                self.scanner,\n                arm_tag=scanner_arm_tag,\n                target_pose=self.object.get_functional_point(1),\n                functional_point_id=0,\n                pre_dis=0.05,\n                dis=0.05,\n                is_open=False,\n            ))\n\n        self.info[\"info\"] = {\n            \"{A}\": f\"112_tea-box/base{self.object_id}\",\n            \"{B}\": f\"024_scanner/base{self.scanner_id}\",\n            \"{a}\": str(object_arm_tag),\n            \"{b}\": str(scanner_arm_tag),\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 103,
+        "text": "def check_success(self):\n        object_pose = self.object.get_pose().p\n        scanner_func_pose = self.scanner.get_functional_point(0)\n        target_vec = t3d.quaternions.quat2mat(scanner_func_pose[-4:]) @ np.array([0, 0, -1])\n        obj2scanner_vec = scanner_func_pose[:3] - object_pose\n        dis = np.sum(target_vec * obj2scanner_vec)\n        object_pose1 = object_pose + dis * target_vec\n        eps = 0.025\n        return (np.all(np.abs(object_pose1 - scanner_func_pose[:3]) < eps) and dis > 0 and dis < 0.07\n                and self.is_left_gripper_close() and self.is_right_gripper_close())"
+      }
+    }
+  },
+  "lift_pot": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard2/evaluation/code/third_party/RoboTwin/envs/lift_pot.py",
+    "group": "grasp_pose",
+    "functions": {
+      "play_once": {
+        "line": 28,
+        "text": "def play_once(self):\n        left_arm_tag = ArmTag(\"left\")\n        right_arm_tag = ArmTag(\"right\")\n        # Close both left and right grippers to half position\n        self.move(\n            self.close_gripper(left_arm_tag, pos=0.5),\n            self.close_gripper(right_arm_tag, pos=0.5),\n        )\n        # Grasp the pot with both arms at specified contact points\n        self.move(\n            self.grasp_actor(self.pot, left_arm_tag, pre_grasp_dis=0.035, contact_point_id=0),\n            self.grasp_actor(self.pot, right_arm_tag, pre_grasp_dis=0.035, contact_point_id=1),\n        )\n        # Lift the pot by moving both arms upward to target height (0.88)\n        self.move(\n            self.move_by_displacement(left_arm_tag, z=0.88 - self.pot.get_pose().p[2]),\n            self.move_by_displacement(right_arm_tag, z=0.88 - self.pot.get_pose().p[2]),\n        )\n\n        self.info[\"info\"] = {\"{A}\": f\"{self.model_name}/base{self.model_id}\"}\n        return self.info"
+      },
+      "check_success": {
+        "line": 50,
+        "text": "def check_success(self):\n        pot_pose = self.pot.get_pose()\n        left_end = np.array(self.robot.get_left_tcp_pose()[:3])\n        right_end = np.array(self.robot.get_right_tcp_pose()[:3])\n        left_grasp = np.array(self.pot.get_contact_point(0)[:3])\n        right_grasp = np.array(self.pot.get_contact_point(1)[:3])\n        pot_dir = get_face_prod(pot_pose.q, [0, 0, 1], [0, 0, 1])\n        return (pot_pose.p[2] > 0.82 and np.sqrt(np.sum((left_end - left_grasp)**2)) < 0.03\n                and np.sqrt(np.sum((right_end - right_grasp)**2)) < 0.03 and pot_dir > 0.8)"
+      }
+    }
+  },
+  "move_stapler_pad": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard2/evaluation/code/third_party/RoboTwin/envs/move_stapler_pad.py",
+    "group": "transport_place",
+    "functions": {
+      "play_once": {
+        "line": 86,
+        "text": "def play_once(self):\n        # Determine which arm to use based on stapler's position (right if on positive x, left otherwise)\n        arm_tag = ArmTag(\"right\" if self.stapler.get_pose().p[0] > 0 else \"left\")\n\n        # Grasp the stapler with specified arm\n        self.move(self.grasp_actor(self.stapler, arm_tag=arm_tag, pre_grasp_dis=0.1))\n        # Move the arm upward by 0.1 meters along z-axis\n        self.move(self.move_by_displacement(arm_tag, z=0.1, move_axis=\"arm\"))\n\n        # Place the stapler at target pose with alignment constraint\n        self.move(\n            self.place_actor(\n                self.stapler,\n                target_pose=self.pad_pose,\n                arm_tag=arm_tag,\n                pre_dis=0.1,\n                dis=0.0,\n                constrain=\"align\",\n            ))\n\n        self.info[\"info\"] = {\n            \"{A}\": f\"048_stapler/base{self.stapler_id}\",\n            \"{B}\": self.color_name,\n            \"{a}\": str(arm_tag),\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 113,
+        "text": "def check_success(self):\n        stapler_pose = self.stapler.get_pose().p\n        stapler_qpose = np.abs(self.stapler.get_pose().q)\n        target_pos = self.pad.get_pose().p\n        eps = [0.02, 0.02, 0.01]\n        return (np.all(abs(stapler_pose - target_pos) < np.array(eps))\n                and (stapler_qpose.max() - stapler_qpose.min()) < 0.02 and self.robot.is_left_gripper_open()\n                and self.robot.is_right_gripper_open())"
+      }
+    }
+  },
+  "place_a2b_right": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard2/evaluation/code/third_party/RoboTwin/envs/place_a2b_right.py",
+    "group": "transport_place",
+    "functions": {
+      "play_once": {
+        "line": 124,
+        "text": "def play_once(self):\n        # Determine which arm to use based on object's x position (right if positive, left if negative)\n        arm_tag = ArmTag(\"right\" if self.object.get_pose().p[0] > 0 else \"left\")\n\n        # Grasp the object with specified arm using pre-grasp distance of 0.1\n        self.move(self.grasp_actor(self.object, arm_tag=arm_tag, pre_grasp_dis=0.1))\n        # Lift the object upward by 0.1 units along z-axis using arm movement\n        self.move(self.move_by_displacement(arm_tag=arm_tag, z=0.1, move_axis=\"arm\"))\n\n        # Calculate the target place pose by offsetting target's x position by +0.13\n        target_pose = self.target_object.get_pose().p.tolist()\n        target_pose[0] += 0.13\n\n        # Place the object at the calculated target pose\n        self.move(self.place_actor(self.object, arm_tag=arm_tag, target_pose=target_pose))\n\n        # Store information about the objects and arm used in the info dictionary\n        self.info[\"info\"] = {\n            \"{A}\": f\"{self.selected_modelname_A}/base{self.selected_model_id_A}\",\n            \"{B}\": f\"{self.selected_modelname_B}/base{self.selected_model_id_B}\",\n            \"{a}\": str(arm_tag),\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 148,
+        "text": "def check_success(self):\n        object_pose = self.object.get_pose().p\n        target_pos = self.target_object.get_pose().p\n        distance = np.sqrt(np.sum((object_pose[:2] - target_pos[:2])**2))\n        return np.all(distance < 0.2 and distance > 0.08 and object_pose[0] > target_pos[0]\n                      and abs(object_pose[1] - target_pos[1]) < 0.05 and self.robot.is_left_gripper_open()\n                      and self.robot.is_right_gripper_open())"
+      }
+    }
+  },
+  "place_object_scale": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard2/evaluation/code/third_party/RoboTwin/envs/place_object_scale.py",
+    "group": "transport_place",
+    "functions": {
+      "play_once": {
+        "line": 100,
+        "text": "def play_once(self):\n        # Determine which arm to use based on object's x position (right if positive, left if negative)\n        self.arm_tag = ArmTag(\"right\" if self.object.get_pose().p[0] > 0 else \"left\")\n\n        # Grasp the object with the selected arm\n        self.move(self.grasp_actor(self.object, arm_tag=self.arm_tag))\n\n        # Lift the object up by 0.15 meters in z-axis\n        self.move(self.move_by_displacement(arm_tag=self.arm_tag, z=0.15))\n\n        # Place the object on the scale's functional point with free constraint,\n        # using pre-placement distance of 0.05m and final placement distance of 0.005m\n        self.move(\n            self.place_actor(\n                self.object,\n                arm_tag=self.arm_tag,\n                target_pose=self.scale.get_functional_point(0),\n                constrain=\"free\",\n                pre_dis=0.05,\n                dis=0.005,\n            ))\n\n        # Record information about the objects and arm used for the task\n        self.info[\"info\"] = {\n            \"{A}\": f\"072_electronicscale/base{self.scale_id}\",\n            \"{B}\": f\"{self.selected_modelname}/base{self.selected_model_id}\",\n            \"{a}\": str(self.arm_tag),\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 130,
+        "text": "def check_success(self):\n        object_pose = self.object.get_pose().p\n        scale_pose = self.scale.get_functional_point(0)\n        distance_threshold = 0.035\n        distance = np.linalg.norm(np.array(scale_pose[:2]) - np.array(object_pose[:2]))\n        check_arm = (self.is_left_gripper_open if self.arm_tag == \"left\" else self.is_right_gripper_open)\n        return (distance < distance_threshold and object_pose[2] > (scale_pose[2] - 0.01) and check_arm())"
+      }
+    }
+  },
+  "rotate_qrcode": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard2/evaluation/code/third_party/RoboTwin/envs/rotate_qrcode.py",
+    "group": "grasp_pose",
+    "functions": {
+      "play_once": {
+        "line": 43,
+        "text": "def play_once(self):\n        # Determine which arm to use based on QR code position (left if on left side, right otherwise)\n        arm_tag = ArmTag(\"left\" if self.qrcode.get_pose().p[0] < 0 else \"right\")\n\n        # Grasp the QR code with specified pre-grasp distance\n        self.move(self.grasp_actor(self.qrcode, arm_tag=arm_tag, pre_grasp_dis=0.05))\n\n        # Lift the QR code vertically by 0.07 meters\n        self.move(self.move_by_displacement(arm_tag=arm_tag, z=0.07))\n\n        # Place the QR code at the target position with specified placement parameters\n        self.move(\n            self.place_actor(\n                self.qrcode,\n                arm_tag=arm_tag,\n                target_pose=self.target_pose,\n                pre_dis=0.07,\n                dis=0.01,\n                constrain=\"align\",\n            ))\n\n        self.info[\"info\"] = {\n            \"{A}\": f\"070_paymentsign/base{self.model_id}\",\n            \"{a}\": str(arm_tag),\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 70,
+        "text": "def check_success(self):\n        qrcode_quat = self.qrcode.get_pose().q\n        qrcode_pos = self.qrcode.get_pose().p\n        target_quat = [0.707, 0.707, 0, 0]\n        if qrcode_quat[0] < 0:\n            qrcode_quat = qrcode_quat * -1\n        eps = 0.05\n        return (np.all(np.abs(qrcode_quat - target_quat) < eps) and qrcode_pos[2] < 0.75 + self.table_z_bias\n                and self.is_left_gripper_open() and self.is_right_gripper_open())"
+      }
+    }
+  },
+  "turn_switch": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard2/evaluation/code/third_party/RoboTwin/envs/turn_switch.py",
+    "group": "articulated",
+    "functions": {
+      "play_once": {
+        "line": 27,
+        "text": "def play_once(self):\n        switch_pose = self.switch.get_pose()\n        face_dir = -switch_pose.to_transformation_matrix()[:3, 0]\n        arm_tag = ArmTag(\"right\" if face_dir[0] > 0 else \"left\")\n\n        # close gripper\n        self.move(self.close_gripper(arm_tag=arm_tag, pos=0))\n        # move the gripper to turn off the switch\n        self.move(self.grasp_actor(self.switch, arm_tag=arm_tag, pre_grasp_dis=0.04))\n\n        self.info[\"info\"] = {\"{A}\": f\"056_switch/base{self.model_id}\", \"{a}\": str(arm_tag)}\n        return self.info"
+      },
+      "check_success": {
+        "line": 40,
+        "text": "def check_success(self):\n        limit = self.switch.get_qlimits()[0]\n        return self.switch.get_qpos()[0] >= limit[1] - 0.05"
+      }
+    }
+  },
+  "blocks_ranking_rgb": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard3/evaluation/code/third_party/RoboTwin/envs/blocks_ranking_rgb.py",
+    "group": "stack_rank",
+    "functions": {
+      "play_once": {
+        "line": 106,
+        "text": "def play_once(self):\n        # Initialize last gripper state\n        self.last_gripper = None\n\n        # Pick and place each block to their target positions\n        arm_tag1 = self.pick_and_place_block(self.block1, self.block1_target_pose)\n        arm_tag2 = self.pick_and_place_block(self.block2, self.block2_target_pose)\n        arm_tag3 = self.pick_and_place_block(self.block3, self.block3_target_pose)\n\n        # Store information about the blocks and which arms were used\n        self.info[\"info\"] = {\n            \"{A}\": \"red block\",\n            \"{B}\": \"green block\",\n            \"{C}\": \"blue block\",\n            \"{a}\": arm_tag1,\n            \"{b}\": arm_tag2,\n            \"{c}\": arm_tag3,\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 155,
+        "text": "def check_success(self):\n        block1_pose = self.block1.get_pose().p\n        block2_pose = self.block2.get_pose().p\n        block3_pose = self.block3.get_pose().p\n\n        eps = [0.13, 0.03]\n\n        return (np.all(abs(block1_pose[:2] - block2_pose[:2]) < eps)\n                and np.all(abs(block2_pose[:2] - block3_pose[:2]) < eps) and block1_pose[0] < block2_pose[0]\n                and block2_pose[0] < block3_pose[0] and self.is_left_gripper_open() and self.is_right_gripper_open())"
+      }
+    }
+  },
+  "stack_blocks_three": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard3/evaluation/code/third_party/RoboTwin/envs/stack_blocks_three.py",
+    "group": "stack_rank",
+    "functions": {
+      "play_once": {
+        "line": 64,
+        "text": "def play_once(self):\n        # Initialize tracking variables for last used gripper and actor\n        self.last_gripper = None\n        self.last_actor = None\n\n        # Pick and place the first block (red) and get which arm was used\n        arm_tag1 = self.pick_and_place_block(self.block1)\n        # Pick and place the second block (green) and get which arm was used\n        arm_tag2 = self.pick_and_place_block(self.block2)\n        # Pick and place the third block (blue) and get which arm was used\n        arm_tag3 = self.pick_and_place_block(self.block3)\n\n        # Store information about the blocks and which arms were used\n        self.info[\"info\"] = {\n            \"{A}\": \"red block\",\n            \"{B}\": \"green block\",\n            \"{C}\": \"blue block\",\n            \"{a}\": str(arm_tag1),\n            \"{b}\": str(arm_tag2),\n            \"{c}\": str(arm_tag3),\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 122,
+        "text": "def check_success(self):\n        block1_pose = self.block1.get_pose().p\n        block2_pose = self.block2.get_pose().p\n        block3_pose = self.block3.get_pose().p\n        eps = [0.025, 0.025, 0.012]\n\n        return (np.all(abs(block2_pose - np.array(block1_pose[:2].tolist() + [block1_pose[2] + 0.05])) < eps)\n                and np.all(abs(block3_pose - np.array(block2_pose[:2].tolist() + [block2_pose[2] + 0.05])) < eps)\n                and self.is_left_gripper_open() and self.is_right_gripper_open())"
+      }
+    }
+  },
+  "place_cans_plasticbox": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard3/evaluation/code/third_party/RoboTwin/envs/place_cans_plasticbox.py",
+    "group": "transport_place",
+    "functions": {
+      "play_once": {
+        "line": 76,
+        "text": "def play_once(self):\n        arm_tag_left = ArmTag(\"left\")\n        arm_tag_right = ArmTag(\"right\")\n\n        # Grasp both objects with dual arms\n        self.move(\n            self.grasp_actor(self.object1, arm_tag=arm_tag_left, pre_grasp_dis=0.1),\n            self.grasp_actor(self.object2, arm_tag=arm_tag_right, pre_grasp_dis=0.1),\n        )\n\n        # Lift up both arms after grasping\n        self.move(\n            self.move_by_displacement(arm_tag=arm_tag_left, z=0.2),\n            self.move_by_displacement(arm_tag=arm_tag_right, z=0.2),\n        )\n\n        # Place left object into plastic box at target point 1\n        self.move(\n            self.place_actor(\n                self.object1,\n                arm_tag=arm_tag_left,\n                target_pose=self.plasticbox.get_functional_point(1),\n                constrain=\"free\",\n                pre_dis=0.1,\n            ))\n\n        self.move(self.move_by_displacement(arm_tag=arm_tag_left, z=0.08))\n\n        # Left arm moves back to origin while right arm places object into plastic box at target point 0\n        self.move(\n            self.back_to_origin(arm_tag=arm_tag_left),\n            self.place_actor(\n                self.object2,\n                arm_tag=arm_tag_right,\n                target_pose=self.plasticbox.get_functional_point(0),\n                constrain=\"free\",\n                pre_dis=0.1,\n            ),\n        )\n\n        self.move(self.move_by_displacement(arm_tag=arm_tag_right, z=0.08))\n        # Right arm moves back to original position\n        self.move(self.back_to_origin(arm_tag=arm_tag_right))\n\n        self.info[\"info\"] = {\n            \"{A}\": f\"071_can/base{self.object1_id}\",\n            \"{B}\": f\"062_plasticbox/base{self.plasticbox_id}\",\n            \"{C}\": f\"071_can/base{self.object2_id}\",\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 127,
+        "text": "def check_success(self):\n        plasticbox_functional_points_0 = self.plasticbox.get_functional_point(0)[0:2]\n        plasticbox_functional_points_1 = self.plasticbox.get_functional_point(1)[0:2]\n        dis1 = min(np.linalg.norm(self.object1.get_pose().p[0:2] - plasticbox_functional_points_0),\n                   np.linalg.norm(self.object1.get_pose().p[0:2] - plasticbox_functional_points_1))\n        dis2 = min(np.linalg.norm(self.object2.get_pose().p[0:2] - plasticbox_functional_points_0),\n                   np.linalg.norm(self.object2.get_pose().p[0:2] - plasticbox_functional_points_1))\n        threshold = 0.04\n        return dis1 < threshold and dis2 < threshold and self.is_left_gripper_open() and self.is_right_gripper_open()"
+      }
+    }
+  },
+  "place_can_basket": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard3/evaluation/code/third_party/RoboTwin/envs/place_can_basket.py",
+    "group": "transport_place",
+    "functions": {
+      "play_once": {
+        "line": 69,
+        "text": "def play_once(self):\n        # Grasp the can with the specified arm\n        self.move(self.grasp_actor(self.can, arm_tag=self.arm_tag, pre_grasp_dis=0.05))\n\n        # Determine the appropriate placement pose based on proximity to functional points of the basket\n        place_pose = self.get_arm_pose(arm_tag=self.arm_tag)\n        f0 = np.array(self.basket.get_functional_point(0))\n        f1 = np.array(self.basket.get_functional_point(1))\n        if np.linalg.norm(f0[:2] - place_pose[:2]) < np.linalg.norm(f1[:2] - place_pose[:2]):\n            place_pose = f0\n            place_pose[:2] = f0[:2]\n            place_pose[3:] = ((-1, 0, 0, 0) if self.arm_tag == \"left\" else (0.05, 0, 0, 0.99))\n        else:\n            place_pose = f1\n            place_pose[:2] = f1[:2]\n            place_pose[3:] = ((-1, 0, 0, 0) if self.arm_tag == \"left\" else (0.05, 0, 0, 0.99))\n\n        # Place the can at the selected position into the basket\n        self.move(\n            self.place_actor(\n                self.can,\n                arm_tag=self.arm_tag,\n                target_pose=place_pose,\n                dis=0.02,\n                is_open=False,\n                constrain=\"free\",\n            ))\n\n        # If planning was not successful before, change to another posture to place the can\n        if self.plan_success is False:\n            self.plan_success = True  # Try new way\n\n            # slightly change the place pose\n            place_pose[0] += -0.15 if self.arm_tag == \"left\" else 0.15\n            place_pose[2] += 0.15\n            # Move arm to adjusted placement pose\n            self.move(self.move_to_pose(arm_tag=self.arm_tag, target_pose=place_pose))\n            # Move down slightly\n            self.move(self.move_by_displacement(arm_tag=self.arm_tag, z=-0.1))\n            # Open the gripper to release the can\n            self.move(self.open_gripper(arm_tag=self.arm_tag))\n            # Return current arm to origin and grasp basket with opposite arm\n            self.move(\n                self.back_to_origin(arm_tag=self.arm_tag),\n                self.grasp_actor(self.basket, arm_tag=self.arm_tag.opposite, pre_grasp_dis=0.02),\n            )\n        else:\n            # Open the gripper to release the can\n            self.move(self.open_gripper(arm_tag=self.arm_tag))\n            # Move current arm upward to avoid collision\n            self.move(self.move_by_displacement(arm_tag=self.arm_tag, z=0.12))\n            # Return current arm to origin and grasp basket with opposite arm\n            self.move(\n                self.back_to_origin(arm_tag=self.arm_tag),\n                self.grasp_actor(self.basket, arm_tag=self.arm_tag.opposite, pre_grasp_dis=0.08),\n            )\n\n        # Close the opposite arm's gripper to firmly grasp the basket\n        self.move(self.close_gripper(arm_tag=self.arm_tag.opposite))\n        # Lift and slightly pull the basket inward\n        self.move(\n            self.move_by_displacement(arm_tag=self.arm_tag.opposite,\n                                      x=-0.02 if self.arm_tag.opposite == \"left\" else 0.02,\n                                      z=0.05))\n\n        self.info[\"info\"] = {\n            \"{A}\": f\"{self.can_name}/base{self.can_id}\",\n            \"{B}\": f\"{self.basket_name}/base{self.basket_id}\",\n            \"{a}\": str(self.arm_tag),\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 141,
+        "text": "def check_success(self):\n        can_p = self.can.get_pose().p\n        basket_p = self.basket.get_pose().p\n        basket_axis = (self.basket.get_pose().to_transformation_matrix()[:3, :3] @ np.array([[0, 1, 0]]).T)\n        can_contact_table = not self.check_actors_contact(\"071_can\", \"table\")\n        can_contact_basket = self.check_actors_contact(\"071_can\", \"110_basket\")\n        return (basket_p[2] - self.start_height > 0.02 and \\\n                can_p[2] - self.object_start_height > 0.02 and \\\n                np.dot(basket_axis.reshape(3), [0, 0, 1]) > 0.5 and \\\n                np.sum(np.sqrt(np.power(can_p - basket_p, 2))) < 0.15 and \\\n                can_contact_table and can_contact_basket)"
+      }
+    }
+  },
+  "shake_bottle_horizontally": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard3/evaluation/code/third_party/RoboTwin/envs/shake_bottle_horizontally.py",
+    "group": "shake",
+    "functions": {
+      "play_once": {
+        "line": 42,
+        "text": "def play_once(self):\n        # Determine which arm to use based on bottle position\n        arm_tag = ArmTag(\"right\" if self.bottle.get_pose().p[0] > 0 else \"left\")\n\n        # Grasp the bottle with specified pre-grasp distance\n        self.move(self.grasp_actor(self.bottle, arm_tag=arm_tag, pre_grasp_dis=0.1))\n\n        # Lift the bottle up while setting initial orientation (quaternion)\n        target_quat = [0.707, 0, 0, 0.707]\n        self.move(self.move_by_displacement(arm_tag=arm_tag, z=0.1, quat=target_quat))\n\n        # Rotate the bottle 90 degrees around y-axis (π/2)\n        y_rotation = t3d.euler.euler2quat(0, (np.pi / 2), 0)\n        rotated_q = t3d.quaternions.qmult(y_rotation, target_quat)\n        target_quat = [-rotated_q[1], rotated_q[0], rotated_q[3], -rotated_q[2]]\n        self.move(self.move_by_displacement(arm_tag=arm_tag, quat=target_quat))\n\n        # Prepare two quaternions for shaking motion\n        quat1 = deepcopy(target_quat)\n        quat2 = deepcopy(target_quat)\n        # First shake rotation: 157.5 degrees (7π/8) clockwise around y-axis\n        y_rotation = t3d.euler.euler2quat(0, (np.pi / 8) * 7, 0)\n        rotated_q = t3d.quaternions.qmult(y_rotation, quat1)\n        quat1 = [-rotated_q[1], rotated_q[0], rotated_q[3], -rotated_q[2]]\n\n        # Second shake rotation: 157.5 degrees (7π/8) counter-clockwise around y-axis\n        y_rotation = t3d.euler.euler2quat(0, -7 * (np.pi / 8), 0)\n        rotated_q = t3d.quaternions.qmult(y_rotation, quat2)\n        quat2 = [-rotated_q[1], rotated_q[0], rotated_q[3], -rotated_q[2]]\n        # Move up with first rotation\n        self.move(self.move_by_displacement(arm_tag=arm_tag, z=0., quat=quat1))\n        # Move down with opposite rotation\n        self.move(self.move_by_displacement(arm_tag=arm_tag, z=-0.03, quat=quat2))\n\n        # Perform shaking motion (up and down while rotating) three times\n        for _ in range(2):\n            # Move up with first rotation\n            self.move(self.move_by_displacement(arm_tag=arm_tag, z=0.05, quat=quat1))\n            # Move down with opposite rotation\n            self.move(self.move_by_displacement(arm_tag=arm_tag, z=-0.05, quat=quat2))\n\n        # Return to the orientation after initial tilt (before shaking)\n        self.move(self.move_by_displacement(arm_tag=arm_tag, quat=target_quat))\n\n        self.info[\"info\"] = {\n            \"{A}\": f\"001_bottle/base{self.bottle_id}\",\n            \"{a}\": str(arm_tag),\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 92,
+        "text": "def check_success(self):\n        bottle_pose = self.bottle.get_pose().p\n        return bottle_pose[2] > 0.8 + self.table_z_bias"
+      }
+    }
+  },
+  "place_empty_cup": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard3/evaluation/code/third_party/RoboTwin/envs/place_empty_cup.py",
+    "group": "transport_place",
+    "functions": {
+      "play_once": {
+        "line": 55,
+        "text": "def play_once(self):\n        # Get the current pose of the cup\n        cup_pose = self.cup.get_pose().p\n        # Determine which arm to use based on cup's x position (right if positive, left if negative)\n        arm_tag = ArmTag(\"right\" if cup_pose[0] > 0 else \"left\")\n\n        # Close the gripper to prepare for grasping\n        self.move(self.close_gripper(arm_tag, pos=0.6))\n        # Grasp the cup using the selected arm\n        self.move(\n            self.grasp_actor(\n                self.cup,\n                arm_tag,\n                pre_grasp_dis=0.1,\n                contact_point_id=[0, 2][int(arm_tag == \"left\")],\n            ))\n        # Lift the cup up by 0.08 meters along z-axis\n        self.move(self.move_by_displacement(arm_tag, z=0.08, move_axis=\"arm\"))\n\n        # Get coaster's functional point as target pose\n        target_pose = self.coaster.get_functional_point(0)\n        # Place the cup onto the coaster\n        self.move(self.place_actor(\n            self.cup,\n            arm_tag,\n            target_pose=target_pose,\n            functional_point_id=0,\n            pre_dis=0.05,\n        ))\n        # Lift the arm slightly (0.05m) after placing to avoid collision\n        self.move(self.move_by_displacement(arm_tag, z=0.05, move_axis=\"arm\"))\n\n        self.info[\"info\"] = {\"{A}\": \"021_cup/base0\", \"{B}\": \"019_coaster/base0\"}\n        return self.info"
+      },
+      "check_success": {
+        "line": 90,
+        "text": "def check_success(self):\n        # eps = [0.03, 0.03, 0.015]\n        eps = 0.035\n        cup_pose = self.cup.get_functional_point(0, \"pose\").p\n        coaster_pose = self.coaster.get_functional_point(0, \"pose\").p\n        return (\n            # np.all(np.abs(cup_pose - coaster_pose) < eps)\n            np.sum(pow(cup_pose[:2] - coaster_pose[:2], 2)) < eps**2 and abs(cup_pose[2] - coaster_pose[2]) < 0.015\n            and self.is_left_gripper_open() and self.is_right_gripper_open())"
+      }
+    }
+  },
+  "adjust_bottle": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard3/evaluation/code/third_party/RoboTwin/envs/adjust_bottle.py",
+    "group": "grasp_pose",
+    "functions": {
+      "play_once": {
+        "line": 36,
+        "text": "def play_once(self):\n        # Determine which arm to use based on qpose_tag (1 for right, else left)\n        arm_tag = ArmTag(\"right\" if self.qpose_tag == 1 else \"left\")\n        # Select target pose based on qpose_tag (right_target_pose or left_target_pose)\n        target_pose = (self.right_target_pose if self.qpose_tag == 1 else self.left_target_pose)\n\n        # Grasp the bottle with specified arm\n        self.move(self.grasp_actor(self.bottle, arm_tag=arm_tag, pre_grasp_dis=0.1))\n        # Move the arm upward by 0.1 meters along z-axis\n        self.move(self.move_by_displacement(arm_tag=arm_tag, z=0.1, move_axis=\"arm\"))\n        # Place the bottle at target pose (functional point 0) while keeping gripper closed\n        self.move(\n            self.place_actor(\n                self.bottle,\n                target_pose=target_pose,\n                arm_tag=arm_tag,\n                functional_point_id=0,\n                pre_dis=0.0,\n                is_open=False,\n            ))\n\n        self.info[\"info\"] = {\n            \"{A}\": f\"001_bottle/base{self.model_id}\",\n            \"{a}\": str(arm_tag),\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 63,
+        "text": "def check_success(self):\n        target_hight = 0.9\n        bottle_pose = self.bottle.get_functional_point(0)\n        return ((self.qpose_tag == 0 and bottle_pose[0] < -0.15) or\n                (self.qpose_tag == 1 and bottle_pose[0] > 0.15)) and bottle_pose[2] > target_hight"
+      }
+    }
+  },
+  "click_alarmclock": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard3/evaluation/code/third_party/RoboTwin/envs/click_alarmclock.py",
+    "group": "contact",
+    "functions": {
+      "play_once": {
+        "line": 42,
+        "text": "def play_once(self):\n        # Determine which arm to use based on alarm clock's position (right if positive x, left otherwise)\n        arm_tag = ArmTag(\"right\" if self.alarm.get_pose().p[0] > 0 else \"left\")\n    \n        # Move the gripper above the top center of the alarm clock and close the gripper to simulate a click\n        # Note: although the code structure resembles a grasp, it is used here to simulate a touch/click action\n        # You can adjust API parameters to move above the top button and close the gripper (similar to grasp_actor)\n        self.move((\n            ArmTag(arm_tag),\n            [\n                Action(\n                    arm_tag,\n                    \"move\",\n                    self.get_grasp_pose(self.alarm, pre_dis=0.1, contact_point_id=0, arm_tag=arm_tag)[:3] +\n                    [0.5, -0.5, 0.5, 0.5],\n                ),\n                Action(arm_tag, \"close\", target_gripper_pos=0.0),\n            ],\n        ))\n    \n        # Move the gripper downward to press the top button of the alarm clock\n        self.move(self.move_by_displacement(arm_tag, z=-0.065))\n        # Check whether the simulated click action was successful\n        self.check_success()\n    \n        # Move the gripper back to the original height (not lifting the alarm clock)\n        self.move(self.move_by_displacement(arm_tag, z=0.065))\n        # Optionally check success again\n        self.check_success()\n    \n        # Record information about the alarm clock and the arm used\n        self.info[\"info\"] = {\n            \"{A}\": f\"046_alarm-clock/base{self.alarmclock_id}\",\n            \"{a}\": str(arm_tag),\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 80,
+        "text": "def check_success(self):\n        if self.stage_success_tag:\n            return True\n        if not self.check_arm_function():\n            return False\n        alarm_pose = self.alarm.get_contact_point(0)[:3]\n        positions = self.get_gripper_actor_contact_position(\"046_alarm-clock\")\n        eps = [0.03, 0.03]\n        for position in positions:\n            if (np.all(np.abs(position[:2] - alarm_pose[:2]) < eps) and abs(position[2] - alarm_pose[2]) < 0.03):\n                self.stage_success_tag = True\n                return True\n        return False"
+      }
+    }
+  },
+  "move_can_pot": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard3/evaluation/code/third_party/RoboTwin/envs/move_can_pot.py",
+    "group": "transport_place",
+    "functions": {
+      "play_once": {
+        "line": 72,
+        "text": "def play_once(self):\n        arm_tag = self.arm_tag\n        # Grasp the can with specified pre-grasp distance\n        self.move(self.grasp_actor(self.can, arm_tag=arm_tag, pre_grasp_dis=0.05))\n        # Move the can backward and upward\n        self.move(self.move_by_displacement(arm_tag, y=-0.1, z=0.1))\n\n        # Place the can near the pot at calculated target pose\n        self.move(self.place_actor(\n            self.can,\n            target_pose=self.target_pose,\n            arm_tag=arm_tag,\n            pre_dis=0.05,\n            dis=0.0,\n        ))\n\n        self.info[\"info\"] = {\n            \"{A}\": f\"060_kitchenpot/base{self.pot_id}\",\n            \"{B}\": f\"105_sauce-can/base{self.can_id}\",\n            \"{a}\": str(arm_tag),\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 95,
+        "text": "def check_success(self):\n        pot_pose = self.pot.get_pose().p\n        can_pose = self.can.get_pose().p\n        can_pose_rpy = t3d.euler.quat2euler(self.can.get_pose().q)\n        x_rotate = can_pose_rpy[0] * 180 / np.pi\n        y_rotate = can_pose_rpy[1] * 180 / np.pi\n        eps = np.array([0.2, 0.035, 15, 15])\n        dis = (pot_pose[0] - can_pose[0] if self.arm_tag == \"left\" else can_pose[0] - pot_pose[0])\n        check = True if dis > 0 else False\n        return (np.all(np.array([\n            abs(dis),\n            np.abs(pot_pose[1] - can_pose[1]),\n            abs(x_rotate - 90),\n            abs(y_rotate),\n        ]) < eps) and check and can_pose[2] <= self.orig_z + 0.001 and self.robot.is_left_gripper_open()\n                and self.robot.is_right_gripper_open())"
+      }
+    }
+  },
+  "pick_diverse_bottles": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard3/evaluation/code/third_party/RoboTwin/envs/pick_diverse_bottles.py",
+    "group": "grasp_pose",
+    "functions": {
+      "play_once": {
+        "line": 49,
+        "text": "def play_once(self):\n        # Determine which arm to use for each bottle based on their x-coordinate position\n        bottle1_arm_tag = ArmTag(\"left\")\n        bottle2_arm_tag = ArmTag(\"right\")\n\n        # Grasp both bottles simultaneously with their respective arms\n        self.move(\n            self.grasp_actor(self.bottle1, arm_tag=bottle1_arm_tag, pre_grasp_dis=0.08),\n            self.grasp_actor(self.bottle2, arm_tag=bottle2_arm_tag, pre_grasp_dis=0.08),\n        )\n\n        # Lift both bottles up simultaneously\n        self.move(\n            self.move_by_displacement(arm_tag=bottle1_arm_tag, z=0.1),\n            self.move_by_displacement(arm_tag=bottle2_arm_tag, z=0.1),\n        )\n\n        # Place both bottles to their target positions simultaneously\n        self.move(\n            self.place_actor(\n                self.bottle1,\n                target_pose=self.left_target_pose,\n                arm_tag=bottle1_arm_tag,\n                functional_point_id=0,\n                pre_dis=0.0,\n                dis=0.0,\n                is_open=False,\n            ),\n            self.place_actor(\n                self.bottle2,\n                target_pose=self.right_target_pose,\n                arm_tag=bottle2_arm_tag,\n                functional_point_id=0,\n                pre_dis=0.0,\n                dis=0.0,\n                is_open=False,\n            ),\n        )\n\n        self.info[\"info\"] = {\n            \"{A}\": f\"001_bottle/base{self.bottle1_id}\",\n            \"{B}\": f\"001_bottle/base{self.bottle2_id}\",\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 94,
+        "text": "def check_success(self):\n        bottle1_target = self.left_target_pose[:2]\n        bottle2_target = self.right_target_pose[:2]\n        eps = 0.1\n        bottle1_pose = self.bottle1.get_functional_point(0)\n        bottle2_pose = self.bottle2.get_functional_point(0)\n        if bottle1_pose[2] < 0.78 or bottle2_pose[2] < 0.78:\n            self.actor_pose = False\n        return (abs(bottle1_pose[0] - bottle1_target[0]) < eps and abs(bottle1_pose[1] - bottle1_target[1]) < eps\n                and bottle1_pose[2] > 0.89 and abs(bottle2_pose[0] - bottle2_target[0]) < eps\n                and abs(bottle2_pose[1] - bottle2_target[1]) < eps and bottle2_pose[2] > 0.89)"
+      }
+    }
+  },
+  "place_container_plate": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard3/evaluation/code/third_party/RoboTwin/envs/place_container_plate.py",
+    "group": "transport_place",
+    "functions": {
+      "play_once": {
+        "line": 55,
+        "text": "def play_once(self):\n        # Get container's position to determine which arm to use\n        container_pose = self.container.get_pose().p\n        # Select arm based on container's x position (right if positive, left if negative)\n        arm_tag = ArmTag(\"right\" if container_pose[0] > 0 else \"left\")\n\n        # Grasp the container using selected arm with specific contact point\n        self.move(\n            self.grasp_actor(\n                self.container,\n                arm_tag=arm_tag,\n                contact_point_id=[0, 2][int(arm_tag == \"left\")],\n                pre_grasp_dis=0.1,\n            ))\n        # Lift the container up by 0.1m along z-axis\n        self.move(self.move_by_displacement(arm_tag, z=0.1, move_axis=\"arm\"))\n\n        # Place the container onto the plate's functional point\n        self.move(\n            self.place_actor(\n                self.container,\n                target_pose=self.plate.get_functional_point(0),\n                arm_tag=arm_tag,\n                functional_point_id=0,\n                pre_dis=0.12,\n                dis=0.03,\n            ))\n        # Move the arm up by 0.1m after placing\n        self.move(self.move_by_displacement(arm_tag, z=0.08, move_axis=\"arm\"))\n\n        # Record information about the objects and arm used\n        self.info[\"info\"] = {\n            \"{A}\": f\"003_plate/base{self.plate_id}\",\n            \"{B}\": f\"{self.actor_name}/base{self.container_id}\",\n            \"{a}\": str(arm_tag),\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 93,
+        "text": "def check_success(self):\n        container_pose = self.container.get_pose().p\n        target_pose = self.plate.get_pose().p\n        eps = np.array([0.05, 0.05, 0.03])\n        return (np.all(abs(container_pose[:3] - target_pose) < eps) and self.is_left_gripper_open()\n                and self.is_right_gripper_open())"
+      }
+    }
+  },
+  "place_object_stand": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard3/evaluation/code/third_party/RoboTwin/envs/place_object_stand.py",
+    "group": "transport_place",
+    "functions": {
+      "play_once": {
+        "line": 104,
+        "text": "def play_once(self):\n        # Determine which arm to use based on object's x position\n        arm_tag = ArmTag(\"right\" if self.object.get_pose().p[0] > 0 else \"left\")\n\n        # Grasp the object with specified arm\n        self.move(self.grasp_actor(self.object, arm_tag=arm_tag, pre_grasp_dis=0.1))\n        # Lift the object up by 0.06 meters in z-direction\n        self.move(self.move_by_displacement(arm_tag=arm_tag, z=0.06))\n\n        # Get the target pose from display stand's functional point\n        displaystand_pose = self.displaystand.get_functional_point(0)\n\n        # Place the object onto the display stand with free constraint\n        self.move(\n            self.place_actor(\n                self.object,\n                arm_tag=arm_tag,\n                target_pose=displaystand_pose,\n                constrain=\"free\",\n                pre_dis=0.07,\n            ))\n\n        # Store information about the objects and arm used in the info dictionary\n        self.info[\"info\"] = {\n            \"{A}\": f\"{self.selected_modelname}/base{self.selected_model_id}\",\n            \"{B}\": f\"074_displaystand/base{self.displaystand_id}\",\n            \"{a}\": str(arm_tag),\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 134,
+        "text": "def check_success(self):\n        object_pose = self.object.get_pose().p\n        displaystand_pose = self.displaystand.get_pose().p\n        eps1 = 0.03\n        return (np.all(abs(object_pose[:2] - displaystand_pose[:2]) < np.array([eps1, eps1]))\n                and self.robot.is_left_gripper_open() and self.robot.is_right_gripper_open())"
+      }
+    }
+  },
+  "blocks_ranking_size": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard4/evaluation/code/third_party/RoboTwin/envs/blocks_ranking_size.py",
+    "group": "stack_rank",
+    "functions": {
+      "play_once": {
+        "line": 101,
+        "text": "def play_once(self):\n        # Initialize last gripper state\n        self.last_gripper = None\n\n        # Pick and place blocks in reverse order (3, 2, 1)\n        arm_tag3 = self.pick_and_place_block(self.block3, self.block3_target_pose)\n        arm_tag2 = self.pick_and_place_block(self.block2, self.block2_target_pose)\n        arm_tag1 = self.pick_and_place_block(self.block1, self.block1_target_pose)\n\n        self.info[\"info\"] = {\n            \"{A}\": \"large block\",\n            \"{B}\": \"medium block\",\n            \"{C}\": \"small block\",\n            \"{a}\": arm_tag1,\n            \"{b}\": arm_tag2,\n            \"{c}\": arm_tag3,\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 149,
+        "text": "def check_success(self):\n        block1_pose = self.block1.get_pose().p\n        block2_pose = self.block2.get_pose().p\n        block3_pose = self.block3.get_pose().p\n\n        eps = [0.13, 0.03]\n\n        return (np.all(abs(block1_pose[:2] - block2_pose[:2]) < eps)\n                and np.all(abs(block2_pose[:2] - block3_pose[:2]) < eps) and block1_pose[0] < block2_pose[0]\n                and block2_pose[0] < block3_pose[0] and self.is_left_gripper_open() and self.is_right_gripper_open())"
+      }
+    }
+  },
+  "stack_bowls_three": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard4/evaluation/code/third_party/RoboTwin/envs/stack_bowls_three.py",
+    "group": "stack_rank",
+    "functions": {
+      "play_once": {
+        "line": 94,
+        "text": "def play_once(self):\n        # Initialize last arm used to None\n        self.las_arm = None\n\n        # Move bowl1 to position [0, -0.1, 0.76]\n        self.move_bowl(self.bowl1, self.bowl1_target_pose)\n        # Move bowl2 to be 0.05m above bowl1's position\n        self.move_bowl(self.bowl2, self.bowl1.get_pose().p + [0, 0, 0.05])\n        # Move bowl3 to be 0.05m above bowl2's position\n        self.move_bowl(self.bowl3, self.bowl2.get_pose().p + [0, 0, 0.05])\n\n        self.info[\"info\"] = {\"{A}\": f\"002_bowl/base3\"}\n        return self.info"
+      },
+      "check_success": {
+        "line": 108,
+        "text": "def check_success(self):\n        bowl1_pose = self.bowl1.get_pose().p\n        bowl2_pose = self.bowl2.get_pose().p\n        bowl3_pose = self.bowl3.get_pose().p\n        bowl1_pose, bowl2_pose, bowl3_pose = sorted([bowl1_pose, bowl2_pose, bowl3_pose], key=lambda x: x[2])\n        target_height = [\n            0.74 + self.table_z_bias,\n            0.77 + self.table_z_bias,\n            0.81 + self.table_z_bias,\n        ]\n        eps = 0.02\n        eps2 = 0.04\n        return (np.all(abs(bowl1_pose[:2] - bowl2_pose[:2]) < eps2)\n                and np.all(abs(bowl2_pose[:2] - bowl3_pose[:2]) < eps2)\n                and np.all(np.array([bowl1_pose[2], bowl2_pose[2], bowl3_pose[2]]) - target_height < eps)\n                and self.is_left_gripper_open() and self.is_right_gripper_open())"
+      }
+    }
+  },
+  "stack_blocks_two": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard4/evaluation/code/third_party/RoboTwin/envs/stack_blocks_two.py",
+    "group": "stack_rank",
+    "functions": {
+      "play_once": {
+        "line": 62,
+        "text": "def play_once(self):\n        # Initialize tracking variables for gripper and actor\n        self.last_gripper = None\n        self.last_actor = None\n\n        # Pick and place the first block (block1) and get its arm tag\n        arm_tag1 = self.pick_and_place_block(self.block1)\n        # Pick and place the second block (block2) and get its arm tag\n        arm_tag2 = self.pick_and_place_block(self.block2)\n\n        # Store information about the blocks and their associated arms\n        self.info[\"info\"] = {\n            \"{A}\": \"red block\",\n            \"{B}\": \"green block\",\n            \"{a}\": arm_tag1,\n            \"{b}\": arm_tag2,\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 116,
+        "text": "def check_success(self):\n        block1_pose = self.block1.get_pose().p\n        block2_pose = self.block2.get_pose().p\n        eps = [0.025, 0.025, 0.012]\n\n        return (np.all(abs(block2_pose - np.array(block1_pose[:2].tolist() + [block1_pose[2] + 0.05])) < eps)\n                and self.is_left_gripper_open() and self.is_right_gripper_open())"
+      }
+    }
+  },
+  "place_object_basket": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard4/evaluation/code/third_party/RoboTwin/envs/place_object_basket.py",
+    "group": "transport_place",
+    "functions": {
+      "play_once": {
+        "line": 71,
+        "text": "def play_once(self):\n        # Grasp the toy car\n        self.move(self.grasp_actor(self.object, arm_tag=self.arm_tag))\n\n        # Lift the toy car up\n        self.move(self.move_by_displacement(arm_tag=self.arm_tag, z=0.15))\n\n        # Get functional points of basket for placing\n        f0 = np.array(self.basket.get_functional_point(0))\n        f1 = np.array(self.basket.get_functional_point(1))\n        place_pose = (f0 if np.linalg.norm(f0[:2] - self.object.get_pose().p[:2])\n                      < np.linalg.norm(f1[:2] - self.object.get_pose().p[:2]) else f1)\n        place_pose[:2] = f0[:2] if place_pose is f0 else f1[:2]\n        place_pose[3:] = (-1, 0, 0, 0) if self.arm_tag == \"left\" else (0.05, 0, 0, 0.99)\n\n        # Place the toy car in the basket\n        self.move(self.place_actor(\n            self.object,\n            arm_tag=self.arm_tag,\n            target_pose=place_pose,\n            dis=0.02,\n            is_open=False,\n        ))\n\n        if not self.plan_success:\n            self.plan_success = True  # Try new way\n            # Move up and away (recovery motion when plan fails)\n            place_pose[0] += -0.15 if self.arm_tag == \"left\" else 0.15\n            place_pose[2] += 0.15\n            self.move(self.move_to_pose(arm_tag=self.arm_tag, target_pose=place_pose))\n\n            # Lower down (recovery motion when plan fails)\n            place_pose[2] -= 0.05\n            self.move(self.move_to_pose(arm_tag=self.arm_tag, target_pose=place_pose))\n\n            # Open gripper to release object\n            self.move(self.open_gripper(arm_tag=self.arm_tag))\n\n            # Move arm away and grasp the basket with opposite arm (recovery strategy)\n            self.move(\n                self.back_to_origin(arm_tag=self.arm_tag),\n                self.grasp_actor(self.basket, arm_tag=self.arm_tag.opposite, pre_grasp_dis=0.02),\n            )\n        else:\n            # Open gripper to release object\n            self.move(self.open_gripper(arm_tag=self.arm_tag))\n            # lift arm up, to avoid collision with the basket\n            self.move(self.move_by_displacement(arm_tag=self.arm_tag, z=0.08))\n            # Move arm away and grasp the basket with opposite arm\n            self.move(\n                self.back_to_origin(arm_tag=self.arm_tag),\n                self.grasp_actor(self.basket, arm_tag=self.arm_tag.opposite, pre_grasp_dis=0.08),\n            )\n\n        # Lift basket a bit after grasping\n        self.move(\n            self.move_by_displacement(\n                arm_tag=self.arm_tag.opposite,\n                x=0.05 if self.arm_tag.opposite == \"right\" else -0.05,\n                z=0.05,\n            ))\n\n        self.info[\"info\"] = {\n            \"{A}\": f\"{self.object_name}/base{self.object_id}\",\n            \"{B}\": f\"{self.basket_name}/base{self.basket_id}\",\n            \"{a}\": str(self.arm_tag),\n            \"{b}\": str(self.arm_tag.opposite),\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 141,
+        "text": "def check_success(self):\n        toy_p = self.object.get_pose().p\n        basket_p = self.basket.get_pose().p\n        basket_axis = (self.basket.get_pose().to_transformation_matrix()[:3, :3] @ np.array([[0, 1, 0]]).T)\n        obj_contact_table = not self.check_actors_contact(self.object_name, \"table\")\n        obj_contact_basket = self.check_actors_contact(self.object_name, self.basket_name)\n        return (basket_p[2] - self.start_height > 0.02 and \\\n                toy_p[2] - self.object_start_height > 0.02 and \\\n                np.dot(basket_axis.reshape(3), [0, 0, 1]) > 0.5 and \\\n                np.sum(np.sqrt((toy_p - basket_p)**2)) < 0.15 and \\\n                obj_contact_table and obj_contact_basket)"
+      }
+    }
+  },
+  "dump_bin_bigbin": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard4/evaluation/code/third_party/RoboTwin/envs/dump_bin_bigbin.py",
+    "group": "pour",
+    "functions": {
+      "play_once": {
+        "line": 92,
+        "text": "def play_once(self):\n        # Get deskbin's current position\n        deskbin_pose = self.deskbin.get_pose().p\n        # Determine which arm to use for grasping based on deskbin's position\n        grasp_deskbin_arm_tag = ArmTag(\"left\" if deskbin_pose[0] < 0 else \"right\")\n        # Always use left arm for placing\n        place_deskbin_arm_tag = ArmTag(\"left\")\n\n        if grasp_deskbin_arm_tag == \"right\":\n            # Grasp the deskbin with right arm\n            self.move(\n                self.grasp_actor(\n                    self.deskbin,\n                    arm_tag=grasp_deskbin_arm_tag,\n                    pre_grasp_dis=0.08,\n                    contact_point_id=3,\n                ))\n            # Lift the deskbin up\n            self.move(self.move_by_displacement(grasp_deskbin_arm_tag, z=0.08, move_axis=\"arm\"))\n            # Place the deskbin at target pose\n            self.move(\n                self.place_actor(\n                    self.deskbin,\n                    target_pose=self.middle_pose,\n                    arm_tag=grasp_deskbin_arm_tag,\n                    pre_dis=0.08,\n                    dis=0.01,\n                ))\n            # Move arm up after placing\n            self.move(self.move_by_displacement(grasp_deskbin_arm_tag, z=0.1, move_axis=\"arm\"))\n            # Return right arm to origin while simultaneously grasping with left arm\n            self.move(\n                self.back_to_origin(grasp_deskbin_arm_tag),\n                self.grasp_actor(\n                    self.deskbin,\n                    arm_tag=place_deskbin_arm_tag,\n                    pre_grasp_dis=0.08,\n                    contact_point_id=1,\n                ),\n            )\n        else:\n            # If deskbin is on left side, directly grasp with left arm\n            self.move(\n                self.grasp_actor(\n                    self.deskbin,\n                    arm_tag=place_deskbin_arm_tag,\n                    pre_grasp_dis=0.08,\n                    contact_point_id=1,\n                ))\n\n        # Lift the deskbin with left arm\n        self.move(self.move_by_displacement(arm_tag=place_deskbin_arm_tag, z=0.08, move_axis=\"arm\"))\n        # Perform shaking motion 3 times\n        for i in range(3):\n            self.move(self.pour_actions)\n        # Delay for 6 seconds\n        self.delay(6)\n\n        self.info[\"info\"] = {\"{A}\": f\"063_tabletrashbin/base{self.deskbin_id}\"}\n        return self.info"
+      },
+      "check_success": {
+        "line": 153,
+        "text": "def check_success(self):\n        deskbin_pose = self.deskbin.get_pose().p\n        if deskbin_pose[2] < 1:\n            return False\n        for i in range(self.garbage_num):\n            pose = self.sphere_lst[i].get_pose().p\n            if pose[2] >= 0.13 and pose[2] <= 0.25:\n                continue\n            return False\n        return True"
+      }
+    }
+  },
+  "place_dual_shoes": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard4/evaluation/code/third_party/RoboTwin/envs/place_dual_shoes.py",
+    "group": "transport_place",
+    "functions": {
+      "play_once": {
+        "line": 90,
+        "text": "def play_once(self):\n        left_arm_tag = ArmTag(\"left\")\n        right_arm_tag = ArmTag(\"right\")\n        # Grasp both left and right shoes simultaneously\n        self.move(\n            self.grasp_actor(self.left_shoe, arm_tag=left_arm_tag, pre_grasp_dis=0.1),\n            self.grasp_actor(self.right_shoe, arm_tag=right_arm_tag, pre_grasp_dis=0.1),\n        )\n        # Lift both shoes up simultaneously\n        self.move(\n            self.move_by_displacement(left_arm_tag, z=0.15),\n            self.move_by_displacement(right_arm_tag, z=0.15),\n        )\n        # Get target positions for placing shoes in the shoe box\n        left_target = self.shoe_box.get_functional_point(0)\n        right_target = self.shoe_box.get_functional_point(1)\n        # Prepare place actions for both shoes\n        left_place_pose = self.place_actor(\n            self.left_shoe,\n            target_pose=left_target,\n            arm_tag=left_arm_tag,\n            functional_point_id=0,\n            pre_dis=0.07,\n            dis=0.02,\n            constrain=\"align\",\n        )\n        right_place_pose = self.place_actor(\n            self.right_shoe,\n            target_pose=right_target,\n            arm_tag=right_arm_tag,\n            functional_point_id=0,\n            pre_dis=0.07,\n            dis=0.02,\n            constrain=\"align\",\n        )\n        # Place left shoe while moving right arm to prepare for placement\n        self.move(\n            left_place_pose,\n            self.move_by_displacement(right_arm_tag, x=0.1, y=-0.05, quat=GRASP_DIRECTION_DIC[\"top_down\"]),\n        )\n        # Return left arm to origin while placing right shoe\n        self.move(self.back_to_origin(left_arm_tag), right_place_pose)\n\n        self.delay(3)\n\n        self.info[\"info\"] = {\n            \"{A}\": f\"041_shoe/base{self.shoe_id}\",\n            \"{B}\": f\"007_shoe-box/base0\",\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 141,
+        "text": "def check_success(self):\n        left_shoe_pose_p = np.array(self.left_shoe.get_pose().p)\n        left_shoe_pose_q = np.array(self.left_shoe.get_pose().q)\n        right_shoe_pose_p = np.array(self.right_shoe.get_pose().p)\n        right_shoe_pose_q = np.array(self.right_shoe.get_pose().q)\n        if left_shoe_pose_q[0] < 0:\n            left_shoe_pose_q *= -1\n        if right_shoe_pose_q[0] < 0:\n            right_shoe_pose_q *= -1\n        target_pose_p = np.array([0, -0.13])\n        target_pose_q = np.array([0.5, 0.5, -0.5, -0.5])\n        eps = np.array([0.05, 0.05, 0.07, 0.07, 0.07, 0.07])\n        return (np.all(abs(left_shoe_pose_p[:2] - (target_pose_p - [0, 0.04])) < eps[:2])\n                and np.all(abs(left_shoe_pose_q - target_pose_q) < eps[-4:])\n                and np.all(abs(right_shoe_pose_p[:2] - (target_pose_p + [0, 0.04])) < eps[:2])\n                and np.all(abs(right_shoe_pose_q - target_pose_q) < eps[-4:])\n                and abs(left_shoe_pose_p[2] - (self.shoe_box.get_pose().p[2] + 0.01)) < 0.03\n                and abs(right_shoe_pose_p[2] - (self.shoe_box.get_pose().p[2] + 0.01)) < 0.03\n                and self.is_left_gripper_open() and self.is_right_gripper_open())"
+      }
+    }
+  },
+  "beat_block_hammer": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard4/evaluation/code/third_party/RoboTwin/envs/beat_block_hammer.py",
+    "group": "tool",
+    "functions": {
+      "play_once": {
+        "line": 56,
+        "text": "def play_once(self):\n        # Get the position of the block's functional point\n        block_pose = self.block.get_functional_point(0, \"pose\").p\n        # Determine which arm to use based on block position (left if block is on left side, else right)\n        arm_tag = ArmTag(\"left\" if block_pose[0] < 0 else \"right\")\n\n        # Grasp the hammer with the selected arm\n        self.move(self.grasp_actor(self.hammer, arm_tag=arm_tag, pre_grasp_dis=0.12, grasp_dis=0.01))\n        # Move the hammer upwards\n        self.move(self.move_by_displacement(arm_tag, z=0.07, move_axis=\"arm\"))\n\n        # Place the hammer on the block's functional point (position 1)\n        self.move(\n            self.place_actor(\n                self.hammer,\n                target_pose=self.block.get_functional_point(1, \"pose\"),\n                arm_tag=arm_tag,\n                functional_point_id=0,\n                pre_dis=0.06,\n                dis=0,\n                is_open=False,\n            ))\n\n        self.info[\"info\"] = {\"{A}\": \"020_hammer/base0\", \"{a}\": str(arm_tag)}\n        return self.info"
+      },
+      "check_success": {
+        "line": 82,
+        "text": "def check_success(self):\n        hammer_target_pose = self.hammer.get_functional_point(0, \"pose\").p\n        block_pose = self.block.get_functional_point(1, \"pose\").p\n        eps = np.array([0.02, 0.02])\n        return np.all(abs(hammer_target_pose[:2] - block_pose[:2]) < eps) and self.check_actors_contact(\n            self.hammer.get_name(), self.block.get_name())"
+      }
+    }
+  },
+  "click_bell": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard4/evaluation/code/third_party/RoboTwin/envs/click_bell.py",
+    "group": "contact",
+    "functions": {
+      "play_once": {
+        "line": 39,
+        "text": "def play_once(self):\n        # Choose the arm to use: right arm if the bell is on the right side (positive x), left otherwise\n        arm_tag = ArmTag(\"right\" if self.bell.get_pose().p[0] > 0 else \"left\")\n    \n        # Move the gripper above the top center of the bell and close the gripper to simulate a click\n        # Note: grasp_actor here is not used to grasp the bell, but to simulate a touch/click action\n        # You must use the same pre_grasp_dis and grasp_dis values as in the click_bell task\n        self.move(self.grasp_actor(\n            self.bell,\n            arm_tag=arm_tag,\n            pre_grasp_dis=0.1,\n            grasp_dis=0.1,\n            contact_point_id=0,  # Targeting the bell's top center\n        ))\n    \n        # Move the gripper downward to touch the top center of the bell\n        self.move(self.move_by_displacement(arm_tag, z=-0.045))\n    \n        # Check whether the simulated click action was successful\n        self.check_success()\n    \n        # Move the gripper back up to the original position (no need to lift or grasp the bell)\n        self.move(self.move_by_displacement(arm_tag, z=0.045))\n    \n        # Check success again if needed (optional, based on your task logic)\n        self.check_success()\n    \n        # Record which bell and arm were used in the info dictionary\n        self.info[\"info\"] = {\"{A}\": f\"050_bell/base{self.bell_id}\", \"{a}\": str(arm_tag)}\n        return self.info"
+      },
+      "check_success": {
+        "line": 71,
+        "text": "def check_success(self):\n        if self.stage_success_tag:\n            return True\n        if not self.check_arm_function():\n            return False\n        bell_pose = self.bell.get_contact_point(0)[:3]\n        positions = self.get_gripper_actor_contact_position(\"050_bell\")\n        eps = [0.025, 0.025]\n        for position in positions:\n            if (np.all(np.abs(position[:2] - bell_pose[:2]) < eps) and abs(position[2] - bell_pose[2]) < 0.03):\n                self.stage_success_tag = True\n                return True\n        return False"
+      }
+    }
+  },
+  "move_pillbottle_pad": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard4/evaluation/code/third_party/RoboTwin/envs/move_pillbottle_pad.py",
+    "group": "transport_place",
+    "functions": {
+      "play_once": {
+        "line": 68,
+        "text": "def play_once(self):\n        # Determine which arm to use based on pillbottle's position (right if on right side, left otherwise)\n        arm_tag = ArmTag(\"right\" if self.pillbottle.get_pose().p[0] > 0 else \"left\")\n\n        # Grasp the pillbottle\n        self.move(self.grasp_actor(self.pillbottle, arm_tag=arm_tag, pre_grasp_dis=0.06, gripper_pos=0))\n\n        # Lift up the pillbottle by 0.1 meters in z-axis\n        self.move(self.move_by_displacement(arm_tag=arm_tag, z=0.05))\n\n        # Get the target pose for placing the pillbottle\n        target_pose = self.pad.get_functional_point(1)\n        # Place the pillbottle at the target pose\n        self.move(\n            self.place_actor(self.pillbottle,\n                             arm_tag=arm_tag,\n                             target_pose=target_pose,\n                             pre_dis=0.05,\n                             dis=0,\n                             functional_point_id=0,\n                             pre_dis_axis='fp'))\n\n        self.info[\"info\"] = {\n            \"{A}\": f\"080_pillbottle/base{self.pillbottle_id}\",\n            \"{a}\": str(arm_tag),\n        }\n\n        return self.info"
+      },
+      "check_success": {
+        "line": 97,
+        "text": "def check_success(self):\n        pillbottle_pos = self.pillbottle.get_pose().p\n        target_pos = self.pad.get_pose().p\n        eps1 = 0.03\n        return (np.all(abs(pillbottle_pos[:2] - target_pos[:2]) < np.array([eps1, eps1]))\n                and np.abs(self.pillbottle.get_pose().p[2] - (0.741 + self.table_z_bias)) < 0.005\n                and self.robot.is_left_gripper_open() and self.robot.is_right_gripper_open())"
+      }
+    }
+  },
+  "pick_dual_bottles": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard4/evaluation/code/third_party/RoboTwin/envs/pick_dual_bottles.py",
+    "group": "grasp_pose",
+    "functions": {
+      "play_once": {
+        "line": 50,
+        "text": "def play_once(self):\n        # Determine which arm to use for each bottle based on their x-coordinate position\n        bottle1_arm_tag = ArmTag(\"left\")\n        bottle2_arm_tag = ArmTag(\"right\")\n\n        # Simultaneously grasp both bottles with their respective arms\n        self.move(\n            self.grasp_actor(self.bottle1, arm_tag=bottle1_arm_tag, pre_grasp_dis=0.08),\n            self.grasp_actor(self.bottle2, arm_tag=bottle2_arm_tag, pre_grasp_dis=0.08),\n        )\n\n        # Simultaneously lift both bottles up by 0.1 meters\n        self.move(\n            self.move_by_displacement(arm_tag=bottle1_arm_tag, z=0.1),\n            self.move_by_displacement(arm_tag=bottle2_arm_tag, z=0.1),\n        )\n\n        # Simultaneously place both bottles at their target positions\n        self.move(\n            self.place_actor(\n                self.bottle1,\n                target_pose=self.left_target_pose,\n                arm_tag=bottle1_arm_tag,\n                functional_point_id=0,\n                pre_dis=0.0,\n                dis=0.0,\n                is_open=False,\n            ),\n            self.place_actor(\n                self.bottle2,\n                target_pose=self.right_target_pose,\n                arm_tag=bottle2_arm_tag,\n                functional_point_id=0,\n                pre_dis=0.0,\n                dis=0.0,\n                is_open=False,\n            ),\n        )\n\n        self.info[\"info\"] = {\"{A}\": f\"001_bottle/base13\", \"{B}\": f\"001_bottle/base16\"}\n        return self.info"
+      },
+      "check_success": {
+        "line": 92,
+        "text": "def check_success(self):\n        bottle1_target = self.left_target_pose[:2]\n        bottle2_target = self.right_target_pose[:2]\n        eps = 0.1\n        bottle1_pose = self.bottle1.get_functional_point(0)\n        bottle2_pose = self.bottle2.get_functional_point(0)\n        if bottle1_pose[2] < 0.78 or bottle2_pose[2] < 0.78:\n            self.actor_pose = False\n        return (abs(bottle1_pose[0] - bottle1_target[0]) < eps and abs(bottle1_pose[1] - bottle1_target[1]) < eps\n                and bottle1_pose[2] > 0.89 and abs(bottle2_pose[0] - bottle2_target[0]) < eps\n                and abs(bottle2_pose[1] - bottle2_target[1]) < eps and bottle2_pose[2] > 0.89)"
+      }
+    }
+  },
+  "place_fan": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard4/evaluation/code/third_party/RoboTwin/envs/place_fan.py",
+    "group": "transport_place",
+    "functions": {
+      "play_once": {
+        "line": 89,
+        "text": "def play_once(self):\n        # Determine which arm is closer to the object based on x-coordinate of the fan's position\n        arm_tag = ArmTag(\"right\" if self.fan.get_pose().p[0] > 0 else \"left\")\n\n        # Grasp the fan with the selected arm\n        self.move(self.grasp_actor(self.fan, arm_tag=arm_tag, pre_grasp_dis=0.05))\n        # Lift the fan slightly after grasping\n        self.move(self.move_by_displacement(arm_tag=arm_tag, z=0.05))\n\n        # Place the fan onto the pad with alignment constraint along specified axes\n        self.move(\n            self.place_actor(\n                self.fan,\n                arm_tag=arm_tag,\n                target_pose=self.target_pose,\n                constrain=\"align\",\n                pre_dis=0.04,\n                dis=0.005,\n            ))\n\n        self.info[\"info\"] = {\n            \"{A}\": f\"099_fan/base{self.fan_id}\",\n            \"{B}\": self.color_name,\n            \"{a}\": str(arm_tag),\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 116,
+        "text": "def check_success(self):\n        fan_qpose = self.fan.get_pose().q\n        fan_pose = self.fan.get_pose().p\n\n        target_pose = self.target_pose[:3]\n        target_qpose = np.array([0.707, 0.707, 0.0, 0.0])\n\n        if fan_qpose[0] < 0:\n            fan_qpose *= -1\n\n        eps = np.array([0.05, 0.05, 0.05, 0.05])\n\n        return (np.all(abs(fan_qpose - target_qpose) < eps[-4:]) and self.robot.is_left_gripper_open()\n                and self.robot.is_right_gripper_open()) and (np.all(abs(fan_pose - target_pose) < np.array([0.04, 0.04, 0.04])))"
+      }
+    }
+  },
+  "place_phone_stand": {
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard4/evaluation/code/third_party/RoboTwin/envs/place_phone_stand.py",
+    "group": "transport_place",
+    "functions": {
+      "play_once": {
+        "line": 71,
+        "text": "def play_once(self):\n        # Determine which arm to use based on phone's position (left if phone is on left side, else right)\n        arm_tag = ArmTag(\"left\" if self.phone.get_pose().p[0] < 0 else \"right\")\n\n        # Grasp the phone with specified arm\n        self.move(self.grasp_actor(self.phone, arm_tag=arm_tag, pre_grasp_dis=0.08))\n\n        # Get stand's functional point as target for placement\n        stand_func_pose = self.stand.get_functional_point(0)\n\n        # Place the phone onto the stand's functional point with alignment constraint\n        self.move(\n            self.place_actor(\n                self.phone,\n                arm_tag=arm_tag,\n                target_pose=stand_func_pose,\n                functional_point_id=0,\n                dis=0,\n                constrain=\"align\",\n            ))\n\n        self.info[\"info\"] = {\n            \"{A}\": f\"077_phone/base{self.phone_id}\",\n            \"{B}\": f\"078_phonestand/base{self.stand_id}\",\n            \"{a}\": str(arm_tag),\n        }\n        return self.info"
+      },
+      "check_success": {
+        "line": 99,
+        "text": "def check_success(self):\n        phone_func_pose = np.array(self.phone.get_functional_point(0))\n        stand_func_pose = np.array(self.stand.get_functional_point(0))\n        eps = np.array([0.045, 0.04, 0.04])\n        return (np.all(np.abs(phone_func_pose - stand_func_pose)[:3] < eps) and self.is_left_gripper_open()\n                and self.is_right_gripper_open())"
+      }
+    }
+  }
+}

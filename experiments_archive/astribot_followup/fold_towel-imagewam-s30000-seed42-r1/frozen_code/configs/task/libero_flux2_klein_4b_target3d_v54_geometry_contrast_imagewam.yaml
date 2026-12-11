@@ -1,0 +1,20 @@
+# @package _global_
+
+defaults:
+  - libero_flux2_klein_4b_target3d_v51_residual_imagewam
+  - override /model: target3d_v54_geometry_contrast_imagewam_flux2_klein_4b
+  - _self_
+
+
+batch_size: 6
+gradient_accumulation_steps: 1
+target_action_learning_rate: 1.0e-4
+target_learning_rate: 1.0e-4
+log_window_aggregation_enabled: true
+
+wandb:
+  enabled: false
+  name: libero_flux2_klein_4b_target3d_v54_geometry_contrast
+
+tensorboard:
+  enabled: false

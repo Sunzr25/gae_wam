@@ -1,0 +1,29 @@
+{
+  "source": {
+    "profile": "pack_gift",
+    "root": "/data/user/mask3dimagewam/data/astribot_four_tasks_full_v1/sources/pack_gift/root-000",
+    "episode_index": 18,
+    "global_episode": 18,
+    "frames": 332,
+    "task": "Pack the gift to gift box",
+    "root_index": 0,
+    "original_root": "/data/user/lumo1-sft/pack_gift/20251022_Takeout_box_New_s1_10",
+    "split": "validation",
+    "rgb_file": "validation/root000_episode000018_rgb.npy",
+    "state_action_file": "validation/root000_episode000018_state_action.npz",
+    "roundtrip_max_abs": 2.968413403969805e-08
+  },
+  "parquet": "/data/user/mask3dimagewam/data/astribot_four_tasks_full_v1/sources/pack_gift/root-000/data/chunk-000/episode_000018.parquet",
+  "videos": [
+    "/data/user/mask3dimagewam/data/astribot_four_tasks_full_v1/sources/pack_gift/root-000/videos/chunk-000/images_dict.head.rgb/episode_000018.mp4",
+    "/data/user/mask3dimagewam/data/astribot_four_tasks_full_v1/sources/pack_gift/root-000/videos/chunk-000/images_dict.left.rgb/episode_000018.mp4",
+    "/data/user/mask3dimagewam/data/astribot_four_tasks_full_v1/sources/pack_gift/root-000/videos/chunk-000/images_dict.right.rgb/episode_000018.mp4"
+  ],
+  "arrays": "/data/user/mask3dimagewam/maskimagewam/artifacts/astribot_open_loop/20260918_r2/pilot/pack_gift_imagewam/root000_episode000018.npz",
+  "frame_selection": [
+    0,
+    166,
+    316
+  ],
+  "prediction_type": "action-only full denoising from noise; no future GT inputs"
+}

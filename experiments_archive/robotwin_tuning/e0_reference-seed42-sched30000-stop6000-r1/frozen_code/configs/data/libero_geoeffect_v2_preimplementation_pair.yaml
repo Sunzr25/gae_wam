@@ -1,0 +1,8 @@
+defaults:
+  - libero_geoeffect_paper_pair
+  - _self_
+
+
+train:
+  processor:
+    mask_temporal_radius: 2

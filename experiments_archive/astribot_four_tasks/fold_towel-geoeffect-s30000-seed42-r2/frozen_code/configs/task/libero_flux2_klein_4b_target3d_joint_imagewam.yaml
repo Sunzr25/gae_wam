@@ -1,0 +1,19 @@
+# @package _global_
+
+defaults:
+  - libero_flux2_klein_4b_target3d_imagewam
+  - _self_
+
+
+action_learning_rate: 5.0e-5
+video_learning_rate: 1.0e-5
+target_learning_rate: 1.0e-4
+proprio_learning_rate: 5.0e-5
+
+model:
+  target_module:
+    freeze_video_backbone: false
+    temporal_reference_mode: fuse
+
+wandb:
+  name: libero_flux2_klein_4b_target3d_joint

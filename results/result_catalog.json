@@ -1,0 +1,1427 @@
+[
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_geoeffect_paper_matched_full40/libero-geoeffect-2d-paper-matched-e10-lw0p02-seed42-r2/libero-geoeffect-2d-paper-e10-seed42-full40-t0-24-r1-geoeffect/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/2D-only/42/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_geoeffect_paper_matched_full40/libero-geoeffect-direct-paper-matched-e10-lw0p02-seed42-r1/libero-geoeffect-direct-paper-e10-seed42-full40-t0-24-r1-geoeffect/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/DirectAlign/42/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_geoeffect_paper_matched_full40/libero-geoeffect-paper-matched-e10-lw0p02-seed42-r1/libero-geoeffect-paper-e10-seed42-full40-t0-24-r2-geoeffect/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/EffectWAM/42/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_full_state_alignment_paper_matched_full40/libero-full-state-align-paper-matched-e10-lw0p02-seed42-r1/libero-full-state-align-paper-e10-seed42-full40-t0-24-r1-full-state-align/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/FullAlign/42/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/grounding_only_eval_seeds42_43_44_v1/seed42/standard/results/libero-geoeffect-grounding-only-e10-lw0p02-seed42-r1/grounding-only-standard-eval-seed42-step34720-r1/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/Grounding-only/42/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_imagewam_paper_repro_full40/libero-imagewam-paper-repro-e10-seed42-r1/libero-imagewam-paper-repro-e10-seed42-full40-t0-24-r1-imagewam-paper-repro/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/ImageWAM/42/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_fourway_eval_seed43_full40/libero-geoeffect-2d-paper-matched-e10-lw0p02-seed42-r2/libero-fourway-eval-seed43-full40-t0-24-r1-only2d/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/2D-only/43/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_fourway_eval_seed43_full40/libero-geoeffect-direct-paper-matched-e10-lw0p02-seed42-r1/libero-fourway-eval-seed43-full40-t0-24-r1-directalign/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/DirectAlign/43/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_fourway_eval_seed43_full40/libero-geoeffect-paper-matched-e10-lw0p02-seed42-r1/libero-fourway-eval-seed43-full40-t0-24-r1-2d3d/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/EffectWAM/43/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_fourway_eval_seed43_full40/libero-full-state-align-paper-matched-e10-lw0p02-seed42-r1/libero-fourway-eval-seed43-full40-t0-24-r1-full-state-align/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/FullAlign/43/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/grounding_only_eval_seeds42_43_44_v1/seed43/standard/results/libero-geoeffect-grounding-only-e10-lw0p02-seed42-r1/grounding-only-standard-eval-seed43-step34720-r1/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/Grounding-only/43/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_fourway_eval_seed43_full40/libero-imagewam-paper-repro-e10-seed42-r1/libero-fourway-eval-seed43-full40-t0-24-r1-imagewam/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/ImageWAM/43/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_fourway_eval_seed44_full40/libero-geoeffect-2d-paper-matched-e10-lw0p02-seed42-r2/libero-fourway-eval-seed44-full40-t0-24-r1-only2d/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/2D-only/44/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_fourway_eval_seed44_full40/libero-geoeffect-direct-paper-matched-e10-lw0p02-seed42-r1/libero-fourway-eval-seed44-full40-t0-24-r1-directalign/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/DirectAlign/44/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_fourway_eval_seed44_full40/libero-geoeffect-paper-matched-e10-lw0p02-seed42-r1/libero-fourway-eval-seed44-full40-t0-24-r1-2d3d/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/EffectWAM/44/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_fourway_eval_seed44_full40/libero-full-state-align-paper-matched-e10-lw0p02-seed42-r1/libero-fourway-eval-seed44-full40-t0-24-r1-full-state-align/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/FullAlign/44/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/grounding_only_eval_seeds42_43_44_v1/seed44/standard/results/libero-geoeffect-grounding-only-e10-lw0p02-seed42-r1/grounding-only-standard-eval-seed44-step34720-r1/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/Grounding-only/44/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_fourway_eval_seed44_full40/libero-imagewam-paper-repro-e10-seed42-r1/libero-fourway-eval-seed44-full40-t0-24-r1-imagewam/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/ImageWAM/44/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_geoeffect_paper_matched_full10030/libero-geoeffect-2d-paper-matched-e10-lw0p02-seed42-r2/libero-plus-geoeffect-2d-paper-e10-seed42-full10030-r1-geoeffect/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/2D-only/42/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_fourway_eval_seed42_full10030/libero-geoeffect-direct-paper-matched-e10-lw0p02-seed42-r1/libero-plus-fourway-eval-seed42-full10030-r1-directalign/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/DirectAlign/42/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_geoeffect_paper_matched_full10030/libero-geoeffect-paper-matched-e10-lw0p02-seed42-r1/libero-plus-geoeffect-paper-e10-seed42-full10030-r1-geoeffect/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/EffectWAM/42/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_full_state_alignment_paper_matched_full10030/libero-full-state-align-paper-matched-e10-lw0p02-seed42-r1/libero-plus-full-state-align-paper-e10-seed42-full10030-r1-full-state-align/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/FullAlign/42/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/grounding_only_eval_seeds42_43_44_v1/seed42/plus/results/libero-geoeffect-grounding-only-e10-lw0p02-seed42-r1/grounding-only-plus-eval-seed42-step34720-r1/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/Grounding-only/42/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_imagewam_paper_repro_full10030/libero-imagewam-paper-repro-e10-seed42-r1/libero-plus-imagewam-paper-repro-e10-seed42-full10030-r1-imagewam-paper-repro/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/ImageWAM/42/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_fourway_eval_seed43_full10030/libero-geoeffect-2d-paper-matched-e10-lw0p02-seed42-r2/libero-plus-fourway-eval-seed43-full10030-r1-only2d/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/2D-only/43/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_fourway_eval_seed43_full10030/libero-geoeffect-direct-paper-matched-e10-lw0p02-seed42-r1/libero-plus-fourway-eval-seed43-full10030-r1-directalign/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/DirectAlign/43/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_fourway_eval_seed43_full10030/libero-geoeffect-paper-matched-e10-lw0p02-seed42-r1/libero-plus-fourway-eval-seed43-full10030-r1-2d3d/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/EffectWAM/43/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_fourway_eval_seed43_full10030/libero-full-state-align-paper-matched-e10-lw0p02-seed42-r1/libero-plus-fourway-eval-seed43-full10030-r1-full-state-align/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/FullAlign/43/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/grounding_only_eval_seeds42_43_44_v1/seed43/plus/results/libero-geoeffect-grounding-only-e10-lw0p02-seed42-r1/grounding-only-plus-eval-seed43-step34720-r1/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/Grounding-only/43/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_fourway_eval_seed43_full10030/libero-imagewam-paper-repro-e10-seed42-r1/libero-plus-fourway-eval-seed43-full10030-r1-imagewam/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/ImageWAM/43/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_fourway_eval_seed44_full10030/libero-geoeffect-2d-paper-matched-e10-lw0p02-seed42-r2/libero-plus-fourway-eval-seed44-full10030-r1-only2d/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/2D-only/44/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_fourway_eval_seed44_full10030/libero-geoeffect-direct-paper-matched-e10-lw0p02-seed42-r1/libero-plus-fourway-eval-seed44-full10030-r1-directalign/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/DirectAlign/44/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_fourway_eval_seed44_full10030/libero-geoeffect-paper-matched-e10-lw0p02-seed42-r1/libero-plus-fourway-eval-seed44-full10030-r1-2d3d/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/EffectWAM/44/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_fourway_eval_seed44_full10030/libero-full-state-align-paper-matched-e10-lw0p02-seed42-r1/libero-plus-fourway-eval-seed44-full10030-r1-full-state-align/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/FullAlign/44/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/grounding_only_eval_seeds42_43_44_v1/seed44/plus/results/libero-geoeffect-grounding-only-e10-lw0p02-seed42-r1/grounding-only-plus-eval-seed44-step34720-r1/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/Grounding-only/44/summary.json"
+  },
+  {
+    "category": "libero_formal",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_fourway_eval_seed44_full10030/libero-imagewam-paper-repro-e10-seed42-r1/libero-plus-fourway-eval-seed44-full10030-r1-imagewam/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/ImageWAM/44/summary.json"
+  },
+  {
+    "category": "libero_additional",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_gt3d_eval_seed42_20260912_r1/standard/results/libero-geoeffect-gt-displacement-e10-lw0p02-seed42-r2/gt3d-standard-eval-seed42-step34720-r1/summary.json",
+    "archive": "results/libero/additional/GT3D_displacement/42/standard/summary.json"
+  },
+  {
+    "category": "libero_additional",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_gt3d_eval_seed42_20260912_r1/plus/results/libero-geoeffect-gt-displacement-e10-lw0p02-seed42-r2/gt3d-plus-eval-seed42-step34720-r1/summary.json",
+    "archive": "results/libero/additional/GT3D_displacement/42/plus/summary.json"
+  },
+  {
+    "category": "libero_additional",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_mask_imagewam_eval_20260915_r1/seed43/standard/results/libero-mask-imagewam-paper-matched-e10-seed42-20260913-r1/mask-imagewam-standard-seed43-step34720-r1/summary.json",
+    "archive": "results/libero/additional/Mask-ImageWAM/43/standard/summary.json"
+  },
+  {
+    "category": "libero_additional",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_mask_imagewam_eval_20260915_r1/seed43/plus/results/libero-mask-imagewam-paper-matched-e10-seed42-20260913-r1/mask-imagewam-plus-seed43-step34720-r1/summary.json",
+    "archive": "results/libero/additional/Mask-ImageWAM/43/plus/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/grounding_only_eval_seeds42_43_44_v1/seed42/plus/results/libero-geoeffect-grounding-only-e10-lw0p02-seed42-r1/grounding-only-plus-eval-seed42-step34720-r1/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/Grounding-only/42/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/grounding_only_eval_seeds42_43_44_v1/seed42/plus/results/libero-geoeffect-grounding-only-e10-lw0p02-seed42-r1/grounding-only-plus-eval-seed42-step34720-r1/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/grounding_only_eval_seeds42_43_44_v1/seed42/standard/results/libero-geoeffect-grounding-only-e10-lw0p02-seed42-r1/grounding-only-standard-eval-seed42-step34720-r1/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/Grounding-only/42/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/grounding_only_eval_seeds42_43_44_v1/seed42/standard/results/libero-geoeffect-grounding-only-e10-lw0p02-seed42-r1/grounding-only-standard-eval-seed42-step34720-r1/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/grounding_only_eval_seeds42_43_44_v1/seed43/plus/results/libero-geoeffect-grounding-only-e10-lw0p02-seed42-r1/grounding-only-plus-eval-seed43-step34720-r1/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/Grounding-only/43/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/grounding_only_eval_seeds42_43_44_v1/seed43/plus/results/libero-geoeffect-grounding-only-e10-lw0p02-seed42-r1/grounding-only-plus-eval-seed43-step34720-r1/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/grounding_only_eval_seeds42_43_44_v1/seed43/standard/results/libero-geoeffect-grounding-only-e10-lw0p02-seed42-r1/grounding-only-standard-eval-seed43-step34720-r1/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/Grounding-only/43/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/grounding_only_eval_seeds42_43_44_v1/seed43/standard/results/libero-geoeffect-grounding-only-e10-lw0p02-seed42-r1/grounding-only-standard-eval-seed43-step34720-r1/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/grounding_only_eval_seeds42_43_44_v1/seed44/plus/results/libero-geoeffect-grounding-only-e10-lw0p02-seed42-r1/grounding-only-plus-eval-seed44-step34720-r1/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/Grounding-only/44/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/grounding_only_eval_seeds42_43_44_v1/seed44/plus/results/libero-geoeffect-grounding-only-e10-lw0p02-seed42-r1/grounding-only-plus-eval-seed44-step34720-r1/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/grounding_only_eval_seeds42_43_44_v1/seed44/standard/results/libero-geoeffect-grounding-only-e10-lw0p02-seed42-r1/grounding-only-standard-eval-seed44-step34720-r1/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/Grounding-only/44/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/grounding_only_eval_seeds42_43_44_v1/seed44/standard/results/libero-geoeffect-grounding-only-e10-lw0p02-seed42-r1/grounding-only-standard-eval-seed44-step34720-r1/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_2d3d_seed43_rerun_20260909_r1/results/libero-geoeffect-paper-matched-e10-lw0p02-seed42-r1/libero-standard-eval-seed43-full40-t0-24-rerun-20260909-r1/summary.json",
+    "archive": "results/legacy_summary_archive/libero_2d3d_seed43_rerun_20260909_r1/results/libero-geoeffect-paper-matched-e10-lw0p02-seed42-r1/libero-standard-eval-seed43-full40-t0-24-rerun-20260909-r1/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_fourway_eval_seed43_full40/libero-full-state-align-paper-matched-e10-lw0p02-seed42-r1/libero-fourway-eval-seed43-full40-t0-24-r1-full-state-align/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/FullAlign/43/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_fourway_eval_seed43_full40/libero-full-state-align-paper-matched-e10-lw0p02-seed42-r1/libero-fourway-eval-seed43-full40-t0-24-r1-full-state-align/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_fourway_eval_seed43_full40/libero-geoeffect-2d-paper-matched-e10-lw0p02-seed42-r2/libero-fourway-eval-seed43-full40-t0-24-r1-only2d/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/2D-only/43/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_fourway_eval_seed43_full40/libero-geoeffect-2d-paper-matched-e10-lw0p02-seed42-r2/libero-fourway-eval-seed43-full40-t0-24-r1-only2d/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_fourway_eval_seed43_full40/libero-geoeffect-direct-paper-matched-e10-lw0p02-seed42-r1/libero-fourway-eval-seed43-full40-t0-24-r1-directalign/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/DirectAlign/43/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_fourway_eval_seed43_full40/libero-geoeffect-direct-paper-matched-e10-lw0p02-seed42-r1/libero-fourway-eval-seed43-full40-t0-24-r1-directalign/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_fourway_eval_seed43_full40/libero-geoeffect-paper-matched-e10-lw0p02-seed42-r1/libero-fourway-eval-seed43-full40-t0-24-r1-2d3d/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/EffectWAM/43/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_fourway_eval_seed43_full40/libero-geoeffect-paper-matched-e10-lw0p02-seed42-r1/libero-fourway-eval-seed43-full40-t0-24-r1-2d3d/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_fourway_eval_seed43_full40/libero-imagewam-paper-repro-e10-seed42-r1/libero-fourway-eval-seed43-full40-t0-24-r1-imagewam/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/ImageWAM/43/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_fourway_eval_seed43_full40/libero-imagewam-paper-repro-e10-seed42-r1/libero-fourway-eval-seed43-full40-t0-24-r1-imagewam/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_fourway_eval_seed44_full40/libero-full-state-align-paper-matched-e10-lw0p02-seed42-r1/libero-fourway-eval-seed44-full40-t0-24-r1-full-state-align/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/FullAlign/44/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_fourway_eval_seed44_full40/libero-full-state-align-paper-matched-e10-lw0p02-seed42-r1/libero-fourway-eval-seed44-full40-t0-24-r1-full-state-align/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_fourway_eval_seed44_full40/libero-geoeffect-2d-paper-matched-e10-lw0p02-seed42-r2/libero-fourway-eval-seed44-full40-t0-24-r1-only2d/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/2D-only/44/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_fourway_eval_seed44_full40/libero-geoeffect-2d-paper-matched-e10-lw0p02-seed42-r2/libero-fourway-eval-seed44-full40-t0-24-r1-only2d/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_fourway_eval_seed44_full40/libero-geoeffect-direct-paper-matched-e10-lw0p02-seed42-r1/libero-fourway-eval-seed44-full40-t0-24-r1-directalign/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/DirectAlign/44/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_fourway_eval_seed44_full40/libero-geoeffect-direct-paper-matched-e10-lw0p02-seed42-r1/libero-fourway-eval-seed44-full40-t0-24-r1-directalign/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_fourway_eval_seed44_full40/libero-geoeffect-paper-matched-e10-lw0p02-seed42-r1/libero-fourway-eval-seed44-full40-t0-24-r1-2d3d/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/EffectWAM/44/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_fourway_eval_seed44_full40/libero-geoeffect-paper-matched-e10-lw0p02-seed42-r1/libero-fourway-eval-seed44-full40-t0-24-r1-2d3d/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_fourway_eval_seed44_full40/libero-imagewam-paper-repro-e10-seed42-r1/libero-fourway-eval-seed44-full40-t0-24-r1-imagewam/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/ImageWAM/44/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_fourway_eval_seed44_full40/libero-imagewam-paper-repro-e10-seed42-r1/libero-fourway-eval-seed44-full40-t0-24-r1-imagewam/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_full_state_alignment_paper_matched_full40/libero-full-state-align-paper-matched-e10-lw0p02-seed42-r1/libero-full-state-align-paper-e10-seed42-full40-t0-24-r1-full-state-align/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/FullAlign/42/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_full_state_alignment_paper_matched_full40/libero-full-state-align-paper-matched-e10-lw0p02-seed42-r1/libero-full-state-align-paper-e10-seed42-full40-t0-24-r1-full-state-align/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_geoeffect_paper_matched_full40/libero-geoeffect-2d-paper-matched-e10-lw0p02-seed42-r2/libero-geoeffect-2d-paper-e10-seed42-full40-t0-24-r1-geoeffect/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/2D-only/42/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_geoeffect_paper_matched_full40/libero-geoeffect-2d-paper-matched-e10-lw0p02-seed42-r2/libero-geoeffect-2d-paper-e10-seed42-full40-t0-24-r1-geoeffect/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_geoeffect_paper_matched_full40/libero-geoeffect-direct-paper-matched-e10-lw0p02-seed42-r1/libero-geoeffect-direct-paper-e10-seed42-full40-t0-24-r1-geoeffect/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/DirectAlign/42/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_geoeffect_paper_matched_full40/libero-geoeffect-direct-paper-matched-e10-lw0p02-seed42-r1/libero-geoeffect-direct-paper-e10-seed42-full40-t0-24-r1-geoeffect/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_geoeffect_paper_matched_full40/libero-geoeffect-paper-matched-e10-lw0p01-seed42-r1/libero-geoeffect-lw0p01-e10-seed42-full40-t0-24-r1-geoeffect/summary.json",
+    "archive": "results/legacy_summary_archive/libero_geoeffect_paper_matched_full40/libero-geoeffect-paper-matched-e10-lw0p01-seed42-r1/libero-geoeffect-lw0p01-e10-seed42-full40-t0-24-r1-geoeffect/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_geoeffect_paper_matched_full40/libero-geoeffect-paper-matched-e10-lw0p02-seed42-r1/libero-geoeffect-paper-e10-seed42-full40-t0-24-r2-geoeffect/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/EffectWAM/42/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_geoeffect_paper_matched_full40/libero-geoeffect-paper-matched-e10-lw0p02-seed42-r1/libero-geoeffect-paper-e10-seed42-full40-t0-24-r2-geoeffect/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_geoeffect_paper_matched_full40/libero-geoeffect-paper-matched-e10-lw0p05-seed42-r1/libero-geoeffect-lw0p05-e10-seed42-full40-t0-24-r1-geoeffect/summary.json",
+    "archive": "results/legacy_summary_archive/libero_geoeffect_paper_matched_full40/libero-geoeffect-paper-matched-e10-lw0p05-seed42-r1/libero-geoeffect-lw0p05-e10-seed42-full40-t0-24-r1-geoeffect/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_geoeffect_paper_matched_full40/model/libero-geoeffect-paper-e10-seed42-full40-t0-24-r2-imagewam-release/summary.json",
+    "archive": "results/legacy_summary_archive/libero_geoeffect_paper_matched_full40/model/libero-geoeffect-paper-e10-seed42-full40-t0-24-r2-imagewam-release/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_gt3d_eval_seed42_20260912_r1/summary_seed42_both.json",
+    "archive": "results/legacy_summary_archive/libero_gt3d_eval_seed42_20260912_r1/summary_seed42_both.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_gt3d_eval_seed42_20260912_r1/plus/results/libero-geoeffect-gt-displacement-e10-lw0p02-seed42-r2/gt3d-plus-eval-seed42-step34720-r1/summary.json",
+    "archive": "results/libero/additional/GT3D_displacement/42/plus/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_gt3d_eval_seed42_20260912_r1/plus/results/libero-geoeffect-gt-displacement-e10-lw0p02-seed42-r2/gt3d-plus-eval-seed42-step34720-r1/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_gt3d_eval_seed42_20260912_r1/standard/results/libero-geoeffect-gt-displacement-e10-lw0p02-seed42-r2/gt3d-standard-eval-seed42-step34720-r1/summary.json",
+    "archive": "results/libero/additional/GT3D_displacement/42/standard/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_gt3d_eval_seed42_20260912_r1/standard/results/libero-geoeffect-gt-displacement-e10-lw0p02-seed42-r2/gt3d-standard-eval-seed42-step34720-r1/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_imagewam_paper_repro_full40/libero-geoeffect-v3-1-gradient-coupling-e10-lw0p02-seed42-r1/libero-geoeffect-v3-1-gradient-coupling-e10-seed42-full40-t0-24-r1-geoeffect-v31/summary.json",
+    "archive": "results/legacy_summary_archive/libero_imagewam_paper_repro_full40/libero-geoeffect-v3-1-gradient-coupling-e10-lw0p02-seed42-r1/libero-geoeffect-v3-1-gradient-coupling-e10-seed42-full40-t0-24-r1-geoeffect-v31/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_imagewam_paper_repro_full40/libero-geoeffect-v3-fast-from-start-e10-lw0p02-seed42-r1/libero-geoeffect-v3-fast-from-start-e10-seed42-full40-t0-24-r1-geoeffect-v3-fast/summary.json",
+    "archive": "results/legacy_summary_archive/libero_imagewam_paper_repro_full40/libero-geoeffect-v3-fast-from-start-e10-lw0p02-seed42-r1/libero-geoeffect-v3-fast-from-start-e10-seed42-full40-t0-24-r1-geoeffect-v3-fast/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_imagewam_paper_repro_full40/libero-geoeffect-v3-staged-v1teacher-e10-lw0p02-seed42-r1/libero-geoeffect-v3-staged-v1teacher-e10-seed42-full40-t0-24-r1-geoeffect-v3/summary.json",
+    "archive": "results/legacy_summary_archive/libero_imagewam_paper_repro_full40/libero-geoeffect-v3-staged-v1teacher-e10-lw0p02-seed42-r1/libero-geoeffect-v3-staged-v1teacher-e10-seed42-full40-t0-24-r1-geoeffect-v3/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_imagewam_paper_repro_full40/libero-imagewam-paper-repro-e10-seed42-r1/libero-imagewam-paper-repro-e10-seed42-full40-t0-24-r1-imagewam-paper-repro/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO/ImageWAM/42/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_imagewam_paper_repro_full40/libero-imagewam-paper-repro-e10-seed42-r1/libero-imagewam-paper-repro-e10-seed42-full40-t0-24-r1-imagewam-paper-repro/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_mask_imagewam_eval_20260915_r1/seed42/standard/results/libero-mask-imagewam-paper-matched-e10-seed42-20260913-r1/mask-imagewam-standard-seed42-step34720-r1/summary.json",
+    "archive": "results/legacy_summary_archive/libero_mask_imagewam_eval_20260915_r1/seed42/standard/results/libero-mask-imagewam-paper-matched-e10-seed42-20260913-r1/mask-imagewam-standard-seed42-step34720-r1/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_mask_imagewam_eval_20260915_r1/seed43/summary_both.json",
+    "archive": "results/legacy_summary_archive/libero_mask_imagewam_eval_20260915_r1/seed43/summary_both.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_mask_imagewam_eval_20260915_r1/seed43/plus/results/libero-mask-imagewam-paper-matched-e10-seed42-20260913-r1/mask-imagewam-plus-seed43-step34720-r1/summary.json",
+    "archive": "results/libero/additional/Mask-ImageWAM/43/plus/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_mask_imagewam_eval_20260915_r1/seed43/plus/results/libero-mask-imagewam-paper-matched-e10-seed42-20260913-r1/mask-imagewam-plus-seed43-step34720-r1/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_mask_imagewam_eval_20260915_r1/seed43/standard/results/libero-mask-imagewam-paper-matched-e10-seed42-20260913-r1/mask-imagewam-standard-seed43-step34720-r1/summary.json",
+    "archive": "results/libero/additional/Mask-ImageWAM/43/standard/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_mask_imagewam_eval_20260915_r1/seed43/standard/results/libero-mask-imagewam-paper-matched-e10-seed42-20260913-r1/mask-imagewam-standard-seed43-step34720-r1/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_mask_imagewam_eval_20260915_r1/seed44/standard/results/libero-mask-imagewam-paper-matched-e10-seed42-20260913-r1/mask-imagewam-standard-seed44-step34720-r1/summary.json",
+    "archive": "results/legacy_summary_archive/libero_mask_imagewam_eval_20260915_r1/seed44/standard/results/libero-mask-imagewam-paper-matched-e10-seed42-20260913-r1/mask-imagewam-standard-seed44-step34720-r1/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_fourway_eval_seed42_full10030/libero-geoeffect-direct-paper-matched-e10-lw0p02-seed42-r1/libero-plus-fourway-eval-seed42-full10030-r1-directalign/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/DirectAlign/42/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_plus_fourway_eval_seed42_full10030/libero-geoeffect-direct-paper-matched-e10-lw0p02-seed42-r1/libero-plus-fourway-eval-seed42-full10030-r1-directalign/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_fourway_eval_seed43_full10030/libero-full-state-align-paper-matched-e10-lw0p02-seed42-r1/libero-plus-fourway-eval-seed43-full10030-r1-full-state-align/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/FullAlign/43/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_plus_fourway_eval_seed43_full10030/libero-full-state-align-paper-matched-e10-lw0p02-seed42-r1/libero-plus-fourway-eval-seed43-full10030-r1-full-state-align/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_fourway_eval_seed43_full10030/libero-geoeffect-2d-paper-matched-e10-lw0p02-seed42-r2/libero-plus-fourway-eval-seed43-full10030-r1-only2d/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/2D-only/43/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_plus_fourway_eval_seed43_full10030/libero-geoeffect-2d-paper-matched-e10-lw0p02-seed42-r2/libero-plus-fourway-eval-seed43-full10030-r1-only2d/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_fourway_eval_seed43_full10030/libero-geoeffect-direct-paper-matched-e10-lw0p02-seed42-r1/libero-plus-fourway-eval-seed43-full10030-r1-directalign/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/DirectAlign/43/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_plus_fourway_eval_seed43_full10030/libero-geoeffect-direct-paper-matched-e10-lw0p02-seed42-r1/libero-plus-fourway-eval-seed43-full10030-r1-directalign/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_fourway_eval_seed43_full10030/libero-geoeffect-paper-matched-e10-lw0p02-seed42-r1/libero-plus-fourway-eval-seed43-full10030-r1-2d3d/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/EffectWAM/43/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_plus_fourway_eval_seed43_full10030/libero-geoeffect-paper-matched-e10-lw0p02-seed42-r1/libero-plus-fourway-eval-seed43-full10030-r1-2d3d/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_fourway_eval_seed43_full10030/libero-imagewam-paper-repro-e10-seed42-r1/libero-plus-fourway-eval-seed43-full10030-r1-imagewam/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/ImageWAM/43/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_plus_fourway_eval_seed43_full10030/libero-imagewam-paper-repro-e10-seed42-r1/libero-plus-fourway-eval-seed43-full10030-r1-imagewam/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_fourway_eval_seed44_full10030/libero-full-state-align-paper-matched-e10-lw0p02-seed42-r1/libero-plus-fourway-eval-seed44-full10030-r1-full-state-align/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/FullAlign/44/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_plus_fourway_eval_seed44_full10030/libero-full-state-align-paper-matched-e10-lw0p02-seed42-r1/libero-plus-fourway-eval-seed44-full10030-r1-full-state-align/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_fourway_eval_seed44_full10030/libero-geoeffect-2d-paper-matched-e10-lw0p02-seed42-r2/libero-plus-fourway-eval-seed44-full10030-r1-only2d/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/2D-only/44/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_plus_fourway_eval_seed44_full10030/libero-geoeffect-2d-paper-matched-e10-lw0p02-seed42-r2/libero-plus-fourway-eval-seed44-full10030-r1-only2d/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_fourway_eval_seed44_full10030/libero-geoeffect-direct-paper-matched-e10-lw0p02-seed42-r1/libero-plus-fourway-eval-seed44-full10030-r1-directalign/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/DirectAlign/44/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_plus_fourway_eval_seed44_full10030/libero-geoeffect-direct-paper-matched-e10-lw0p02-seed42-r1/libero-plus-fourway-eval-seed44-full10030-r1-directalign/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_fourway_eval_seed44_full10030/libero-geoeffect-paper-matched-e10-lw0p02-seed42-r1/libero-plus-fourway-eval-seed44-full10030-r1-2d3d/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/EffectWAM/44/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_plus_fourway_eval_seed44_full10030/libero-geoeffect-paper-matched-e10-lw0p02-seed42-r1/libero-plus-fourway-eval-seed44-full10030-r1-2d3d/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_fourway_eval_seed44_full10030/libero-imagewam-paper-repro-e10-seed42-r1/libero-plus-fourway-eval-seed44-full10030-r1-imagewam/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/ImageWAM/44/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_plus_fourway_eval_seed44_full10030/libero-imagewam-paper-repro-e10-seed42-r1/libero-plus-fourway-eval-seed44-full10030-r1-imagewam/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_full_state_alignment_paper_matched_full10030/libero-full-state-align-paper-matched-e10-lw0p02-seed42-r1/libero-plus-full-state-align-paper-e10-seed42-full10030-r1-full-state-align/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/FullAlign/42/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_plus_full_state_alignment_paper_matched_full10030/libero-full-state-align-paper-matched-e10-lw0p02-seed42-r1/libero-plus-full-state-align-paper-e10-seed42-full10030-r1-full-state-align/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_geoeffect_paper_matched_full10030/libero-geoeffect-2d-paper-matched-e10-lw0p02-seed42-r2/libero-plus-geoeffect-2d-paper-e10-seed42-full10030-r1-geoeffect/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/2D-only/42/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_plus_geoeffect_paper_matched_full10030/libero-geoeffect-2d-paper-matched-e10-lw0p02-seed42-r2/libero-plus-geoeffect-2d-paper-e10-seed42-full10030-r1-geoeffect/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_geoeffect_paper_matched_full10030/libero-geoeffect-paper-matched-e10-lw0p02-seed42-r1/libero-plus-geoeffect-paper-e10-seed42-full10030-r1-geoeffect/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/EffectWAM/42/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_plus_geoeffect_paper_matched_full10030/libero-geoeffect-paper-matched-e10-lw0p02-seed42-r1/libero-plus-geoeffect-paper-e10-seed42-full10030-r1-geoeffect/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_geoeffect_paper_matched_full10030/libero-geoeffect-v3-staged-v1teacher-e10-lw0p02-seed42-r1/libero-plus-geoeffect-v3-staged-v1teacher-e10-seed42-full10030-r1-geoeffect-v3/summary.json",
+    "archive": "results/legacy_summary_archive/libero_plus_geoeffect_paper_matched_full10030/libero-geoeffect-v3-staged-v1teacher-e10-lw0p02-seed42-r1/libero-plus-geoeffect-v3-staged-v1teacher-e10-seed42-full10030-r1-geoeffect-v3/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_geoeffect_paper_matched_full10030/model/libero-plus-geoeffect-paper-e10-seed42-full10030-r1-imagewam-release/summary.json",
+    "archive": "results/legacy_summary_archive/libero_plus_geoeffect_paper_matched_full10030/model/libero-plus-geoeffect-paper-e10-seed42-full10030-r1-imagewam-release/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_imagewam_paper_repro_full10030/libero-geoeffect-v3-1-gradient-coupling-e10-lw0p02-seed42-r1/libero-plus-geoeffect-v3-1-gradient-coupling-e10-seed42-full10030-r1-geoeffect-v31/summary.json",
+    "archive": "results/legacy_summary_archive/libero_plus_imagewam_paper_repro_full10030/libero-geoeffect-v3-1-gradient-coupling-e10-lw0p02-seed42-r1/libero-plus-geoeffect-v3-1-gradient-coupling-e10-seed42-full10030-r1-geoeffect-v31/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_imagewam_paper_repro_full10030/libero-geoeffect-v3-fast-from-start-e10-lw0p02-seed42-r1/libero-plus-geoeffect-v3-fast-from-start-e10-seed42-full10030-r1-geoeffect-v3-fast/summary.json",
+    "archive": "results/legacy_summary_archive/libero_plus_imagewam_paper_repro_full10030/libero-geoeffect-v3-fast-from-start-e10-lw0p02-seed42-r1/libero-plus-geoeffect-v3-fast-from-start-e10-seed42-full10030-r1-geoeffect-v3-fast/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_imagewam_paper_repro_full10030/libero-imagewam-paper-repro-e10-seed42-r1/libero-plus-imagewam-paper-repro-e10-seed42-full10030-r1-imagewam-paper-repro/summary.json",
+    "archive": "results/libero/original_summaries/LIBERO-Plus/ImageWAM/42/summary.json",
+    "full_export_archive_path": "results/legacy_summary_archive/libero_plus_imagewam_paper_repro_full10030/libero-imagewam-paper-repro-e10-seed42-r1/libero-plus-imagewam-paper-repro-e10-seed42-full10030-r1-imagewam-paper-repro/summary.json",
+    "deduplication": "verified byte-identical copy"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/model/geoproof_release_infra_smoke_v1/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/model/geoproof_release_infra_smoke_v1/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/model/geoproof_release_infra_smoke_v2/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/model/geoproof_release_infra_smoke_v2/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_action_conditioned_scaleup15_v1_robotwin-action-conditioned-scaleup15-resolved-epoch5-seed42-r1/closed_loop_action_conditioned_imagewam_clean_epoch5_v1/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_action_conditioned_scaleup15_v1_robotwin-action-conditioned-scaleup15-resolved-epoch5-seed42-r1/closed_loop_action_conditioned_imagewam_clean_epoch5_v1/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_action_conditioned_scaleup15_v1_robotwin-action-conditioned-scaleup15-resolved-epoch5-seed42-r1/closed_loop_action_conditioned_imagewam_clean_epoch5_v1.failed-warp-cache-race-20260821T145519Z/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_action_conditioned_scaleup15_v1_robotwin-action-conditioned-scaleup15-resolved-epoch5-seed42-r1/closed_loop_action_conditioned_imagewam_clean_epoch5_v1.failed-warp-cache-race-20260821T145519Z/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_action_conditioned_scaleup15_v1_robotwin-action-conditioned-scaleup15-resolved-epoch5-seed42-r1/closed_loop_action_conditioned_imagewam_random_epoch5_v1/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_action_conditioned_scaleup15_v1_robotwin-action-conditioned-scaleup15-resolved-epoch5-seed42-r1/closed_loop_action_conditioned_imagewam_random_epoch5_v1/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_action_conditioned_scaleup15_v1_robotwin-action-conditioned-scaleup15-resolved-epoch5-seed42-r1/warp_cache_fix_smoke_handover_clean_seed4400000/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_action_conditioned_scaleup15_v1_robotwin-action-conditioned-scaleup15-resolved-epoch5-seed42-r1/warp_cache_fix_smoke_handover_clean_seed4400000/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_action_conditioned_scaleup15_v1_robotwin-action-conditioned-scaleup15-resolved-epoch5-seed42-r1/warp_cache_fix_smoke_handover_clean_seed4400000_v2/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_action_conditioned_scaleup15_v1_robotwin-action-conditioned-scaleup15-resolved-epoch5-seed42-r1/warp_cache_fix_smoke_handover_clean_seed4400000_v2/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_action_conditioned_scaleup15_v1_robotwin-action-conditioned-scaleup15-resolved-epoch5-seed42-r1/warp_cache_fix_smoke_handover_clean_seed4400000_v3/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_action_conditioned_scaleup15_v1_robotwin-action-conditioned-scaleup15-resolved-epoch5-seed42-r1/warp_cache_fix_smoke_handover_clean_seed4400000_v3/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoeffect_long_robotwin-geoeffect-threeway-s30000-seed42-r1/closed_loop_geoeffect_imagewam/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_geoeffect_long_robotwin-geoeffect-threeway-s30000-seed42-r1/closed_loop_geoeffect_imagewam/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoeffect_long_robotwin-geoeffect-threeway-s30000-seed42-r1/closed_loop_geoeffect_imagewam_paired_seed_repair_v1_r1/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_geoeffect_long_robotwin-geoeffect-threeway-s30000-seed42-r1/closed_loop_geoeffect_imagewam_paired_seed_repair_v1_r1/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoeffect_long_robotwin-geoeffect-threeway-s30000-seed42-r1/closed_loop_geoeffect_imagewam_step2500_scaleup15_closed_loop_v1_r1/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_geoeffect_long_robotwin-geoeffect-threeway-s30000-seed42-r1/closed_loop_geoeffect_imagewam_step2500_scaleup15_closed_loop_v1_r1/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoeffect_long_robotwin-geoeffect-threeway-s30000-seed42-r1/closed_loop_imagewam/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_geoeffect_long_robotwin-geoeffect-threeway-s30000-seed42-r1/closed_loop_imagewam/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoeffect_long_robotwin-geoeffect-threeway-s30000-seed42-r1/closed_loop_imagewam_paired_seed_repair_v1_r1/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_geoeffect_long_robotwin-geoeffect-threeway-s30000-seed42-r1/closed_loop_imagewam_paired_seed_repair_v1_r1/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoeffect_long_robotwin-geoeffect-threeway-s30000-seed42-r1/closed_loop_imagewam_step2500_scaleup15_closed_loop_v1_r1/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_geoeffect_long_robotwin-geoeffect-threeway-s30000-seed42-r1/closed_loop_imagewam_step2500_scaleup15_closed_loop_v1_r1/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoeffect_long_robotwin-geoeffect-threeway-s30000-seed42-r1/fixed_seed_policy_smoke_20260814_v1/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_geoeffect_long_robotwin-geoeffect-threeway-s30000-seed42-r1/fixed_seed_policy_smoke_20260814_v1/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoeffect_long_robotwin-geoeffect-threeway-s30000-seed42-r1/fixed_seed_policy_smoke_20260814_v2/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_geoeffect_long_robotwin-geoeffect-threeway-s30000-seed42-r1/fixed_seed_policy_smoke_20260814_v2/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoeffect_primary_from_init_scaleup15_15k_robotwin-geoeffect-primary-from-init-scaleup15-s15000-seed42-r1/closed_loop_imagewam_from_init_step5000_scaleup15_clean_100ep_v1/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_geoeffect_primary_from_init_scaleup15_15k_robotwin-geoeffect-primary-from-init-scaleup15-s15000-seed42-r1/closed_loop_imagewam_from_init_step5000_scaleup15_clean_100ep_v1/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoeffect_primary_from_init_scaleup15_15k_robotwin-geoeffect-primary-from-init-scaleup15-s15000-seed42-r2-localstage/closed_loop_geoeffect_from_init_step15000_scaleup15_clean_100ep_v1/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_geoeffect_primary_from_init_scaleup15_15k_robotwin-geoeffect-primary-from-init-scaleup15-s15000-seed42-r2-localstage/closed_loop_geoeffect_from_init_step15000_scaleup15_clean_100ep_v1/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoeffect_primary_from_init_scaleup15_15k_robotwin-geoeffect-primary-from-init-scaleup15-s15000-seed42-r2-localstage/closed_loop_geoeffect_from_init_step5000_scaleup15_clean_100ep_v1/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_geoeffect_primary_from_init_scaleup15_15k_robotwin-geoeffect-primary-from-init-scaleup15-s15000-seed42-r2-localstage/closed_loop_geoeffect_from_init_step5000_scaleup15_clean_100ep_v1/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoeffect_scaleup15_resolved_v2_robotwin-geoeffect-scaleup15-resolved-epoch5-seed42-r1/closed_loop_geoeffect_imagewam_clean_epoch5_v1/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_geoeffect_scaleup15_resolved_v2_robotwin-geoeffect-scaleup15-resolved-epoch5-seed42-r1/closed_loop_geoeffect_imagewam_clean_epoch5_v1/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoeffect_scaleup15_resolved_v2_robotwin-geoeffect-scaleup15-resolved-epoch5-seed42-r1/closed_loop_geoeffect_imagewam_random_epoch5_v1/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_geoeffect_scaleup15_resolved_v2_robotwin-geoeffect-scaleup15-resolved-epoch5-seed42-r1/closed_loop_geoeffect_imagewam_random_epoch5_v1/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoeffect_scaleup15_resolved_v2_robotwin-geoeffect-scaleup15-resolved-epoch5-seed42-r1/closed_loop_geoeffect_nomask_imagewam_clean_epoch5_100ep_v1/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_geoeffect_scaleup15_resolved_v2_robotwin-geoeffect-scaleup15-resolved-epoch5-seed42-r1/closed_loop_geoeffect_nomask_imagewam_clean_epoch5_100ep_v1/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoeffect_scaleup15_resolved_v2_robotwin-geoeffect-scaleup15-resolved-epoch5-seed42-r1/closed_loop_geoeffect_nomask_imagewam_clean_epoch5_v1/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_geoeffect_scaleup15_resolved_v2_robotwin-geoeffect-scaleup15-resolved-epoch5-seed42-r1/closed_loop_geoeffect_nomask_imagewam_clean_epoch5_v1/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoeffect_scaleup15_resolved_v2_robotwin-geoeffect-scaleup15-resolved-epoch5-seed42-r1/closed_loop_geoeffect_nomask_imagewam_random_epoch5_100ep_v1/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_geoeffect_scaleup15_resolved_v2_robotwin-geoeffect-scaleup15-resolved-epoch5-seed42-r1/closed_loop_geoeffect_nomask_imagewam_random_epoch5_100ep_v1/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoeffect_scaleup15_resolved_v2_robotwin-geoeffect-scaleup15-resolved-epoch5-seed42-r1/closed_loop_geoeffect_nomask_imagewam_random_epoch5_v1/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_geoeffect_scaleup15_resolved_v2_robotwin-geoeffect-scaleup15-resolved-epoch5-seed42-r1/closed_loop_geoeffect_nomask_imagewam_random_epoch5_v1/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoeffect_scaleup15_resolved_v2_robotwin-geoeffect-scaleup15-resolved-epoch5-seed42-r1/closed_loop_imagewam_clean_epoch5_100ep_v1/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_geoeffect_scaleup15_resolved_v2_robotwin-geoeffect-scaleup15-resolved-epoch5-seed42-r1/closed_loop_imagewam_clean_epoch5_100ep_v1/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoeffect_scaleup15_resolved_v2_robotwin-geoeffect-scaleup15-resolved-epoch5-seed42-r1/closed_loop_imagewam_clean_epoch5_v1/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_geoeffect_scaleup15_resolved_v2_robotwin-geoeffect-scaleup15-resolved-epoch5-seed42-r1/closed_loop_imagewam_clean_epoch5_v1/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoeffect_scaleup15_resolved_v2_robotwin-geoeffect-scaleup15-resolved-epoch5-seed42-r1/closed_loop_imagewam_random_epoch5_100ep_v1/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_geoeffect_scaleup15_resolved_v2_robotwin-geoeffect-scaleup15-resolved-epoch5-seed42-r1/closed_loop_imagewam_random_epoch5_100ep_v1/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoeffect_scaleup15_resolved_v2_robotwin-geoeffect-scaleup15-resolved-epoch5-seed42-r1/closed_loop_imagewam_random_epoch5_v1/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_geoeffect_scaleup15_resolved_v2_robotwin-geoeffect-scaleup15-resolved-epoch5-seed42-r1/closed_loop_imagewam_random_epoch5_v1/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoproof_robotwin-geoproof-fourway-s500-seed42-r1/closed_loop_geoalign_imagewam/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_geoproof_robotwin-geoproof-fourway-s500-seed42-r1/closed_loop_geoalign_imagewam/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoproof_robotwin-geoproof-fourway-s500-seed42-r1/closed_loop_geoeffect_2d_imagewam/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_geoproof_robotwin-geoproof-fourway-s500-seed42-r1/closed_loop_geoeffect_2d_imagewam/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoproof_robotwin-geoproof-fourway-s500-seed42-r1/closed_loop_geoeffect_imagewam/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_geoproof_robotwin-geoproof-fourway-s500-seed42-r1/closed_loop_geoeffect_imagewam/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoproof_robotwin-geoproof-fourway-s500-seed42-r1/closed_loop_imagewam/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_geoproof_robotwin-geoproof-fourway-s500-seed42-r1/closed_loop_imagewam/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoproof_robotwin-geoproof-fourway-s500-seed42-r1/closed_loop_mask_imagewam/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_geoproof_robotwin-geoproof-fourway-s500-seed42-r1/closed_loop_mask_imagewam/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoproof_robotwin-geoproof-fourway-s500-seed42-r1/closed_loop_preflight_mask_r1/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_geoproof_robotwin-geoproof-fourway-s500-seed42-r1/closed_loop_preflight_mask_r1/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoproof_robotwin-geoproof-fourway-s500-seed42-r1/closed_loop_preflight_target3d_r1/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_geoproof_robotwin-geoproof-fourway-s500-seed42-r1/closed_loop_preflight_target3d_r1/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoproof_robotwin-geoproof-fourway-s500-seed42-r1/closed_loop_target3d_v54_imagewam/summary.json",
+    "archive": "results/legacy_summary_archive/robotwin/robotwin_geoproof_robotwin-geoproof-fourway-s500-seed42-r1/closed_loop_target3d_v54_imagewam/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_r4_libero/target3d_libero_j1-libero-v23-seed42-r4/r4-step30k-pilot-20260731_031001/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_r4_libero/target3d_libero_j1-libero-v23-seed42-r4/r4-step30k-pilot-20260731_031001/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_r4_worker_fix_smoke/target3d_libero_j1-libero-v23-seed42-r4/single-task-v2-20260731/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_r4_worker_fix_smoke/target3d_libero_j1-libero-v23-seed42-r4/single-task-v2-20260731/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v2_paired/target3d_libero_target3d-v2-libero-seed42/target3d-v2-paired-smoke-20260802-off/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v2_paired/target3d_libero_target3d-v2-libero-seed42/target3d-v2-paired-smoke-20260802-off/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v2_paired/target3d_libero_target3d-v2-libero-seed42/target3d-v2-paired-smoke-20260802-on/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v2_paired/target3d_libero_target3d-v2-libero-seed42/target3d-v2-paired-smoke-20260802-on/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v2_paired/target3d_libero_target3d-v2-libero-seed42/target3d-v2-step8k-20260802_103425-off/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v2_paired/target3d_libero_target3d-v2-libero-seed42/target3d-v2-step8k-20260802_103425-off/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v2_paired/target3d_libero_target3d-v2-libero-seed42/target3d-v2-step8k-20260802_103425-on/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v2_paired/target3d_libero_target3d-v2-libero-seed42/target3d-v2-step8k-20260802_103425-on/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v2_reliability/target3d_libero_target3d-v2-libero-seed42/target3d-v2-rg-hard-20260802_233732-off/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v2_reliability/target3d_libero_target3d-v2-libero-seed42/target3d-v2-rg-hard-20260802_233732-off/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v2_reliability/target3d_libero_target3d-v2-libero-seed42/target3d-v2-rg-hard-20260802_233732-rg/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v2_reliability/target3d_libero_target3d-v2-libero-seed42/target3d-v2-rg-hard-20260802_233732-rg/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v2_reliability/target3d_libero_target3d-v2-libero-seed42/target3d-v2-rg-hard-20260802_233732-v2/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v2_reliability/target3d_libero_target3d-v2-libero-seed42/target3d-v2-rg-hard-20260802_233732-v2/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v2_reliability/target3d_libero_target3d-v2-libero-seed42/target3d-v2-rg-heldout-smoke-20260802-off/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v2_reliability/target3d_libero_target3d-v2-libero-seed42/target3d-v2-rg-heldout-smoke-20260802-off/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v2_reliability/target3d_libero_target3d-v2-libero-seed42/target3d-v2-rg-heldout-smoke-20260802-rg/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v2_reliability/target3d_libero_target3d-v2-libero-seed42/target3d-v2-rg-heldout-smoke-20260802-rg/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v2_reliability/target3d_libero_target3d-v2-libero-seed42/target3d-v2-rg-heldout-smoke-20260802-v2/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v2_reliability/target3d_libero_target3d-v2-libero-seed42/target3d-v2-rg-heldout-smoke-20260802-v2/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v3_reliability/target3d_libero_target3d-v3-adapt-libero-seed42-r1/target3d-v3-hard-trials8-12-20260803_073009-off/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v3_reliability/target3d_libero_target3d-v3-adapt-libero-seed42-r1/target3d-v3-hard-trials8-12-20260803_073009-off/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v3_reliability/target3d_libero_target3d-v3-adapt-libero-seed42-r1/target3d-v3-hard-trials8-12-20260803_073009-ungated/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v3_reliability/target3d_libero_target3d-v3-adapt-libero-seed42-r1/target3d-v3-hard-trials8-12-20260803_073009-ungated/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v3_reliability/target3d_libero_target3d-v3-adapt-libero-seed42-r1/target3d-v3-hard-trials8-12-20260803_073009-v3/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v3_reliability/target3d_libero_target3d-v3-adapt-libero-seed42-r1/target3d-v3-hard-trials8-12-20260803_073009-v3/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v54_geometry_contrast_smoke/target3d_libero_target3d-v54-geometry-contrast-smoke1000-libero-seed42-r1/target3d-v54-geometry-contrast-smoke1000-libero-seed42-r1-paired-core-trials13-14-current/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v54_geometry_contrast_smoke/target3d_libero_target3d-v54-geometry-contrast-smoke1000-libero-seed42-r1/target3d-v54-geometry-contrast-smoke1000-libero-seed42-r1-paired-core-trials13-14-current/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v54_geometry_contrast_smoke/target3d_libero_target3d-v54-geometry-contrast-smoke1000-libero-seed42-r1/target3d-v54-geometry-contrast-smoke1000-libero-seed42-r1-paired-core-trials13-14-off/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v54_geometry_contrast_smoke/target3d_libero_target3d-v54-geometry-contrast-smoke1000-libero-seed42-r1/target3d-v54-geometry-contrast-smoke1000-libero-seed42-r1-paired-core-trials13-14-off/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v54_geometry_contrast_smoke/target3d_libero_target3d-v54-geometry-contrast-smoke1000-libero-seed42-r1/target3d-v54-geometry-contrast-smoke1000-libero-seed42-r1-paired-core-trials13-14-ungated/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v54_geometry_contrast_smoke/target3d_libero_target3d-v54-geometry-contrast-smoke1000-libero-seed42-r1/target3d-v54-geometry-contrast-smoke1000-libero-seed42-r1-paired-core-trials13-14-ungated/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v55_xyz_adapter_smoke/target3d_libero_target3d-v55-xyz-adapter-smoke1000-libero-seed42-r1/target3d-v55-xyz-adapter-smoke1000-libero-seed42-r1-paired-core-trials13-14-current/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v55_xyz_adapter_smoke/target3d_libero_target3d-v55-xyz-adapter-smoke1000-libero-seed42-r1/target3d-v55-xyz-adapter-smoke1000-libero-seed42-r1-paired-core-trials13-14-current/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v55_xyz_adapter_smoke/target3d_libero_target3d-v55-xyz-adapter-smoke1000-libero-seed42-r1/target3d-v55-xyz-adapter-smoke1000-libero-seed42-r1-paired-core-trials13-14-off/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v55_xyz_adapter_smoke/target3d_libero_target3d-v55-xyz-adapter-smoke1000-libero-seed42-r1/target3d-v55-xyz-adapter-smoke1000-libero-seed42-r1-paired-core-trials13-14-off/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v55_xyz_adapter_smoke/target3d_libero_target3d-v55-xyz-adapter-smoke1000-libero-seed42-r1/target3d-v55-xyz-adapter-smoke1000-libero-seed42-r1-paired-core-trials13-14-ungated/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v55_xyz_adapter_smoke/target3d_libero_target3d-v55-xyz-adapter-smoke1000-libero-seed42-r1/target3d-v55-xyz-adapter-smoke1000-libero-seed42-r1-paired-core-trials13-14-ungated/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-joint-libero-formal-s42-r1/target3d-v5-discordant-replay-20260807-r1-off-trial14/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-joint-libero-formal-s42-r1/target3d-v5-discordant-replay-20260807-r1-off-trial14/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-joint-libero-formal-s42-r1/target3d-v5-discordant-replay-20260807-r1-off-trial15/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-joint-libero-formal-s42-r1/target3d-v5-discordant-replay-20260807-r1-off-trial15/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-joint-libero-formal-s42-r1/target3d-v5-discordant-replay-20260807-r1-off-trial16/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-joint-libero-formal-s42-r1/target3d-v5-discordant-replay-20260807-r1-off-trial16/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-joint-libero-formal-s42-r1/target3d-v5-discordant-replay-20260807-r1-off-trial17/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-joint-libero-formal-s42-r1/target3d-v5-discordant-replay-20260807-r1-off-trial17/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-joint-libero-formal-s42-r1/target3d-v5-discordant-replay-20260807-r1-routed-trial14/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-joint-libero-formal-s42-r1/target3d-v5-discordant-replay-20260807-r1-routed-trial14/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-joint-libero-formal-s42-r1/target3d-v5-discordant-replay-20260807-r1-routed-trial15/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-joint-libero-formal-s42-r1/target3d-v5-discordant-replay-20260807-r1-routed-trial15/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-joint-libero-formal-s42-r1/target3d-v5-discordant-replay-20260807-r1-routed-trial16/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-joint-libero-formal-s42-r1/target3d-v5-discordant-replay-20260807-r1-routed-trial16/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-joint-libero-formal-s42-r1/target3d-v5-discordant-replay-20260807-r1-routed-trial17/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-joint-libero-formal-s42-r1/target3d-v5-discordant-replay-20260807-r1-routed-trial17/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-matched-base-libero-formal-s42-r1/target3d-v5-discordant-20260807-r1-baseline-trial14/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-matched-base-libero-formal-s42-r1/target3d-v5-discordant-20260807-r1-baseline-trial14/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-matched-base-libero-formal-s42-r1/target3d-v5-discordant-20260807-r1-baseline-trial15/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-matched-base-libero-formal-s42-r1/target3d-v5-discordant-20260807-r1-baseline-trial15/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-matched-base-libero-formal-s42-r1/target3d-v5-discordant-20260807-r1-baseline-trial16/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-matched-base-libero-formal-s42-r1/target3d-v5-discordant-20260807-r1-baseline-trial16/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-matched-base-libero-formal-s42-r1/target3d-v5-discordant-20260807-r1-baseline-trial17/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-matched-base-libero-formal-s42-r1/target3d-v5-discordant-20260807-r1-baseline-trial17/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-matched-base-libero-formal-s42-r1/target3d-v5-discordant-replay-20260807-r1-baseline-trial14/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-matched-base-libero-formal-s42-r1/target3d-v5-discordant-replay-20260807-r1-baseline-trial14/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-matched-base-libero-formal-s42-r1/target3d-v5-discordant-replay-20260807-r1-baseline-trial15/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-matched-base-libero-formal-s42-r1/target3d-v5-discordant-replay-20260807-r1-baseline-trial15/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-matched-base-libero-formal-s42-r1/target3d-v5-discordant-replay-20260807-r1-baseline-trial16/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-matched-base-libero-formal-s42-r1/target3d-v5-discordant-replay-20260807-r1-baseline-trial16/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-matched-base-libero-formal-s42-r1/target3d-v5-discordant-replay-20260807-r1-baseline-trial17/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v5_discordant_diagnostics/target3d_libero_target3d-v5-matched-base-libero-formal-s42-r1/target3d-v5-discordant-replay-20260807-r1-baseline-trial17/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v5_joint_reliability/target3d_libero_target3d-v5-joint-libero-formal-s42-r1/target3d-v5-joint-hard-trials13-17-20260806-r1-off/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v5_joint_reliability/target3d_libero_target3d-v5-joint-libero-formal-s42-r1/target3d-v5-joint-hard-trials13-17-20260806-r1-off/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v5_joint_reliability/target3d_libero_target3d-v5-joint-libero-formal-s42-r1/target3d-v5-joint-hard-trials13-17-20260806-r1-routed-v5/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v5_joint_reliability/target3d_libero_target3d-v5-joint-libero-formal-s42-r1/target3d-v5-joint-hard-trials13-17-20260806-r1-routed-v5/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v5_joint_reliability/target3d_libero_target3d-v5-joint-libero-formal-s42-r1/target3d-v5-joint-hard-trials13-17-20260806-r1-ungated/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v5_joint_reliability/target3d_libero_target3d-v5-joint-libero-formal-s42-r1/target3d-v5-joint-hard-trials13-17-20260806-r1-ungated/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v5_joint_reliability/target3d_libero_target3d-v5-joint-libero-formal-s42-r1/target3d-v5-joint-runtime-smoke-20260806-routed-v5/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v5_joint_reliability/target3d_libero_target3d-v5-joint-libero-formal-s42-r1/target3d-v5-joint-runtime-smoke-20260806-routed-v5/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v5_joint_reliability/target3d_libero_target3d-v5-joint-libero-formal-s42-r1/target3d-v5-threshold-sweep-trials13-17-20260806_053736-aggressive/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v5_joint_reliability/target3d_libero_target3d-v5-joint-libero-formal-s42-r1/target3d-v5-threshold-sweep-trials13-17-20260806_053736-aggressive/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v5_joint_reliability/target3d_libero_target3d-v5-joint-libero-formal-s42-r1/target3d-v5-threshold-sweep-trials13-17-20260806_053736-conservative/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v5_joint_reliability/target3d_libero_target3d-v5-joint-libero-formal-s42-r1/target3d-v5-threshold-sweep-trials13-17-20260806_053736-conservative/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v5_matched_baseline/target3d_libero_target3d-v5-matched-base-libero-formal-s42-r1/diagnostic-single-task-20260807_041853/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v5_matched_baseline/target3d_libero_target3d-v5-matched-base-libero-formal-s42-r1/diagnostic-single-task-20260807_041853/summary.json"
+  },
+  {
+    "category": "legacy_not_canonical",
+    "source": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/target3d_v5_matched_baseline/target3d_libero_target3d-v5-matched-base-libero-formal-s42-r1/target3d-v5-matched-base-hard-trials13-17-20260807_043059/summary.json",
+    "archive": "results/legacy_summary_archive/target3d_v5_matched_baseline/target3d_libero_target3d-v5-matched-base-libero-formal-s42-r1/target3d-v5-matched-base-hard-trials13-17-20260807_043059/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard1/evaluation/summary_random_shard.json",
+    "archive": "results/robotwin/e3_i1_original/e3_clean_shard1/summary_random_shard.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard1/evaluation/summary_clean_shard.json",
+    "archive": "results/robotwin/e3_i1_original/e3_clean_shard1/summary_clean_shard.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard1/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_e3_weakagree-seed42-sched30000-stop30000-r1/clean/summary.json",
+    "archive": "results/robotwin/e3_i1_original/e3_clean_shard1/clean/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard1/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_e3_weakagree-seed42-sched30000-stop30000-r1/random/summary.json",
+    "archive": "results/robotwin/e3_i1_original/e3_clean_shard1/random/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard2/evaluation/summary_clean_shard.json",
+    "archive": "results/robotwin/e3_i1_original/e3_clean_shard2/summary_clean_shard.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard2/evaluation/summary_random_shard.json",
+    "archive": "results/robotwin/e3_i1_original/e3_clean_shard2/summary_random_shard.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard2/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_e3_weakagree-seed42-sched30000-stop30000-r1/clean/summary.json",
+    "archive": "results/robotwin/e3_i1_original/e3_clean_shard2/clean/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard2/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_e3_weakagree-seed42-sched30000-stop30000-r1/random/summary.json",
+    "archive": "results/robotwin/e3_i1_original/e3_clean_shard2/random/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard3/evaluation/summary_random_shard.json",
+    "archive": "results/robotwin/e3_i1_original/e3_clean_shard3/summary_random_shard.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard3/evaluation/summary_clean_shard.json",
+    "archive": "results/robotwin/e3_i1_original/e3_clean_shard3/summary_clean_shard.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard3/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_e3_weakagree-seed42-sched30000-stop30000-r1/clean/summary.json",
+    "archive": "results/robotwin/e3_i1_original/e3_clean_shard3/clean/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard3/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_e3_weakagree-seed42-sched30000-stop30000-r1/random/summary.json",
+    "archive": "results/robotwin/e3_i1_original/e3_clean_shard3/random/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard4/evaluation/summary_clean_shard.json",
+    "archive": "results/robotwin/e3_i1_original/e3_clean_shard4/summary_clean_shard.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard4/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_e3_weakagree-seed42-sched30000-stop30000-r1/clean/summary.json",
+    "archive": "results/robotwin/e3_i1_original/e3_clean_shard4/clean/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard4/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_e3_weakagree-seed42-sched30000-stop30000-r1/random/summary.json",
+    "archive": "results/robotwin/e3_i1_original/e3_clean_shard4/random/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard1/evaluation/summary_random_shard.json",
+    "archive": "results/robotwin/e3_i1_original/e3_random_shard1/summary_random_shard.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard1/evaluation/summary_clean_shard.json",
+    "archive": "results/robotwin/e3_i1_original/e3_random_shard1/summary_clean_shard.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard1/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_e3_weakagree-seed42-sched30000-stop30000-r1/clean/summary.json",
+    "archive": "results/robotwin/e3_i1_original/e3_random_shard1/clean/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard1/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_e3_weakagree-seed42-sched30000-stop30000-r1/random/summary.json",
+    "archive": "results/robotwin/e3_i1_original/e3_random_shard1/random/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard2/evaluation/summary_clean_shard.json",
+    "archive": "results/robotwin/e3_i1_original/e3_random_shard2/summary_clean_shard.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard2/evaluation/summary_random_shard.json",
+    "archive": "results/robotwin/e3_i1_original/e3_random_shard2/summary_random_shard.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard2/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_e3_weakagree-seed42-sched30000-stop30000-r1/clean/summary.json",
+    "archive": "results/robotwin/e3_i1_original/e3_random_shard2/clean/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard2/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_e3_weakagree-seed42-sched30000-stop30000-r1/random/summary.json",
+    "archive": "results/robotwin/e3_i1_original/e3_random_shard2/random/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard3/evaluation/summary_random_shard.json",
+    "archive": "results/robotwin/e3_i1_original/e3_random_shard3/summary_random_shard.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard3/evaluation/summary_clean_shard.json",
+    "archive": "results/robotwin/e3_i1_original/e3_random_shard3/summary_clean_shard.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard3/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_e3_weakagree-seed42-sched30000-stop30000-r1/clean/summary.json",
+    "archive": "results/robotwin/e3_i1_original/e3_random_shard3/clean/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-full30k-eval-seed42-4x8gpu-20260921-r1/shard3/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_e3_weakagree-seed42-sched30000-stop30000-r1/random/summary.json",
+    "archive": "results/robotwin/e3_i1_original/e3_random_shard3/random/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-shard4-random-recovery-20260922-r1/evaluation/summary_shard4_clean_random.json",
+    "archive": "results/robotwin/e3_i1_original/e3_random_shard4/summary_shard4_clean_random.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-shard4-random-recovery-20260922-r1/evaluation/summary_random_shard.json",
+    "archive": "results/robotwin/e3_i1_original/e3_random_shard4/summary_random_shard.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e3-shard4-random-recovery-20260922-r1/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_e3_weakagree-seed42-sched30000-stop30000-r1/random/summary.json",
+    "archive": "results/robotwin/e3_i1_original/e3_random_shard4/random/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-full30k-eval-seed42-4x8gpu-20260921-r1/shard1/evaluation/summary_clean_shard.json",
+    "archive": "results/robotwin/e3_i1_original/i1_clean_shard1/summary_clean_shard.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-full30k-eval-seed42-4x8gpu-20260921-r1/shard1/evaluation/summary_random_shard.json",
+    "archive": "results/robotwin/e3_i1_original/i1_clean_shard1/summary_random_shard.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-full30k-eval-seed42-4x8gpu-20260921-r1/shard1/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_i1_matched-seed42-sched30000-stop30000-r1/clean/summary.json",
+    "archive": "results/robotwin/e3_i1_original/i1_clean_shard1/clean/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-full30k-eval-seed42-4x8gpu-20260921-r1/shard1/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_i1_matched-seed42-sched30000-stop30000-r1/random/summary.json",
+    "archive": "results/robotwin/e3_i1_original/i1_clean_shard1/random/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-full30k-eval-seed42-4x8gpu-20260921-r1/shard2/evaluation/summary_clean_shard.json",
+    "archive": "results/robotwin/e3_i1_original/i1_clean_shard2/summary_clean_shard.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-full30k-eval-seed42-4x8gpu-20260921-r1/shard2/evaluation/summary_random_shard.json",
+    "archive": "results/robotwin/e3_i1_original/i1_clean_shard2/summary_random_shard.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-full30k-eval-seed42-4x8gpu-20260921-r1/shard2/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_i1_matched-seed42-sched30000-stop30000-r1/clean/summary.json",
+    "archive": "results/robotwin/e3_i1_original/i1_clean_shard2/clean/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-full30k-eval-seed42-4x8gpu-20260921-r1/shard2/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_i1_matched-seed42-sched30000-stop30000-r1/random/summary.json",
+    "archive": "results/robotwin/e3_i1_original/i1_clean_shard2/random/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-full30k-eval-seed42-4x8gpu-20260921-r1/shard3/evaluation/summary_clean_shard.json",
+    "archive": "results/robotwin/e3_i1_original/i1_clean_shard3/summary_clean_shard.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-full30k-eval-seed42-4x8gpu-20260921-r1/shard3/evaluation/summary_random_shard.json",
+    "archive": "results/robotwin/e3_i1_original/i1_clean_shard3/summary_random_shard.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-full30k-eval-seed42-4x8gpu-20260921-r1/shard3/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_i1_matched-seed42-sched30000-stop30000-r1/clean/summary.json",
+    "archive": "results/robotwin/e3_i1_original/i1_clean_shard3/clean/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-full30k-eval-seed42-4x8gpu-20260921-r1/shard3/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_i1_matched-seed42-sched30000-stop30000-r1/random/summary.json",
+    "archive": "results/robotwin/e3_i1_original/i1_clean_shard3/random/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-full30k-eval-seed42-4x8gpu-20260921-r1/shard4/evaluation/summary_clean_shard.json",
+    "archive": "results/robotwin/e3_i1_original/i1_clean_shard4/summary_clean_shard.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-full30k-eval-seed42-4x8gpu-20260921-r1/shard4/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_i1_matched-seed42-sched30000-stop30000-r1/clean/summary.json",
+    "archive": "results/robotwin/e3_i1_original/i1_clean_shard4/clean/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-full30k-eval-seed42-4x8gpu-20260921-r1/shard4/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_i1_matched-seed42-sched30000-stop30000-r1/random/summary.json",
+    "archive": "results/robotwin/e3_i1_original/i1_clean_shard4/random/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-full30k-eval-seed42-4x8gpu-20260921-r1/shard1/evaluation/summary_clean_shard.json",
+    "archive": "results/robotwin/e3_i1_original/i1_random_shard1/summary_clean_shard.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-full30k-eval-seed42-4x8gpu-20260921-r1/shard1/evaluation/summary_random_shard.json",
+    "archive": "results/robotwin/e3_i1_original/i1_random_shard1/summary_random_shard.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-full30k-eval-seed42-4x8gpu-20260921-r1/shard1/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_i1_matched-seed42-sched30000-stop30000-r1/clean/summary.json",
+    "archive": "results/robotwin/e3_i1_original/i1_random_shard1/clean/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-full30k-eval-seed42-4x8gpu-20260921-r1/shard1/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_i1_matched-seed42-sched30000-stop30000-r1/random/summary.json",
+    "archive": "results/robotwin/e3_i1_original/i1_random_shard1/random/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-full30k-eval-seed42-4x8gpu-20260921-r1/shard2/evaluation/summary_clean_shard.json",
+    "archive": "results/robotwin/e3_i1_original/i1_random_shard2/summary_clean_shard.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-full30k-eval-seed42-4x8gpu-20260921-r1/shard2/evaluation/summary_random_shard.json",
+    "archive": "results/robotwin/e3_i1_original/i1_random_shard2/summary_random_shard.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-full30k-eval-seed42-4x8gpu-20260921-r1/shard2/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_i1_matched-seed42-sched30000-stop30000-r1/clean/summary.json",
+    "archive": "results/robotwin/e3_i1_original/i1_random_shard2/clean/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-full30k-eval-seed42-4x8gpu-20260921-r1/shard2/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_i1_matched-seed42-sched30000-stop30000-r1/random/summary.json",
+    "archive": "results/robotwin/e3_i1_original/i1_random_shard2/random/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-full30k-eval-seed42-4x8gpu-20260921-r1/shard3/evaluation/summary_clean_shard.json",
+    "archive": "results/robotwin/e3_i1_original/i1_random_shard3/summary_clean_shard.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-full30k-eval-seed42-4x8gpu-20260921-r1/shard3/evaluation/summary_random_shard.json",
+    "archive": "results/robotwin/e3_i1_original/i1_random_shard3/summary_random_shard.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-full30k-eval-seed42-4x8gpu-20260921-r1/shard3/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_i1_matched-seed42-sched30000-stop30000-r1/clean/summary.json",
+    "archive": "results/robotwin/e3_i1_original/i1_random_shard3/clean/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-full30k-eval-seed42-4x8gpu-20260921-r1/shard3/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_i1_matched-seed42-sched30000-stop30000-r1/random/summary.json",
+    "archive": "results/robotwin/e3_i1_original/i1_random_shard3/random/summary.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-shard4-random-recovery-20260922-r1/evaluation/summary_random_shard.json",
+    "archive": "results/robotwin/e3_i1_original/i1_random_shard4/summary_random_shard.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-shard4-random-recovery-20260922-r1/evaluation/summary_shard4_clean_random.json",
+    "archive": "results/robotwin/e3_i1_original/i1_random_shard4/summary_shard4_clean_random.json"
+  },
+  {
+    "category": "robotwin_e3_i1",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-i1-shard4-random-recovery-20260922-r1/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_i1_matched-seed42-sched30000-stop30000-r1/random/summary.json",
+    "archive": "results/robotwin/e3_i1_original/i1_random_shard4/random/summary.json"
+  },
+  {
+    "category": "robotwin_other",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard1/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_e1_balanced-seed42-sched30000-stop30000-r1/clean/summary.json",
+    "archive": "results/robotwin/other_recorded/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard1/evaluation/clean/source_summary.json"
+  },
+  {
+    "category": "robotwin_other",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard1/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_e1_balanced-seed42-sched30000-stop30000-r1/random/summary.json",
+    "archive": "results/robotwin/other_recorded/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard1/evaluation/random/source_summary.json"
+  },
+  {
+    "category": "robotwin_other",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard1/evaluation/summary_clean_shard.json",
+    "archive": "results/robotwin/other_recorded/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard1/evaluation/summary_clean_shard.json"
+  },
+  {
+    "category": "robotwin_other",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard1/evaluation/summary_random_shard.json",
+    "archive": "results/robotwin/other_recorded/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard1/evaluation/summary_random_shard.json"
+  },
+  {
+    "category": "robotwin_other",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard4/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_e1_balanced-seed42-sched30000-stop30000-r1/clean/summary.json",
+    "archive": "results/robotwin/other_recorded/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard4/evaluation/clean/source_summary.json"
+  },
+  {
+    "category": "robotwin_other",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard4/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_e1_balanced-seed42-sched30000-stop30000-r1/random/summary.json",
+    "archive": "results/robotwin/other_recorded/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard4/evaluation/random/source_summary.json"
+  },
+  {
+    "category": "robotwin_other",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard4/evaluation/summary_clean_shard.json",
+    "archive": "results/robotwin/other_recorded/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard4/evaluation/summary_clean_shard.json"
+  },
+  {
+    "category": "robotwin_other",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard4/evaluation/summary_random_shard.json",
+    "archive": "results/robotwin/other_recorded/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard4/evaluation/summary_random_shard.json"
+  },
+  {
+    "category": "robotwin_other",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard2/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_e1_balanced-seed42-sched30000-stop30000-r1/clean/summary.json",
+    "archive": "results/robotwin/other_recorded/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard2/evaluation/clean/source_summary.json"
+  },
+  {
+    "category": "robotwin_other",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard2/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_e1_balanced-seed42-sched30000-stop30000-r1/random/summary.json",
+    "archive": "results/robotwin/other_recorded/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard2/evaluation/random/source_summary.json"
+  },
+  {
+    "category": "robotwin_other",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard2/evaluation/summary_clean_shard.json",
+    "archive": "results/robotwin/other_recorded/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard2/evaluation/summary_clean_shard.json"
+  },
+  {
+    "category": "robotwin_other",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard2/evaluation/summary_random_shard.json",
+    "archive": "results/robotwin/other_recorded/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard2/evaluation/summary_random_shard.json"
+  },
+  {
+    "category": "robotwin_other",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard3/evaluation/summary_random_shard.json",
+    "archive": "results/robotwin/other_recorded/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard3/evaluation/summary_random_shard.json"
+  },
+  {
+    "category": "robotwin_other",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard3/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_e1_balanced-seed42-sched30000-stop30000-r1/clean/summary.json",
+    "archive": "results/robotwin/other_recorded/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard3/evaluation/clean/source_summary.json"
+  },
+  {
+    "category": "robotwin_other",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard3/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_e1_balanced-seed42-sched30000-stop30000-r1/random/summary.json",
+    "archive": "results/robotwin/other_recorded/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard3/evaluation/random/source_summary.json"
+  },
+  {
+    "category": "robotwin_other",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard3/evaluation/summary_clean_shard.json",
+    "archive": "results/robotwin/other_recorded/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard3/evaluation/summary_clean_shard.json"
+  },
+  {
+    "category": "robotwin_other",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/clean/summary.json",
+    "archive": "results/robotwin/other_recorded/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/clean/source_summary.json"
+  },
+  {
+    "category": "robotwin_other",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/summary.json",
+    "archive": "results/robotwin/other_recorded/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/random/source_summary.json"
+  },
+  {
+    "category": "robotwin_other",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/summary_clean/summary.json",
+    "archive": "results/robotwin/other_recorded/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/summary_clean/summary.json"
+  },
+  {
+    "category": "robotwin_other",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/summary_clean_random/summary.json",
+    "archive": "results/robotwin/other_recorded/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/summary_clean_random/summary.json"
+  },
+  {
+    "category": "robotwin_other",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/clean/summary.json",
+    "archive": "results/robotwin/other_recorded/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/clean/source_summary.json"
+  },
+  {
+    "category": "robotwin_other",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/summary.json",
+    "archive": "results/robotwin/other_recorded/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/random/source_summary.json"
+  },
+  {
+    "category": "robotwin_other",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/summary_clean/summary.json",
+    "archive": "results/robotwin/other_recorded/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/summary_clean/summary.json"
+  },
+  {
+    "category": "robotwin_other",
+    "source": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/summary_clean_random/summary.json",
+    "archive": "results/robotwin/other_recorded/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/summary_clean_random/summary.json"
+  },
+  {
+    "category": "astribot_open_loop",
+    "source": "/data/user/mask3dimagewam/maskimagewam/artifacts/astribot_open_loop/20260918_r2/full/basketball_geoeffect/summary.json",
+    "archive": "results/astribot/open_loop/basketball_geoeffect/summary.json"
+  },
+  {
+    "category": "astribot_open_loop",
+    "source": "/data/user/mask3dimagewam/maskimagewam/artifacts/astribot_open_loop/20260918_r2/full/basketball_imagewam/summary.json",
+    "archive": "results/astribot/open_loop/basketball_imagewam/summary.json"
+  },
+  {
+    "category": "astribot_open_loop",
+    "source": "/data/user/mask3dimagewam/maskimagewam/artifacts/astribot_open_loop/20260918_r2/full/fold_towel_geoeffect/summary.json",
+    "archive": "results/astribot/open_loop/fold_towel_geoeffect/summary.json"
+  },
+  {
+    "category": "astribot_open_loop",
+    "source": "/data/user/mask3dimagewam/maskimagewam/artifacts/astribot_open_loop/20260918_r2/full/fold_towel_imagewam/summary.json",
+    "archive": "results/astribot/open_loop/fold_towel_imagewam/summary.json"
+  },
+  {
+    "category": "astribot_open_loop",
+    "source": "/data/user/mask3dimagewam/maskimagewam/artifacts/astribot_open_loop/20260918_r2/full/pack_gift_geoeffect/summary.json",
+    "archive": "results/astribot/open_loop/pack_gift_geoeffect/summary.json"
+  },
+  {
+    "category": "astribot_open_loop",
+    "source": "/data/user/mask3dimagewam/maskimagewam/artifacts/astribot_open_loop/20260918_r2/full/pack_gift_imagewam/summary.json",
+    "archive": "results/astribot/open_loop/pack_gift_imagewam/summary.json"
+  },
+  {
+    "category": "astribot_open_loop",
+    "source": "/data/user/mask3dimagewam/maskimagewam/artifacts/astribot_open_loop/20260918_r2/full/penholder_geoeffect/summary.json",
+    "archive": "results/astribot/open_loop/penholder_geoeffect/summary.json"
+  },
+  {
+    "category": "astribot_open_loop",
+    "source": "/data/user/mask3dimagewam/maskimagewam/artifacts/astribot_open_loop/20260918_r2/full/penholder_imagewam/summary.json",
+    "archive": "results/astribot/open_loop/penholder_imagewam/summary.json"
+  }
+]

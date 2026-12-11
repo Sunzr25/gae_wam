@@ -1,0 +1,17 @@
+# @package _global_
+
+defaults:
+  - libero_flux2_klein_4b_target3d_v51_residual_imagewam
+  - _self_
+
+
+model:
+  target_module:
+    target_action_freeze_base: true
+
+max_steps: 5000
+warmup_steps: 200
+save_every: 500
+
+wandb:
+  name: libero_flux2_klein_4b_target3d_v51_residual_proof

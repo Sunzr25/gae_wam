@@ -1,0 +1,410 @@
+output_dir: /data/user/mask3dimagewam/runs/robotwin-h-tuning-clean-20260917/i1_matched-seed42-sched30000-stop6000-r1
+batch_size: 12
+num_workers: 4
+prefetch_factor: 2
+persistent_workers: true
+lr_scheduler_type: cosine
+learning_rate: 0.0001
+warmup_steps: 1500
+num_epochs: 5
+max_steps: 30000
+log_every: 50
+save_every: 0
+keep_latest_state_only: false
+eval_every: 0
+eval_num_inference_steps: 10
+eval_num_samples: 1
+rank_timer_every: 0
+rank_timer_sync_cuda: true
+qwen_cache_batch_size: 16
+qwen_cache_overwrite: false
+qwen_cache_save_workers: 8
+flux2_qwen3_model_spec: null
+precache_arrow: false
+precache_num_workers: 4
+build_lerobot_meta_cache: false
+build_norm_stats: false
+precache_fuse_norm_stats: true
+force_rebuild_norm_stats: false
+norm_stats_use_arrow_cache: true
+norm_stats_bulk_read_arrow: true
+norm_stats_cache_enabled: true
+norm_stats_cache_dir: null
+precache_profile: false
+precache_profile_min_sec: 0.0
+gradient_accumulation_steps: 4
+mixed_precision: bf16
+seed: 42
+max_grad_norm: 1.0
+weight_decay: 0.01
+resume: null
+wandb:
+  enabled: false
+  workspace: arisilin
+  project: fast-wam
+  name: robotwin_clean_h8_i1_matched_6000steps_seed42_finalonly_20260917_sched30000
+  group: null
+  mode: online
+data:
+  train:
+    _target_: gae_wam.datasets.robotwin_full50.RobotwinFull50Dataset
+    dataset_dirs:
+    - /tmp/robotwin-h-tuning-M6VlxeKN/robotwin_unified
+    shape_meta:
+      images:
+      - key: cam_high
+        raw_shape:
+        - 3
+        - 480
+        - 640
+        shape:
+        - 3
+        - 240
+        - 320
+      - key: cam_left_wrist
+        raw_shape:
+        - 3
+        - 480
+        - 640
+        shape:
+        - 3
+        - 240
+        - 320
+      - key: cam_right_wrist
+        raw_shape:
+        - 3
+        - 480
+        - 640
+        shape:
+        - 3
+        - 240
+        - 320
+      action:
+      - key: default
+        raw_shape: 14
+        shape: 14
+      state:
+      - key: default
+        raw_shape: 14
+        shape: 14
+    num_frames: 17
+    global_sample_stride: 1
+    action_video_freq_ratio: 1
+    video_size:
+    - 288
+    - 256
+    camera_key: null
+    val_set_proportion: 0.01
+    is_training_set: true
+    pretrained_norm_stats: /data/user/gae_wam/ImageWAM/data/robotwin2.0/imagewam_prepared/dataset_stats_clean.json
+    skip_padding_as_possible: false
+    concat_multi_camera: robotwin
+    robotwin_camera_layout: compact_288x256
+    video_augmentation:
+      _target_: gae_wam.datasets.lerobot.transforms.image.VideoAugmentation
+      p: 0.5
+      augment_types:
+      - corrupt_only
+      - color_only
+      - both
+      color_jitter:
+        brightness: 0.2
+        contrast: 0.2
+        saturation: 0.2
+        hue: 0.03
+      gamma:
+        range:
+        - 0.9
+        - 1.1
+      gaussian_noise:
+        std: 0.01
+      random_resized_crop:
+        scale:
+        - 0.95
+        - 1.0
+        ratio: preserve
+      rotate:
+        degrees: 5.0
+        fill: mean
+      geometry_consistent_spatial: true
+    require_text_cache: false
+    endpoint_frames_only: true
+    nonidle_filter_path: null
+    qwen_text_cache_dir: /tmp/robotwin-h-tuning-M6VlxeKN/qwen128
+    qwen_context_len: 128
+    processor:
+      _target_: gae_wam.datasets.lerobot.processors.imagewam_processor.ImageWAMProcessor
+      shape_meta:
+        images:
+        - key: cam_high
+          raw_shape:
+          - 3
+          - 480
+          - 640
+          shape:
+          - 3
+          - 240
+          - 320
+        - key: cam_left_wrist
+          raw_shape:
+          - 3
+          - 480
+          - 640
+          shape:
+          - 3
+          - 240
+          - 320
+        - key: cam_right_wrist
+          raw_shape:
+          - 3
+          - 480
+          - 640
+          shape:
+          - 3
+          - 240
+          - 320
+        action:
+        - key: default
+          raw_shape: 14
+          shape: 14
+        state:
+        - key: default
+          raw_shape: 14
+          shape: 14
+      num_obs_steps: 17
+      image_obs_steps: 2
+      num_output_cameras: 3
+      action_output_dim: 14
+      proprio_output_dim: 14
+      action_state_transforms: null
+      use_stepwise_action_norm: false
+      norm_default_mode: z-score
+      norm_exception_mode: null
+      action_state_merger:
+        _target_: gae_wam.datasets.lerobot.transforms.action_state_merger.ConcatLeftAlign
+      train_transforms:
+      - _target_: gae_wam.datasets.lerobot.transforms.image.ToTensor
+      - _target_: torchvision.transforms.Resize
+        size:
+        - 240
+        - 320
+      val_transforms:
+      - _target_: gae_wam.datasets.lerobot.transforms.image.ToTensor
+      - _target_: torchvision.transforms.Resize
+        size:
+        - 240
+        - 320
+    text_embedding_cache_dir: null
+    context_len: 128
+    qwen_text_cache_format: qwen3_flux2
+    lerobot_backend: v3
+    episode_index_filter:
+      mode: periodic_prefix
+      period: 550
+      keep_first: 50
+    val_split_level: episode
+    lerobot_v3_init_num_workers: 1
+    lerobot_v3_video_backend: pyav
+    lerobot_tolerance_s: 0.04
+    lerobot_v3_index_cache: null
+  val:
+    _target_: gae_wam.datasets.robotwin_full50.RobotwinFull50Dataset
+    dataset_dirs:
+    - /tmp/robotwin-h-tuning-M6VlxeKN/robotwin_unified
+    shape_meta:
+      images:
+      - key: cam_high
+        raw_shape:
+        - 3
+        - 480
+        - 640
+        shape:
+        - 3
+        - 240
+        - 320
+      - key: cam_left_wrist
+        raw_shape:
+        - 3
+        - 480
+        - 640
+        shape:
+        - 3
+        - 240
+        - 320
+      - key: cam_right_wrist
+        raw_shape:
+        - 3
+        - 480
+        - 640
+        shape:
+        - 3
+        - 240
+        - 320
+      action:
+      - key: default
+        raw_shape: 14
+        shape: 14
+      state:
+      - key: default
+        raw_shape: 14
+        shape: 14
+    num_frames: 17
+    global_sample_stride: 1
+    action_video_freq_ratio: 1
+    video_size:
+    - 288
+    - 256
+    camera_key: null
+    val_set_proportion: 0.01
+    is_training_set: false
+    pretrained_norm_stats: /data/user/gae_wam/ImageWAM/data/robotwin2.0/imagewam_prepared/dataset_stats_clean.json
+    skip_padding_as_possible: false
+    concat_multi_camera: robotwin
+    robotwin_camera_layout: compact_288x256
+    video_augmentation: null
+    require_text_cache: false
+    endpoint_frames_only: true
+    nonidle_filter_path: null
+    qwen_text_cache_dir: /tmp/robotwin-h-tuning-M6VlxeKN/qwen128
+    qwen_context_len: 128
+    processor:
+      _target_: gae_wam.datasets.lerobot.processors.imagewam_processor.ImageWAMProcessor
+      shape_meta:
+        images:
+        - key: cam_high
+          raw_shape:
+          - 3
+          - 480
+          - 640
+          shape:
+          - 3
+          - 240
+          - 320
+        - key: cam_left_wrist
+          raw_shape:
+          - 3
+          - 480
+          - 640
+          shape:
+          - 3
+          - 240
+          - 320
+        - key: cam_right_wrist
+          raw_shape:
+          - 3
+          - 480
+          - 640
+          shape:
+          - 3
+          - 240
+          - 320
+        action:
+        - key: default
+          raw_shape: 14
+          shape: 14
+        state:
+        - key: default
+          raw_shape: 14
+          shape: 14
+      num_obs_steps: 17
+      image_obs_steps: 2
+      num_output_cameras: 3
+      action_output_dim: 14
+      proprio_output_dim: 14
+      action_state_transforms: null
+      use_stepwise_action_norm: false
+      norm_default_mode: z-score
+      norm_exception_mode: null
+      action_state_merger:
+        _target_: gae_wam.datasets.lerobot.transforms.action_state_merger.ConcatLeftAlign
+      train_transforms:
+      - _target_: gae_wam.datasets.lerobot.transforms.image.ToTensor
+      - _target_: torchvision.transforms.Resize
+        size:
+        - 240
+        - 320
+      val_transforms:
+      - _target_: gae_wam.datasets.lerobot.transforms.image.ToTensor
+      - _target_: torchvision.transforms.Resize
+        size:
+        - 240
+        - 320
+    text_embedding_cache_dir: null
+    context_len: 128
+    qwen_text_cache_format: qwen3_flux2
+    lerobot_backend: v3
+    episode_index_filter:
+      mode: periodic_prefix
+      period: 550
+      keep_first: 50
+    val_split_level: episode
+    lerobot_v3_init_num_workers: 1
+    lerobot_v3_video_backend: pyav
+    lerobot_tolerance_s: 0.04
+    lerobot_v3_index_cache: null
+model:
+  _target_: gae_wam.runtime.create_imagewam_flux2_klein
+  flux2_src_path: /data/user/gae_wam/ImageWAM/third_party/flux2
+  flux2_model_path: /data/user/gae_wam/ImageWAM/checkpoints/flux2/FLUX.2-klein-base-4B/flux-2-klein-base-4b.safetensors
+  ae_model_path: /data/user/gae_wam/ImageWAM/checkpoints/flux2/FLUX.2-dev/ae.safetensors
+  variant: klein-base-4b
+  qwen3_model_spec: /data/user/gae_wam/ImageWAM/checkpoints/qwen/Qwen3-4B
+  qwen_context_len: 128
+  load_text_encoder: false
+  proprio_dim: 14
+  mot_checkpoint_mixed_attn: true
+  mot_gqa_implementation: repeat
+  mot_force_flash_attention: false
+  pack_proprio_after_text: true
+  action_dit_pretrained_path: /data/user/gae_wam/ImageWAM/checkpoints/action_dit_flux2_4b_robotwin_init.pt
+  flux2_lora_config:
+    enabled: false
+    rank: 16
+    alpha: 16.0
+    dropout: 0.0
+    save_lora_merged: false
+    save_trainable_only: false
+    target_suffixes:
+    - qkv
+    - proj
+    - linear1
+    - linear2
+    - img_mlp.0
+    - img_mlp.2
+    - txt_mlp.0
+    - txt_mlp.2
+  action_dit_config:
+    action_dim: 14
+    hidden_dim: 1024
+    num_heads: 24
+    attn_head_dim: 128
+    num_layers_double: 5
+    num_layers_single: 20
+    mlp_ratio: 4.0
+    max_action_horizon: 64
+    use_gradient_checkpointing: true
+  video_scheduler:
+    train_shift: 5.0
+    infer_shift: 5.0
+    num_train_timesteps: 1000
+  action_scheduler:
+    train_shift: 5.0
+    infer_shift: 5.0
+    num_train_timesteps: 1000
+  loss:
+    lambda_video: 0.5
+    lambda_action: 1.0
+  mask_enabled: false
+target_component_resume: null
+stop_after_steps: 6000
+save_training_state: false
+tensorboard:
+  enabled: false
+  log_dir: null
+  flush_secs: 30
+max_wall_time_seconds: null
+qwen_cache_compact: false
+geometric_effect_learning_rate: null
+action_learning_rate: 0.0001
+video_learning_rate: 3.0e-05
+proprio_learning_rate: 0.0001

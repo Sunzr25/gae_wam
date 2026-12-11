@@ -1,0 +1,15 @@
+defaults:
+  - target3d_v5_joint_imagewam_flux2_klein_4b
+  - _self_
+
+target_module:
+
+  num_agent_anchors: 2
+  require_agent_position: true
+  max_views: 3
+  workspace_center: [0.0, 0.0, 0.75]
+  joint_stream_workspace_scale: [0.8, 0.8, 0.8]
+  workspace_anchor_radius: 0.06
+  view_layout: robotwin
+  robotwin_layout: compact_288x256
+

@@ -1,0 +1,36 @@
+{
+  "status": "expanded_sampling_pool_time_capped_training_pending_real_adapter_benchmark",
+  "seed": 42,
+  "train_episode_budget": 3000,
+  "first_basketball_train_episodes": 200,
+  "extends_selection": "artifacts/astribot_real_masks/selection_1700_v2",
+  "profiles": {
+    "pnp": {"source_root": "/data/datasets/s1_data/pnp_bak2/pnp_all/pnp_all", "train": 800, "validation": 50, "object_families": 8},
+    "basketball": {"source_root": "/data/mycroft/stable_vla_data/big_basketball", "train": 500, "validation": 50},
+    "test_tubes": {"source_root": "/data/mycroft/rldata/no08_transferring_test_tubes", "train": 350, "validation": 59, "require_success_label": true},
+    "unpack_parcel": {"source_root": "/data/user/open_packaging_box", "train": 500, "validation": 40, "require_success_label": true,
+      "validation_batches": ["20260421_Cognition_Open_packaging_box_S1_30_1", "20260423_Cognition_Open_packaging_box_S1_30_tape_1", "20260424_Cognition_Open_packaging_box_S1_42_tape_1"]},
+    "pen_cap": {"source_root": "/data/user/cover_the_pen_cap", "train": 150, "validation": 20, "require_success_label": true, "exclude_root_substrings": ["not_aligne", "202608"], "mask_target_status": "hold_zero_recall_do_not_expand"},
+    "fold_towel": {"source_root": "/data/user/lumo1-sft/fold_towel", "train": 300, "validation": 20},
+    "penholder": {"source_root": "/data/user/lumo1-sft/penholder", "train": 200, "validation": 20},
+    "pack_gift": {"source_root": "/data/user/lumo1-sft/pack_gift", "train": 200, "validation": 20}
+  },
+  "task_sampling_weights_all": {"pnp": 0.15, "basketball": 0.20, "test_tubes": 0.18, "unpack_parcel": 0.17, "pen_cap": 0.12, "fold_towel": 0.06, "penholder": 0.06, "pack_gift": 0.06},
+  "mask_scope": "selected_train_and_validation_only_after_role_pilot_gate",
+  "training_budget": {
+    "scope": "one_model_one_seed_eight_A800_GPUs_excluding_offline_masks",
+    "policy_training_authorized_now": false,
+    "max_steps": 20000,
+    "max_wall_time_seconds": 115200,
+    "hard_wall_time_seconds": 129600,
+    "hard_timeout_term_seconds": 129540,
+    "hard_timeout_kill_after_seconds": 60,
+    "save_every": 2000,
+    "eval_every": 2000,
+    "keep_latest_state_only": true,
+    "entrypoint": "scripts/flux2/run_astribot_train_36h.sh",
+    "required_before_training": ["reviewed Astribot observation/action adapter and task config", "actual three-camera forward/backward and dataloader throughput benchmark", "validated source success and mask usability", "camera calibration before enabling 3D teacher"],
+    "notes": ["max_steps overrides epoch-derived steps. This is not a promise to train all frames for ten epochs.", "Hard timeout bounds process runtime, not convergence or successful checkpoint creation after machine/filesystem failures.", "A timed stop preserves the LR horizon and records that the full update budget was not completed."]
+  },
+  "notes": ["Exact previous validation episodes and all previous training episodes are preserved.", "Extra training candidates favor shorter, already prototyped tasks; pen caps are not increased.", "Success labels are not independent visual verification. Unlabelled tasks remain provisional.", "Task sampling weights are retained as a contract, not yet wired into an Astribot trainer.", "No policy training or robot execution is launched by mask preparation."]
+}

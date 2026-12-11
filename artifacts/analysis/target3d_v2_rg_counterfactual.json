@@ -1,0 +1,631 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-08-02T12:29:10.599276+00:00",
+  "protocol": {
+    "checkpoint": "/data/user/gae_wam/ImageWAM/runs/target3d/libero/target3d-v2-libero-seed42/checkpoints/weights/step_008000.pt",
+    "config": "/data/user/gae_wam/ImageWAM/runs/target3d/libero/target3d-v2-libero-seed42/config.yaml",
+    "sample_indices": [
+      0,
+      40000,
+      80000,
+      120000,
+      160000,
+      200000,
+      240000,
+      277000
+    ],
+    "num_inference_steps": 2,
+    "seed": 42,
+    "same_model_checkpoint_observation_and_noise": true,
+    "online_mask": false,
+    "online_depth": false,
+    "reliability_low": 0.2,
+    "reliability_high": 0.65,
+    "reliability_floor": 0.0
+  },
+  "samples": [
+    {
+      "sample_index": 0,
+      "instruction": "A video recorded from a robot's point of view executing the following instruction: pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "action_horizon": 16,
+      "latency_ms": {
+        "off": 562.173199,
+        "v2": 273.152,
+        "rg": 137.808309
+      },
+      "v2_diagnostics": {
+        "previous_weight_mean": 0.0,
+        "previous_weight_max": 0.0,
+        "temporal_drift_m_mean": 0.0,
+        "temporal_drift_m_max": 0.0,
+        "trust_region_ratio_mean": 0.4974936544895172,
+        "trust_region_ratio_max": 0.4974936544895172,
+        "target_kv_confidence_mean": 0.7512531876564026,
+        "target_kv_confidence_max": 0.7512531876564026,
+        "target_reliability_score_mean": 0.55859375,
+        "target_reliability_score_max": 0.55859375,
+        "target_reliability_gain_mean": 1.0,
+        "target_reliability_gain_max": 1.0,
+        "current_triangulation_valid_fraction": 1.0,
+        "previous_valid_fraction": 0.0,
+        "triangulation_fallback_fraction": 0.0,
+        "target_reliability_suppressed_fraction": 0.0
+      },
+      "rg_diagnostics": {
+        "previous_weight_mean": 0.0,
+        "previous_weight_max": 0.0,
+        "temporal_drift_m_mean": 0.0,
+        "temporal_drift_m_max": 0.0,
+        "trust_region_ratio_mean": 0.4974936544895172,
+        "trust_region_ratio_max": 0.4974936544895172,
+        "target_kv_confidence_mean": 0.7512531876564026,
+        "target_kv_confidence_max": 0.7512531876564026,
+        "target_reliability_score_mean": 0.55859375,
+        "target_reliability_score_max": 0.55859375,
+        "target_reliability_gain_mean": 0.796875,
+        "target_reliability_gain_max": 0.796875,
+        "target_kv_rms_before_reliability_mean": 0.466646283864975,
+        "target_kv_rms_before_reliability_max": 0.466646283864975,
+        "target_kv_rms_after_reliability_mean": 0.37183505296707153,
+        "target_kv_rms_after_reliability_max": 0.37183505296707153,
+        "target_film_rms_before_reliability_mean": 2.2209811210632324,
+        "target_film_rms_before_reliability_max": 2.2209811210632324,
+        "target_film_rms_after_reliability_mean": 1.7697614431381226,
+        "target_film_rms_after_reliability_max": 1.7697614431381226,
+        "current_triangulation_valid_fraction": 1.0,
+        "previous_valid_fraction": 0.0,
+        "triangulation_fallback_fraction": 0.0,
+        "target_reliability_suppressed_fraction": 0.0
+      },
+      "action_delta": {
+        "v2_vs_off": {
+          "absolute_l2": 0.22731773516017897,
+          "relative_l2": 0.042588331474509356,
+          "max_abs": 0.0546875
+        },
+        "rg_vs_off": {
+          "absolute_l2": 0.19189530777713432,
+          "relative_l2": 0.0359518845736205,
+          "max_abs": 0.0390625
+        },
+        "rg_vs_v2": {
+          "absolute_l2": 0.05770092068471498,
+          "relative_l2": 0.010552451307449527,
+          "max_abs": 0.015625
+        },
+        "rg_injection_retention": 0.8441721788311664,
+        "rg_injection_reduction": 0.15582782116883365
+      }
+    },
+    {
+      "sample_index": 40000,
+      "instruction": "A video recorded from a robot's point of view executing the following instruction: pick up the black bowl on the ramekin and place it on the plate",
+      "action_horizon": 16,
+      "latency_ms": {
+        "off": 151.416401,
+        "v2": 123.097045,
+        "rg": 124.812887
+      },
+      "v2_diagnostics": {
+        "previous_weight_mean": 0.0,
+        "previous_weight_max": 0.0,
+        "temporal_drift_m_mean": 0.0,
+        "temporal_drift_m_max": 0.0,
+        "trust_region_ratio_mean": 0.497494101524353,
+        "trust_region_ratio_max": 0.4974941313266754,
+        "target_kv_confidence_mean": 0.18781325221061707,
+        "target_kv_confidence_max": 0.18781325221061707,
+        "target_reliability_score_mean": 0.11328125,
+        "target_reliability_score_max": 0.11328125,
+        "target_reliability_gain_mean": 1.0,
+        "target_reliability_gain_max": 1.0,
+        "current_triangulation_valid_fraction": 0.0,
+        "previous_valid_fraction": 0.0,
+        "triangulation_fallback_fraction": 1.0,
+        "target_reliability_suppressed_fraction": 0.0
+      },
+      "rg_diagnostics": {
+        "previous_weight_mean": 0.0,
+        "previous_weight_max": 0.0,
+        "temporal_drift_m_mean": 0.0,
+        "temporal_drift_m_max": 0.0,
+        "trust_region_ratio_mean": 0.497494101524353,
+        "trust_region_ratio_max": 0.4974941313266754,
+        "target_kv_confidence_mean": 0.18781325221061707,
+        "target_kv_confidence_max": 0.18781325221061707,
+        "target_reliability_score_mean": 0.11328125,
+        "target_reliability_score_max": 0.11328125,
+        "target_reliability_gain_mean": 0.0,
+        "target_reliability_gain_max": 0.0,
+        "target_kv_rms_before_reliability_mean": 0.5075554847717285,
+        "target_kv_rms_before_reliability_max": 0.5075554847717285,
+        "target_kv_rms_after_reliability_mean": 0.0,
+        "target_kv_rms_after_reliability_max": 0.0,
+        "target_film_rms_before_reliability_mean": 2.223598003387451,
+        "target_film_rms_before_reliability_max": 2.223598003387451,
+        "target_film_rms_after_reliability_mean": 0.0,
+        "target_film_rms_after_reliability_max": 0.0,
+        "current_triangulation_valid_fraction": 0.0,
+        "previous_valid_fraction": 0.0,
+        "triangulation_fallback_fraction": 1.0,
+        "target_reliability_suppressed_fraction": 1.0
+      },
+      "action_delta": {
+        "v2_vs_off": {
+          "absolute_l2": 0.20922413557669206,
+          "relative_l2": 0.05053544656981257,
+          "max_abs": 0.0546875
+        },
+        "rg_vs_off": {
+          "absolute_l2": 0.0,
+          "relative_l2": 0.0,
+          "max_abs": 0.0
+        },
+        "rg_vs_v2": {
+          "absolute_l2": 0.20922413557669206,
+          "relative_l2": 0.04981746419175965,
+          "max_abs": 0.0546875
+        },
+        "rg_injection_retention": 0.0,
+        "rg_injection_reduction": 1.0
+      }
+    },
+    {
+      "sample_index": 80000,
+      "instruction": "A video recorded from a robot's point of view executing the following instruction: pick up the chocolate pudding and place it in the basket",
+      "action_horizon": 16,
+      "latency_ms": {
+        "off": 151.787608,
+        "v2": 124.56225,
+        "rg": 126.323548
+      },
+      "v2_diagnostics": {
+        "previous_weight_mean": 0.0,
+        "previous_weight_max": 0.0,
+        "temporal_drift_m_mean": 0.0,
+        "temporal_drift_m_max": 0.0,
+        "trust_region_ratio_mean": 0.49749302864074707,
+        "trust_region_ratio_max": 0.49749302864074707,
+        "target_kv_confidence_mean": 0.7512534856796265,
+        "target_kv_confidence_max": 0.7512534856796265,
+        "target_reliability_score_mean": 0.55859375,
+        "target_reliability_score_max": 0.55859375,
+        "target_reliability_gain_mean": 1.0,
+        "target_reliability_gain_max": 1.0,
+        "current_triangulation_valid_fraction": 1.0,
+        "previous_valid_fraction": 0.0,
+        "triangulation_fallback_fraction": 0.0,
+        "target_reliability_suppressed_fraction": 0.0
+      },
+      "rg_diagnostics": {
+        "previous_weight_mean": 0.0,
+        "previous_weight_max": 0.0,
+        "temporal_drift_m_mean": 0.0,
+        "temporal_drift_m_max": 0.0,
+        "trust_region_ratio_mean": 0.49749302864074707,
+        "trust_region_ratio_max": 0.49749302864074707,
+        "target_kv_confidence_mean": 0.7512534856796265,
+        "target_kv_confidence_max": 0.7512534856796265,
+        "target_reliability_score_mean": 0.55859375,
+        "target_reliability_score_max": 0.55859375,
+        "target_reliability_gain_mean": 0.796875,
+        "target_reliability_gain_max": 0.796875,
+        "target_kv_rms_before_reliability_mean": 0.44013842940330505,
+        "target_kv_rms_before_reliability_max": 0.44013842940330505,
+        "target_kv_rms_after_reliability_mean": 0.3507164418697357,
+        "target_kv_rms_after_reliability_max": 0.3507164418697357,
+        "target_film_rms_before_reliability_mean": 2.2157068252563477,
+        "target_film_rms_before_reliability_max": 2.2157068252563477,
+        "target_film_rms_after_reliability_mean": 1.7658817768096924,
+        "target_film_rms_after_reliability_max": 1.7658817768096924,
+        "current_triangulation_valid_fraction": 1.0,
+        "previous_valid_fraction": 0.0,
+        "triangulation_fallback_fraction": 0.0,
+        "target_reliability_suppressed_fraction": 0.0
+      },
+      "action_delta": {
+        "v2_vs_off": {
+          "absolute_l2": 0.19630743291874286,
+          "relative_l2": 0.03791198664627334,
+          "max_abs": 0.0390625
+        },
+        "rg_vs_off": {
+          "absolute_l2": 0.1542190162169411,
+          "relative_l2": 0.029783636801150648,
+          "max_abs": 0.0390625
+        },
+        "rg_vs_v2": {
+          "absolute_l2": 0.06512288142472347,
+          "relative_l2": 0.012399559347106391,
+          "max_abs": 0.01953125
+        },
+        "rg_injection_retention": 0.7855994748847673,
+        "rg_injection_reduction": 0.21440052511523267
+      }
+    },
+    {
+      "sample_index": 120000,
+      "instruction": "A video recorded from a robot's point of view executing the following instruction: pick up the tomato sauce and place it in the basket",
+      "action_horizon": 16,
+      "latency_ms": {
+        "off": 90.69422,
+        "v2": 123.37072,
+        "rg": 124.861657
+      },
+      "v2_diagnostics": {
+        "previous_weight_mean": 0.0,
+        "previous_weight_max": 0.0,
+        "temporal_drift_m_mean": 0.0,
+        "temporal_drift_m_max": 0.0,
+        "trust_region_ratio_mean": 0.4974939227104187,
+        "trust_region_ratio_max": 0.4974939227104187,
+        "target_kv_confidence_mean": 0.7512530088424683,
+        "target_kv_confidence_max": 0.7512530088424683,
+        "target_reliability_score_mean": 0.55859375,
+        "target_reliability_score_max": 0.55859375,
+        "target_reliability_gain_mean": 1.0,
+        "target_reliability_gain_max": 1.0,
+        "current_triangulation_valid_fraction": 1.0,
+        "previous_valid_fraction": 0.0,
+        "triangulation_fallback_fraction": 0.0,
+        "target_reliability_suppressed_fraction": 0.0
+      },
+      "rg_diagnostics": {
+        "previous_weight_mean": 0.0,
+        "previous_weight_max": 0.0,
+        "temporal_drift_m_mean": 0.0,
+        "temporal_drift_m_max": 0.0,
+        "trust_region_ratio_mean": 0.4974939227104187,
+        "trust_region_ratio_max": 0.4974939227104187,
+        "target_kv_confidence_mean": 0.7512530088424683,
+        "target_kv_confidence_max": 0.7512530088424683,
+        "target_reliability_score_mean": 0.55859375,
+        "target_reliability_score_max": 0.55859375,
+        "target_reliability_gain_mean": 0.796875,
+        "target_reliability_gain_max": 0.796875,
+        "target_kv_rms_before_reliability_mean": 0.44682225584983826,
+        "target_kv_rms_before_reliability_max": 0.44682225584983826,
+        "target_kv_rms_after_reliability_mean": 0.35603436827659607,
+        "target_kv_rms_after_reliability_max": 0.35603436827659607,
+        "target_film_rms_before_reliability_mean": 2.45090389251709,
+        "target_film_rms_before_reliability_max": 2.45090389251709,
+        "target_film_rms_after_reliability_mean": 1.952829122543335,
+        "target_film_rms_after_reliability_max": 1.952829122543335,
+        "current_triangulation_valid_fraction": 1.0,
+        "previous_valid_fraction": 0.0,
+        "triangulation_fallback_fraction": 0.0,
+        "target_reliability_suppressed_fraction": 0.0
+      },
+      "action_delta": {
+        "v2_vs_off": {
+          "absolute_l2": 0.22981765069861765,
+          "relative_l2": 0.043065815754305826,
+          "max_abs": 0.0546875
+        },
+        "rg_vs_off": {
+          "absolute_l2": 0.1806930931067493,
+          "relative_l2": 0.03386030373278766,
+          "max_abs": 0.046875
+        },
+        "rg_vs_v2": {
+          "absolute_l2": 0.0670760538957502,
+          "relative_l2": 0.012334215138249949,
+          "max_abs": 0.01953125
+        },
+        "rg_injection_retention": 0.7862454974953591,
+        "rg_injection_reduction": 0.2137545025046409
+      }
+    },
+    {
+      "sample_index": 160000,
+      "instruction": "A video recorded from a robot's point of view executing the following instruction: put the wine bottle on the rack",
+      "action_horizon": 16,
+      "latency_ms": {
+        "off": 166.292927,
+        "v2": 123.780984,
+        "rg": 126.040708
+      },
+      "v2_diagnostics": {
+        "previous_weight_mean": 0.0,
+        "previous_weight_max": 0.0,
+        "temporal_drift_m_mean": 0.0,
+        "temporal_drift_m_max": 0.0,
+        "trust_region_ratio_mean": 0.49749401211738586,
+        "trust_region_ratio_max": 0.49749401211738586,
+        "target_kv_confidence_mean": 0.7512530088424683,
+        "target_kv_confidence_max": 0.7512530088424683,
+        "target_reliability_score_mean": 0.55859375,
+        "target_reliability_score_max": 0.55859375,
+        "target_reliability_gain_mean": 1.0,
+        "target_reliability_gain_max": 1.0,
+        "current_triangulation_valid_fraction": 1.0,
+        "previous_valid_fraction": 0.0,
+        "triangulation_fallback_fraction": 0.0,
+        "target_reliability_suppressed_fraction": 0.0
+      },
+      "rg_diagnostics": {
+        "previous_weight_mean": 0.0,
+        "previous_weight_max": 0.0,
+        "temporal_drift_m_mean": 0.0,
+        "temporal_drift_m_max": 0.0,
+        "trust_region_ratio_mean": 0.49749401211738586,
+        "trust_region_ratio_max": 0.49749401211738586,
+        "target_kv_confidence_mean": 0.7512530088424683,
+        "target_kv_confidence_max": 0.7512530088424683,
+        "target_reliability_score_mean": 0.55859375,
+        "target_reliability_score_max": 0.55859375,
+        "target_reliability_gain_mean": 0.796875,
+        "target_reliability_gain_max": 0.796875,
+        "target_kv_rms_before_reliability_mean": 0.49622684717178345,
+        "target_kv_rms_before_reliability_max": 0.49622684717178345,
+        "target_kv_rms_after_reliability_mean": 0.39539361000061035,
+        "target_kv_rms_after_reliability_max": 0.39539361000061035,
+        "target_film_rms_before_reliability_mean": 2.1680362224578857,
+        "target_film_rms_before_reliability_max": 2.1680362224578857,
+        "target_film_rms_after_reliability_mean": 1.72773015499115,
+        "target_film_rms_after_reliability_max": 1.72773015499115,
+        "current_triangulation_valid_fraction": 1.0,
+        "previous_valid_fraction": 0.0,
+        "triangulation_fallback_fraction": 0.0,
+        "target_reliability_suppressed_fraction": 0.0
+      },
+      "action_delta": {
+        "v2_vs_off": {
+          "absolute_l2": 0.18185662173459896,
+          "relative_l2": 0.05018648468929224,
+          "max_abs": 0.0546875
+        },
+        "rg_vs_off": {
+          "absolute_l2": 0.14118528014283221,
+          "relative_l2": 0.03896252351251955,
+          "max_abs": 0.0390625
+        },
+        "rg_vs_v2": {
+          "absolute_l2": 0.06512940235597624,
+          "relative_l2": 0.017787935432693542,
+          "max_abs": 0.0234375
+        },
+        "rg_injection_retention": 0.7763549041886284,
+        "rg_injection_reduction": 0.2236450958113716
+      }
+    },
+    {
+      "sample_index": 200000,
+      "instruction": "A video recorded from a robot's point of view executing the following instruction: put the yellow and white mug in the microwave and close it",
+      "action_horizon": 16,
+      "latency_ms": {
+        "off": 135.695433,
+        "v2": 122.920928,
+        "rg": 125.224764
+      },
+      "v2_diagnostics": {
+        "previous_weight_mean": 0.0,
+        "previous_weight_max": 0.0,
+        "temporal_drift_m_mean": 0.0,
+        "temporal_drift_m_max": 0.0,
+        "trust_region_ratio_mean": 0.49749332666397095,
+        "trust_region_ratio_max": 0.49749332666397095,
+        "target_kv_confidence_mean": 0.7512533664703369,
+        "target_kv_confidence_max": 0.7512533664703369,
+        "target_reliability_score_mean": 0.55859375,
+        "target_reliability_score_max": 0.55859375,
+        "target_reliability_gain_mean": 1.0,
+        "target_reliability_gain_max": 1.0,
+        "current_triangulation_valid_fraction": 1.0,
+        "previous_valid_fraction": 0.0,
+        "triangulation_fallback_fraction": 0.0,
+        "target_reliability_suppressed_fraction": 0.0
+      },
+      "rg_diagnostics": {
+        "previous_weight_mean": 0.0,
+        "previous_weight_max": 0.0,
+        "temporal_drift_m_mean": 0.0,
+        "temporal_drift_m_max": 0.0,
+        "trust_region_ratio_mean": 0.49749332666397095,
+        "trust_region_ratio_max": 0.49749332666397095,
+        "target_kv_confidence_mean": 0.7512533664703369,
+        "target_kv_confidence_max": 0.7512533664703369,
+        "target_reliability_score_mean": 0.55859375,
+        "target_reliability_score_max": 0.55859375,
+        "target_reliability_gain_mean": 0.796875,
+        "target_reliability_gain_max": 0.796875,
+        "target_kv_rms_before_reliability_mean": 0.5053248405456543,
+        "target_kv_rms_before_reliability_max": 0.5053248405456543,
+        "target_kv_rms_after_reliability_mean": 0.402651309967041,
+        "target_kv_rms_after_reliability_max": 0.402651309967041,
+        "target_film_rms_before_reliability_mean": 2.1312808990478516,
+        "target_film_rms_before_reliability_max": 2.1312808990478516,
+        "target_film_rms_after_reliability_mean": 1.6985082626342773,
+        "target_film_rms_after_reliability_max": 1.6985082626342773,
+        "current_triangulation_valid_fraction": 1.0,
+        "previous_valid_fraction": 0.0,
+        "triangulation_fallback_fraction": 0.0,
+        "target_reliability_suppressed_fraction": 0.0
+      },
+      "action_delta": {
+        "v2_vs_off": {
+          "absolute_l2": 0.19811240772941,
+          "relative_l2": 0.03511416702080089,
+          "max_abs": 0.05859375
+        },
+        "rg_vs_off": {
+          "absolute_l2": 0.1576273294468821,
+          "relative_l2": 0.027938443819230583,
+          "max_abs": 0.046875
+        },
+        "rg_vs_v2": {
+          "absolute_l2": 0.06212695370831565,
+          "relative_l2": 0.01087126191551788,
+          "max_abs": 0.01953125
+        },
+        "rg_injection_retention": 0.7956459227035185,
+        "rg_injection_reduction": 0.20435407729648147
+      }
+    },
+    {
+      "sample_index": 240000,
+      "instruction": "A video recorded from a robot's point of view executing the following instruction: put both the cream cheese box and the butter in the basket",
+      "action_horizon": 16,
+      "latency_ms": {
+        "off": 155.916252,
+        "v2": 123.511692,
+        "rg": 124.063966
+      },
+      "v2_diagnostics": {
+        "previous_weight_mean": 0.0,
+        "previous_weight_max": 0.0,
+        "temporal_drift_m_mean": 0.0,
+        "temporal_drift_m_max": 0.0,
+        "trust_region_ratio_mean": 0.497494101524353,
+        "trust_region_ratio_max": 0.4974941313266754,
+        "target_kv_confidence_mean": 0.18781325221061707,
+        "target_kv_confidence_max": 0.18781325221061707,
+        "target_reliability_score_mean": 0.06982421875,
+        "target_reliability_score_max": 0.06982421875,
+        "target_reliability_gain_mean": 1.0,
+        "target_reliability_gain_max": 1.0,
+        "current_triangulation_valid_fraction": 0.0,
+        "previous_valid_fraction": 0.0,
+        "triangulation_fallback_fraction": 1.0,
+        "target_reliability_suppressed_fraction": 0.0
+      },
+      "rg_diagnostics": {
+        "previous_weight_mean": 0.0,
+        "previous_weight_max": 0.0,
+        "temporal_drift_m_mean": 0.0,
+        "temporal_drift_m_max": 0.0,
+        "trust_region_ratio_mean": 0.497494101524353,
+        "trust_region_ratio_max": 0.4974941313266754,
+        "target_kv_confidence_mean": 0.18781325221061707,
+        "target_kv_confidence_max": 0.18781325221061707,
+        "target_reliability_score_mean": 0.06982421875,
+        "target_reliability_score_max": 0.06982421875,
+        "target_reliability_gain_mean": 0.0,
+        "target_reliability_gain_max": 0.0,
+        "target_kv_rms_before_reliability_mean": 0.4649924039840698,
+        "target_kv_rms_before_reliability_max": 0.4649924039840698,
+        "target_kv_rms_after_reliability_mean": 0.0,
+        "target_kv_rms_after_reliability_max": 0.0,
+        "target_film_rms_before_reliability_mean": 2.151367664337158,
+        "target_film_rms_before_reliability_max": 2.151367664337158,
+        "target_film_rms_after_reliability_mean": 0.0,
+        "target_film_rms_after_reliability_max": 0.0,
+        "current_triangulation_valid_fraction": 0.0,
+        "previous_valid_fraction": 0.0,
+        "triangulation_fallback_fraction": 1.0,
+        "target_reliability_suppressed_fraction": 1.0
+      },
+      "action_delta": {
+        "v2_vs_off": {
+          "absolute_l2": 0.19290574160950258,
+          "relative_l2": 0.050386252163953024,
+          "max_abs": 0.046875
+        },
+        "rg_vs_off": {
+          "absolute_l2": 0.0,
+          "relative_l2": 0.0,
+          "max_abs": 0.0
+        },
+        "rg_vs_v2": {
+          "absolute_l2": 0.19290574160950258,
+          "relative_l2": 0.049365690523565035,
+          "max_abs": 0.046875
+        },
+        "rg_injection_retention": 0.0,
+        "rg_injection_reduction": 1.0
+      }
+    },
+    {
+      "sample_index": 277000,
+      "instruction": "A video recorded from a robot's point of view executing the following instruction: pick up the book and place it in the back compartment of the caddy",
+      "action_horizon": 16,
+      "latency_ms": {
+        "off": 121.365589,
+        "v2": 122.623955,
+        "rg": 124.248024
+      },
+      "v2_diagnostics": {
+        "previous_weight_mean": 0.0,
+        "previous_weight_max": 0.0,
+        "temporal_drift_m_mean": 0.0,
+        "temporal_drift_m_max": 0.0,
+        "trust_region_ratio_mean": 0.49749258160591125,
+        "trust_region_ratio_max": 0.49749258160591125,
+        "target_kv_confidence_mean": 0.7512537240982056,
+        "target_kv_confidence_max": 0.7512537240982056,
+        "target_reliability_score_mean": 0.55859375,
+        "target_reliability_score_max": 0.55859375,
+        "target_reliability_gain_mean": 1.0,
+        "target_reliability_gain_max": 1.0,
+        "current_triangulation_valid_fraction": 1.0,
+        "previous_valid_fraction": 0.0,
+        "triangulation_fallback_fraction": 0.0,
+        "target_reliability_suppressed_fraction": 0.0
+      },
+      "rg_diagnostics": {
+        "previous_weight_mean": 0.0,
+        "previous_weight_max": 0.0,
+        "temporal_drift_m_mean": 0.0,
+        "temporal_drift_m_max": 0.0,
+        "trust_region_ratio_mean": 0.49749258160591125,
+        "trust_region_ratio_max": 0.49749258160591125,
+        "target_kv_confidence_mean": 0.7512537240982056,
+        "target_kv_confidence_max": 0.7512537240982056,
+        "target_reliability_score_mean": 0.55859375,
+        "target_reliability_score_max": 0.55859375,
+        "target_reliability_gain_mean": 0.796875,
+        "target_reliability_gain_max": 0.796875,
+        "target_kv_rms_before_reliability_mean": 0.4858452081680298,
+        "target_kv_rms_before_reliability_max": 0.4858452081680298,
+        "target_kv_rms_after_reliability_mean": 0.3871290385723114,
+        "target_kv_rms_after_reliability_max": 0.3871290385723114,
+        "target_film_rms_before_reliability_mean": 2.121436357498169,
+        "target_film_rms_before_reliability_max": 2.121436357498169,
+        "target_film_rms_after_reliability_mean": 1.6909615993499756,
+        "target_film_rms_after_reliability_max": 1.6909615993499756,
+        "current_triangulation_valid_fraction": 1.0,
+        "previous_valid_fraction": 0.0,
+        "triangulation_fallback_fraction": 0.0,
+        "target_reliability_suppressed_fraction": 0.0
+      },
+      "action_delta": {
+        "v2_vs_off": {
+          "absolute_l2": 0.19501151735576466,
+          "relative_l2": 0.04411276598561899,
+          "max_abs": 0.046875
+        },
+        "rg_vs_off": {
+          "absolute_l2": 0.15953968739404714,
+          "relative_l2": 0.036088826910634614,
+          "max_abs": 0.03125
+        },
+        "rg_vs_v2": {
+          "absolute_l2": 0.054262965749250165,
+          "relative_l2": 0.012061090405305026,
+          "max_abs": 0.015625
+        },
+        "rg_injection_retention": 0.8181039230775005,
+        "rg_injection_reduction": 0.18189607692249954
+      }
+    }
+  ],
+  "summary": {
+    "samples": 8,
+    "reliability_score_mean": 0.44183349609375,
+    "reliability_score_range": [
+      0.06982421875,
+      0.55859375
+    ],
+    "reliability_gain_mean": 0.59765625,
+    "reliability_gain_range": [
+      0.0,
+      0.796875
+    ],
+    "injection_retention_mean": 0.6007652376476176,
+    "injection_retention_range": [
+      0.0,
+      0.8441721788311664
+    ],
+    "fallback_samples": 2
+  }
+}

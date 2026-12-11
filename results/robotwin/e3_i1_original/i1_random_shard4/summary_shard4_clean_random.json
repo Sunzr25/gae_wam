@@ -1,0 +1,184 @@
+{
+  "clean": {
+    "N": 1200,
+    "success": 1011,
+    "per_task": [
+      {
+        "phase": "clean",
+        "task": "blocks_ranking_size",
+        "N": 100,
+        "success": 69,
+        "success_rate": 0.69
+      },
+      {
+        "phase": "clean",
+        "task": "stack_bowls_three",
+        "N": 100,
+        "success": 76,
+        "success_rate": 0.76
+      },
+      {
+        "phase": "clean",
+        "task": "stack_blocks_two",
+        "N": 100,
+        "success": 99,
+        "success_rate": 0.99
+      },
+      {
+        "phase": "clean",
+        "task": "place_object_basket",
+        "N": 100,
+        "success": 53,
+        "success_rate": 0.53
+      },
+      {
+        "phase": "clean",
+        "task": "dump_bin_bigbin",
+        "N": 100,
+        "success": 92,
+        "success_rate": 0.92
+      },
+      {
+        "phase": "clean",
+        "task": "place_dual_shoes",
+        "N": 100,
+        "success": 76,
+        "success_rate": 0.76
+      },
+      {
+        "phase": "clean",
+        "task": "beat_block_hammer",
+        "N": 100,
+        "success": 98,
+        "success_rate": 0.98
+      },
+      {
+        "phase": "clean",
+        "task": "click_bell",
+        "N": 100,
+        "success": 99,
+        "success_rate": 0.99
+      },
+      {
+        "phase": "clean",
+        "task": "move_pillbottle_pad",
+        "N": 100,
+        "success": 91,
+        "success_rate": 0.91
+      },
+      {
+        "phase": "clean",
+        "task": "pick_dual_bottles",
+        "N": 100,
+        "success": 95,
+        "success_rate": 0.95
+      },
+      {
+        "phase": "clean",
+        "task": "place_fan",
+        "N": 100,
+        "success": 75,
+        "success_rate": 0.75
+      },
+      {
+        "phase": "clean",
+        "task": "place_phone_stand",
+        "N": 100,
+        "success": 88,
+        "success_rate": 0.88
+      }
+    ]
+  },
+  "random": {
+    "N": 1200,
+    "success": 171,
+    "per_task": [
+      {
+        "phase": "random",
+        "task": "blocks_ranking_size",
+        "N": 100,
+        "success": 2,
+        "success_rate": 0.02
+      },
+      {
+        "phase": "random",
+        "task": "stack_bowls_three",
+        "N": 100,
+        "success": 17,
+        "success_rate": 0.17
+      },
+      {
+        "phase": "random",
+        "task": "stack_blocks_two",
+        "N": 100,
+        "success": 3,
+        "success_rate": 0.03
+      },
+      {
+        "phase": "random",
+        "task": "place_object_basket",
+        "N": 100,
+        "success": 6,
+        "success_rate": 0.06
+      },
+      {
+        "phase": "random",
+        "task": "dump_bin_bigbin",
+        "N": 100,
+        "success": 65,
+        "success_rate": 0.65
+      },
+      {
+        "phase": "random",
+        "task": "place_dual_shoes",
+        "N": 100,
+        "success": 3,
+        "success_rate": 0.03
+      },
+      {
+        "phase": "random",
+        "task": "beat_block_hammer",
+        "N": 100,
+        "success": 7,
+        "success_rate": 0.07
+      },
+      {
+        "phase": "random",
+        "task": "click_bell",
+        "N": 100,
+        "success": 30,
+        "success_rate": 0.3
+      },
+      {
+        "phase": "random",
+        "task": "move_pillbottle_pad",
+        "N": 100,
+        "success": 3,
+        "success_rate": 0.03
+      },
+      {
+        "phase": "random",
+        "task": "pick_dual_bottles",
+        "N": 100,
+        "success": 35,
+        "success_rate": 0.35
+      },
+      {
+        "phase": "random",
+        "task": "place_fan",
+        "N": 100,
+        "success": 0,
+        "success_rate": 0.0
+      },
+      {
+        "phase": "random",
+        "task": "place_phone_stand",
+        "N": 100,
+        "success": 0,
+        "success_rate": 0.0
+      }
+    ]
+  },
+  "clean_source": "/data/user/mask3dimagewam/runs/robotwin-i1-full30k-eval-seed42-4x8gpu-20260921-r1/shard4/evaluation",
+  "random_source": "/data/user/mask3dimagewam/runs/robotwin-i1-shard4-random-recovery-20260922-r1/evaluation"
+}

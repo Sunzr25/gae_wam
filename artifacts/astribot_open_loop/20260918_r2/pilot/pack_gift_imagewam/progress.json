@@ -1,0 +1,17 @@
+{
+  "job": "pack_gift_imagewam",
+  "phase": "pilot",
+  "started_utc": "2026-09-18T08:52:07.560762+00:00",
+  "state": "complete",
+  "frames_done": 3,
+  "expected_frames": 3,
+  "robot_connected": false,
+  "episode_number": 0,
+  "episode_index": 18,
+  "updated_utc": "2026-09-18T08:52:52.772960+00:00",
+  "elapsed_seconds": 43.28128553181887,
+  "mean_inference_seconds": 0.7228010073304176,
+  "invalid_predictions": 0,
+  "episodes_done": 1,
+  "wall_seconds": 45.208033956587315
+}

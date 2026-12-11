@@ -1,0 +1,59 @@
+# @package _global_
+
+
+defaults:
+  - robotwin_flux2_klein_4b_matched_clean_imagewam
+  - _self_
+
+batch_size: 6
+num_workers: 24
+prefetch_factor: 2
+persistent_workers: true
+gradient_accumulation_steps: 8
+
+learning_rate: 1.0e-4
+action_learning_rate: null
+video_learning_rate: null
+proprio_learning_rate: null
+lr_scheduler_type: cosine
+warmup_steps: null
+num_epochs: 5
+max_steps: null
+stop_after_steps: null
+weight_decay: 1.0e-2
+mixed_precision: bf16
+seed: 42
+max_grad_norm: 1.0
+
+save_every: 1420
+eval_every: 0
+keep_latest_state_only: true
+save_training_state: true
+log_every: 10
+log_window_aggregation_enabled: true
+rank_timer_every: 50
+
+resume: null
+target_component_resume: null
+
+data:
+  train:
+    val_set_proportion: 0.01
+    val_split_level: episode
+    video_augmentation:
+      geometry_consistent_spatial: true
+      random_resized_crop:
+        scale: [0.95, 1.0]
+        ratio: preserve
+      rotate: null
+  val:
+    val_set_proportion: 0.01
+    val_split_level: episode
+
+wandb:
+  enabled: false
+  project: imagewam
+  name: robotwin_flux2_klein_4b_from_init_full50_imagewam
+
+tensorboard:
+  enabled: false

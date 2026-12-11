@@ -1,0 +1,8857 @@
+{
+  "profile": "fold_towel",
+  "admission": "candidate_fk_uncalibrated_v1",
+  "calibration_verified": false,
+  "xyz_scale": [
+    0.2,
+    0.2,
+    0.2
+  ],
+  "source": "/data/user/mask3dimagewam/data/astribot_four_tasks_full_v1/teachers/fold_towel_target",
+  "source_descriptor": {
+    "format": "astribot_dense_effect_v1",
+    "mask_store": "/data/user/mask3dimagewam/data/astribot_four_tasks_full_v1/masks/fold_towel_target",
+    "generation_signature": "be6163615744645e7a4d4bdbea9d8de9b9160e328455ec36d43b6de0159b31ac",
+    "endpoint_offset": 16,
+    "stride": 1,
+    "endpoint_rule": "min(t+offset, episode_length-1), matching AstribotBasketballDataset; all starts retained",
+    "augmentations": "none: spatial training augmentation requires online mask/K transform and teacher recomputation",
+    "effect_dim": 12,
+    "candidate_3d": true,
+    "candidate_model": "/data/user/projects/astribot_simulation/astribot_descriptions/mjcf/astribot_s1_mjcf/astribot_s1_with_gripper_without_texture.xml",
+    "candidate_reference_frame": "base-fixed FK, not verified metric/world displacement",
+    "calibration_verified": false,
+    "three_d_training_admission": "HOLD",
+    "teacher": "TargetGeometryEffectTeacher defaults; xyz_scale=[0.2,0.2,0.2]",
+    "invalid_windows": "retained; zero weights only, never remove image/action supervision"
+  },
+  "source_complete": {
+    "episodes": 978,
+    "completed_episodes": 978,
+    "windows": 280416,
+    "expected_windows": 280416,
+    "two_d_any_valid": 274004,
+    "candidate_three_d_valid": 63236,
+    "three_d_training_admission": "HOLD",
+    "finite": true,
+    "complete": true
+  },
+  "source_exports_modified": false,
+  "episodes": [
+    {
+      "global_episode": 0,
+      "root_index": 0,
+      "episode_index": 0,
+      "frames": 371,
+      "task": "fold towel",
+      "offset": 0,
+      "split": "train"
+    },
+    {
+      "global_episode": 1,
+      "root_index": 0,
+      "episode_index": 1,
+      "frames": 348,
+      "task": "fold towel",
+      "offset": 371,
+      "split": "train"
+    },
+    {
+      "global_episode": 2,
+      "root_index": 0,
+      "episode_index": 2,
+      "frames": 379,
+      "task": "fold towel",
+      "offset": 719,
+      "split": "train"
+    },
+    {
+      "global_episode": 4,
+      "root_index": 0,
+      "episode_index": 4,
+      "frames": 234,
+      "task": "fold towel",
+      "offset": 1098,
+      "split": "train"
+    },
+    {
+      "global_episode": 5,
+      "root_index": 0,
+      "episode_index": 5,
+      "frames": 285,
+      "task": "fold towel",
+      "offset": 1332,
+      "split": "train"
+    },
+    {
+      "global_episode": 6,
+      "root_index": 0,
+      "episode_index": 6,
+      "frames": 282,
+      "task": "fold towel",
+      "offset": 1617,
+      "split": "train"
+    },
+    {
+      "global_episode": 7,
+      "root_index": 0,
+      "episode_index": 7,
+      "frames": 270,
+      "task": "fold towel",
+      "offset": 1899,
+      "split": "train"
+    },
+    {
+      "global_episode": 8,
+      "root_index": 0,
+      "episode_index": 8,
+      "frames": 315,
+      "task": "fold towel",
+      "offset": 2169,
+      "split": "train"
+    },
+    {
+      "global_episode": 9,
+      "root_index": 0,
+      "episode_index": 9,
+      "frames": 455,
+      "task": "fold towel",
+      "offset": 2484,
+      "split": "train"
+    },
+    {
+      "global_episode": 10,
+      "root_index": 0,
+      "episode_index": 10,
+      "frames": 280,
+      "task": "fold towel",
+      "offset": 2939,
+      "split": "train"
+    },
+    {
+      "global_episode": 11,
+      "root_index": 0,
+      "episode_index": 11,
+      "frames": 272,
+      "task": "fold towel",
+      "offset": 3219,
+      "split": "train"
+    },
+    {
+      "global_episode": 12,
+      "root_index": 0,
+      "episode_index": 12,
+      "frames": 293,
+      "task": "fold towel",
+      "offset": 3491,
+      "split": "train"
+    },
+    {
+      "global_episode": 13,
+      "root_index": 0,
+      "episode_index": 13,
+      "frames": 352,
+      "task": "fold towel",
+      "offset": 3784,
+      "split": "train"
+    },
+    {
+      "global_episode": 15,
+      "root_index": 0,
+      "episode_index": 15,
+      "frames": 250,
+      "task": "fold towel",
+      "offset": 4136,
+      "split": "train"
+    },
+    {
+      "global_episode": 16,
+      "root_index": 0,
+      "episode_index": 16,
+      "frames": 187,
+      "task": "fold towel",
+      "offset": 4386,
+      "split": "train"
+    },
+    {
+      "global_episode": 17,
+      "root_index": 0,
+      "episode_index": 17,
+      "frames": 313,
+      "task": "fold towel",
+      "offset": 4573,
+      "split": "train"
+    },
+    {
+      "global_episode": 18,
+      "root_index": 0,
+      "episode_index": 18,
+      "frames": 368,
+      "task": "fold towel",
+      "offset": 4886,
+      "split": "train"
+    },
+    {
+      "global_episode": 19,
+      "root_index": 0,
+      "episode_index": 19,
+      "frames": 305,
+      "task": "fold towel",
+      "offset": 5254,
+      "split": "train"
+    },
+    {
+      "global_episode": 21,
+      "root_index": 0,
+      "episode_index": 21,
+      "frames": 355,
+      "task": "fold towel",
+      "offset": 5559,
+      "split": "train"
+    },
+    {
+      "global_episode": 22,
+      "root_index": 0,
+      "episode_index": 22,
+      "frames": 251,
+      "task": "fold towel",
+      "offset": 5914,
+      "split": "train"
+    },
+    {
+      "global_episode": 23,
+      "root_index": 0,
+      "episode_index": 23,
+      "frames": 341,
+      "task": "fold towel",
+      "offset": 6165,
+      "split": "train"
+    },
+    {
+      "global_episode": 24,
+      "root_index": 0,
+      "episode_index": 24,
+      "frames": 305,
+      "task": "fold towel",
+      "offset": 6506,
+      "split": "train"
+    },
+    {
+      "global_episode": 25,
+      "root_index": 0,
+      "episode_index": 25,
+      "frames": 356,
+      "task": "fold towel",
+      "offset": 6811,
+      "split": "train"
+    },
+    {
+      "global_episode": 26,
+      "root_index": 0,
+      "episode_index": 26,
+      "frames": 239,
+      "task": "fold towel",
+      "offset": 7167,
+      "split": "train"
+    },
+    {
+      "global_episode": 27,
+      "root_index": 0,
+      "episode_index": 27,
+      "frames": 274,
+      "task": "fold towel",
+      "offset": 7406,
+      "split": "train"
+    },
+    {
+      "global_episode": 28,
+      "root_index": 0,
+      "episode_index": 28,
+      "frames": 262,
+      "task": "fold towel",
+      "offset": 7680,
+      "split": "train"
+    },
+    {
+      "global_episode": 29,
+      "root_index": 0,
+      "episode_index": 29,
+      "frames": 287,
+      "task": "fold towel",
+      "offset": 7942,
+      "split": "train"
+    },
+    {
+      "global_episode": 30,
+      "root_index": 0,
+      "episode_index": 30,
+      "frames": 268,
+      "task": "fold towel",
+      "offset": 8229,
+      "split": "train"
+    },
+    {
+      "global_episode": 31,
+      "root_index": 0,
+      "episode_index": 31,
+      "frames": 266,
+      "task": "fold towel",
+      "offset": 8497,
+      "split": "train"
+    },
+    {
+      "global_episode": 32,
+      "root_index": 0,
+      "episode_index": 32,
+      "frames": 364,
+      "task": "fold towel",
+      "offset": 8763,
+      "split": "train"
+    },
+    {
+      "global_episode": 33,
+      "root_index": 0,
+      "episode_index": 33,
+      "frames": 241,
+      "task": "fold towel",
+      "offset": 9127,
+      "split": "train"
+    },
+    {
+      "global_episode": 34,
+      "root_index": 0,
+      "episode_index": 34,
+      "frames": 323,
+      "task": "fold towel",
+      "offset": 9368,
+      "split": "train"
+    },
+    {
+      "global_episode": 35,
+      "root_index": 0,
+      "episode_index": 35,
+      "frames": 359,
+      "task": "fold towel",
+      "offset": 9691,
+      "split": "train"
+    },
+    {
+      "global_episode": 36,
+      "root_index": 0,
+      "episode_index": 36,
+      "frames": 326,
+      "task": "fold towel",
+      "offset": 10050,
+      "split": "train"
+    },
+    {
+      "global_episode": 37,
+      "root_index": 0,
+      "episode_index": 37,
+      "frames": 262,
+      "task": "fold towel",
+      "offset": 10376,
+      "split": "train"
+    },
+    {
+      "global_episode": 38,
+      "root_index": 0,
+      "episode_index": 38,
+      "frames": 207,
+      "task": "fold towel",
+      "offset": 10638,
+      "split": "train"
+    },
+    {
+      "global_episode": 39,
+      "root_index": 0,
+      "episode_index": 39,
+      "frames": 265,
+      "task": "fold towel",
+      "offset": 10845,
+      "split": "train"
+    },
+    {
+      "global_episode": 40,
+      "root_index": 0,
+      "episode_index": 40,
+      "frames": 274,
+      "task": "fold towel",
+      "offset": 11110,
+      "split": "train"
+    },
+    {
+      "global_episode": 41,
+      "root_index": 0,
+      "episode_index": 41,
+      "frames": 261,
+      "task": "fold towel",
+      "offset": 11384,
+      "split": "train"
+    },
+    {
+      "global_episode": 42,
+      "root_index": 0,
+      "episode_index": 42,
+      "frames": 370,
+      "task": "fold towel",
+      "offset": 11645,
+      "split": "train"
+    },
+    {
+      "global_episode": 43,
+      "root_index": 0,
+      "episode_index": 43,
+      "frames": 308,
+      "task": "fold towel",
+      "offset": 12015,
+      "split": "train"
+    },
+    {
+      "global_episode": 44,
+      "root_index": 0,
+      "episode_index": 44,
+      "frames": 326,
+      "task": "fold towel",
+      "offset": 12323,
+      "split": "train"
+    },
+    {
+      "global_episode": 45,
+      "root_index": 0,
+      "episode_index": 45,
+      "frames": 328,
+      "task": "fold towel",
+      "offset": 12649,
+      "split": "train"
+    },
+    {
+      "global_episode": 46,
+      "root_index": 0,
+      "episode_index": 46,
+      "frames": 401,
+      "task": "fold towel",
+      "offset": 12977,
+      "split": "train"
+    },
+    {
+      "global_episode": 47,
+      "root_index": 0,
+      "episode_index": 47,
+      "frames": 270,
+      "task": "fold towel",
+      "offset": 13378,
+      "split": "train"
+    },
+    {
+      "global_episode": 48,
+      "root_index": 0,
+      "episode_index": 48,
+      "frames": 231,
+      "task": "fold towel",
+      "offset": 13648,
+      "split": "train"
+    },
+    {
+      "global_episode": 49,
+      "root_index": 0,
+      "episode_index": 49,
+      "frames": 241,
+      "task": "fold towel",
+      "offset": 13879,
+      "split": "train"
+    },
+    {
+      "global_episode": 50,
+      "root_index": 0,
+      "episode_index": 50,
+      "frames": 280,
+      "task": "fold towel",
+      "offset": 14120,
+      "split": "train"
+    },
+    {
+      "global_episode": 51,
+      "root_index": 0,
+      "episode_index": 51,
+      "frames": 278,
+      "task": "fold towel",
+      "offset": 14400,
+      "split": "train"
+    },
+    {
+      "global_episode": 52,
+      "root_index": 0,
+      "episode_index": 52,
+      "frames": 267,
+      "task": "fold towel",
+      "offset": 14678,
+      "split": "train"
+    },
+    {
+      "global_episode": 53,
+      "root_index": 0,
+      "episode_index": 53,
+      "frames": 235,
+      "task": "fold towel",
+      "offset": 14945,
+      "split": "train"
+    },
+    {
+      "global_episode": 54,
+      "root_index": 0,
+      "episode_index": 54,
+      "frames": 278,
+      "task": "fold towel",
+      "offset": 15180,
+      "split": "train"
+    },
+    {
+      "global_episode": 55,
+      "root_index": 0,
+      "episode_index": 55,
+      "frames": 444,
+      "task": "fold towel",
+      "offset": 15458,
+      "split": "train"
+    },
+    {
+      "global_episode": 56,
+      "root_index": 0,
+      "episode_index": 56,
+      "frames": 331,
+      "task": "fold towel",
+      "offset": 15902,
+      "split": "train"
+    },
+    {
+      "global_episode": 57,
+      "root_index": 0,
+      "episode_index": 57,
+      "frames": 322,
+      "task": "fold towel",
+      "offset": 16233,
+      "split": "train"
+    },
+    {
+      "global_episode": 58,
+      "root_index": 0,
+      "episode_index": 58,
+      "frames": 401,
+      "task": "fold towel",
+      "offset": 16555,
+      "split": "train"
+    },
+    {
+      "global_episode": 59,
+      "root_index": 0,
+      "episode_index": 59,
+      "frames": 253,
+      "task": "fold towel",
+      "offset": 16956,
+      "split": "train"
+    },
+    {
+      "global_episode": 60,
+      "root_index": 0,
+      "episode_index": 60,
+      "frames": 199,
+      "task": "fold towel",
+      "offset": 17209,
+      "split": "train"
+    },
+    {
+      "global_episode": 61,
+      "root_index": 0,
+      "episode_index": 61,
+      "frames": 277,
+      "task": "fold towel",
+      "offset": 17408,
+      "split": "train"
+    },
+    {
+      "global_episode": 62,
+      "root_index": 0,
+      "episode_index": 62,
+      "frames": 291,
+      "task": "fold towel",
+      "offset": 17685,
+      "split": "train"
+    },
+    {
+      "global_episode": 63,
+      "root_index": 0,
+      "episode_index": 63,
+      "frames": 304,
+      "task": "fold towel",
+      "offset": 17976,
+      "split": "train"
+    },
+    {
+      "global_episode": 64,
+      "root_index": 0,
+      "episode_index": 64,
+      "frames": 420,
+      "task": "fold towel",
+      "offset": 18280,
+      "split": "train"
+    },
+    {
+      "global_episode": 65,
+      "root_index": 0,
+      "episode_index": 65,
+      "frames": 237,
+      "task": "fold towel",
+      "offset": 18700,
+      "split": "train"
+    },
+    {
+      "global_episode": 66,
+      "root_index": 0,
+      "episode_index": 66,
+      "frames": 256,
+      "task": "fold towel",
+      "offset": 18937,
+      "split": "train"
+    },
+    {
+      "global_episode": 67,
+      "root_index": 0,
+      "episode_index": 67,
+      "frames": 460,
+      "task": "fold towel",
+      "offset": 19193,
+      "split": "train"
+    },
+    {
+      "global_episode": 68,
+      "root_index": 0,
+      "episode_index": 68,
+      "frames": 332,
+      "task": "fold towel",
+      "offset": 19653,
+      "split": "train"
+    },
+    {
+      "global_episode": 69,
+      "root_index": 0,
+      "episode_index": 69,
+      "frames": 349,
+      "task": "fold towel",
+      "offset": 19985,
+      "split": "train"
+    },
+    {
+      "global_episode": 70,
+      "root_index": 0,
+      "episode_index": 70,
+      "frames": 234,
+      "task": "fold towel",
+      "offset": 20334,
+      "split": "train"
+    },
+    {
+      "global_episode": 71,
+      "root_index": 0,
+      "episode_index": 71,
+      "frames": 245,
+      "task": "fold towel",
+      "offset": 20568,
+      "split": "train"
+    },
+    {
+      "global_episode": 72,
+      "root_index": 0,
+      "episode_index": 72,
+      "frames": 304,
+      "task": "fold towel",
+      "offset": 20813,
+      "split": "train"
+    },
+    {
+      "global_episode": 73,
+      "root_index": 0,
+      "episode_index": 73,
+      "frames": 268,
+      "task": "fold towel",
+      "offset": 21117,
+      "split": "train"
+    },
+    {
+      "global_episode": 74,
+      "root_index": 0,
+      "episode_index": 74,
+      "frames": 440,
+      "task": "fold towel",
+      "offset": 21385,
+      "split": "train"
+    },
+    {
+      "global_episode": 75,
+      "root_index": 0,
+      "episode_index": 75,
+      "frames": 274,
+      "task": "fold towel",
+      "offset": 21825,
+      "split": "train"
+    },
+    {
+      "global_episode": 76,
+      "root_index": 0,
+      "episode_index": 76,
+      "frames": 314,
+      "task": "fold towel",
+      "offset": 22099,
+      "split": "train"
+    },
+    {
+      "global_episode": 77,
+      "root_index": 0,
+      "episode_index": 77,
+      "frames": 294,
+      "task": "fold towel",
+      "offset": 22413,
+      "split": "train"
+    },
+    {
+      "global_episode": 78,
+      "root_index": 0,
+      "episode_index": 78,
+      "frames": 282,
+      "task": "fold towel",
+      "offset": 22707,
+      "split": "train"
+    },
+    {
+      "global_episode": 79,
+      "root_index": 0,
+      "episode_index": 79,
+      "frames": 359,
+      "task": "fold towel",
+      "offset": 22989,
+      "split": "train"
+    },
+    {
+      "global_episode": 80,
+      "root_index": 0,
+      "episode_index": 80,
+      "frames": 341,
+      "task": "fold towel",
+      "offset": 23348,
+      "split": "train"
+    },
+    {
+      "global_episode": 81,
+      "root_index": 0,
+      "episode_index": 81,
+      "frames": 261,
+      "task": "fold towel",
+      "offset": 23689,
+      "split": "train"
+    },
+    {
+      "global_episode": 82,
+      "root_index": 0,
+      "episode_index": 82,
+      "frames": 223,
+      "task": "fold towel",
+      "offset": 23950,
+      "split": "train"
+    },
+    {
+      "global_episode": 83,
+      "root_index": 0,
+      "episode_index": 83,
+      "frames": 217,
+      "task": "fold towel",
+      "offset": 24173,
+      "split": "train"
+    },
+    {
+      "global_episode": 84,
+      "root_index": 0,
+      "episode_index": 84,
+      "frames": 275,
+      "task": "fold towel",
+      "offset": 24390,
+      "split": "train"
+    },
+    {
+      "global_episode": 85,
+      "root_index": 0,
+      "episode_index": 85,
+      "frames": 263,
+      "task": "fold towel",
+      "offset": 24665,
+      "split": "train"
+    },
+    {
+      "global_episode": 86,
+      "root_index": 0,
+      "episode_index": 86,
+      "frames": 287,
+      "task": "fold towel",
+      "offset": 24928,
+      "split": "train"
+    },
+    {
+      "global_episode": 87,
+      "root_index": 0,
+      "episode_index": 87,
+      "frames": 381,
+      "task": "fold towel",
+      "offset": 25215,
+      "split": "train"
+    },
+    {
+      "global_episode": 88,
+      "root_index": 0,
+      "episode_index": 88,
+      "frames": 230,
+      "task": "fold towel",
+      "offset": 25596,
+      "split": "train"
+    },
+    {
+      "global_episode": 89,
+      "root_index": 0,
+      "episode_index": 89,
+      "frames": 295,
+      "task": "fold towel",
+      "offset": 25826,
+      "split": "train"
+    },
+    {
+      "global_episode": 90,
+      "root_index": 0,
+      "episode_index": 90,
+      "frames": 346,
+      "task": "fold towel",
+      "offset": 26121,
+      "split": "train"
+    },
+    {
+      "global_episode": 91,
+      "root_index": 0,
+      "episode_index": 91,
+      "frames": 386,
+      "task": "fold towel",
+      "offset": 26467,
+      "split": "train"
+    },
+    {
+      "global_episode": 92,
+      "root_index": 0,
+      "episode_index": 92,
+      "frames": 254,
+      "task": "fold towel",
+      "offset": 26853,
+      "split": "train"
+    },
+    {
+      "global_episode": 93,
+      "root_index": 0,
+      "episode_index": 93,
+      "frames": 285,
+      "task": "fold towel",
+      "offset": 27107,
+      "split": "train"
+    },
+    {
+      "global_episode": 94,
+      "root_index": 0,
+      "episode_index": 94,
+      "frames": 396,
+      "task": "fold towel",
+      "offset": 27392,
+      "split": "train"
+    },
+    {
+      "global_episode": 95,
+      "root_index": 0,
+      "episode_index": 95,
+      "frames": 291,
+      "task": "fold towel",
+      "offset": 27788,
+      "split": "train"
+    },
+    {
+      "global_episode": 96,
+      "root_index": 0,
+      "episode_index": 96,
+      "frames": 244,
+      "task": "fold towel",
+      "offset": 28079,
+      "split": "train"
+    },
+    {
+      "global_episode": 97,
+      "root_index": 0,
+      "episode_index": 97,
+      "frames": 272,
+      "task": "fold towel",
+      "offset": 28323,
+      "split": "train"
+    },
+    {
+      "global_episode": 98,
+      "root_index": 0,
+      "episode_index": 98,
+      "frames": 242,
+      "task": "fold towel",
+      "offset": 28595,
+      "split": "train"
+    },
+    {
+      "global_episode": 99,
+      "root_index": 0,
+      "episode_index": 99,
+      "frames": 447,
+      "task": "fold towel",
+      "offset": 28837,
+      "split": "train"
+    },
+    {
+      "global_episode": 100,
+      "root_index": 0,
+      "episode_index": 100,
+      "frames": 341,
+      "task": "fold towel",
+      "offset": 29284,
+      "split": "train"
+    },
+    {
+      "global_episode": 101,
+      "root_index": 0,
+      "episode_index": 101,
+      "frames": 371,
+      "task": "fold towel",
+      "offset": 29625,
+      "split": "train"
+    },
+    {
+      "global_episode": 102,
+      "root_index": 0,
+      "episode_index": 102,
+      "frames": 292,
+      "task": "fold towel",
+      "offset": 29996,
+      "split": "train"
+    },
+    {
+      "global_episode": 103,
+      "root_index": 0,
+      "episode_index": 103,
+      "frames": 290,
+      "task": "fold towel",
+      "offset": 30288,
+      "split": "train"
+    },
+    {
+      "global_episode": 104,
+      "root_index": 0,
+      "episode_index": 104,
+      "frames": 382,
+      "task": "fold towel",
+      "offset": 30578,
+      "split": "train"
+    },
+    {
+      "global_episode": 105,
+      "root_index": 0,
+      "episode_index": 105,
+      "frames": 280,
+      "task": "fold towel",
+      "offset": 30960,
+      "split": "train"
+    },
+    {
+      "global_episode": 106,
+      "root_index": 0,
+      "episode_index": 106,
+      "frames": 327,
+      "task": "fold towel",
+      "offset": 31240,
+      "split": "train"
+    },
+    {
+      "global_episode": 107,
+      "root_index": 0,
+      "episode_index": 107,
+      "frames": 298,
+      "task": "fold towel",
+      "offset": 31567,
+      "split": "train"
+    },
+    {
+      "global_episode": 108,
+      "root_index": 0,
+      "episode_index": 108,
+      "frames": 264,
+      "task": "fold towel",
+      "offset": 31865,
+      "split": "train"
+    },
+    {
+      "global_episode": 109,
+      "root_index": 0,
+      "episode_index": 109,
+      "frames": 291,
+      "task": "fold towel",
+      "offset": 32129,
+      "split": "train"
+    },
+    {
+      "global_episode": 110,
+      "root_index": 0,
+      "episode_index": 110,
+      "frames": 327,
+      "task": "fold towel",
+      "offset": 32420,
+      "split": "train"
+    },
+    {
+      "global_episode": 111,
+      "root_index": 0,
+      "episode_index": 111,
+      "frames": 239,
+      "task": "fold towel",
+      "offset": 32747,
+      "split": "train"
+    },
+    {
+      "global_episode": 113,
+      "root_index": 0,
+      "episode_index": 113,
+      "frames": 308,
+      "task": "fold towel",
+      "offset": 32986,
+      "split": "train"
+    },
+    {
+      "global_episode": 114,
+      "root_index": 0,
+      "episode_index": 114,
+      "frames": 332,
+      "task": "fold towel",
+      "offset": 33294,
+      "split": "train"
+    },
+    {
+      "global_episode": 115,
+      "root_index": 0,
+      "episode_index": 115,
+      "frames": 242,
+      "task": "fold towel",
+      "offset": 33626,
+      "split": "train"
+    },
+    {
+      "global_episode": 116,
+      "root_index": 0,
+      "episode_index": 116,
+      "frames": 199,
+      "task": "fold towel",
+      "offset": 33868,
+      "split": "train"
+    },
+    {
+      "global_episode": 117,
+      "root_index": 0,
+      "episode_index": 117,
+      "frames": 240,
+      "task": "fold towel",
+      "offset": 34067,
+      "split": "train"
+    },
+    {
+      "global_episode": 118,
+      "root_index": 0,
+      "episode_index": 118,
+      "frames": 269,
+      "task": "fold towel",
+      "offset": 34307,
+      "split": "train"
+    },
+    {
+      "global_episode": 119,
+      "root_index": 0,
+      "episode_index": 119,
+      "frames": 426,
+      "task": "fold towel",
+      "offset": 34576,
+      "split": "train"
+    },
+    {
+      "global_episode": 120,
+      "root_index": 0,
+      "episode_index": 120,
+      "frames": 265,
+      "task": "fold towel",
+      "offset": 35002,
+      "split": "train"
+    },
+    {
+      "global_episode": 121,
+      "root_index": 0,
+      "episode_index": 121,
+      "frames": 404,
+      "task": "fold towel",
+      "offset": 35267,
+      "split": "train"
+    },
+    {
+      "global_episode": 122,
+      "root_index": 0,
+      "episode_index": 122,
+      "frames": 233,
+      "task": "fold towel",
+      "offset": 35671,
+      "split": "train"
+    },
+    {
+      "global_episode": 123,
+      "root_index": 0,
+      "episode_index": 123,
+      "frames": 323,
+      "task": "fold towel",
+      "offset": 35904,
+      "split": "train"
+    },
+    {
+      "global_episode": 124,
+      "root_index": 0,
+      "episode_index": 124,
+      "frames": 360,
+      "task": "fold towel",
+      "offset": 36227,
+      "split": "train"
+    },
+    {
+      "global_episode": 125,
+      "root_index": 0,
+      "episode_index": 125,
+      "frames": 330,
+      "task": "fold towel",
+      "offset": 36587,
+      "split": "train"
+    },
+    {
+      "global_episode": 126,
+      "root_index": 0,
+      "episode_index": 126,
+      "frames": 319,
+      "task": "fold towel",
+      "offset": 36917,
+      "split": "train"
+    },
+    {
+      "global_episode": 127,
+      "root_index": 0,
+      "episode_index": 127,
+      "frames": 283,
+      "task": "fold towel",
+      "offset": 37236,
+      "split": "train"
+    },
+    {
+      "global_episode": 128,
+      "root_index": 0,
+      "episode_index": 128,
+      "frames": 234,
+      "task": "fold towel",
+      "offset": 37519,
+      "split": "train"
+    },
+    {
+      "global_episode": 129,
+      "root_index": 0,
+      "episode_index": 129,
+      "frames": 274,
+      "task": "fold towel",
+      "offset": 37753,
+      "split": "train"
+    },
+    {
+      "global_episode": 130,
+      "root_index": 0,
+      "episode_index": 130,
+      "frames": 266,
+      "task": "fold towel",
+      "offset": 38027,
+      "split": "train"
+    },
+    {
+      "global_episode": 131,
+      "root_index": 0,
+      "episode_index": 131,
+      "frames": 386,
+      "task": "fold towel",
+      "offset": 38293,
+      "split": "train"
+    },
+    {
+      "global_episode": 132,
+      "root_index": 0,
+      "episode_index": 132,
+      "frames": 283,
+      "task": "fold towel",
+      "offset": 38679,
+      "split": "train"
+    },
+    {
+      "global_episode": 134,
+      "root_index": 0,
+      "episode_index": 134,
+      "frames": 365,
+      "task": "fold towel",
+      "offset": 38962,
+      "split": "train"
+    },
+    {
+      "global_episode": 135,
+      "root_index": 0,
+      "episode_index": 135,
+      "frames": 316,
+      "task": "fold towel",
+      "offset": 39327,
+      "split": "train"
+    },
+    {
+      "global_episode": 136,
+      "root_index": 0,
+      "episode_index": 136,
+      "frames": 379,
+      "task": "fold towel",
+      "offset": 39643,
+      "split": "train"
+    },
+    {
+      "global_episode": 137,
+      "root_index": 0,
+      "episode_index": 137,
+      "frames": 258,
+      "task": "fold towel",
+      "offset": 40022,
+      "split": "train"
+    },
+    {
+      "global_episode": 138,
+      "root_index": 0,
+      "episode_index": 138,
+      "frames": 381,
+      "task": "fold towel",
+      "offset": 40280,
+      "split": "train"
+    },
+    {
+      "global_episode": 140,
+      "root_index": 0,
+      "episode_index": 140,
+      "frames": 301,
+      "task": "fold towel",
+      "offset": 40661,
+      "split": "train"
+    },
+    {
+      "global_episode": 141,
+      "root_index": 0,
+      "episode_index": 141,
+      "frames": 263,
+      "task": "fold towel",
+      "offset": 40962,
+      "split": "train"
+    },
+    {
+      "global_episode": 142,
+      "root_index": 0,
+      "episode_index": 142,
+      "frames": 279,
+      "task": "fold towel",
+      "offset": 41225,
+      "split": "train"
+    },
+    {
+      "global_episode": 143,
+      "root_index": 0,
+      "episode_index": 143,
+      "frames": 427,
+      "task": "fold towel",
+      "offset": 41504,
+      "split": "train"
+    },
+    {
+      "global_episode": 144,
+      "root_index": 0,
+      "episode_index": 144,
+      "frames": 255,
+      "task": "fold towel",
+      "offset": 41931,
+      "split": "train"
+    },
+    {
+      "global_episode": 145,
+      "root_index": 0,
+      "episode_index": 145,
+      "frames": 362,
+      "task": "fold towel",
+      "offset": 42186,
+      "split": "train"
+    },
+    {
+      "global_episode": 146,
+      "root_index": 0,
+      "episode_index": 146,
+      "frames": 445,
+      "task": "fold towel",
+      "offset": 42548,
+      "split": "train"
+    },
+    {
+      "global_episode": 147,
+      "root_index": 0,
+      "episode_index": 147,
+      "frames": 416,
+      "task": "fold towel",
+      "offset": 42993,
+      "split": "train"
+    },
+    {
+      "global_episode": 148,
+      "root_index": 0,
+      "episode_index": 148,
+      "frames": 240,
+      "task": "fold towel",
+      "offset": 43409,
+      "split": "train"
+    },
+    {
+      "global_episode": 149,
+      "root_index": 0,
+      "episode_index": 149,
+      "frames": 250,
+      "task": "fold towel",
+      "offset": 43649,
+      "split": "train"
+    },
+    {
+      "global_episode": 150,
+      "root_index": 0,
+      "episode_index": 150,
+      "frames": 281,
+      "task": "fold towel",
+      "offset": 43899,
+      "split": "train"
+    },
+    {
+      "global_episode": 151,
+      "root_index": 0,
+      "episode_index": 151,
+      "frames": 257,
+      "task": "fold towel",
+      "offset": 44180,
+      "split": "train"
+    },
+    {
+      "global_episode": 153,
+      "root_index": 0,
+      "episode_index": 153,
+      "frames": 288,
+      "task": "fold towel",
+      "offset": 44437,
+      "split": "train"
+    },
+    {
+      "global_episode": 154,
+      "root_index": 0,
+      "episode_index": 154,
+      "frames": 364,
+      "task": "fold towel",
+      "offset": 44725,
+      "split": "train"
+    },
+    {
+      "global_episode": 155,
+      "root_index": 0,
+      "episode_index": 155,
+      "frames": 220,
+      "task": "fold towel",
+      "offset": 45089,
+      "split": "train"
+    },
+    {
+      "global_episode": 157,
+      "root_index": 0,
+      "episode_index": 157,
+      "frames": 368,
+      "task": "fold towel",
+      "offset": 45309,
+      "split": "train"
+    },
+    {
+      "global_episode": 158,
+      "root_index": 0,
+      "episode_index": 158,
+      "frames": 350,
+      "task": "fold towel",
+      "offset": 45677,
+      "split": "train"
+    },
+    {
+      "global_episode": 159,
+      "root_index": 0,
+      "episode_index": 159,
+      "frames": 222,
+      "task": "fold towel",
+      "offset": 46027,
+      "split": "train"
+    },
+    {
+      "global_episode": 160,
+      "root_index": 0,
+      "episode_index": 160,
+      "frames": 253,
+      "task": "fold towel",
+      "offset": 46249,
+      "split": "train"
+    },
+    {
+      "global_episode": 161,
+      "root_index": 0,
+      "episode_index": 161,
+      "frames": 278,
+      "task": "fold towel",
+      "offset": 46502,
+      "split": "train"
+    },
+    {
+      "global_episode": 162,
+      "root_index": 0,
+      "episode_index": 162,
+      "frames": 276,
+      "task": "fold towel",
+      "offset": 46780,
+      "split": "train"
+    },
+    {
+      "global_episode": 163,
+      "root_index": 0,
+      "episode_index": 163,
+      "frames": 250,
+      "task": "fold towel",
+      "offset": 47056,
+      "split": "train"
+    },
+    {
+      "global_episode": 164,
+      "root_index": 0,
+      "episode_index": 164,
+      "frames": 379,
+      "task": "fold towel",
+      "offset": 47306,
+      "split": "train"
+    },
+    {
+      "global_episode": 165,
+      "root_index": 0,
+      "episode_index": 165,
+      "frames": 267,
+      "task": "fold towel",
+      "offset": 47685,
+      "split": "train"
+    },
+    {
+      "global_episode": 166,
+      "root_index": 0,
+      "episode_index": 166,
+      "frames": 279,
+      "task": "fold towel",
+      "offset": 47952,
+      "split": "train"
+    },
+    {
+      "global_episode": 167,
+      "root_index": 0,
+      "episode_index": 167,
+      "frames": 344,
+      "task": "fold towel",
+      "offset": 48231,
+      "split": "train"
+    },
+    {
+      "global_episode": 168,
+      "root_index": 0,
+      "episode_index": 168,
+      "frames": 320,
+      "task": "fold towel",
+      "offset": 48575,
+      "split": "train"
+    },
+    {
+      "global_episode": 169,
+      "root_index": 0,
+      "episode_index": 169,
+      "frames": 341,
+      "task": "fold towel",
+      "offset": 48895,
+      "split": "train"
+    },
+    {
+      "global_episode": 170,
+      "root_index": 0,
+      "episode_index": 170,
+      "frames": 298,
+      "task": "fold towel",
+      "offset": 49236,
+      "split": "train"
+    },
+    {
+      "global_episode": 171,
+      "root_index": 0,
+      "episode_index": 171,
+      "frames": 217,
+      "task": "fold towel",
+      "offset": 49534,
+      "split": "train"
+    },
+    {
+      "global_episode": 173,
+      "root_index": 0,
+      "episode_index": 173,
+      "frames": 286,
+      "task": "fold towel",
+      "offset": 49751,
+      "split": "train"
+    },
+    {
+      "global_episode": 174,
+      "root_index": 0,
+      "episode_index": 174,
+      "frames": 310,
+      "task": "fold towel",
+      "offset": 50037,
+      "split": "train"
+    },
+    {
+      "global_episode": 175,
+      "root_index": 0,
+      "episode_index": 175,
+      "frames": 261,
+      "task": "fold towel",
+      "offset": 50347,
+      "split": "train"
+    },
+    {
+      "global_episode": 176,
+      "root_index": 0,
+      "episode_index": 176,
+      "frames": 381,
+      "task": "fold towel",
+      "offset": 50608,
+      "split": "train"
+    },
+    {
+      "global_episode": 177,
+      "root_index": 0,
+      "episode_index": 177,
+      "frames": 258,
+      "task": "fold towel",
+      "offset": 50989,
+      "split": "train"
+    },
+    {
+      "global_episode": 178,
+      "root_index": 0,
+      "episode_index": 178,
+      "frames": 268,
+      "task": "fold towel",
+      "offset": 51247,
+      "split": "train"
+    },
+    {
+      "global_episode": 179,
+      "root_index": 0,
+      "episode_index": 179,
+      "frames": 347,
+      "task": "fold towel",
+      "offset": 51515,
+      "split": "train"
+    },
+    {
+      "global_episode": 181,
+      "root_index": 0,
+      "episode_index": 181,
+      "frames": 347,
+      "task": "fold towel",
+      "offset": 51862,
+      "split": "train"
+    },
+    {
+      "global_episode": 182,
+      "root_index": 0,
+      "episode_index": 182,
+      "frames": 251,
+      "task": "fold towel",
+      "offset": 52209,
+      "split": "train"
+    },
+    {
+      "global_episode": 183,
+      "root_index": 0,
+      "episode_index": 183,
+      "frames": 227,
+      "task": "fold towel",
+      "offset": 52460,
+      "split": "train"
+    },
+    {
+      "global_episode": 184,
+      "root_index": 0,
+      "episode_index": 184,
+      "frames": 294,
+      "task": "fold towel",
+      "offset": 52687,
+      "split": "train"
+    },
+    {
+      "global_episode": 185,
+      "root_index": 0,
+      "episode_index": 185,
+      "frames": 295,
+      "task": "fold towel",
+      "offset": 52981,
+      "split": "train"
+    },
+    {
+      "global_episode": 186,
+      "root_index": 0,
+      "episode_index": 186,
+      "frames": 274,
+      "task": "fold towel",
+      "offset": 53276,
+      "split": "train"
+    },
+    {
+      "global_episode": 187,
+      "root_index": 0,
+      "episode_index": 187,
+      "frames": 274,
+      "task": "fold towel",
+      "offset": 53550,
+      "split": "train"
+    },
+    {
+      "global_episode": 188,
+      "root_index": 0,
+      "episode_index": 188,
+      "frames": 346,
+      "task": "fold towel",
+      "offset": 53824,
+      "split": "train"
+    },
+    {
+      "global_episode": 189,
+      "root_index": 0,
+      "episode_index": 189,
+      "frames": 270,
+      "task": "fold towel",
+      "offset": 54170,
+      "split": "train"
+    },
+    {
+      "global_episode": 190,
+      "root_index": 0,
+      "episode_index": 190,
+      "frames": 281,
+      "task": "fold towel",
+      "offset": 54440,
+      "split": "train"
+    },
+    {
+      "global_episode": 191,
+      "root_index": 0,
+      "episode_index": 191,
+      "frames": 311,
+      "task": "fold towel",
+      "offset": 54721,
+      "split": "train"
+    },
+    {
+      "global_episode": 192,
+      "root_index": 0,
+      "episode_index": 192,
+      "frames": 329,
+      "task": "fold towel",
+      "offset": 55032,
+      "split": "train"
+    },
+    {
+      "global_episode": 193,
+      "root_index": 0,
+      "episode_index": 193,
+      "frames": 383,
+      "task": "fold towel",
+      "offset": 55361,
+      "split": "train"
+    },
+    {
+      "global_episode": 195,
+      "root_index": 0,
+      "episode_index": 195,
+      "frames": 293,
+      "task": "fold towel",
+      "offset": 55744,
+      "split": "train"
+    },
+    {
+      "global_episode": 196,
+      "root_index": 0,
+      "episode_index": 196,
+      "frames": 233,
+      "task": "fold towel",
+      "offset": 56037,
+      "split": "train"
+    },
+    {
+      "global_episode": 197,
+      "root_index": 0,
+      "episode_index": 197,
+      "frames": 266,
+      "task": "fold towel",
+      "offset": 56270,
+      "split": "train"
+    },
+    {
+      "global_episode": 198,
+      "root_index": 0,
+      "episode_index": 198,
+      "frames": 273,
+      "task": "fold towel",
+      "offset": 56536,
+      "split": "train"
+    },
+    {
+      "global_episode": 200,
+      "root_index": 0,
+      "episode_index": 200,
+      "frames": 376,
+      "task": "fold towel",
+      "offset": 56809,
+      "split": "train"
+    },
+    {
+      "global_episode": 201,
+      "root_index": 0,
+      "episode_index": 201,
+      "frames": 248,
+      "task": "fold towel",
+      "offset": 57185,
+      "split": "train"
+    },
+    {
+      "global_episode": 202,
+      "root_index": 0,
+      "episode_index": 202,
+      "frames": 272,
+      "task": "fold towel",
+      "offset": 57433,
+      "split": "train"
+    },
+    {
+      "global_episode": 203,
+      "root_index": 0,
+      "episode_index": 203,
+      "frames": 440,
+      "task": "fold towel",
+      "offset": 57705,
+      "split": "train"
+    },
+    {
+      "global_episode": 204,
+      "root_index": 0,
+      "episode_index": 204,
+      "frames": 326,
+      "task": "fold towel",
+      "offset": 58145,
+      "split": "train"
+    },
+    {
+      "global_episode": 205,
+      "root_index": 0,
+      "episode_index": 205,
+      "frames": 308,
+      "task": "fold towel",
+      "offset": 58471,
+      "split": "train"
+    },
+    {
+      "global_episode": 206,
+      "root_index": 0,
+      "episode_index": 206,
+      "frames": 266,
+      "task": "fold towel",
+      "offset": 58779,
+      "split": "train"
+    },
+    {
+      "global_episode": 207,
+      "root_index": 0,
+      "episode_index": 207,
+      "frames": 232,
+      "task": "fold towel",
+      "offset": 59045,
+      "split": "train"
+    },
+    {
+      "global_episode": 208,
+      "root_index": 0,
+      "episode_index": 208,
+      "frames": 278,
+      "task": "fold towel",
+      "offset": 59277,
+      "split": "train"
+    },
+    {
+      "global_episode": 209,
+      "root_index": 0,
+      "episode_index": 209,
+      "frames": 275,
+      "task": "fold towel",
+      "offset": 59555,
+      "split": "train"
+    },
+    {
+      "global_episode": 210,
+      "root_index": 0,
+      "episode_index": 210,
+      "frames": 295,
+      "task": "fold towel",
+      "offset": 59830,
+      "split": "train"
+    },
+    {
+      "global_episode": 211,
+      "root_index": 0,
+      "episode_index": 211,
+      "frames": 295,
+      "task": "fold towel",
+      "offset": 60125,
+      "split": "train"
+    },
+    {
+      "global_episode": 212,
+      "root_index": 0,
+      "episode_index": 212,
+      "frames": 363,
+      "task": "fold towel",
+      "offset": 60420,
+      "split": "train"
+    },
+    {
+      "global_episode": 213,
+      "root_index": 0,
+      "episode_index": 213,
+      "frames": 217,
+      "task": "fold towel",
+      "offset": 60783,
+      "split": "train"
+    },
+    {
+      "global_episode": 215,
+      "root_index": 0,
+      "episode_index": 215,
+      "frames": 306,
+      "task": "fold towel",
+      "offset": 61000,
+      "split": "train"
+    },
+    {
+      "global_episode": 216,
+      "root_index": 0,
+      "episode_index": 216,
+      "frames": 353,
+      "task": "fold towel",
+      "offset": 61306,
+      "split": "train"
+    },
+    {
+      "global_episode": 217,
+      "root_index": 0,
+      "episode_index": 217,
+      "frames": 265,
+      "task": "fold towel",
+      "offset": 61659,
+      "split": "train"
+    },
+    {
+      "global_episode": 218,
+      "root_index": 0,
+      "episode_index": 218,
+      "frames": 446,
+      "task": "fold towel",
+      "offset": 61924,
+      "split": "train"
+    },
+    {
+      "global_episode": 219,
+      "root_index": 0,
+      "episode_index": 219,
+      "frames": 211,
+      "task": "fold towel",
+      "offset": 62370,
+      "split": "train"
+    },
+    {
+      "global_episode": 220,
+      "root_index": 0,
+      "episode_index": 220,
+      "frames": 326,
+      "task": "fold towel",
+      "offset": 62581,
+      "split": "train"
+    },
+    {
+      "global_episode": 221,
+      "root_index": 0,
+      "episode_index": 221,
+      "frames": 266,
+      "task": "fold towel",
+      "offset": 62907,
+      "split": "train"
+    },
+    {
+      "global_episode": 222,
+      "root_index": 0,
+      "episode_index": 222,
+      "frames": 314,
+      "task": "fold towel",
+      "offset": 63173,
+      "split": "train"
+    },
+    {
+      "global_episode": 224,
+      "root_index": 0,
+      "episode_index": 224,
+      "frames": 313,
+      "task": "fold towel",
+      "offset": 63487,
+      "split": "train"
+    },
+    {
+      "global_episode": 225,
+      "root_index": 0,
+      "episode_index": 225,
+      "frames": 249,
+      "task": "fold towel",
+      "offset": 63800,
+      "split": "train"
+    },
+    {
+      "global_episode": 226,
+      "root_index": 0,
+      "episode_index": 226,
+      "frames": 305,
+      "task": "fold towel",
+      "offset": 64049,
+      "split": "train"
+    },
+    {
+      "global_episode": 227,
+      "root_index": 0,
+      "episode_index": 227,
+      "frames": 383,
+      "task": "fold towel",
+      "offset": 64354,
+      "split": "train"
+    },
+    {
+      "global_episode": 228,
+      "root_index": 0,
+      "episode_index": 228,
+      "frames": 374,
+      "task": "fold towel",
+      "offset": 64737,
+      "split": "train"
+    },
+    {
+      "global_episode": 229,
+      "root_index": 0,
+      "episode_index": 229,
+      "frames": 257,
+      "task": "fold towel",
+      "offset": 65111,
+      "split": "train"
+    },
+    {
+      "global_episode": 230,
+      "root_index": 0,
+      "episode_index": 230,
+      "frames": 192,
+      "task": "fold towel",
+      "offset": 65368,
+      "split": "train"
+    },
+    {
+      "global_episode": 231,
+      "root_index": 0,
+      "episode_index": 231,
+      "frames": 371,
+      "task": "fold towel",
+      "offset": 65560,
+      "split": "train"
+    },
+    {
+      "global_episode": 232,
+      "root_index": 0,
+      "episode_index": 232,
+      "frames": 285,
+      "task": "fold towel",
+      "offset": 65931,
+      "split": "train"
+    },
+    {
+      "global_episode": 233,
+      "root_index": 0,
+      "episode_index": 233,
+      "frames": 250,
+      "task": "fold towel",
+      "offset": 66216,
+      "split": "train"
+    },
+    {
+      "global_episode": 234,
+      "root_index": 0,
+      "episode_index": 234,
+      "frames": 259,
+      "task": "fold towel",
+      "offset": 66466,
+      "split": "train"
+    },
+    {
+      "global_episode": 235,
+      "root_index": 0,
+      "episode_index": 235,
+      "frames": 237,
+      "task": "fold towel",
+      "offset": 66725,
+      "split": "train"
+    },
+    {
+      "global_episode": 236,
+      "root_index": 0,
+      "episode_index": 236,
+      "frames": 422,
+      "task": "fold towel",
+      "offset": 66962,
+      "split": "train"
+    },
+    {
+      "global_episode": 237,
+      "root_index": 0,
+      "episode_index": 237,
+      "frames": 332,
+      "task": "fold towel",
+      "offset": 67384,
+      "split": "train"
+    },
+    {
+      "global_episode": 238,
+      "root_index": 0,
+      "episode_index": 238,
+      "frames": 359,
+      "task": "fold towel",
+      "offset": 67716,
+      "split": "train"
+    },
+    {
+      "global_episode": 239,
+      "root_index": 0,
+      "episode_index": 239,
+      "frames": 343,
+      "task": "fold towel",
+      "offset": 68075,
+      "split": "train"
+    },
+    {
+      "global_episode": 240,
+      "root_index": 0,
+      "episode_index": 240,
+      "frames": 223,
+      "task": "fold towel",
+      "offset": 68418,
+      "split": "train"
+    },
+    {
+      "global_episode": 241,
+      "root_index": 0,
+      "episode_index": 241,
+      "frames": 195,
+      "task": "fold towel",
+      "offset": 68641,
+      "split": "train"
+    },
+    {
+      "global_episode": 242,
+      "root_index": 0,
+      "episode_index": 242,
+      "frames": 300,
+      "task": "fold towel",
+      "offset": 68836,
+      "split": "train"
+    },
+    {
+      "global_episode": 243,
+      "root_index": 0,
+      "episode_index": 243,
+      "frames": 263,
+      "task": "fold towel",
+      "offset": 69136,
+      "split": "train"
+    },
+    {
+      "global_episode": 245,
+      "root_index": 0,
+      "episode_index": 245,
+      "frames": 291,
+      "task": "fold towel",
+      "offset": 69399,
+      "split": "train"
+    },
+    {
+      "global_episode": 246,
+      "root_index": 0,
+      "episode_index": 246,
+      "frames": 259,
+      "task": "fold towel",
+      "offset": 69690,
+      "split": "train"
+    },
+    {
+      "global_episode": 247,
+      "root_index": 0,
+      "episode_index": 247,
+      "frames": 265,
+      "task": "fold towel",
+      "offset": 69949,
+      "split": "train"
+    },
+    {
+      "global_episode": 250,
+      "root_index": 0,
+      "episode_index": 250,
+      "frames": 293,
+      "task": "fold towel",
+      "offset": 70214,
+      "split": "train"
+    },
+    {
+      "global_episode": 251,
+      "root_index": 0,
+      "episode_index": 251,
+      "frames": 254,
+      "task": "fold towel",
+      "offset": 70507,
+      "split": "train"
+    },
+    {
+      "global_episode": 252,
+      "root_index": 0,
+      "episode_index": 252,
+      "frames": 292,
+      "task": "fold towel",
+      "offset": 70761,
+      "split": "train"
+    },
+    {
+      "global_episode": 253,
+      "root_index": 0,
+      "episode_index": 253,
+      "frames": 297,
+      "task": "fold towel",
+      "offset": 71053,
+      "split": "train"
+    },
+    {
+      "global_episode": 254,
+      "root_index": 0,
+      "episode_index": 254,
+      "frames": 359,
+      "task": "fold towel",
+      "offset": 71350,
+      "split": "train"
+    },
+    {
+      "global_episode": 255,
+      "root_index": 0,
+      "episode_index": 255,
+      "frames": 263,
+      "task": "fold towel",
+      "offset": 71709,
+      "split": "train"
+    },
+    {
+      "global_episode": 256,
+      "root_index": 0,
+      "episode_index": 256,
+      "frames": 266,
+      "task": "fold towel",
+      "offset": 71972,
+      "split": "train"
+    },
+    {
+      "global_episode": 257,
+      "root_index": 0,
+      "episode_index": 257,
+      "frames": 353,
+      "task": "fold towel",
+      "offset": 72238,
+      "split": "train"
+    },
+    {
+      "global_episode": 258,
+      "root_index": 0,
+      "episode_index": 258,
+      "frames": 227,
+      "task": "fold towel",
+      "offset": 72591,
+      "split": "train"
+    },
+    {
+      "global_episode": 259,
+      "root_index": 0,
+      "episode_index": 259,
+      "frames": 333,
+      "task": "fold towel",
+      "offset": 72818,
+      "split": "train"
+    },
+    {
+      "global_episode": 260,
+      "root_index": 0,
+      "episode_index": 260,
+      "frames": 358,
+      "task": "fold towel",
+      "offset": 73151,
+      "split": "train"
+    },
+    {
+      "global_episode": 261,
+      "root_index": 0,
+      "episode_index": 261,
+      "frames": 228,
+      "task": "fold towel",
+      "offset": 73509,
+      "split": "train"
+    },
+    {
+      "global_episode": 262,
+      "root_index": 0,
+      "episode_index": 262,
+      "frames": 387,
+      "task": "fold towel",
+      "offset": 73737,
+      "split": "train"
+    },
+    {
+      "global_episode": 263,
+      "root_index": 0,
+      "episode_index": 263,
+      "frames": 245,
+      "task": "fold towel",
+      "offset": 74124,
+      "split": "train"
+    },
+    {
+      "global_episode": 265,
+      "root_index": 0,
+      "episode_index": 265,
+      "frames": 252,
+      "task": "fold towel",
+      "offset": 74369,
+      "split": "train"
+    },
+    {
+      "global_episode": 266,
+      "root_index": 0,
+      "episode_index": 266,
+      "frames": 299,
+      "task": "fold towel",
+      "offset": 74621,
+      "split": "train"
+    },
+    {
+      "global_episode": 267,
+      "root_index": 0,
+      "episode_index": 267,
+      "frames": 263,
+      "task": "fold towel",
+      "offset": 74920,
+      "split": "train"
+    },
+    {
+      "global_episode": 268,
+      "root_index": 0,
+      "episode_index": 268,
+      "frames": 287,
+      "task": "fold towel",
+      "offset": 75183,
+      "split": "train"
+    },
+    {
+      "global_episode": 269,
+      "root_index": 0,
+      "episode_index": 269,
+      "frames": 309,
+      "task": "fold towel",
+      "offset": 75470,
+      "split": "train"
+    },
+    {
+      "global_episode": 270,
+      "root_index": 0,
+      "episode_index": 270,
+      "frames": 385,
+      "task": "fold towel",
+      "offset": 75779,
+      "split": "train"
+    },
+    {
+      "global_episode": 271,
+      "root_index": 0,
+      "episode_index": 271,
+      "frames": 353,
+      "task": "fold towel",
+      "offset": 76164,
+      "split": "train"
+    },
+    {
+      "global_episode": 272,
+      "root_index": 0,
+      "episode_index": 272,
+      "frames": 226,
+      "task": "fold towel",
+      "offset": 76517,
+      "split": "train"
+    },
+    {
+      "global_episode": 273,
+      "root_index": 0,
+      "episode_index": 273,
+      "frames": 239,
+      "task": "fold towel",
+      "offset": 76743,
+      "split": "train"
+    },
+    {
+      "global_episode": 274,
+      "root_index": 0,
+      "episode_index": 274,
+      "frames": 233,
+      "task": "fold towel",
+      "offset": 76982,
+      "split": "train"
+    },
+    {
+      "global_episode": 276,
+      "root_index": 0,
+      "episode_index": 276,
+      "frames": 278,
+      "task": "fold towel",
+      "offset": 77215,
+      "split": "train"
+    },
+    {
+      "global_episode": 277,
+      "root_index": 0,
+      "episode_index": 277,
+      "frames": 241,
+      "task": "fold towel",
+      "offset": 77493,
+      "split": "train"
+    },
+    {
+      "global_episode": 278,
+      "root_index": 0,
+      "episode_index": 278,
+      "frames": 247,
+      "task": "fold towel",
+      "offset": 77734,
+      "split": "train"
+    },
+    {
+      "global_episode": 280,
+      "root_index": 0,
+      "episode_index": 280,
+      "frames": 312,
+      "task": "fold towel",
+      "offset": 77981,
+      "split": "train"
+    },
+    {
+      "global_episode": 281,
+      "root_index": 0,
+      "episode_index": 281,
+      "frames": 333,
+      "task": "fold towel",
+      "offset": 78293,
+      "split": "train"
+    },
+    {
+      "global_episode": 282,
+      "root_index": 0,
+      "episode_index": 282,
+      "frames": 320,
+      "task": "fold towel",
+      "offset": 78626,
+      "split": "train"
+    },
+    {
+      "global_episode": 283,
+      "root_index": 0,
+      "episode_index": 283,
+      "frames": 266,
+      "task": "fold towel",
+      "offset": 78946,
+      "split": "train"
+    },
+    {
+      "global_episode": 284,
+      "root_index": 0,
+      "episode_index": 284,
+      "frames": 269,
+      "task": "fold towel",
+      "offset": 79212,
+      "split": "train"
+    },
+    {
+      "global_episode": 285,
+      "root_index": 0,
+      "episode_index": 285,
+      "frames": 239,
+      "task": "fold towel",
+      "offset": 79481,
+      "split": "train"
+    },
+    {
+      "global_episode": 286,
+      "root_index": 0,
+      "episode_index": 286,
+      "frames": 350,
+      "task": "fold towel",
+      "offset": 79720,
+      "split": "train"
+    },
+    {
+      "global_episode": 287,
+      "root_index": 0,
+      "episode_index": 287,
+      "frames": 299,
+      "task": "fold towel",
+      "offset": 80070,
+      "split": "train"
+    },
+    {
+      "global_episode": 288,
+      "root_index": 0,
+      "episode_index": 288,
+      "frames": 274,
+      "task": "fold towel",
+      "offset": 80369,
+      "split": "train"
+    },
+    {
+      "global_episode": 289,
+      "root_index": 0,
+      "episode_index": 289,
+      "frames": 368,
+      "task": "fold towel",
+      "offset": 80643,
+      "split": "train"
+    },
+    {
+      "global_episode": 290,
+      "root_index": 0,
+      "episode_index": 290,
+      "frames": 256,
+      "task": "fold towel",
+      "offset": 81011,
+      "split": "train"
+    },
+    {
+      "global_episode": 291,
+      "root_index": 0,
+      "episode_index": 291,
+      "frames": 375,
+      "task": "fold towel",
+      "offset": 81267,
+      "split": "train"
+    },
+    {
+      "global_episode": 292,
+      "root_index": 0,
+      "episode_index": 292,
+      "frames": 360,
+      "task": "fold towel",
+      "offset": 81642,
+      "split": "train"
+    },
+    {
+      "global_episode": 293,
+      "root_index": 0,
+      "episode_index": 293,
+      "frames": 335,
+      "task": "fold towel",
+      "offset": 82002,
+      "split": "train"
+    },
+    {
+      "global_episode": 295,
+      "root_index": 0,
+      "episode_index": 295,
+      "frames": 248,
+      "task": "fold towel",
+      "offset": 82337,
+      "split": "train"
+    },
+    {
+      "global_episode": 296,
+      "root_index": 0,
+      "episode_index": 296,
+      "frames": 247,
+      "task": "fold towel",
+      "offset": 82585,
+      "split": "train"
+    },
+    {
+      "global_episode": 297,
+      "root_index": 0,
+      "episode_index": 297,
+      "frames": 386,
+      "task": "fold towel",
+      "offset": 82832,
+      "split": "train"
+    },
+    {
+      "global_episode": 298,
+      "root_index": 0,
+      "episode_index": 298,
+      "frames": 279,
+      "task": "fold towel",
+      "offset": 83218,
+      "split": "train"
+    },
+    {
+      "global_episode": 299,
+      "root_index": 0,
+      "episode_index": 299,
+      "frames": 276,
+      "task": "fold towel",
+      "offset": 83497,
+      "split": "train"
+    },
+    {
+      "global_episode": 300,
+      "root_index": 0,
+      "episode_index": 300,
+      "frames": 275,
+      "task": "fold towel",
+      "offset": 83773,
+      "split": "train"
+    },
+    {
+      "global_episode": 301,
+      "root_index": 0,
+      "episode_index": 301,
+      "frames": 451,
+      "task": "fold towel",
+      "offset": 84048,
+      "split": "train"
+    },
+    {
+      "global_episode": 302,
+      "root_index": 0,
+      "episode_index": 302,
+      "frames": 406,
+      "task": "fold towel",
+      "offset": 84499,
+      "split": "train"
+    },
+    {
+      "global_episode": 303,
+      "root_index": 0,
+      "episode_index": 303,
+      "frames": 308,
+      "task": "fold towel",
+      "offset": 84905,
+      "split": "train"
+    },
+    {
+      "global_episode": 304,
+      "root_index": 0,
+      "episode_index": 304,
+      "frames": 437,
+      "task": "fold towel",
+      "offset": 85213,
+      "split": "train"
+    },
+    {
+      "global_episode": 305,
+      "root_index": 0,
+      "episode_index": 305,
+      "frames": 409,
+      "task": "fold towel",
+      "offset": 85650,
+      "split": "train"
+    },
+    {
+      "global_episode": 306,
+      "root_index": 0,
+      "episode_index": 306,
+      "frames": 327,
+      "task": "fold towel",
+      "offset": 86059,
+      "split": "train"
+    },
+    {
+      "global_episode": 307,
+      "root_index": 0,
+      "episode_index": 307,
+      "frames": 264,
+      "task": "fold towel",
+      "offset": 86386,
+      "split": "train"
+    },
+    {
+      "global_episode": 309,
+      "root_index": 0,
+      "episode_index": 309,
+      "frames": 271,
+      "task": "fold towel",
+      "offset": 86650,
+      "split": "train"
+    },
+    {
+      "global_episode": 310,
+      "root_index": 0,
+      "episode_index": 310,
+      "frames": 292,
+      "task": "fold towel",
+      "offset": 86921,
+      "split": "train"
+    },
+    {
+      "global_episode": 311,
+      "root_index": 0,
+      "episode_index": 311,
+      "frames": 295,
+      "task": "fold towel",
+      "offset": 87213,
+      "split": "train"
+    },
+    {
+      "global_episode": 312,
+      "root_index": 0,
+      "episode_index": 312,
+      "frames": 265,
+      "task": "fold towel",
+      "offset": 87508,
+      "split": "train"
+    },
+    {
+      "global_episode": 313,
+      "root_index": 0,
+      "episode_index": 313,
+      "frames": 346,
+      "task": "fold towel",
+      "offset": 87773,
+      "split": "train"
+    },
+    {
+      "global_episode": 315,
+      "root_index": 0,
+      "episode_index": 315,
+      "frames": 344,
+      "task": "fold towel",
+      "offset": 88119,
+      "split": "train"
+    },
+    {
+      "global_episode": 316,
+      "root_index": 0,
+      "episode_index": 316,
+      "frames": 325,
+      "task": "fold towel",
+      "offset": 88463,
+      "split": "train"
+    },
+    {
+      "global_episode": 317,
+      "root_index": 0,
+      "episode_index": 317,
+      "frames": 363,
+      "task": "fold towel",
+      "offset": 88788,
+      "split": "train"
+    },
+    {
+      "global_episode": 318,
+      "root_index": 0,
+      "episode_index": 318,
+      "frames": 279,
+      "task": "fold towel",
+      "offset": 89151,
+      "split": "train"
+    },
+    {
+      "global_episode": 319,
+      "root_index": 0,
+      "episode_index": 319,
+      "frames": 254,
+      "task": "fold towel",
+      "offset": 89430,
+      "split": "train"
+    },
+    {
+      "global_episode": 320,
+      "root_index": 0,
+      "episode_index": 320,
+      "frames": 282,
+      "task": "fold towel",
+      "offset": 89684,
+      "split": "train"
+    },
+    {
+      "global_episode": 321,
+      "root_index": 0,
+      "episode_index": 321,
+      "frames": 257,
+      "task": "fold towel",
+      "offset": 89966,
+      "split": "train"
+    },
+    {
+      "global_episode": 322,
+      "root_index": 0,
+      "episode_index": 322,
+      "frames": 276,
+      "task": "fold towel",
+      "offset": 90223,
+      "split": "train"
+    },
+    {
+      "global_episode": 323,
+      "root_index": 0,
+      "episode_index": 323,
+      "frames": 271,
+      "task": "fold towel",
+      "offset": 90499,
+      "split": "train"
+    },
+    {
+      "global_episode": 324,
+      "root_index": 0,
+      "episode_index": 324,
+      "frames": 253,
+      "task": "fold towel",
+      "offset": 90770,
+      "split": "train"
+    },
+    {
+      "global_episode": 325,
+      "root_index": 0,
+      "episode_index": 325,
+      "frames": 293,
+      "task": "fold towel",
+      "offset": 91023,
+      "split": "train"
+    },
+    {
+      "global_episode": 327,
+      "root_index": 0,
+      "episode_index": 327,
+      "frames": 357,
+      "task": "fold towel",
+      "offset": 91316,
+      "split": "train"
+    },
+    {
+      "global_episode": 328,
+      "root_index": 0,
+      "episode_index": 328,
+      "frames": 368,
+      "task": "fold towel",
+      "offset": 91673,
+      "split": "train"
+    },
+    {
+      "global_episode": 329,
+      "root_index": 0,
+      "episode_index": 329,
+      "frames": 252,
+      "task": "fold towel",
+      "offset": 92041,
+      "split": "train"
+    },
+    {
+      "global_episode": 330,
+      "root_index": 0,
+      "episode_index": 330,
+      "frames": 384,
+      "task": "fold towel",
+      "offset": 92293,
+      "split": "train"
+    },
+    {
+      "global_episode": 332,
+      "root_index": 0,
+      "episode_index": 332,
+      "frames": 283,
+      "task": "fold towel",
+      "offset": 92677,
+      "split": "train"
+    },
+    {
+      "global_episode": 333,
+      "root_index": 0,
+      "episode_index": 333,
+      "frames": 266,
+      "task": "fold towel",
+      "offset": 92960,
+      "split": "train"
+    },
+    {
+      "global_episode": 334,
+      "root_index": 0,
+      "episode_index": 334,
+      "frames": 304,
+      "task": "fold towel",
+      "offset": 93226,
+      "split": "train"
+    },
+    {
+      "global_episode": 335,
+      "root_index": 0,
+      "episode_index": 335,
+      "frames": 427,
+      "task": "fold towel",
+      "offset": 93530,
+      "split": "train"
+    },
+    {
+      "global_episode": 336,
+      "root_index": 0,
+      "episode_index": 336,
+      "frames": 245,
+      "task": "fold towel",
+      "offset": 93957,
+      "split": "train"
+    },
+    {
+      "global_episode": 337,
+      "root_index": 0,
+      "episode_index": 337,
+      "frames": 285,
+      "task": "fold towel",
+      "offset": 94202,
+      "split": "train"
+    },
+    {
+      "global_episode": 338,
+      "root_index": 1,
+      "episode_index": 0,
+      "frames": 343,
+      "task": "fold towel",
+      "offset": 94487,
+      "split": "train"
+    },
+    {
+      "global_episode": 339,
+      "root_index": 1,
+      "episode_index": 1,
+      "frames": 232,
+      "task": "fold towel",
+      "offset": 94830,
+      "split": "train"
+    },
+    {
+      "global_episode": 340,
+      "root_index": 1,
+      "episode_index": 2,
+      "frames": 271,
+      "task": "fold towel",
+      "offset": 95062,
+      "split": "train"
+    },
+    {
+      "global_episode": 341,
+      "root_index": 1,
+      "episode_index": 3,
+      "frames": 248,
+      "task": "fold towel",
+      "offset": 95333,
+      "split": "train"
+    },
+    {
+      "global_episode": 342,
+      "root_index": 1,
+      "episode_index": 4,
+      "frames": 291,
+      "task": "fold towel",
+      "offset": 95581,
+      "split": "train"
+    },
+    {
+      "global_episode": 343,
+      "root_index": 1,
+      "episode_index": 5,
+      "frames": 287,
+      "task": "fold towel",
+      "offset": 95872,
+      "split": "train"
+    },
+    {
+      "global_episode": 344,
+      "root_index": 1,
+      "episode_index": 6,
+      "frames": 272,
+      "task": "fold towel",
+      "offset": 96159,
+      "split": "train"
+    },
+    {
+      "global_episode": 345,
+      "root_index": 1,
+      "episode_index": 7,
+      "frames": 318,
+      "task": "fold towel",
+      "offset": 96431,
+      "split": "train"
+    },
+    {
+      "global_episode": 346,
+      "root_index": 1,
+      "episode_index": 8,
+      "frames": 259,
+      "task": "fold towel",
+      "offset": 96749,
+      "split": "train"
+    },
+    {
+      "global_episode": 347,
+      "root_index": 1,
+      "episode_index": 9,
+      "frames": 219,
+      "task": "fold towel",
+      "offset": 97008,
+      "split": "train"
+    },
+    {
+      "global_episode": 348,
+      "root_index": 1,
+      "episode_index": 10,
+      "frames": 225,
+      "task": "fold towel",
+      "offset": 97227,
+      "split": "train"
+    },
+    {
+      "global_episode": 349,
+      "root_index": 1,
+      "episode_index": 11,
+      "frames": 227,
+      "task": "fold towel",
+      "offset": 97452,
+      "split": "train"
+    },
+    {
+      "global_episode": 350,
+      "root_index": 1,
+      "episode_index": 12,
+      "frames": 239,
+      "task": "fold towel",
+      "offset": 97679,
+      "split": "train"
+    },
+    {
+      "global_episode": 351,
+      "root_index": 1,
+      "episode_index": 13,
+      "frames": 243,
+      "task": "fold towel",
+      "offset": 97918,
+      "split": "train"
+    },
+    {
+      "global_episode": 352,
+      "root_index": 1,
+      "episode_index": 14,
+      "frames": 272,
+      "task": "fold towel",
+      "offset": 98161,
+      "split": "train"
+    },
+    {
+      "global_episode": 353,
+      "root_index": 1,
+      "episode_index": 15,
+      "frames": 257,
+      "task": "fold towel",
+      "offset": 98433,
+      "split": "train"
+    },
+    {
+      "global_episode": 354,
+      "root_index": 1,
+      "episode_index": 16,
+      "frames": 353,
+      "task": "fold towel",
+      "offset": 98690,
+      "split": "train"
+    },
+    {
+      "global_episode": 355,
+      "root_index": 1,
+      "episode_index": 17,
+      "frames": 277,
+      "task": "fold towel",
+      "offset": 99043,
+      "split": "train"
+    },
+    {
+      "global_episode": 356,
+      "root_index": 1,
+      "episode_index": 18,
+      "frames": 272,
+      "task": "fold towel",
+      "offset": 99320,
+      "split": "train"
+    },
+    {
+      "global_episode": 357,
+      "root_index": 1,
+      "episode_index": 19,
+      "frames": 230,
+      "task": "fold towel",
+      "offset": 99592,
+      "split": "train"
+    },
+    {
+      "global_episode": 358,
+      "root_index": 1,
+      "episode_index": 20,
+      "frames": 297,
+      "task": "fold towel",
+      "offset": 99822,
+      "split": "train"
+    },
+    {
+      "global_episode": 359,
+      "root_index": 1,
+      "episode_index": 21,
+      "frames": 303,
+      "task": "fold towel",
+      "offset": 100119,
+      "split": "train"
+    },
+    {
+      "global_episode": 360,
+      "root_index": 1,
+      "episode_index": 22,
+      "frames": 362,
+      "task": "fold towel",
+      "offset": 100422,
+      "split": "train"
+    },
+    {
+      "global_episode": 361,
+      "root_index": 1,
+      "episode_index": 23,
+      "frames": 299,
+      "task": "fold towel",
+      "offset": 100784,
+      "split": "train"
+    },
+    {
+      "global_episode": 362,
+      "root_index": 1,
+      "episode_index": 24,
+      "frames": 246,
+      "task": "fold towel",
+      "offset": 101083,
+      "split": "train"
+    },
+    {
+      "global_episode": 363,
+      "root_index": 1,
+      "episode_index": 25,
+      "frames": 282,
+      "task": "fold towel",
+      "offset": 101329,
+      "split": "train"
+    },
+    {
+      "global_episode": 365,
+      "root_index": 1,
+      "episode_index": 27,
+      "frames": 258,
+      "task": "fold towel",
+      "offset": 101611,
+      "split": "train"
+    },
+    {
+      "global_episode": 366,
+      "root_index": 1,
+      "episode_index": 28,
+      "frames": 250,
+      "task": "fold towel",
+      "offset": 101869,
+      "split": "train"
+    },
+    {
+      "global_episode": 367,
+      "root_index": 1,
+      "episode_index": 29,
+      "frames": 304,
+      "task": "fold towel",
+      "offset": 102119,
+      "split": "train"
+    },
+    {
+      "global_episode": 368,
+      "root_index": 1,
+      "episode_index": 30,
+      "frames": 298,
+      "task": "fold towel",
+      "offset": 102423,
+      "split": "train"
+    },
+    {
+      "global_episode": 369,
+      "root_index": 1,
+      "episode_index": 31,
+      "frames": 258,
+      "task": "fold towel",
+      "offset": 102721,
+      "split": "train"
+    },
+    {
+      "global_episode": 370,
+      "root_index": 1,
+      "episode_index": 32,
+      "frames": 253,
+      "task": "fold towel",
+      "offset": 102979,
+      "split": "train"
+    },
+    {
+      "global_episode": 371,
+      "root_index": 1,
+      "episode_index": 33,
+      "frames": 247,
+      "task": "fold towel",
+      "offset": 103232,
+      "split": "train"
+    },
+    {
+      "global_episode": 372,
+      "root_index": 1,
+      "episode_index": 34,
+      "frames": 228,
+      "task": "fold towel",
+      "offset": 103479,
+      "split": "train"
+    },
+    {
+      "global_episode": 373,
+      "root_index": 1,
+      "episode_index": 35,
+      "frames": 262,
+      "task": "fold towel",
+      "offset": 103707,
+      "split": "train"
+    },
+    {
+      "global_episode": 374,
+      "root_index": 1,
+      "episode_index": 36,
+      "frames": 326,
+      "task": "fold towel",
+      "offset": 103969,
+      "split": "train"
+    },
+    {
+      "global_episode": 375,
+      "root_index": 1,
+      "episode_index": 37,
+      "frames": 325,
+      "task": "fold towel",
+      "offset": 104295,
+      "split": "train"
+    },
+    {
+      "global_episode": 376,
+      "root_index": 1,
+      "episode_index": 38,
+      "frames": 404,
+      "task": "fold towel",
+      "offset": 104620,
+      "split": "train"
+    },
+    {
+      "global_episode": 377,
+      "root_index": 1,
+      "episode_index": 39,
+      "frames": 267,
+      "task": "fold towel",
+      "offset": 105024,
+      "split": "train"
+    },
+    {
+      "global_episode": 378,
+      "root_index": 1,
+      "episode_index": 40,
+      "frames": 260,
+      "task": "fold towel",
+      "offset": 105291,
+      "split": "train"
+    },
+    {
+      "global_episode": 379,
+      "root_index": 1,
+      "episode_index": 41,
+      "frames": 264,
+      "task": "fold towel",
+      "offset": 105551,
+      "split": "train"
+    },
+    {
+      "global_episode": 380,
+      "root_index": 1,
+      "episode_index": 42,
+      "frames": 228,
+      "task": "fold towel",
+      "offset": 105815,
+      "split": "train"
+    },
+    {
+      "global_episode": 381,
+      "root_index": 1,
+      "episode_index": 43,
+      "frames": 425,
+      "task": "fold towel",
+      "offset": 106043,
+      "split": "train"
+    },
+    {
+      "global_episode": 384,
+      "root_index": 1,
+      "episode_index": 46,
+      "frames": 228,
+      "task": "fold towel",
+      "offset": 106468,
+      "split": "train"
+    },
+    {
+      "global_episode": 385,
+      "root_index": 1,
+      "episode_index": 47,
+      "frames": 247,
+      "task": "fold towel",
+      "offset": 106696,
+      "split": "train"
+    },
+    {
+      "global_episode": 386,
+      "root_index": 1,
+      "episode_index": 48,
+      "frames": 271,
+      "task": "fold towel",
+      "offset": 106943,
+      "split": "train"
+    },
+    {
+      "global_episode": 387,
+      "root_index": 1,
+      "episode_index": 49,
+      "frames": 269,
+      "task": "fold towel",
+      "offset": 107214,
+      "split": "train"
+    },
+    {
+      "global_episode": 388,
+      "root_index": 1,
+      "episode_index": 50,
+      "frames": 251,
+      "task": "fold towel",
+      "offset": 107483,
+      "split": "train"
+    },
+    {
+      "global_episode": 389,
+      "root_index": 1,
+      "episode_index": 51,
+      "frames": 314,
+      "task": "fold towel",
+      "offset": 107734,
+      "split": "train"
+    },
+    {
+      "global_episode": 390,
+      "root_index": 1,
+      "episode_index": 52,
+      "frames": 292,
+      "task": "fold towel",
+      "offset": 108048,
+      "split": "train"
+    },
+    {
+      "global_episode": 391,
+      "root_index": 1,
+      "episode_index": 53,
+      "frames": 260,
+      "task": "fold towel",
+      "offset": 108340,
+      "split": "train"
+    },
+    {
+      "global_episode": 392,
+      "root_index": 1,
+      "episode_index": 54,
+      "frames": 264,
+      "task": "fold towel",
+      "offset": 108600,
+      "split": "train"
+    },
+    {
+      "global_episode": 393,
+      "root_index": 1,
+      "episode_index": 55,
+      "frames": 250,
+      "task": "fold towel",
+      "offset": 108864,
+      "split": "train"
+    },
+    {
+      "global_episode": 394,
+      "root_index": 1,
+      "episode_index": 56,
+      "frames": 266,
+      "task": "fold towel",
+      "offset": 109114,
+      "split": "train"
+    },
+    {
+      "global_episode": 395,
+      "root_index": 1,
+      "episode_index": 57,
+      "frames": 273,
+      "task": "fold towel",
+      "offset": 109380,
+      "split": "train"
+    },
+    {
+      "global_episode": 396,
+      "root_index": 1,
+      "episode_index": 58,
+      "frames": 422,
+      "task": "fold towel",
+      "offset": 109653,
+      "split": "train"
+    },
+    {
+      "global_episode": 397,
+      "root_index": 1,
+      "episode_index": 59,
+      "frames": 317,
+      "task": "fold towel",
+      "offset": 110075,
+      "split": "train"
+    },
+    {
+      "global_episode": 398,
+      "root_index": 1,
+      "episode_index": 60,
+      "frames": 361,
+      "task": "fold towel",
+      "offset": 110392,
+      "split": "train"
+    },
+    {
+      "global_episode": 399,
+      "root_index": 1,
+      "episode_index": 61,
+      "frames": 273,
+      "task": "fold towel",
+      "offset": 110753,
+      "split": "train"
+    },
+    {
+      "global_episode": 400,
+      "root_index": 1,
+      "episode_index": 62,
+      "frames": 264,
+      "task": "fold towel",
+      "offset": 111026,
+      "split": "train"
+    },
+    {
+      "global_episode": 401,
+      "root_index": 1,
+      "episode_index": 63,
+      "frames": 266,
+      "task": "fold towel",
+      "offset": 111290,
+      "split": "train"
+    },
+    {
+      "global_episode": 402,
+      "root_index": 1,
+      "episode_index": 64,
+      "frames": 246,
+      "task": "fold towel",
+      "offset": 111556,
+      "split": "train"
+    },
+    {
+      "global_episode": 403,
+      "root_index": 1,
+      "episode_index": 65,
+      "frames": 287,
+      "task": "fold towel",
+      "offset": 111802,
+      "split": "train"
+    },
+    {
+      "global_episode": 404,
+      "root_index": 1,
+      "episode_index": 66,
+      "frames": 310,
+      "task": "fold towel",
+      "offset": 112089,
+      "split": "train"
+    },
+    {
+      "global_episode": 405,
+      "root_index": 1,
+      "episode_index": 67,
+      "frames": 302,
+      "task": "fold towel",
+      "offset": 112399,
+      "split": "train"
+    },
+    {
+      "global_episode": 406,
+      "root_index": 1,
+      "episode_index": 68,
+      "frames": 246,
+      "task": "fold towel",
+      "offset": 112701,
+      "split": "train"
+    },
+    {
+      "global_episode": 407,
+      "root_index": 1,
+      "episode_index": 69,
+      "frames": 277,
+      "task": "fold towel",
+      "offset": 112947,
+      "split": "train"
+    },
+    {
+      "global_episode": 408,
+      "root_index": 1,
+      "episode_index": 70,
+      "frames": 254,
+      "task": "fold towel",
+      "offset": 113224,
+      "split": "train"
+    },
+    {
+      "global_episode": 409,
+      "root_index": 1,
+      "episode_index": 71,
+      "frames": 280,
+      "task": "fold towel",
+      "offset": 113478,
+      "split": "train"
+    },
+    {
+      "global_episode": 410,
+      "root_index": 1,
+      "episode_index": 72,
+      "frames": 295,
+      "task": "fold towel",
+      "offset": 113758,
+      "split": "train"
+    },
+    {
+      "global_episode": 411,
+      "root_index": 1,
+      "episode_index": 73,
+      "frames": 246,
+      "task": "fold towel",
+      "offset": 114053,
+      "split": "train"
+    },
+    {
+      "global_episode": 412,
+      "root_index": 1,
+      "episode_index": 74,
+      "frames": 246,
+      "task": "fold towel",
+      "offset": 114299,
+      "split": "train"
+    },
+    {
+      "global_episode": 413,
+      "root_index": 1,
+      "episode_index": 75,
+      "frames": 254,
+      "task": "fold towel",
+      "offset": 114545,
+      "split": "train"
+    },
+    {
+      "global_episode": 414,
+      "root_index": 1,
+      "episode_index": 76,
+      "frames": 256,
+      "task": "fold towel",
+      "offset": 114799,
+      "split": "train"
+    },
+    {
+      "global_episode": 415,
+      "root_index": 1,
+      "episode_index": 77,
+      "frames": 252,
+      "task": "fold towel",
+      "offset": 115055,
+      "split": "train"
+    },
+    {
+      "global_episode": 416,
+      "root_index": 1,
+      "episode_index": 78,
+      "frames": 263,
+      "task": "fold towel",
+      "offset": 115307,
+      "split": "train"
+    },
+    {
+      "global_episode": 417,
+      "root_index": 1,
+      "episode_index": 79,
+      "frames": 272,
+      "task": "fold towel",
+      "offset": 115570,
+      "split": "train"
+    },
+    {
+      "global_episode": 418,
+      "root_index": 1,
+      "episode_index": 80,
+      "frames": 361,
+      "task": "fold towel",
+      "offset": 115842,
+      "split": "train"
+    },
+    {
+      "global_episode": 419,
+      "root_index": 1,
+      "episode_index": 81,
+      "frames": 328,
+      "task": "fold towel",
+      "offset": 116203,
+      "split": "train"
+    },
+    {
+      "global_episode": 420,
+      "root_index": 1,
+      "episode_index": 82,
+      "frames": 232,
+      "task": "fold towel",
+      "offset": 116531,
+      "split": "train"
+    },
+    {
+      "global_episode": 421,
+      "root_index": 1,
+      "episode_index": 83,
+      "frames": 275,
+      "task": "fold towel",
+      "offset": 116763,
+      "split": "train"
+    },
+    {
+      "global_episode": 422,
+      "root_index": 1,
+      "episode_index": 84,
+      "frames": 258,
+      "task": "fold towel",
+      "offset": 117038,
+      "split": "train"
+    },
+    {
+      "global_episode": 423,
+      "root_index": 1,
+      "episode_index": 85,
+      "frames": 262,
+      "task": "fold towel",
+      "offset": 117296,
+      "split": "train"
+    },
+    {
+      "global_episode": 424,
+      "root_index": 1,
+      "episode_index": 86,
+      "frames": 333,
+      "task": "fold towel",
+      "offset": 117558,
+      "split": "train"
+    },
+    {
+      "global_episode": 425,
+      "root_index": 1,
+      "episode_index": 87,
+      "frames": 294,
+      "task": "fold towel",
+      "offset": 117891,
+      "split": "train"
+    },
+    {
+      "global_episode": 426,
+      "root_index": 1,
+      "episode_index": 88,
+      "frames": 295,
+      "task": "fold towel",
+      "offset": 118185,
+      "split": "train"
+    },
+    {
+      "global_episode": 427,
+      "root_index": 1,
+      "episode_index": 89,
+      "frames": 294,
+      "task": "fold towel",
+      "offset": 118480,
+      "split": "train"
+    },
+    {
+      "global_episode": 428,
+      "root_index": 1,
+      "episode_index": 90,
+      "frames": 277,
+      "task": "fold towel",
+      "offset": 118774,
+      "split": "train"
+    },
+    {
+      "global_episode": 429,
+      "root_index": 1,
+      "episode_index": 91,
+      "frames": 287,
+      "task": "fold towel",
+      "offset": 119051,
+      "split": "train"
+    },
+    {
+      "global_episode": 430,
+      "root_index": 1,
+      "episode_index": 92,
+      "frames": 287,
+      "task": "fold towel",
+      "offset": 119338,
+      "split": "train"
+    },
+    {
+      "global_episode": 431,
+      "root_index": 1,
+      "episode_index": 93,
+      "frames": 323,
+      "task": "fold towel",
+      "offset": 119625,
+      "split": "train"
+    },
+    {
+      "global_episode": 432,
+      "root_index": 1,
+      "episode_index": 94,
+      "frames": 242,
+      "task": "fold towel",
+      "offset": 119948,
+      "split": "train"
+    },
+    {
+      "global_episode": 433,
+      "root_index": 1,
+      "episode_index": 95,
+      "frames": 301,
+      "task": "fold towel",
+      "offset": 120190,
+      "split": "train"
+    },
+    {
+      "global_episode": 434,
+      "root_index": 1,
+      "episode_index": 96,
+      "frames": 211,
+      "task": "fold towel",
+      "offset": 120491,
+      "split": "train"
+    },
+    {
+      "global_episode": 435,
+      "root_index": 1,
+      "episode_index": 97,
+      "frames": 218,
+      "task": "fold towel",
+      "offset": 120702,
+      "split": "train"
+    },
+    {
+      "global_episode": 437,
+      "root_index": 1,
+      "episode_index": 99,
+      "frames": 252,
+      "task": "fold towel",
+      "offset": 120920,
+      "split": "train"
+    },
+    {
+      "global_episode": 439,
+      "root_index": 1,
+      "episode_index": 101,
+      "frames": 322,
+      "task": "fold towel",
+      "offset": 121172,
+      "split": "train"
+    },
+    {
+      "global_episode": 440,
+      "root_index": 1,
+      "episode_index": 102,
+      "frames": 260,
+      "task": "fold towel",
+      "offset": 121494,
+      "split": "train"
+    },
+    {
+      "global_episode": 441,
+      "root_index": 1,
+      "episode_index": 103,
+      "frames": 290,
+      "task": "fold towel",
+      "offset": 121754,
+      "split": "train"
+    },
+    {
+      "global_episode": 442,
+      "root_index": 1,
+      "episode_index": 104,
+      "frames": 268,
+      "task": "fold towel",
+      "offset": 122044,
+      "split": "train"
+    },
+    {
+      "global_episode": 443,
+      "root_index": 1,
+      "episode_index": 105,
+      "frames": 273,
+      "task": "fold towel",
+      "offset": 122312,
+      "split": "train"
+    },
+    {
+      "global_episode": 446,
+      "root_index": 1,
+      "episode_index": 108,
+      "frames": 345,
+      "task": "fold towel",
+      "offset": 122585,
+      "split": "train"
+    },
+    {
+      "global_episode": 447,
+      "root_index": 1,
+      "episode_index": 109,
+      "frames": 254,
+      "task": "fold towel",
+      "offset": 122930,
+      "split": "train"
+    },
+    {
+      "global_episode": 448,
+      "root_index": 1,
+      "episode_index": 110,
+      "frames": 277,
+      "task": "fold towel",
+      "offset": 123184,
+      "split": "train"
+    },
+    {
+      "global_episode": 449,
+      "root_index": 1,
+      "episode_index": 111,
+      "frames": 248,
+      "task": "fold towel",
+      "offset": 123461,
+      "split": "train"
+    },
+    {
+      "global_episode": 450,
+      "root_index": 1,
+      "episode_index": 112,
+      "frames": 253,
+      "task": "fold towel",
+      "offset": 123709,
+      "split": "train"
+    },
+    {
+      "global_episode": 451,
+      "root_index": 1,
+      "episode_index": 113,
+      "frames": 275,
+      "task": "fold towel",
+      "offset": 123962,
+      "split": "train"
+    },
+    {
+      "global_episode": 452,
+      "root_index": 1,
+      "episode_index": 114,
+      "frames": 280,
+      "task": "fold towel",
+      "offset": 124237,
+      "split": "train"
+    },
+    {
+      "global_episode": 453,
+      "root_index": 1,
+      "episode_index": 115,
+      "frames": 254,
+      "task": "fold towel",
+      "offset": 124517,
+      "split": "train"
+    },
+    {
+      "global_episode": 454,
+      "root_index": 1,
+      "episode_index": 116,
+      "frames": 291,
+      "task": "fold towel",
+      "offset": 124771,
+      "split": "train"
+    },
+    {
+      "global_episode": 455,
+      "root_index": 1,
+      "episode_index": 117,
+      "frames": 245,
+      "task": "fold towel",
+      "offset": 125062,
+      "split": "train"
+    },
+    {
+      "global_episode": 456,
+      "root_index": 1,
+      "episode_index": 118,
+      "frames": 278,
+      "task": "fold towel",
+      "offset": 125307,
+      "split": "train"
+    },
+    {
+      "global_episode": 457,
+      "root_index": 1,
+      "episode_index": 119,
+      "frames": 240,
+      "task": "fold towel",
+      "offset": 125585,
+      "split": "train"
+    },
+    {
+      "global_episode": 458,
+      "root_index": 1,
+      "episode_index": 120,
+      "frames": 266,
+      "task": "fold towel",
+      "offset": 125825,
+      "split": "train"
+    },
+    {
+      "global_episode": 459,
+      "root_index": 1,
+      "episode_index": 121,
+      "frames": 304,
+      "task": "fold towel",
+      "offset": 126091,
+      "split": "train"
+    },
+    {
+      "global_episode": 460,
+      "root_index": 1,
+      "episode_index": 122,
+      "frames": 328,
+      "task": "fold towel",
+      "offset": 126395,
+      "split": "train"
+    },
+    {
+      "global_episode": 461,
+      "root_index": 1,
+      "episode_index": 123,
+      "frames": 356,
+      "task": "fold towel",
+      "offset": 126723,
+      "split": "train"
+    },
+    {
+      "global_episode": 462,
+      "root_index": 1,
+      "episode_index": 124,
+      "frames": 259,
+      "task": "fold towel",
+      "offset": 127079,
+      "split": "train"
+    },
+    {
+      "global_episode": 463,
+      "root_index": 1,
+      "episode_index": 125,
+      "frames": 262,
+      "task": "fold towel",
+      "offset": 127338,
+      "split": "train"
+    },
+    {
+      "global_episode": 464,
+      "root_index": 1,
+      "episode_index": 126,
+      "frames": 241,
+      "task": "fold towel",
+      "offset": 127600,
+      "split": "train"
+    },
+    {
+      "global_episode": 465,
+      "root_index": 1,
+      "episode_index": 127,
+      "frames": 256,
+      "task": "fold towel",
+      "offset": 127841,
+      "split": "train"
+    },
+    {
+      "global_episode": 466,
+      "root_index": 1,
+      "episode_index": 128,
+      "frames": 338,
+      "task": "fold towel",
+      "offset": 128097,
+      "split": "train"
+    },
+    {
+      "global_episode": 467,
+      "root_index": 1,
+      "episode_index": 129,
+      "frames": 297,
+      "task": "fold towel",
+      "offset": 128435,
+      "split": "train"
+    },
+    {
+      "global_episode": 468,
+      "root_index": 1,
+      "episode_index": 130,
+      "frames": 279,
+      "task": "fold towel",
+      "offset": 128732,
+      "split": "train"
+    },
+    {
+      "global_episode": 469,
+      "root_index": 1,
+      "episode_index": 131,
+      "frames": 326,
+      "task": "fold towel",
+      "offset": 129011,
+      "split": "train"
+    },
+    {
+      "global_episode": 470,
+      "root_index": 1,
+      "episode_index": 132,
+      "frames": 272,
+      "task": "fold towel",
+      "offset": 129337,
+      "split": "train"
+    },
+    {
+      "global_episode": 471,
+      "root_index": 1,
+      "episode_index": 133,
+      "frames": 288,
+      "task": "fold towel",
+      "offset": 129609,
+      "split": "train"
+    },
+    {
+      "global_episode": 473,
+      "root_index": 1,
+      "episode_index": 135,
+      "frames": 267,
+      "task": "fold towel",
+      "offset": 129897,
+      "split": "train"
+    },
+    {
+      "global_episode": 474,
+      "root_index": 1,
+      "episode_index": 136,
+      "frames": 327,
+      "task": "fold towel",
+      "offset": 130164,
+      "split": "train"
+    },
+    {
+      "global_episode": 475,
+      "root_index": 1,
+      "episode_index": 137,
+      "frames": 277,
+      "task": "fold towel",
+      "offset": 130491,
+      "split": "train"
+    },
+    {
+      "global_episode": 476,
+      "root_index": 1,
+      "episode_index": 138,
+      "frames": 206,
+      "task": "fold towel",
+      "offset": 130768,
+      "split": "train"
+    },
+    {
+      "global_episode": 477,
+      "root_index": 1,
+      "episode_index": 139,
+      "frames": 268,
+      "task": "fold towel",
+      "offset": 130974,
+      "split": "train"
+    },
+    {
+      "global_episode": 478,
+      "root_index": 1,
+      "episode_index": 140,
+      "frames": 248,
+      "task": "fold towel",
+      "offset": 131242,
+      "split": "train"
+    },
+    {
+      "global_episode": 479,
+      "root_index": 1,
+      "episode_index": 141,
+      "frames": 247,
+      "task": "fold towel",
+      "offset": 131490,
+      "split": "train"
+    },
+    {
+      "global_episode": 480,
+      "root_index": 1,
+      "episode_index": 142,
+      "frames": 281,
+      "task": "fold towel",
+      "offset": 131737,
+      "split": "train"
+    },
+    {
+      "global_episode": 481,
+      "root_index": 1,
+      "episode_index": 143,
+      "frames": 264,
+      "task": "fold towel",
+      "offset": 132018,
+      "split": "train"
+    },
+    {
+      "global_episode": 482,
+      "root_index": 1,
+      "episode_index": 144,
+      "frames": 325,
+      "task": "fold towel",
+      "offset": 132282,
+      "split": "train"
+    },
+    {
+      "global_episode": 483,
+      "root_index": 1,
+      "episode_index": 145,
+      "frames": 361,
+      "task": "fold towel",
+      "offset": 132607,
+      "split": "train"
+    },
+    {
+      "global_episode": 484,
+      "root_index": 1,
+      "episode_index": 146,
+      "frames": 318,
+      "task": "fold towel",
+      "offset": 132968,
+      "split": "train"
+    },
+    {
+      "global_episode": 485,
+      "root_index": 1,
+      "episode_index": 147,
+      "frames": 275,
+      "task": "fold towel",
+      "offset": 133286,
+      "split": "train"
+    },
+    {
+      "global_episode": 486,
+      "root_index": 1,
+      "episode_index": 148,
+      "frames": 337,
+      "task": "fold towel",
+      "offset": 133561,
+      "split": "train"
+    },
+    {
+      "global_episode": 487,
+      "root_index": 1,
+      "episode_index": 149,
+      "frames": 246,
+      "task": "fold towel",
+      "offset": 133898,
+      "split": "train"
+    },
+    {
+      "global_episode": 488,
+      "root_index": 1,
+      "episode_index": 150,
+      "frames": 338,
+      "task": "fold towel",
+      "offset": 134144,
+      "split": "train"
+    },
+    {
+      "global_episode": 489,
+      "root_index": 1,
+      "episode_index": 151,
+      "frames": 289,
+      "task": "fold towel",
+      "offset": 134482,
+      "split": "train"
+    },
+    {
+      "global_episode": 490,
+      "root_index": 1,
+      "episode_index": 152,
+      "frames": 307,
+      "task": "fold towel",
+      "offset": 134771,
+      "split": "train"
+    },
+    {
+      "global_episode": 491,
+      "root_index": 1,
+      "episode_index": 153,
+      "frames": 342,
+      "task": "fold towel",
+      "offset": 135078,
+      "split": "train"
+    },
+    {
+      "global_episode": 492,
+      "root_index": 1,
+      "episode_index": 154,
+      "frames": 261,
+      "task": "fold towel",
+      "offset": 135420,
+      "split": "train"
+    },
+    {
+      "global_episode": 493,
+      "root_index": 1,
+      "episode_index": 155,
+      "frames": 248,
+      "task": "fold towel",
+      "offset": 135681,
+      "split": "train"
+    },
+    {
+      "global_episode": 494,
+      "root_index": 1,
+      "episode_index": 156,
+      "frames": 289,
+      "task": "fold towel",
+      "offset": 135929,
+      "split": "train"
+    },
+    {
+      "global_episode": 495,
+      "root_index": 1,
+      "episode_index": 157,
+      "frames": 316,
+      "task": "fold towel",
+      "offset": 136218,
+      "split": "train"
+    },
+    {
+      "global_episode": 496,
+      "root_index": 1,
+      "episode_index": 158,
+      "frames": 256,
+      "task": "fold towel",
+      "offset": 136534,
+      "split": "train"
+    },
+    {
+      "global_episode": 497,
+      "root_index": 1,
+      "episode_index": 159,
+      "frames": 251,
+      "task": "fold towel",
+      "offset": 136790,
+      "split": "train"
+    },
+    {
+      "global_episode": 498,
+      "root_index": 1,
+      "episode_index": 160,
+      "frames": 237,
+      "task": "fold towel",
+      "offset": 137041,
+      "split": "train"
+    },
+    {
+      "global_episode": 499,
+      "root_index": 1,
+      "episode_index": 161,
+      "frames": 232,
+      "task": "fold towel",
+      "offset": 137278,
+      "split": "train"
+    },
+    {
+      "global_episode": 500,
+      "root_index": 1,
+      "episode_index": 162,
+      "frames": 256,
+      "task": "fold towel",
+      "offset": 137510,
+      "split": "train"
+    },
+    {
+      "global_episode": 501,
+      "root_index": 1,
+      "episode_index": 163,
+      "frames": 262,
+      "task": "fold towel",
+      "offset": 137766,
+      "split": "train"
+    },
+    {
+      "global_episode": 502,
+      "root_index": 1,
+      "episode_index": 164,
+      "frames": 362,
+      "task": "fold towel",
+      "offset": 138028,
+      "split": "train"
+    },
+    {
+      "global_episode": 503,
+      "root_index": 1,
+      "episode_index": 165,
+      "frames": 323,
+      "task": "fold towel",
+      "offset": 138390,
+      "split": "train"
+    },
+    {
+      "global_episode": 504,
+      "root_index": 1,
+      "episode_index": 166,
+      "frames": 369,
+      "task": "fold towel",
+      "offset": 138713,
+      "split": "train"
+    },
+    {
+      "global_episode": 505,
+      "root_index": 1,
+      "episode_index": 167,
+      "frames": 310,
+      "task": "fold towel",
+      "offset": 139082,
+      "split": "train"
+    },
+    {
+      "global_episode": 506,
+      "root_index": 1,
+      "episode_index": 168,
+      "frames": 249,
+      "task": "fold towel",
+      "offset": 139392,
+      "split": "train"
+    },
+    {
+      "global_episode": 507,
+      "root_index": 1,
+      "episode_index": 169,
+      "frames": 253,
+      "task": "fold towel",
+      "offset": 139641,
+      "split": "train"
+    },
+    {
+      "global_episode": 508,
+      "root_index": 1,
+      "episode_index": 170,
+      "frames": 294,
+      "task": "fold towel",
+      "offset": 139894,
+      "split": "train"
+    },
+    {
+      "global_episode": 509,
+      "root_index": 1,
+      "episode_index": 171,
+      "frames": 325,
+      "task": "fold towel",
+      "offset": 140188,
+      "split": "train"
+    },
+    {
+      "global_episode": 510,
+      "root_index": 1,
+      "episode_index": 172,
+      "frames": 265,
+      "task": "fold towel",
+      "offset": 140513,
+      "split": "train"
+    },
+    {
+      "global_episode": 511,
+      "root_index": 1,
+      "episode_index": 173,
+      "frames": 319,
+      "task": "fold towel",
+      "offset": 140778,
+      "split": "train"
+    },
+    {
+      "global_episode": 512,
+      "root_index": 1,
+      "episode_index": 174,
+      "frames": 276,
+      "task": "fold towel",
+      "offset": 141097,
+      "split": "train"
+    },
+    {
+      "global_episode": 513,
+      "root_index": 1,
+      "episode_index": 175,
+      "frames": 258,
+      "task": "fold towel",
+      "offset": 141373,
+      "split": "train"
+    },
+    {
+      "global_episode": 514,
+      "root_index": 1,
+      "episode_index": 176,
+      "frames": 287,
+      "task": "fold towel",
+      "offset": 141631,
+      "split": "train"
+    },
+    {
+      "global_episode": 515,
+      "root_index": 1,
+      "episode_index": 177,
+      "frames": 274,
+      "task": "fold towel",
+      "offset": 141918,
+      "split": "train"
+    },
+    {
+      "global_episode": 516,
+      "root_index": 1,
+      "episode_index": 178,
+      "frames": 336,
+      "task": "fold towel",
+      "offset": 142192,
+      "split": "train"
+    },
+    {
+      "global_episode": 517,
+      "root_index": 1,
+      "episode_index": 179,
+      "frames": 251,
+      "task": "fold towel",
+      "offset": 142528,
+      "split": "train"
+    },
+    {
+      "global_episode": 518,
+      "root_index": 1,
+      "episode_index": 180,
+      "frames": 294,
+      "task": "fold towel",
+      "offset": 142779,
+      "split": "train"
+    },
+    {
+      "global_episode": 519,
+      "root_index": 1,
+      "episode_index": 181,
+      "frames": 276,
+      "task": "fold towel",
+      "offset": 143073,
+      "split": "train"
+    },
+    {
+      "global_episode": 520,
+      "root_index": 1,
+      "episode_index": 182,
+      "frames": 244,
+      "task": "fold towel",
+      "offset": 143349,
+      "split": "train"
+    },
+    {
+      "global_episode": 521,
+      "root_index": 1,
+      "episode_index": 183,
+      "frames": 263,
+      "task": "fold towel",
+      "offset": 143593,
+      "split": "train"
+    },
+    {
+      "global_episode": 522,
+      "root_index": 1,
+      "episode_index": 184,
+      "frames": 260,
+      "task": "fold towel",
+      "offset": 143856,
+      "split": "train"
+    },
+    {
+      "global_episode": 523,
+      "root_index": 1,
+      "episode_index": 185,
+      "frames": 272,
+      "task": "fold towel",
+      "offset": 144116,
+      "split": "train"
+    },
+    {
+      "global_episode": 524,
+      "root_index": 1,
+      "episode_index": 186,
+      "frames": 263,
+      "task": "fold towel",
+      "offset": 144388,
+      "split": "train"
+    },
+    {
+      "global_episode": 525,
+      "root_index": 1,
+      "episode_index": 187,
+      "frames": 334,
+      "task": "fold towel",
+      "offset": 144651,
+      "split": "train"
+    },
+    {
+      "global_episode": 526,
+      "root_index": 1,
+      "episode_index": 188,
+      "frames": 342,
+      "task": "fold towel",
+      "offset": 144985,
+      "split": "train"
+    },
+    {
+      "global_episode": 527,
+      "root_index": 1,
+      "episode_index": 189,
+      "frames": 287,
+      "task": "fold towel",
+      "offset": 145327,
+      "split": "train"
+    },
+    {
+      "global_episode": 528,
+      "root_index": 1,
+      "episode_index": 190,
+      "frames": 242,
+      "task": "fold towel",
+      "offset": 145614,
+      "split": "train"
+    },
+    {
+      "global_episode": 529,
+      "root_index": 1,
+      "episode_index": 191,
+      "frames": 265,
+      "task": "fold towel",
+      "offset": 145856,
+      "split": "train"
+    },
+    {
+      "global_episode": 530,
+      "root_index": 1,
+      "episode_index": 192,
+      "frames": 315,
+      "task": "fold towel",
+      "offset": 146121,
+      "split": "train"
+    },
+    {
+      "global_episode": 531,
+      "root_index": 1,
+      "episode_index": 193,
+      "frames": 285,
+      "task": "fold towel",
+      "offset": 146436,
+      "split": "train"
+    },
+    {
+      "global_episode": 532,
+      "root_index": 1,
+      "episode_index": 194,
+      "frames": 307,
+      "task": "fold towel",
+      "offset": 146721,
+      "split": "train"
+    },
+    {
+      "global_episode": 533,
+      "root_index": 1,
+      "episode_index": 195,
+      "frames": 236,
+      "task": "fold towel",
+      "offset": 147028,
+      "split": "train"
+    },
+    {
+      "global_episode": 535,
+      "root_index": 1,
+      "episode_index": 197,
+      "frames": 255,
+      "task": "fold towel",
+      "offset": 147264,
+      "split": "train"
+    },
+    {
+      "global_episode": 536,
+      "root_index": 1,
+      "episode_index": 198,
+      "frames": 365,
+      "task": "fold towel",
+      "offset": 147519,
+      "split": "train"
+    },
+    {
+      "global_episode": 537,
+      "root_index": 1,
+      "episode_index": 199,
+      "frames": 259,
+      "task": "fold towel",
+      "offset": 147884,
+      "split": "train"
+    },
+    {
+      "global_episode": 538,
+      "root_index": 1,
+      "episode_index": 200,
+      "frames": 226,
+      "task": "fold towel",
+      "offset": 148143,
+      "split": "train"
+    },
+    {
+      "global_episode": 539,
+      "root_index": 1,
+      "episode_index": 201,
+      "frames": 290,
+      "task": "fold towel",
+      "offset": 148369,
+      "split": "train"
+    },
+    {
+      "global_episode": 540,
+      "root_index": 1,
+      "episode_index": 202,
+      "frames": 235,
+      "task": "fold towel",
+      "offset": 148659,
+      "split": "train"
+    },
+    {
+      "global_episode": 541,
+      "root_index": 1,
+      "episode_index": 203,
+      "frames": 265,
+      "task": "fold towel",
+      "offset": 148894,
+      "split": "train"
+    },
+    {
+      "global_episode": 542,
+      "root_index": 1,
+      "episode_index": 204,
+      "frames": 232,
+      "task": "fold towel",
+      "offset": 149159,
+      "split": "train"
+    },
+    {
+      "global_episode": 543,
+      "root_index": 1,
+      "episode_index": 205,
+      "frames": 284,
+      "task": "fold towel",
+      "offset": 149391,
+      "split": "train"
+    },
+    {
+      "global_episode": 544,
+      "root_index": 1,
+      "episode_index": 206,
+      "frames": 298,
+      "task": "fold towel",
+      "offset": 149675,
+      "split": "train"
+    },
+    {
+      "global_episode": 545,
+      "root_index": 1,
+      "episode_index": 207,
+      "frames": 275,
+      "task": "fold towel",
+      "offset": 149973,
+      "split": "train"
+    },
+    {
+      "global_episode": 546,
+      "root_index": 1,
+      "episode_index": 208,
+      "frames": 389,
+      "task": "fold towel",
+      "offset": 150248,
+      "split": "train"
+    },
+    {
+      "global_episode": 547,
+      "root_index": 1,
+      "episode_index": 209,
+      "frames": 252,
+      "task": "fold towel",
+      "offset": 150637,
+      "split": "train"
+    },
+    {
+      "global_episode": 548,
+      "root_index": 1,
+      "episode_index": 210,
+      "frames": 266,
+      "task": "fold towel",
+      "offset": 150889,
+      "split": "train"
+    },
+    {
+      "global_episode": 549,
+      "root_index": 1,
+      "episode_index": 211,
+      "frames": 219,
+      "task": "fold towel",
+      "offset": 151155,
+      "split": "train"
+    },
+    {
+      "global_episode": 550,
+      "root_index": 1,
+      "episode_index": 212,
+      "frames": 260,
+      "task": "fold towel",
+      "offset": 151374,
+      "split": "train"
+    },
+    {
+      "global_episode": 551,
+      "root_index": 1,
+      "episode_index": 213,
+      "frames": 283,
+      "task": "fold towel",
+      "offset": 151634,
+      "split": "train"
+    },
+    {
+      "global_episode": 552,
+      "root_index": 1,
+      "episode_index": 214,
+      "frames": 262,
+      "task": "fold towel",
+      "offset": 151917,
+      "split": "train"
+    },
+    {
+      "global_episode": 553,
+      "root_index": 1,
+      "episode_index": 215,
+      "frames": 252,
+      "task": "fold towel",
+      "offset": 152179,
+      "split": "train"
+    },
+    {
+      "global_episode": 554,
+      "root_index": 1,
+      "episode_index": 216,
+      "frames": 258,
+      "task": "fold towel",
+      "offset": 152431,
+      "split": "train"
+    },
+    {
+      "global_episode": 556,
+      "root_index": 1,
+      "episode_index": 218,
+      "frames": 239,
+      "task": "fold towel",
+      "offset": 152689,
+      "split": "train"
+    },
+    {
+      "global_episode": 557,
+      "root_index": 1,
+      "episode_index": 219,
+      "frames": 329,
+      "task": "fold towel",
+      "offset": 152928,
+      "split": "train"
+    },
+    {
+      "global_episode": 558,
+      "root_index": 1,
+      "episode_index": 220,
+      "frames": 266,
+      "task": "fold towel",
+      "offset": 153257,
+      "split": "train"
+    },
+    {
+      "global_episode": 559,
+      "root_index": 1,
+      "episode_index": 221,
+      "frames": 255,
+      "task": "fold towel",
+      "offset": 153523,
+      "split": "train"
+    },
+    {
+      "global_episode": 560,
+      "root_index": 1,
+      "episode_index": 222,
+      "frames": 258,
+      "task": "fold towel",
+      "offset": 153778,
+      "split": "train"
+    },
+    {
+      "global_episode": 561,
+      "root_index": 1,
+      "episode_index": 223,
+      "frames": 228,
+      "task": "fold towel",
+      "offset": 154036,
+      "split": "train"
+    },
+    {
+      "global_episode": 562,
+      "root_index": 1,
+      "episode_index": 224,
+      "frames": 273,
+      "task": "fold towel",
+      "offset": 154264,
+      "split": "train"
+    },
+    {
+      "global_episode": 563,
+      "root_index": 1,
+      "episode_index": 225,
+      "frames": 245,
+      "task": "fold towel",
+      "offset": 154537,
+      "split": "train"
+    },
+    {
+      "global_episode": 564,
+      "root_index": 1,
+      "episode_index": 226,
+      "frames": 255,
+      "task": "fold towel",
+      "offset": 154782,
+      "split": "train"
+    },
+    {
+      "global_episode": 565,
+      "root_index": 1,
+      "episode_index": 227,
+      "frames": 272,
+      "task": "fold towel",
+      "offset": 155037,
+      "split": "train"
+    },
+    {
+      "global_episode": 566,
+      "root_index": 1,
+      "episode_index": 228,
+      "frames": 295,
+      "task": "fold towel",
+      "offset": 155309,
+      "split": "train"
+    },
+    {
+      "global_episode": 567,
+      "root_index": 1,
+      "episode_index": 229,
+      "frames": 389,
+      "task": "fold towel",
+      "offset": 155604,
+      "split": "train"
+    },
+    {
+      "global_episode": 568,
+      "root_index": 1,
+      "episode_index": 230,
+      "frames": 252,
+      "task": "fold towel",
+      "offset": 155993,
+      "split": "train"
+    },
+    {
+      "global_episode": 569,
+      "root_index": 1,
+      "episode_index": 231,
+      "frames": 268,
+      "task": "fold towel",
+      "offset": 156245,
+      "split": "train"
+    },
+    {
+      "global_episode": 570,
+      "root_index": 1,
+      "episode_index": 232,
+      "frames": 255,
+      "task": "fold towel",
+      "offset": 156513,
+      "split": "train"
+    },
+    {
+      "global_episode": 571,
+      "root_index": 1,
+      "episode_index": 233,
+      "frames": 244,
+      "task": "fold towel",
+      "offset": 156768,
+      "split": "train"
+    },
+    {
+      "global_episode": 572,
+      "root_index": 1,
+      "episode_index": 234,
+      "frames": 324,
+      "task": "fold towel",
+      "offset": 157012,
+      "split": "train"
+    },
+    {
+      "global_episode": 573,
+      "root_index": 1,
+      "episode_index": 235,
+      "frames": 299,
+      "task": "fold towel",
+      "offset": 157336,
+      "split": "train"
+    },
+    {
+      "global_episode": 574,
+      "root_index": 1,
+      "episode_index": 236,
+      "frames": 315,
+      "task": "fold towel",
+      "offset": 157635,
+      "split": "train"
+    },
+    {
+      "global_episode": 575,
+      "root_index": 1,
+      "episode_index": 237,
+      "frames": 278,
+      "task": "fold towel",
+      "offset": 157950,
+      "split": "train"
+    },
+    {
+      "global_episode": 576,
+      "root_index": 1,
+      "episode_index": 238,
+      "frames": 252,
+      "task": "fold towel",
+      "offset": 158228,
+      "split": "train"
+    },
+    {
+      "global_episode": 577,
+      "root_index": 1,
+      "episode_index": 239,
+      "frames": 258,
+      "task": "fold towel",
+      "offset": 158480,
+      "split": "train"
+    },
+    {
+      "global_episode": 578,
+      "root_index": 1,
+      "episode_index": 240,
+      "frames": 276,
+      "task": "fold towel",
+      "offset": 158738,
+      "split": "train"
+    },
+    {
+      "global_episode": 579,
+      "root_index": 1,
+      "episode_index": 241,
+      "frames": 409,
+      "task": "fold towel",
+      "offset": 159014,
+      "split": "train"
+    },
+    {
+      "global_episode": 580,
+      "root_index": 1,
+      "episode_index": 242,
+      "frames": 238,
+      "task": "fold towel",
+      "offset": 159423,
+      "split": "train"
+    },
+    {
+      "global_episode": 581,
+      "root_index": 1,
+      "episode_index": 243,
+      "frames": 307,
+      "task": "fold towel",
+      "offset": 159661,
+      "split": "train"
+    },
+    {
+      "global_episode": 583,
+      "root_index": 1,
+      "episode_index": 245,
+      "frames": 235,
+      "task": "fold towel",
+      "offset": 159968,
+      "split": "train"
+    },
+    {
+      "global_episode": 584,
+      "root_index": 1,
+      "episode_index": 246,
+      "frames": 261,
+      "task": "fold towel",
+      "offset": 160203,
+      "split": "train"
+    },
+    {
+      "global_episode": 585,
+      "root_index": 1,
+      "episode_index": 247,
+      "frames": 247,
+      "task": "fold towel",
+      "offset": 160464,
+      "split": "train"
+    },
+    {
+      "global_episode": 586,
+      "root_index": 1,
+      "episode_index": 248,
+      "frames": 245,
+      "task": "fold towel",
+      "offset": 160711,
+      "split": "train"
+    },
+    {
+      "global_episode": 588,
+      "root_index": 1,
+      "episode_index": 250,
+      "frames": 310,
+      "task": "fold towel",
+      "offset": 160956,
+      "split": "train"
+    },
+    {
+      "global_episode": 590,
+      "root_index": 1,
+      "episode_index": 252,
+      "frames": 270,
+      "task": "fold towel",
+      "offset": 161266,
+      "split": "train"
+    },
+    {
+      "global_episode": 591,
+      "root_index": 1,
+      "episode_index": 253,
+      "frames": 292,
+      "task": "fold towel",
+      "offset": 161536,
+      "split": "train"
+    },
+    {
+      "global_episode": 592,
+      "root_index": 1,
+      "episode_index": 254,
+      "frames": 271,
+      "task": "fold towel",
+      "offset": 161828,
+      "split": "train"
+    },
+    {
+      "global_episode": 593,
+      "root_index": 1,
+      "episode_index": 255,
+      "frames": 315,
+      "task": "fold towel",
+      "offset": 162099,
+      "split": "train"
+    },
+    {
+      "global_episode": 594,
+      "root_index": 1,
+      "episode_index": 256,
+      "frames": 320,
+      "task": "fold towel",
+      "offset": 162414,
+      "split": "train"
+    },
+    {
+      "global_episode": 595,
+      "root_index": 1,
+      "episode_index": 257,
+      "frames": 284,
+      "task": "fold towel",
+      "offset": 162734,
+      "split": "train"
+    },
+    {
+      "global_episode": 596,
+      "root_index": 1,
+      "episode_index": 258,
+      "frames": 263,
+      "task": "fold towel",
+      "offset": 163018,
+      "split": "train"
+    },
+    {
+      "global_episode": 597,
+      "root_index": 1,
+      "episode_index": 259,
+      "frames": 271,
+      "task": "fold towel",
+      "offset": 163281,
+      "split": "train"
+    },
+    {
+      "global_episode": 598,
+      "root_index": 1,
+      "episode_index": 260,
+      "frames": 239,
+      "task": "fold towel",
+      "offset": 163552,
+      "split": "train"
+    },
+    {
+      "global_episode": 599,
+      "root_index": 1,
+      "episode_index": 261,
+      "frames": 291,
+      "task": "fold towel",
+      "offset": 163791,
+      "split": "train"
+    },
+    {
+      "global_episode": 600,
+      "root_index": 1,
+      "episode_index": 262,
+      "frames": 278,
+      "task": "fold towel",
+      "offset": 164082,
+      "split": "train"
+    },
+    {
+      "global_episode": 601,
+      "root_index": 1,
+      "episode_index": 263,
+      "frames": 244,
+      "task": "fold towel",
+      "offset": 164360,
+      "split": "train"
+    },
+    {
+      "global_episode": 602,
+      "root_index": 1,
+      "episode_index": 264,
+      "frames": 272,
+      "task": "fold towel",
+      "offset": 164604,
+      "split": "train"
+    },
+    {
+      "global_episode": 603,
+      "root_index": 1,
+      "episode_index": 265,
+      "frames": 244,
+      "task": "fold towel",
+      "offset": 164876,
+      "split": "train"
+    },
+    {
+      "global_episode": 604,
+      "root_index": 1,
+      "episode_index": 266,
+      "frames": 280,
+      "task": "fold towel",
+      "offset": 165120,
+      "split": "train"
+    },
+    {
+      "global_episode": 605,
+      "root_index": 1,
+      "episode_index": 267,
+      "frames": 234,
+      "task": "fold towel",
+      "offset": 165400,
+      "split": "train"
+    },
+    {
+      "global_episode": 606,
+      "root_index": 1,
+      "episode_index": 268,
+      "frames": 282,
+      "task": "fold towel",
+      "offset": 165634,
+      "split": "train"
+    },
+    {
+      "global_episode": 607,
+      "root_index": 1,
+      "episode_index": 269,
+      "frames": 265,
+      "task": "fold towel",
+      "offset": 165916,
+      "split": "train"
+    },
+    {
+      "global_episode": 608,
+      "root_index": 1,
+      "episode_index": 270,
+      "frames": 371,
+      "task": "fold towel",
+      "offset": 166181,
+      "split": "train"
+    },
+    {
+      "global_episode": 609,
+      "root_index": 1,
+      "episode_index": 271,
+      "frames": 270,
+      "task": "fold towel",
+      "offset": 166552,
+      "split": "train"
+    },
+    {
+      "global_episode": 610,
+      "root_index": 1,
+      "episode_index": 272,
+      "frames": 399,
+      "task": "fold towel",
+      "offset": 166822,
+      "split": "train"
+    },
+    {
+      "global_episode": 611,
+      "root_index": 1,
+      "episode_index": 273,
+      "frames": 304,
+      "task": "fold towel",
+      "offset": 167221,
+      "split": "train"
+    },
+    {
+      "global_episode": 612,
+      "root_index": 1,
+      "episode_index": 274,
+      "frames": 258,
+      "task": "fold towel",
+      "offset": 167525,
+      "split": "train"
+    },
+    {
+      "global_episode": 613,
+      "root_index": 1,
+      "episode_index": 275,
+      "frames": 260,
+      "task": "fold towel",
+      "offset": 167783,
+      "split": "train"
+    },
+    {
+      "global_episode": 614,
+      "root_index": 1,
+      "episode_index": 276,
+      "frames": 364,
+      "task": "fold towel",
+      "offset": 168043,
+      "split": "train"
+    },
+    {
+      "global_episode": 615,
+      "root_index": 1,
+      "episode_index": 277,
+      "frames": 267,
+      "task": "fold towel",
+      "offset": 168407,
+      "split": "train"
+    },
+    {
+      "global_episode": 616,
+      "root_index": 1,
+      "episode_index": 278,
+      "frames": 273,
+      "task": "fold towel",
+      "offset": 168674,
+      "split": "train"
+    },
+    {
+      "global_episode": 617,
+      "root_index": 1,
+      "episode_index": 279,
+      "frames": 284,
+      "task": "fold towel",
+      "offset": 168947,
+      "split": "train"
+    },
+    {
+      "global_episode": 618,
+      "root_index": 1,
+      "episode_index": 280,
+      "frames": 259,
+      "task": "fold towel",
+      "offset": 169231,
+      "split": "train"
+    },
+    {
+      "global_episode": 619,
+      "root_index": 1,
+      "episode_index": 281,
+      "frames": 253,
+      "task": "fold towel",
+      "offset": 169490,
+      "split": "train"
+    },
+    {
+      "global_episode": 620,
+      "root_index": 1,
+      "episode_index": 282,
+      "frames": 288,
+      "task": "fold towel",
+      "offset": 169743,
+      "split": "train"
+    },
+    {
+      "global_episode": 621,
+      "root_index": 1,
+      "episode_index": 283,
+      "frames": 370,
+      "task": "fold towel",
+      "offset": 170031,
+      "split": "train"
+    },
+    {
+      "global_episode": 622,
+      "root_index": 1,
+      "episode_index": 284,
+      "frames": 277,
+      "task": "fold towel",
+      "offset": 170401,
+      "split": "train"
+    },
+    {
+      "global_episode": 623,
+      "root_index": 1,
+      "episode_index": 285,
+      "frames": 273,
+      "task": "fold towel",
+      "offset": 170678,
+      "split": "train"
+    },
+    {
+      "global_episode": 624,
+      "root_index": 1,
+      "episode_index": 286,
+      "frames": 315,
+      "task": "fold towel",
+      "offset": 170951,
+      "split": "train"
+    },
+    {
+      "global_episode": 625,
+      "root_index": 1,
+      "episode_index": 287,
+      "frames": 256,
+      "task": "fold towel",
+      "offset": 171266,
+      "split": "train"
+    },
+    {
+      "global_episode": 626,
+      "root_index": 1,
+      "episode_index": 288,
+      "frames": 266,
+      "task": "fold towel",
+      "offset": 171522,
+      "split": "train"
+    },
+    {
+      "global_episode": 627,
+      "root_index": 1,
+      "episode_index": 289,
+      "frames": 265,
+      "task": "fold towel",
+      "offset": 171788,
+      "split": "train"
+    },
+    {
+      "global_episode": 628,
+      "root_index": 1,
+      "episode_index": 290,
+      "frames": 302,
+      "task": "fold towel",
+      "offset": 172053,
+      "split": "train"
+    },
+    {
+      "global_episode": 629,
+      "root_index": 1,
+      "episode_index": 291,
+      "frames": 383,
+      "task": "fold towel",
+      "offset": 172355,
+      "split": "train"
+    },
+    {
+      "global_episode": 630,
+      "root_index": 1,
+      "episode_index": 292,
+      "frames": 323,
+      "task": "fold towel",
+      "offset": 172738,
+      "split": "train"
+    },
+    {
+      "global_episode": 631,
+      "root_index": 1,
+      "episode_index": 293,
+      "frames": 303,
+      "task": "fold towel",
+      "offset": 173061,
+      "split": "train"
+    },
+    {
+      "global_episode": 632,
+      "root_index": 1,
+      "episode_index": 294,
+      "frames": 249,
+      "task": "fold towel",
+      "offset": 173364,
+      "split": "train"
+    },
+    {
+      "global_episode": 633,
+      "root_index": 1,
+      "episode_index": 295,
+      "frames": 221,
+      "task": "fold towel",
+      "offset": 173613,
+      "split": "train"
+    },
+    {
+      "global_episode": 634,
+      "root_index": 1,
+      "episode_index": 296,
+      "frames": 265,
+      "task": "fold towel",
+      "offset": 173834,
+      "split": "train"
+    },
+    {
+      "global_episode": 635,
+      "root_index": 1,
+      "episode_index": 297,
+      "frames": 309,
+      "task": "fold towel",
+      "offset": 174099,
+      "split": "train"
+    },
+    {
+      "global_episode": 636,
+      "root_index": 1,
+      "episode_index": 298,
+      "frames": 309,
+      "task": "fold towel",
+      "offset": 174408,
+      "split": "train"
+    },
+    {
+      "global_episode": 637,
+      "root_index": 1,
+      "episode_index": 299,
+      "frames": 276,
+      "task": "fold towel",
+      "offset": 174717,
+      "split": "train"
+    },
+    {
+      "global_episode": 638,
+      "root_index": 1,
+      "episode_index": 300,
+      "frames": 251,
+      "task": "fold towel",
+      "offset": 174993,
+      "split": "train"
+    },
+    {
+      "global_episode": 639,
+      "root_index": 1,
+      "episode_index": 301,
+      "frames": 261,
+      "task": "fold towel",
+      "offset": 175244,
+      "split": "train"
+    },
+    {
+      "global_episode": 640,
+      "root_index": 1,
+      "episode_index": 302,
+      "frames": 281,
+      "task": "fold towel",
+      "offset": 175505,
+      "split": "train"
+    },
+    {
+      "global_episode": 641,
+      "root_index": 1,
+      "episode_index": 303,
+      "frames": 282,
+      "task": "fold towel",
+      "offset": 175786,
+      "split": "train"
+    },
+    {
+      "global_episode": 642,
+      "root_index": 1,
+      "episode_index": 304,
+      "frames": 288,
+      "task": "fold towel",
+      "offset": 176068,
+      "split": "train"
+    },
+    {
+      "global_episode": 643,
+      "root_index": 1,
+      "episode_index": 305,
+      "frames": 316,
+      "task": "fold towel",
+      "offset": 176356,
+      "split": "train"
+    },
+    {
+      "global_episode": 644,
+      "root_index": 1,
+      "episode_index": 306,
+      "frames": 269,
+      "task": "fold towel",
+      "offset": 176672,
+      "split": "train"
+    },
+    {
+      "global_episode": 645,
+      "root_index": 1,
+      "episode_index": 307,
+      "frames": 224,
+      "task": "fold towel",
+      "offset": 176941,
+      "split": "train"
+    },
+    {
+      "global_episode": 646,
+      "root_index": 1,
+      "episode_index": 308,
+      "frames": 245,
+      "task": "fold towel",
+      "offset": 177165,
+      "split": "train"
+    },
+    {
+      "global_episode": 647,
+      "root_index": 1,
+      "episode_index": 309,
+      "frames": 263,
+      "task": "fold towel",
+      "offset": 177410,
+      "split": "train"
+    },
+    {
+      "global_episode": 649,
+      "root_index": 1,
+      "episode_index": 311,
+      "frames": 266,
+      "task": "fold towel",
+      "offset": 177673,
+      "split": "train"
+    },
+    {
+      "global_episode": 650,
+      "root_index": 1,
+      "episode_index": 312,
+      "frames": 258,
+      "task": "fold towel",
+      "offset": 177939,
+      "split": "train"
+    },
+    {
+      "global_episode": 651,
+      "root_index": 1,
+      "episode_index": 313,
+      "frames": 322,
+      "task": "fold towel",
+      "offset": 178197,
+      "split": "train"
+    },
+    {
+      "global_episode": 652,
+      "root_index": 1,
+      "episode_index": 314,
+      "frames": 248,
+      "task": "fold towel",
+      "offset": 178519,
+      "split": "train"
+    },
+    {
+      "global_episode": 653,
+      "root_index": 1,
+      "episode_index": 315,
+      "frames": 306,
+      "task": "fold towel",
+      "offset": 178767,
+      "split": "train"
+    },
+    {
+      "global_episode": 654,
+      "root_index": 1,
+      "episode_index": 316,
+      "frames": 274,
+      "task": "fold towel",
+      "offset": 179073,
+      "split": "train"
+    },
+    {
+      "global_episode": 655,
+      "root_index": 1,
+      "episode_index": 317,
+      "frames": 267,
+      "task": "fold towel",
+      "offset": 179347,
+      "split": "train"
+    },
+    {
+      "global_episode": 656,
+      "root_index": 1,
+      "episode_index": 318,
+      "frames": 235,
+      "task": "fold towel",
+      "offset": 179614,
+      "split": "train"
+    },
+    {
+      "global_episode": 658,
+      "root_index": 1,
+      "episode_index": 320,
+      "frames": 289,
+      "task": "fold towel",
+      "offset": 179849,
+      "split": "train"
+    },
+    {
+      "global_episode": 659,
+      "root_index": 1,
+      "episode_index": 321,
+      "frames": 276,
+      "task": "fold towel",
+      "offset": 180138,
+      "split": "train"
+    },
+    {
+      "global_episode": 660,
+      "root_index": 1,
+      "episode_index": 322,
+      "frames": 244,
+      "task": "fold towel",
+      "offset": 180414,
+      "split": "train"
+    },
+    {
+      "global_episode": 661,
+      "root_index": 1,
+      "episode_index": 323,
+      "frames": 260,
+      "task": "fold towel",
+      "offset": 180658,
+      "split": "train"
+    },
+    {
+      "global_episode": 662,
+      "root_index": 1,
+      "episode_index": 324,
+      "frames": 257,
+      "task": "fold towel",
+      "offset": 180918,
+      "split": "train"
+    },
+    {
+      "global_episode": 663,
+      "root_index": 1,
+      "episode_index": 325,
+      "frames": 257,
+      "task": "fold towel",
+      "offset": 181175,
+      "split": "train"
+    },
+    {
+      "global_episode": 664,
+      "root_index": 1,
+      "episode_index": 326,
+      "frames": 305,
+      "task": "fold towel",
+      "offset": 181432,
+      "split": "train"
+    },
+    {
+      "global_episode": 665,
+      "root_index": 1,
+      "episode_index": 327,
+      "frames": 217,
+      "task": "fold towel",
+      "offset": 181737,
+      "split": "train"
+    },
+    {
+      "global_episode": 666,
+      "root_index": 1,
+      "episode_index": 328,
+      "frames": 294,
+      "task": "fold towel",
+      "offset": 181954,
+      "split": "train"
+    },
+    {
+      "global_episode": 667,
+      "root_index": 1,
+      "episode_index": 329,
+      "frames": 219,
+      "task": "fold towel",
+      "offset": 182248,
+      "split": "train"
+    },
+    {
+      "global_episode": 668,
+      "root_index": 1,
+      "episode_index": 330,
+      "frames": 236,
+      "task": "fold towel",
+      "offset": 182467,
+      "split": "train"
+    },
+    {
+      "global_episode": 669,
+      "root_index": 1,
+      "episode_index": 331,
+      "frames": 240,
+      "task": "fold towel",
+      "offset": 182703,
+      "split": "train"
+    },
+    {
+      "global_episode": 670,
+      "root_index": 1,
+      "episode_index": 332,
+      "frames": 246,
+      "task": "fold towel",
+      "offset": 182943,
+      "split": "train"
+    },
+    {
+      "global_episode": 671,
+      "root_index": 1,
+      "episode_index": 333,
+      "frames": 281,
+      "task": "fold towel",
+      "offset": 183189,
+      "split": "train"
+    },
+    {
+      "global_episode": 672,
+      "root_index": 1,
+      "episode_index": 334,
+      "frames": 352,
+      "task": "fold towel",
+      "offset": 183470,
+      "split": "train"
+    },
+    {
+      "global_episode": 673,
+      "root_index": 1,
+      "episode_index": 335,
+      "frames": 386,
+      "task": "fold towel",
+      "offset": 183822,
+      "split": "train"
+    },
+    {
+      "global_episode": 674,
+      "root_index": 1,
+      "episode_index": 336,
+      "frames": 305,
+      "task": "fold towel",
+      "offset": 184208,
+      "split": "train"
+    },
+    {
+      "global_episode": 675,
+      "root_index": 1,
+      "episode_index": 337,
+      "frames": 263,
+      "task": "fold towel",
+      "offset": 184513,
+      "split": "train"
+    },
+    {
+      "global_episode": 676,
+      "root_index": 1,
+      "episode_index": 338,
+      "frames": 237,
+      "task": "fold towel",
+      "offset": 184776,
+      "split": "train"
+    },
+    {
+      "global_episode": 677,
+      "root_index": 1,
+      "episode_index": 339,
+      "frames": 268,
+      "task": "fold towel",
+      "offset": 185013,
+      "split": "train"
+    },
+    {
+      "global_episode": 678,
+      "root_index": 1,
+      "episode_index": 340,
+      "frames": 343,
+      "task": "fold towel",
+      "offset": 185281,
+      "split": "train"
+    },
+    {
+      "global_episode": 679,
+      "root_index": 1,
+      "episode_index": 341,
+      "frames": 297,
+      "task": "fold towel",
+      "offset": 185624,
+      "split": "train"
+    },
+    {
+      "global_episode": 680,
+      "root_index": 1,
+      "episode_index": 342,
+      "frames": 269,
+      "task": "fold towel",
+      "offset": 185921,
+      "split": "train"
+    },
+    {
+      "global_episode": 681,
+      "root_index": 1,
+      "episode_index": 343,
+      "frames": 290,
+      "task": "fold towel",
+      "offset": 186190,
+      "split": "train"
+    },
+    {
+      "global_episode": 682,
+      "root_index": 1,
+      "episode_index": 344,
+      "frames": 292,
+      "task": "fold towel",
+      "offset": 186480,
+      "split": "train"
+    },
+    {
+      "global_episode": 683,
+      "root_index": 1,
+      "episode_index": 345,
+      "frames": 275,
+      "task": "fold towel",
+      "offset": 186772,
+      "split": "train"
+    },
+    {
+      "global_episode": 684,
+      "root_index": 1,
+      "episode_index": 346,
+      "frames": 250,
+      "task": "fold towel",
+      "offset": 187047,
+      "split": "train"
+    },
+    {
+      "global_episode": 685,
+      "root_index": 1,
+      "episode_index": 347,
+      "frames": 246,
+      "task": "fold towel",
+      "offset": 187297,
+      "split": "train"
+    },
+    {
+      "global_episode": 686,
+      "root_index": 1,
+      "episode_index": 348,
+      "frames": 267,
+      "task": "fold towel",
+      "offset": 187543,
+      "split": "train"
+    },
+    {
+      "global_episode": 687,
+      "root_index": 1,
+      "episode_index": 349,
+      "frames": 269,
+      "task": "fold towel",
+      "offset": 187810,
+      "split": "train"
+    },
+    {
+      "global_episode": 688,
+      "root_index": 1,
+      "episode_index": 350,
+      "frames": 246,
+      "task": "fold towel",
+      "offset": 188079,
+      "split": "train"
+    },
+    {
+      "global_episode": 690,
+      "root_index": 1,
+      "episode_index": 352,
+      "frames": 257,
+      "task": "fold towel",
+      "offset": 188325,
+      "split": "train"
+    },
+    {
+      "global_episode": 691,
+      "root_index": 1,
+      "episode_index": 353,
+      "frames": 226,
+      "task": "fold towel",
+      "offset": 188582,
+      "split": "train"
+    },
+    {
+      "global_episode": 692,
+      "root_index": 1,
+      "episode_index": 354,
+      "frames": 309,
+      "task": "fold towel",
+      "offset": 188808,
+      "split": "train"
+    },
+    {
+      "global_episode": 693,
+      "root_index": 1,
+      "episode_index": 355,
+      "frames": 316,
+      "task": "fold towel",
+      "offset": 189117,
+      "split": "train"
+    },
+    {
+      "global_episode": 694,
+      "root_index": 1,
+      "episode_index": 356,
+      "frames": 308,
+      "task": "fold towel",
+      "offset": 189433,
+      "split": "train"
+    },
+    {
+      "global_episode": 695,
+      "root_index": 1,
+      "episode_index": 357,
+      "frames": 363,
+      "task": "fold towel",
+      "offset": 189741,
+      "split": "train"
+    },
+    {
+      "global_episode": 696,
+      "root_index": 1,
+      "episode_index": 358,
+      "frames": 286,
+      "task": "fold towel",
+      "offset": 190104,
+      "split": "train"
+    },
+    {
+      "global_episode": 697,
+      "root_index": 1,
+      "episode_index": 359,
+      "frames": 280,
+      "task": "fold towel",
+      "offset": 190390,
+      "split": "train"
+    },
+    {
+      "global_episode": 698,
+      "root_index": 1,
+      "episode_index": 360,
+      "frames": 304,
+      "task": "fold towel",
+      "offset": 190670,
+      "split": "train"
+    },
+    {
+      "global_episode": 699,
+      "root_index": 1,
+      "episode_index": 361,
+      "frames": 246,
+      "task": "fold towel",
+      "offset": 190974,
+      "split": "train"
+    },
+    {
+      "global_episode": 700,
+      "root_index": 1,
+      "episode_index": 362,
+      "frames": 309,
+      "task": "fold towel",
+      "offset": 191220,
+      "split": "train"
+    },
+    {
+      "global_episode": 701,
+      "root_index": 1,
+      "episode_index": 363,
+      "frames": 375,
+      "task": "fold towel",
+      "offset": 191529,
+      "split": "train"
+    },
+    {
+      "global_episode": 702,
+      "root_index": 1,
+      "episode_index": 364,
+      "frames": 315,
+      "task": "fold towel",
+      "offset": 191904,
+      "split": "train"
+    },
+    {
+      "global_episode": 703,
+      "root_index": 1,
+      "episode_index": 365,
+      "frames": 261,
+      "task": "fold towel",
+      "offset": 192219,
+      "split": "train"
+    },
+    {
+      "global_episode": 704,
+      "root_index": 1,
+      "episode_index": 366,
+      "frames": 274,
+      "task": "fold towel",
+      "offset": 192480,
+      "split": "train"
+    },
+    {
+      "global_episode": 705,
+      "root_index": 1,
+      "episode_index": 367,
+      "frames": 287,
+      "task": "fold towel",
+      "offset": 192754,
+      "split": "train"
+    },
+    {
+      "global_episode": 706,
+      "root_index": 1,
+      "episode_index": 368,
+      "frames": 253,
+      "task": "fold towel",
+      "offset": 193041,
+      "split": "train"
+    },
+    {
+      "global_episode": 708,
+      "root_index": 1,
+      "episode_index": 370,
+      "frames": 276,
+      "task": "fold towel",
+      "offset": 193294,
+      "split": "train"
+    },
+    {
+      "global_episode": 709,
+      "root_index": 1,
+      "episode_index": 371,
+      "frames": 293,
+      "task": "fold towel",
+      "offset": 193570,
+      "split": "train"
+    },
+    {
+      "global_episode": 710,
+      "root_index": 1,
+      "episode_index": 372,
+      "frames": 222,
+      "task": "fold towel",
+      "offset": 193863,
+      "split": "train"
+    },
+    {
+      "global_episode": 711,
+      "root_index": 1,
+      "episode_index": 373,
+      "frames": 262,
+      "task": "fold towel",
+      "offset": 194085,
+      "split": "train"
+    },
+    {
+      "global_episode": 712,
+      "root_index": 1,
+      "episode_index": 374,
+      "frames": 236,
+      "task": "fold towel",
+      "offset": 194347,
+      "split": "train"
+    },
+    {
+      "global_episode": 713,
+      "root_index": 1,
+      "episode_index": 375,
+      "frames": 261,
+      "task": "fold towel",
+      "offset": 194583,
+      "split": "train"
+    },
+    {
+      "global_episode": 714,
+      "root_index": 1,
+      "episode_index": 376,
+      "frames": 259,
+      "task": "fold towel",
+      "offset": 194844,
+      "split": "train"
+    },
+    {
+      "global_episode": 715,
+      "root_index": 1,
+      "episode_index": 377,
+      "frames": 299,
+      "task": "fold towel",
+      "offset": 195103,
+      "split": "train"
+    },
+    {
+      "global_episode": 716,
+      "root_index": 1,
+      "episode_index": 378,
+      "frames": 286,
+      "task": "fold towel",
+      "offset": 195402,
+      "split": "train"
+    },
+    {
+      "global_episode": 717,
+      "root_index": 1,
+      "episode_index": 379,
+      "frames": 401,
+      "task": "fold towel",
+      "offset": 195688,
+      "split": "train"
+    },
+    {
+      "global_episode": 718,
+      "root_index": 1,
+      "episode_index": 380,
+      "frames": 303,
+      "task": "fold towel",
+      "offset": 196089,
+      "split": "train"
+    },
+    {
+      "global_episode": 719,
+      "root_index": 1,
+      "episode_index": 381,
+      "frames": 321,
+      "task": "fold towel",
+      "offset": 196392,
+      "split": "train"
+    },
+    {
+      "global_episode": 720,
+      "root_index": 1,
+      "episode_index": 382,
+      "frames": 248,
+      "task": "fold towel",
+      "offset": 196713,
+      "split": "train"
+    },
+    {
+      "global_episode": 722,
+      "root_index": 1,
+      "episode_index": 384,
+      "frames": 343,
+      "task": "fold towel",
+      "offset": 196961,
+      "split": "train"
+    },
+    {
+      "global_episode": 723,
+      "root_index": 1,
+      "episode_index": 385,
+      "frames": 283,
+      "task": "fold towel",
+      "offset": 197304,
+      "split": "train"
+    },
+    {
+      "global_episode": 724,
+      "root_index": 1,
+      "episode_index": 386,
+      "frames": 275,
+      "task": "fold towel",
+      "offset": 197587,
+      "split": "train"
+    },
+    {
+      "global_episode": 725,
+      "root_index": 1,
+      "episode_index": 387,
+      "frames": 256,
+      "task": "fold towel",
+      "offset": 197862,
+      "split": "train"
+    },
+    {
+      "global_episode": 726,
+      "root_index": 1,
+      "episode_index": 388,
+      "frames": 247,
+      "task": "fold towel",
+      "offset": 198118,
+      "split": "train"
+    },
+    {
+      "global_episode": 727,
+      "root_index": 1,
+      "episode_index": 389,
+      "frames": 272,
+      "task": "fold towel",
+      "offset": 198365,
+      "split": "train"
+    },
+    {
+      "global_episode": 728,
+      "root_index": 1,
+      "episode_index": 390,
+      "frames": 269,
+      "task": "fold towel",
+      "offset": 198637,
+      "split": "train"
+    },
+    {
+      "global_episode": 729,
+      "root_index": 1,
+      "episode_index": 391,
+      "frames": 297,
+      "task": "fold towel",
+      "offset": 198906,
+      "split": "train"
+    },
+    {
+      "global_episode": 730,
+      "root_index": 1,
+      "episode_index": 392,
+      "frames": 256,
+      "task": "fold towel",
+      "offset": 199203,
+      "split": "train"
+    },
+    {
+      "global_episode": 731,
+      "root_index": 1,
+      "episode_index": 393,
+      "frames": 252,
+      "task": "fold towel",
+      "offset": 199459,
+      "split": "train"
+    },
+    {
+      "global_episode": 732,
+      "root_index": 1,
+      "episode_index": 394,
+      "frames": 233,
+      "task": "fold towel",
+      "offset": 199711,
+      "split": "train"
+    },
+    {
+      "global_episode": 733,
+      "root_index": 1,
+      "episode_index": 395,
+      "frames": 247,
+      "task": "fold towel",
+      "offset": 199944,
+      "split": "train"
+    },
+    {
+      "global_episode": 734,
+      "root_index": 1,
+      "episode_index": 396,
+      "frames": 238,
+      "task": "fold towel",
+      "offset": 200191,
+      "split": "train"
+    },
+    {
+      "global_episode": 735,
+      "root_index": 1,
+      "episode_index": 397,
+      "frames": 281,
+      "task": "fold towel",
+      "offset": 200429,
+      "split": "train"
+    },
+    {
+      "global_episode": 736,
+      "root_index": 1,
+      "episode_index": 398,
+      "frames": 334,
+      "task": "fold towel",
+      "offset": 200710,
+      "split": "train"
+    },
+    {
+      "global_episode": 737,
+      "root_index": 1,
+      "episode_index": 399,
+      "frames": 324,
+      "task": "fold towel",
+      "offset": 201044,
+      "split": "train"
+    },
+    {
+      "global_episode": 738,
+      "root_index": 1,
+      "episode_index": 400,
+      "frames": 306,
+      "task": "fold towel",
+      "offset": 201368,
+      "split": "train"
+    },
+    {
+      "global_episode": 739,
+      "root_index": 1,
+      "episode_index": 401,
+      "frames": 392,
+      "task": "fold towel",
+      "offset": 201674,
+      "split": "train"
+    },
+    {
+      "global_episode": 740,
+      "root_index": 1,
+      "episode_index": 402,
+      "frames": 290,
+      "task": "fold towel",
+      "offset": 202066,
+      "split": "train"
+    },
+    {
+      "global_episode": 741,
+      "root_index": 1,
+      "episode_index": 403,
+      "frames": 264,
+      "task": "fold towel",
+      "offset": 202356,
+      "split": "train"
+    },
+    {
+      "global_episode": 742,
+      "root_index": 1,
+      "episode_index": 404,
+      "frames": 254,
+      "task": "fold towel",
+      "offset": 202620,
+      "split": "train"
+    },
+    {
+      "global_episode": 743,
+      "root_index": 1,
+      "episode_index": 405,
+      "frames": 315,
+      "task": "fold towel",
+      "offset": 202874,
+      "split": "train"
+    },
+    {
+      "global_episode": 744,
+      "root_index": 1,
+      "episode_index": 406,
+      "frames": 268,
+      "task": "fold towel",
+      "offset": 203189,
+      "split": "train"
+    },
+    {
+      "global_episode": 745,
+      "root_index": 1,
+      "episode_index": 407,
+      "frames": 279,
+      "task": "fold towel",
+      "offset": 203457,
+      "split": "train"
+    },
+    {
+      "global_episode": 746,
+      "root_index": 1,
+      "episode_index": 408,
+      "frames": 283,
+      "task": "fold towel",
+      "offset": 203736,
+      "split": "train"
+    },
+    {
+      "global_episode": 747,
+      "root_index": 1,
+      "episode_index": 409,
+      "frames": 258,
+      "task": "fold towel",
+      "offset": 204019,
+      "split": "train"
+    },
+    {
+      "global_episode": 748,
+      "root_index": 1,
+      "episode_index": 410,
+      "frames": 276,
+      "task": "fold towel",
+      "offset": 204277,
+      "split": "train"
+    },
+    {
+      "global_episode": 749,
+      "root_index": 1,
+      "episode_index": 411,
+      "frames": 300,
+      "task": "fold towel",
+      "offset": 204553,
+      "split": "train"
+    },
+    {
+      "global_episode": 750,
+      "root_index": 1,
+      "episode_index": 412,
+      "frames": 350,
+      "task": "fold towel",
+      "offset": 204853,
+      "split": "train"
+    },
+    {
+      "global_episode": 751,
+      "root_index": 1,
+      "episode_index": 413,
+      "frames": 237,
+      "task": "fold towel",
+      "offset": 205203,
+      "split": "train"
+    },
+    {
+      "global_episode": 752,
+      "root_index": 1,
+      "episode_index": 414,
+      "frames": 255,
+      "task": "fold towel",
+      "offset": 205440,
+      "split": "train"
+    },
+    {
+      "global_episode": 753,
+      "root_index": 1,
+      "episode_index": 415,
+      "frames": 228,
+      "task": "fold towel",
+      "offset": 205695,
+      "split": "train"
+    },
+    {
+      "global_episode": 754,
+      "root_index": 1,
+      "episode_index": 416,
+      "frames": 231,
+      "task": "fold towel",
+      "offset": 205923,
+      "split": "train"
+    },
+    {
+      "global_episode": 755,
+      "root_index": 1,
+      "episode_index": 417,
+      "frames": 257,
+      "task": "fold towel",
+      "offset": 206154,
+      "split": "train"
+    },
+    {
+      "global_episode": 756,
+      "root_index": 1,
+      "episode_index": 418,
+      "frames": 234,
+      "task": "fold towel",
+      "offset": 206411,
+      "split": "train"
+    },
+    {
+      "global_episode": 757,
+      "root_index": 1,
+      "episode_index": 419,
+      "frames": 302,
+      "task": "fold towel",
+      "offset": 206645,
+      "split": "train"
+    },
+    {
+      "global_episode": 758,
+      "root_index": 1,
+      "episode_index": 420,
+      "frames": 319,
+      "task": "fold towel",
+      "offset": 206947,
+      "split": "train"
+    },
+    {
+      "global_episode": 759,
+      "root_index": 1,
+      "episode_index": 421,
+      "frames": 365,
+      "task": "fold towel",
+      "offset": 207266,
+      "split": "train"
+    },
+    {
+      "global_episode": 760,
+      "root_index": 1,
+      "episode_index": 422,
+      "frames": 331,
+      "task": "fold towel",
+      "offset": 207631,
+      "split": "train"
+    },
+    {
+      "global_episode": 761,
+      "root_index": 1,
+      "episode_index": 423,
+      "frames": 248,
+      "task": "fold towel",
+      "offset": 207962,
+      "split": "train"
+    },
+    {
+      "global_episode": 762,
+      "root_index": 1,
+      "episode_index": 424,
+      "frames": 252,
+      "task": "fold towel",
+      "offset": 208210,
+      "split": "train"
+    },
+    {
+      "global_episode": 763,
+      "root_index": 1,
+      "episode_index": 425,
+      "frames": 269,
+      "task": "fold towel",
+      "offset": 208462,
+      "split": "train"
+    },
+    {
+      "global_episode": 764,
+      "root_index": 1,
+      "episode_index": 426,
+      "frames": 391,
+      "task": "fold towel",
+      "offset": 208731,
+      "split": "train"
+    },
+    {
+      "global_episode": 765,
+      "root_index": 1,
+      "episode_index": 427,
+      "frames": 270,
+      "task": "fold towel",
+      "offset": 209122,
+      "split": "train"
+    },
+    {
+      "global_episode": 766,
+      "root_index": 1,
+      "episode_index": 428,
+      "frames": 245,
+      "task": "fold towel",
+      "offset": 209392,
+      "split": "train"
+    },
+    {
+      "global_episode": 767,
+      "root_index": 1,
+      "episode_index": 429,
+      "frames": 261,
+      "task": "fold towel",
+      "offset": 209637,
+      "split": "train"
+    },
+    {
+      "global_episode": 768,
+      "root_index": 1,
+      "episode_index": 430,
+      "frames": 259,
+      "task": "fold towel",
+      "offset": 209898,
+      "split": "train"
+    },
+    {
+      "global_episode": 769,
+      "root_index": 1,
+      "episode_index": 431,
+      "frames": 303,
+      "task": "fold towel",
+      "offset": 210157,
+      "split": "train"
+    },
+    {
+      "global_episode": 770,
+      "root_index": 1,
+      "episode_index": 432,
+      "frames": 256,
+      "task": "fold towel",
+      "offset": 210460,
+      "split": "train"
+    },
+    {
+      "global_episode": 771,
+      "root_index": 1,
+      "episode_index": 433,
+      "frames": 255,
+      "task": "fold towel",
+      "offset": 210716,
+      "split": "train"
+    },
+    {
+      "global_episode": 772,
+      "root_index": 1,
+      "episode_index": 434,
+      "frames": 228,
+      "task": "fold towel",
+      "offset": 210971,
+      "split": "train"
+    },
+    {
+      "global_episode": 773,
+      "root_index": 1,
+      "episode_index": 435,
+      "frames": 251,
+      "task": "fold towel",
+      "offset": 211199,
+      "split": "train"
+    },
+    {
+      "global_episode": 774,
+      "root_index": 1,
+      "episode_index": 436,
+      "frames": 223,
+      "task": "fold towel",
+      "offset": 211450,
+      "split": "train"
+    },
+    {
+      "global_episode": 775,
+      "root_index": 1,
+      "episode_index": 437,
+      "frames": 235,
+      "task": "fold towel",
+      "offset": 211673,
+      "split": "train"
+    },
+    {
+      "global_episode": 776,
+      "root_index": 1,
+      "episode_index": 438,
+      "frames": 264,
+      "task": "fold towel",
+      "offset": 211908,
+      "split": "train"
+    },
+    {
+      "global_episode": 777,
+      "root_index": 1,
+      "episode_index": 439,
+      "frames": 244,
+      "task": "fold towel",
+      "offset": 212172,
+      "split": "train"
+    },
+    {
+      "global_episode": 778,
+      "root_index": 1,
+      "episode_index": 440,
+      "frames": 278,
+      "task": "fold towel",
+      "offset": 212416,
+      "split": "train"
+    },
+    {
+      "global_episode": 779,
+      "root_index": 1,
+      "episode_index": 441,
+      "frames": 286,
+      "task": "fold towel",
+      "offset": 212694,
+      "split": "train"
+    },
+    {
+      "global_episode": 781,
+      "root_index": 1,
+      "episode_index": 443,
+      "frames": 333,
+      "task": "fold towel",
+      "offset": 212980,
+      "split": "train"
+    },
+    {
+      "global_episode": 782,
+      "root_index": 1,
+      "episode_index": 444,
+      "frames": 258,
+      "task": "fold towel",
+      "offset": 213313,
+      "split": "train"
+    },
+    {
+      "global_episode": 783,
+      "root_index": 1,
+      "episode_index": 445,
+      "frames": 285,
+      "task": "fold towel",
+      "offset": 213571,
+      "split": "train"
+    },
+    {
+      "global_episode": 784,
+      "root_index": 1,
+      "episode_index": 446,
+      "frames": 277,
+      "task": "fold towel",
+      "offset": 213856,
+      "split": "train"
+    },
+    {
+      "global_episode": 785,
+      "root_index": 1,
+      "episode_index": 447,
+      "frames": 237,
+      "task": "fold towel",
+      "offset": 214133,
+      "split": "train"
+    },
+    {
+      "global_episode": 786,
+      "root_index": 1,
+      "episode_index": 448,
+      "frames": 329,
+      "task": "fold towel",
+      "offset": 214370,
+      "split": "train"
+    },
+    {
+      "global_episode": 787,
+      "root_index": 1,
+      "episode_index": 449,
+      "frames": 311,
+      "task": "fold towel",
+      "offset": 214699,
+      "split": "train"
+    },
+    {
+      "global_episode": 788,
+      "root_index": 1,
+      "episode_index": 450,
+      "frames": 247,
+      "task": "fold towel",
+      "offset": 215010,
+      "split": "train"
+    },
+    {
+      "global_episode": 789,
+      "root_index": 1,
+      "episode_index": 451,
+      "frames": 294,
+      "task": "fold towel",
+      "offset": 215257,
+      "split": "train"
+    },
+    {
+      "global_episode": 790,
+      "root_index": 1,
+      "episode_index": 452,
+      "frames": 264,
+      "task": "fold towel",
+      "offset": 215551,
+      "split": "train"
+    },
+    {
+      "global_episode": 791,
+      "root_index": 1,
+      "episode_index": 453,
+      "frames": 299,
+      "task": "fold towel",
+      "offset": 215815,
+      "split": "train"
+    },
+    {
+      "global_episode": 792,
+      "root_index": 1,
+      "episode_index": 454,
+      "frames": 256,
+      "task": "fold towel",
+      "offset": 216114,
+      "split": "train"
+    },
+    {
+      "global_episode": 793,
+      "root_index": 1,
+      "episode_index": 455,
+      "frames": 269,
+      "task": "fold towel",
+      "offset": 216370,
+      "split": "train"
+    },
+    {
+      "global_episode": 794,
+      "root_index": 1,
+      "episode_index": 456,
+      "frames": 338,
+      "task": "fold towel",
+      "offset": 216639,
+      "split": "train"
+    },
+    {
+      "global_episode": 795,
+      "root_index": 1,
+      "episode_index": 457,
+      "frames": 250,
+      "task": "fold towel",
+      "offset": 216977,
+      "split": "train"
+    },
+    {
+      "global_episode": 796,
+      "root_index": 1,
+      "episode_index": 458,
+      "frames": 251,
+      "task": "fold towel",
+      "offset": 217227,
+      "split": "train"
+    },
+    {
+      "global_episode": 797,
+      "root_index": 1,
+      "episode_index": 459,
+      "frames": 253,
+      "task": "fold towel",
+      "offset": 217478,
+      "split": "train"
+    },
+    {
+      "global_episode": 798,
+      "root_index": 1,
+      "episode_index": 460,
+      "frames": 240,
+      "task": "fold towel",
+      "offset": 217731,
+      "split": "train"
+    },
+    {
+      "global_episode": 799,
+      "root_index": 1,
+      "episode_index": 461,
+      "frames": 253,
+      "task": "fold towel",
+      "offset": 217971,
+      "split": "train"
+    },
+    {
+      "global_episode": 800,
+      "root_index": 1,
+      "episode_index": 462,
+      "frames": 292,
+      "task": "fold towel",
+      "offset": 218224,
+      "split": "train"
+    },
+    {
+      "global_episode": 801,
+      "root_index": 1,
+      "episode_index": 463,
+      "frames": 299,
+      "task": "fold towel",
+      "offset": 218516,
+      "split": "train"
+    },
+    {
+      "global_episode": 802,
+      "root_index": 1,
+      "episode_index": 464,
+      "frames": 335,
+      "task": "fold towel",
+      "offset": 218815,
+      "split": "train"
+    },
+    {
+      "global_episode": 803,
+      "root_index": 1,
+      "episode_index": 465,
+      "frames": 398,
+      "task": "fold towel",
+      "offset": 219150,
+      "split": "train"
+    },
+    {
+      "global_episode": 804,
+      "root_index": 1,
+      "episode_index": 466,
+      "frames": 284,
+      "task": "fold towel",
+      "offset": 219548,
+      "split": "train"
+    },
+    {
+      "global_episode": 805,
+      "root_index": 1,
+      "episode_index": 467,
+      "frames": 231,
+      "task": "fold towel",
+      "offset": 219832,
+      "split": "train"
+    },
+    {
+      "global_episode": 806,
+      "root_index": 1,
+      "episode_index": 468,
+      "frames": 246,
+      "task": "fold towel",
+      "offset": 220063,
+      "split": "train"
+    },
+    {
+      "global_episode": 807,
+      "root_index": 1,
+      "episode_index": 469,
+      "frames": 229,
+      "task": "fold towel",
+      "offset": 220309,
+      "split": "train"
+    },
+    {
+      "global_episode": 808,
+      "root_index": 1,
+      "episode_index": 470,
+      "frames": 313,
+      "task": "fold towel",
+      "offset": 220538,
+      "split": "train"
+    },
+    {
+      "global_episode": 809,
+      "root_index": 1,
+      "episode_index": 471,
+      "frames": 308,
+      "task": "fold towel",
+      "offset": 220851,
+      "split": "train"
+    },
+    {
+      "global_episode": 810,
+      "root_index": 1,
+      "episode_index": 472,
+      "frames": 234,
+      "task": "fold towel",
+      "offset": 221159,
+      "split": "train"
+    },
+    {
+      "global_episode": 811,
+      "root_index": 1,
+      "episode_index": 473,
+      "frames": 306,
+      "task": "fold towel",
+      "offset": 221393,
+      "split": "train"
+    },
+    {
+      "global_episode": 812,
+      "root_index": 1,
+      "episode_index": 474,
+      "frames": 269,
+      "task": "fold towel",
+      "offset": 221699,
+      "split": "train"
+    },
+    {
+      "global_episode": 813,
+      "root_index": 1,
+      "episode_index": 475,
+      "frames": 257,
+      "task": "fold towel",
+      "offset": 221968,
+      "split": "train"
+    },
+    {
+      "global_episode": 814,
+      "root_index": 1,
+      "episode_index": 476,
+      "frames": 278,
+      "task": "fold towel",
+      "offset": 222225,
+      "split": "train"
+    },
+    {
+      "global_episode": 815,
+      "root_index": 1,
+      "episode_index": 477,
+      "frames": 258,
+      "task": "fold towel",
+      "offset": 222503,
+      "split": "train"
+    },
+    {
+      "global_episode": 816,
+      "root_index": 1,
+      "episode_index": 478,
+      "frames": 264,
+      "task": "fold towel",
+      "offset": 222761,
+      "split": "train"
+    },
+    {
+      "global_episode": 817,
+      "root_index": 1,
+      "episode_index": 479,
+      "frames": 271,
+      "task": "fold towel",
+      "offset": 223025,
+      "split": "train"
+    },
+    {
+      "global_episode": 818,
+      "root_index": 1,
+      "episode_index": 480,
+      "frames": 277,
+      "task": "fold towel",
+      "offset": 223296,
+      "split": "train"
+    },
+    {
+      "global_episode": 819,
+      "root_index": 1,
+      "episode_index": 481,
+      "frames": 263,
+      "task": "fold towel",
+      "offset": 223573,
+      "split": "train"
+    },
+    {
+      "global_episode": 820,
+      "root_index": 1,
+      "episode_index": 482,
+      "frames": 235,
+      "task": "fold towel",
+      "offset": 223836,
+      "split": "train"
+    },
+    {
+      "global_episode": 821,
+      "root_index": 1,
+      "episode_index": 483,
+      "frames": 258,
+      "task": "fold towel",
+      "offset": 224071,
+      "split": "train"
+    },
+    {
+      "global_episode": 822,
+      "root_index": 1,
+      "episode_index": 484,
+      "frames": 230,
+      "task": "fold towel",
+      "offset": 224329,
+      "split": "train"
+    },
+    {
+      "global_episode": 823,
+      "root_index": 1,
+      "episode_index": 485,
+      "frames": 380,
+      "task": "fold towel",
+      "offset": 224559,
+      "split": "train"
+    },
+    {
+      "global_episode": 824,
+      "root_index": 1,
+      "episode_index": 486,
+      "frames": 272,
+      "task": "fold towel",
+      "offset": 224939,
+      "split": "train"
+    },
+    {
+      "global_episode": 825,
+      "root_index": 1,
+      "episode_index": 487,
+      "frames": 403,
+      "task": "fold towel",
+      "offset": 225211,
+      "split": "train"
+    },
+    {
+      "global_episode": 826,
+      "root_index": 1,
+      "episode_index": 488,
+      "frames": 315,
+      "task": "fold towel",
+      "offset": 225614,
+      "split": "train"
+    },
+    {
+      "global_episode": 827,
+      "root_index": 1,
+      "episode_index": 489,
+      "frames": 276,
+      "task": "fold towel",
+      "offset": 225929,
+      "split": "train"
+    },
+    {
+      "global_episode": 828,
+      "root_index": 1,
+      "episode_index": 490,
+      "frames": 260,
+      "task": "fold towel",
+      "offset": 226205,
+      "split": "train"
+    },
+    {
+      "global_episode": 829,
+      "root_index": 1,
+      "episode_index": 491,
+      "frames": 346,
+      "task": "fold towel",
+      "offset": 226465,
+      "split": "train"
+    },
+    {
+      "global_episode": 830,
+      "root_index": 1,
+      "episode_index": 492,
+      "frames": 291,
+      "task": "fold towel",
+      "offset": 226811,
+      "split": "train"
+    },
+    {
+      "global_episode": 831,
+      "root_index": 1,
+      "episode_index": 493,
+      "frames": 264,
+      "task": "fold towel",
+      "offset": 227102,
+      "split": "train"
+    },
+    {
+      "global_episode": 832,
+      "root_index": 1,
+      "episode_index": 494,
+      "frames": 273,
+      "task": "fold towel",
+      "offset": 227366,
+      "split": "train"
+    },
+    {
+      "global_episode": 833,
+      "root_index": 1,
+      "episode_index": 495,
+      "frames": 277,
+      "task": "fold towel",
+      "offset": 227639,
+      "split": "train"
+    },
+    {
+      "global_episode": 835,
+      "root_index": 1,
+      "episode_index": 497,
+      "frames": 311,
+      "task": "fold towel",
+      "offset": 227916,
+      "split": "train"
+    },
+    {
+      "global_episode": 836,
+      "root_index": 1,
+      "episode_index": 498,
+      "frames": 251,
+      "task": "fold towel",
+      "offset": 228227,
+      "split": "train"
+    },
+    {
+      "global_episode": 837,
+      "root_index": 1,
+      "episode_index": 499,
+      "frames": 215,
+      "task": "fold towel",
+      "offset": 228478,
+      "split": "train"
+    },
+    {
+      "global_episode": 838,
+      "root_index": 1,
+      "episode_index": 500,
+      "frames": 249,
+      "task": "fold towel",
+      "offset": 228693,
+      "split": "train"
+    },
+    {
+      "global_episode": 839,
+      "root_index": 1,
+      "episode_index": 501,
+      "frames": 242,
+      "task": "fold towel",
+      "offset": 228942,
+      "split": "train"
+    },
+    {
+      "global_episode": 840,
+      "root_index": 1,
+      "episode_index": 502,
+      "frames": 250,
+      "task": "fold towel",
+      "offset": 229184,
+      "split": "train"
+    },
+    {
+      "global_episode": 841,
+      "root_index": 1,
+      "episode_index": 503,
+      "frames": 240,
+      "task": "fold towel",
+      "offset": 229434,
+      "split": "train"
+    },
+    {
+      "global_episode": 842,
+      "root_index": 1,
+      "episode_index": 504,
+      "frames": 288,
+      "task": "fold towel",
+      "offset": 229674,
+      "split": "train"
+    },
+    {
+      "global_episode": 843,
+      "root_index": 1,
+      "episode_index": 505,
+      "frames": 258,
+      "task": "fold towel",
+      "offset": 229962,
+      "split": "train"
+    },
+    {
+      "global_episode": 844,
+      "root_index": 1,
+      "episode_index": 506,
+      "frames": 268,
+      "task": "fold towel",
+      "offset": 230220,
+      "split": "train"
+    },
+    {
+      "global_episode": 845,
+      "root_index": 1,
+      "episode_index": 507,
+      "frames": 308,
+      "task": "fold towel",
+      "offset": 230488,
+      "split": "train"
+    },
+    {
+      "global_episode": 846,
+      "root_index": 1,
+      "episode_index": 508,
+      "frames": 413,
+      "task": "fold towel",
+      "offset": 230796,
+      "split": "train"
+    },
+    {
+      "global_episode": 847,
+      "root_index": 1,
+      "episode_index": 509,
+      "frames": 331,
+      "task": "fold towel",
+      "offset": 231209,
+      "split": "train"
+    },
+    {
+      "global_episode": 848,
+      "root_index": 1,
+      "episode_index": 510,
+      "frames": 276,
+      "task": "fold towel",
+      "offset": 231540,
+      "split": "train"
+    },
+    {
+      "global_episode": 849,
+      "root_index": 1,
+      "episode_index": 511,
+      "frames": 298,
+      "task": "fold towel",
+      "offset": 231816,
+      "split": "train"
+    },
+    {
+      "global_episode": 850,
+      "root_index": 1,
+      "episode_index": 512,
+      "frames": 244,
+      "task": "fold towel",
+      "offset": 232114,
+      "split": "train"
+    },
+    {
+      "global_episode": 851,
+      "root_index": 1,
+      "episode_index": 513,
+      "frames": 346,
+      "task": "fold towel",
+      "offset": 232358,
+      "split": "train"
+    },
+    {
+      "global_episode": 852,
+      "root_index": 1,
+      "episode_index": 514,
+      "frames": 262,
+      "task": "fold towel",
+      "offset": 232704,
+      "split": "train"
+    },
+    {
+      "global_episode": 853,
+      "root_index": 1,
+      "episode_index": 515,
+      "frames": 297,
+      "task": "fold towel",
+      "offset": 232966,
+      "split": "train"
+    },
+    {
+      "global_episode": 854,
+      "root_index": 1,
+      "episode_index": 516,
+      "frames": 264,
+      "task": "fold towel",
+      "offset": 233263,
+      "split": "train"
+    },
+    {
+      "global_episode": 855,
+      "root_index": 1,
+      "episode_index": 517,
+      "frames": 274,
+      "task": "fold towel",
+      "offset": 233527,
+      "split": "train"
+    },
+    {
+      "global_episode": 856,
+      "root_index": 1,
+      "episode_index": 518,
+      "frames": 245,
+      "task": "fold towel",
+      "offset": 233801,
+      "split": "train"
+    },
+    {
+      "global_episode": 857,
+      "root_index": 1,
+      "episode_index": 519,
+      "frames": 295,
+      "task": "fold towel",
+      "offset": 234046,
+      "split": "train"
+    },
+    {
+      "global_episode": 858,
+      "root_index": 1,
+      "episode_index": 520,
+      "frames": 277,
+      "task": "fold towel",
+      "offset": 234341,
+      "split": "train"
+    },
+    {
+      "global_episode": 859,
+      "root_index": 1,
+      "episode_index": 521,
+      "frames": 255,
+      "task": "fold towel",
+      "offset": 234618,
+      "split": "train"
+    },
+    {
+      "global_episode": 860,
+      "root_index": 1,
+      "episode_index": 522,
+      "frames": 233,
+      "task": "fold towel",
+      "offset": 234873,
+      "split": "train"
+    },
+    {
+      "global_episode": 861,
+      "root_index": 1,
+      "episode_index": 523,
+      "frames": 278,
+      "task": "fold towel",
+      "offset": 235106,
+      "split": "train"
+    },
+    {
+      "global_episode": 862,
+      "root_index": 1,
+      "episode_index": 524,
+      "frames": 238,
+      "task": "fold towel",
+      "offset": 235384,
+      "split": "train"
+    },
+    {
+      "global_episode": 863,
+      "root_index": 1,
+      "episode_index": 525,
+      "frames": 251,
+      "task": "fold towel",
+      "offset": 235622,
+      "split": "train"
+    },
+    {
+      "global_episode": 864,
+      "root_index": 1,
+      "episode_index": 526,
+      "frames": 234,
+      "task": "fold towel",
+      "offset": 235873,
+      "split": "train"
+    },
+    {
+      "global_episode": 865,
+      "root_index": 1,
+      "episode_index": 527,
+      "frames": 260,
+      "task": "fold towel",
+      "offset": 236107,
+      "split": "train"
+    },
+    {
+      "global_episode": 866,
+      "root_index": 1,
+      "episode_index": 528,
+      "frames": 312,
+      "task": "fold towel",
+      "offset": 236367,
+      "split": "train"
+    },
+    {
+      "global_episode": 867,
+      "root_index": 1,
+      "episode_index": 529,
+      "frames": 361,
+      "task": "fold towel",
+      "offset": 236679,
+      "split": "train"
+    },
+    {
+      "global_episode": 868,
+      "root_index": 1,
+      "episode_index": 530,
+      "frames": 247,
+      "task": "fold towel",
+      "offset": 237040,
+      "split": "train"
+    },
+    {
+      "global_episode": 869,
+      "root_index": 1,
+      "episode_index": 531,
+      "frames": 260,
+      "task": "fold towel",
+      "offset": 237287,
+      "split": "train"
+    },
+    {
+      "global_episode": 870,
+      "root_index": 1,
+      "episode_index": 532,
+      "frames": 242,
+      "task": "fold towel",
+      "offset": 237547,
+      "split": "train"
+    },
+    {
+      "global_episode": 871,
+      "root_index": 1,
+      "episode_index": 533,
+      "frames": 253,
+      "task": "fold towel",
+      "offset": 237789,
+      "split": "train"
+    },
+    {
+      "global_episode": 872,
+      "root_index": 1,
+      "episode_index": 534,
+      "frames": 288,
+      "task": "fold towel",
+      "offset": 238042,
+      "split": "train"
+    },
+    {
+      "global_episode": 873,
+      "root_index": 1,
+      "episode_index": 535,
+      "frames": 313,
+      "task": "fold towel",
+      "offset": 238330,
+      "split": "train"
+    },
+    {
+      "global_episode": 874,
+      "root_index": 1,
+      "episode_index": 536,
+      "frames": 273,
+      "task": "fold towel",
+      "offset": 238643,
+      "split": "train"
+    },
+    {
+      "global_episode": 875,
+      "root_index": 1,
+      "episode_index": 537,
+      "frames": 266,
+      "task": "fold towel",
+      "offset": 238916,
+      "split": "train"
+    },
+    {
+      "global_episode": 876,
+      "root_index": 1,
+      "episode_index": 538,
+      "frames": 245,
+      "task": "fold towel",
+      "offset": 239182,
+      "split": "train"
+    },
+    {
+      "global_episode": 877,
+      "root_index": 1,
+      "episode_index": 539,
+      "frames": 290,
+      "task": "fold towel",
+      "offset": 239427,
+      "split": "train"
+    },
+    {
+      "global_episode": 878,
+      "root_index": 1,
+      "episode_index": 540,
+      "frames": 287,
+      "task": "fold towel",
+      "offset": 239717,
+      "split": "train"
+    },
+    {
+      "global_episode": 879,
+      "root_index": 1,
+      "episode_index": 541,
+      "frames": 292,
+      "task": "fold towel",
+      "offset": 240004,
+      "split": "train"
+    },
+    {
+      "global_episode": 880,
+      "root_index": 1,
+      "episode_index": 542,
+      "frames": 255,
+      "task": "fold towel",
+      "offset": 240296,
+      "split": "train"
+    },
+    {
+      "global_episode": 881,
+      "root_index": 1,
+      "episode_index": 543,
+      "frames": 257,
+      "task": "fold towel",
+      "offset": 240551,
+      "split": "train"
+    },
+    {
+      "global_episode": 882,
+      "root_index": 1,
+      "episode_index": 544,
+      "frames": 246,
+      "task": "fold towel",
+      "offset": 240808,
+      "split": "train"
+    },
+    {
+      "global_episode": 883,
+      "root_index": 1,
+      "episode_index": 545,
+      "frames": 263,
+      "task": "fold towel",
+      "offset": 241054,
+      "split": "train"
+    },
+    {
+      "global_episode": 884,
+      "root_index": 1,
+      "episode_index": 546,
+      "frames": 229,
+      "task": "fold towel",
+      "offset": 241317,
+      "split": "train"
+    },
+    {
+      "global_episode": 885,
+      "root_index": 1,
+      "episode_index": 547,
+      "frames": 291,
+      "task": "fold towel",
+      "offset": 241546,
+      "split": "train"
+    },
+    {
+      "global_episode": 886,
+      "root_index": 1,
+      "episode_index": 548,
+      "frames": 254,
+      "task": "fold towel",
+      "offset": 241837,
+      "split": "train"
+    },
+    {
+      "global_episode": 887,
+      "root_index": 1,
+      "episode_index": 549,
+      "frames": 361,
+      "task": "fold towel",
+      "offset": 242091,
+      "split": "train"
+    },
+    {
+      "global_episode": 888,
+      "root_index": 1,
+      "episode_index": 550,
+      "frames": 320,
+      "task": "fold towel",
+      "offset": 242452,
+      "split": "train"
+    },
+    {
+      "global_episode": 889,
+      "root_index": 1,
+      "episode_index": 551,
+      "frames": 256,
+      "task": "fold towel",
+      "offset": 242772,
+      "split": "train"
+    },
+    {
+      "global_episode": 890,
+      "root_index": 1,
+      "episode_index": 552,
+      "frames": 304,
+      "task": "fold towel",
+      "offset": 243028,
+      "split": "train"
+    },
+    {
+      "global_episode": 891,
+      "root_index": 1,
+      "episode_index": 553,
+      "frames": 227,
+      "task": "fold towel",
+      "offset": 243332,
+      "split": "train"
+    },
+    {
+      "global_episode": 892,
+      "root_index": 1,
+      "episode_index": 554,
+      "frames": 264,
+      "task": "fold towel",
+      "offset": 243559,
+      "split": "train"
+    },
+    {
+      "global_episode": 893,
+      "root_index": 1,
+      "episode_index": 555,
+      "frames": 294,
+      "task": "fold towel",
+      "offset": 243823,
+      "split": "train"
+    },
+    {
+      "global_episode": 894,
+      "root_index": 1,
+      "episode_index": 556,
+      "frames": 308,
+      "task": "fold towel",
+      "offset": 244117,
+      "split": "train"
+    },
+    {
+      "global_episode": 895,
+      "root_index": 1,
+      "episode_index": 557,
+      "frames": 269,
+      "task": "fold towel",
+      "offset": 244425,
+      "split": "train"
+    },
+    {
+      "global_episode": 896,
+      "root_index": 1,
+      "episode_index": 558,
+      "frames": 269,
+      "task": "fold towel",
+      "offset": 244694,
+      "split": "train"
+    },
+    {
+      "global_episode": 897,
+      "root_index": 1,
+      "episode_index": 559,
+      "frames": 307,
+      "task": "fold towel",
+      "offset": 244963,
+      "split": "train"
+    },
+    {
+      "global_episode": 898,
+      "root_index": 1,
+      "episode_index": 560,
+      "frames": 267,
+      "task": "fold towel",
+      "offset": 245270,
+      "split": "train"
+    },
+    {
+      "global_episode": 899,
+      "root_index": 1,
+      "episode_index": 561,
+      "frames": 266,
+      "task": "fold towel",
+      "offset": 245537,
+      "split": "train"
+    },
+    {
+      "global_episode": 900,
+      "root_index": 1,
+      "episode_index": 562,
+      "frames": 262,
+      "task": "fold towel",
+      "offset": 245803,
+      "split": "train"
+    },
+    {
+      "global_episode": 901,
+      "root_index": 1,
+      "episode_index": 563,
+      "frames": 301,
+      "task": "fold towel",
+      "offset": 246065,
+      "split": "train"
+    },
+    {
+      "global_episode": 902,
+      "root_index": 1,
+      "episode_index": 564,
+      "frames": 265,
+      "task": "fold towel",
+      "offset": 246366,
+      "split": "train"
+    },
+    {
+      "global_episode": 903,
+      "root_index": 1,
+      "episode_index": 565,
+      "frames": 228,
+      "task": "fold towel",
+      "offset": 246631,
+      "split": "train"
+    },
+    {
+      "global_episode": 904,
+      "root_index": 1,
+      "episode_index": 566,
+      "frames": 252,
+      "task": "fold towel",
+      "offset": 246859,
+      "split": "train"
+    },
+    {
+      "global_episode": 905,
+      "root_index": 1,
+      "episode_index": 567,
+      "frames": 229,
+      "task": "fold towel",
+      "offset": 247111,
+      "split": "train"
+    },
+    {
+      "global_episode": 906,
+      "root_index": 1,
+      "episode_index": 568,
+      "frames": 284,
+      "task": "fold towel",
+      "offset": 247340,
+      "split": "train"
+    },
+    {
+      "global_episode": 907,
+      "root_index": 1,
+      "episode_index": 569,
+      "frames": 250,
+      "task": "fold towel",
+      "offset": 247624,
+      "split": "train"
+    },
+    {
+      "global_episode": 908,
+      "root_index": 1,
+      "episode_index": 570,
+      "frames": 305,
+      "task": "fold towel",
+      "offset": 247874,
+      "split": "train"
+    },
+    {
+      "global_episode": 909,
+      "root_index": 1,
+      "episode_index": 571,
+      "frames": 286,
+      "task": "fold towel",
+      "offset": 248179,
+      "split": "train"
+    },
+    {
+      "global_episode": 910,
+      "root_index": 1,
+      "episode_index": 572,
+      "frames": 321,
+      "task": "fold towel",
+      "offset": 248465,
+      "split": "train"
+    },
+    {
+      "global_episode": 911,
+      "root_index": 1,
+      "episode_index": 573,
+      "frames": 268,
+      "task": "fold towel",
+      "offset": 248786,
+      "split": "train"
+    },
+    {
+      "global_episode": 912,
+      "root_index": 1,
+      "episode_index": 574,
+      "frames": 242,
+      "task": "fold towel",
+      "offset": 249054,
+      "split": "train"
+    },
+    {
+      "global_episode": 913,
+      "root_index": 1,
+      "episode_index": 575,
+      "frames": 254,
+      "task": "fold towel",
+      "offset": 249296,
+      "split": "train"
+    },
+    {
+      "global_episode": 914,
+      "root_index": 1,
+      "episode_index": 576,
+      "frames": 299,
+      "task": "fold towel",
+      "offset": 249550,
+      "split": "train"
+    },
+    {
+      "global_episode": 915,
+      "root_index": 1,
+      "episode_index": 577,
+      "frames": 323,
+      "task": "fold towel",
+      "offset": 249849,
+      "split": "train"
+    },
+    {
+      "global_episode": 916,
+      "root_index": 1,
+      "episode_index": 578,
+      "frames": 269,
+      "task": "fold towel",
+      "offset": 250172,
+      "split": "train"
+    },
+    {
+      "global_episode": 917,
+      "root_index": 1,
+      "episode_index": 579,
+      "frames": 257,
+      "task": "fold towel",
+      "offset": 250441,
+      "split": "train"
+    },
+    {
+      "global_episode": 918,
+      "root_index": 1,
+      "episode_index": 580,
+      "frames": 278,
+      "task": "fold towel",
+      "offset": 250698,
+      "split": "train"
+    },
+    {
+      "global_episode": 919,
+      "root_index": 1,
+      "episode_index": 581,
+      "frames": 255,
+      "task": "fold towel",
+      "offset": 250976,
+      "split": "train"
+    },
+    {
+      "global_episode": 920,
+      "root_index": 1,
+      "episode_index": 582,
+      "frames": 297,
+      "task": "fold towel",
+      "offset": 251231,
+      "split": "train"
+    },
+    {
+      "global_episode": 921,
+      "root_index": 1,
+      "episode_index": 583,
+      "frames": 254,
+      "task": "fold towel",
+      "offset": 251528,
+      "split": "train"
+    },
+    {
+      "global_episode": 922,
+      "root_index": 1,
+      "episode_index": 584,
+      "frames": 240,
+      "task": "fold towel",
+      "offset": 251782,
+      "split": "train"
+    },
+    {
+      "global_episode": 923,
+      "root_index": 1,
+      "episode_index": 585,
+      "frames": 261,
+      "task": "fold towel",
+      "offset": 252022,
+      "split": "train"
+    },
+    {
+      "global_episode": 924,
+      "root_index": 1,
+      "episode_index": 586,
+      "frames": 291,
+      "task": "fold towel",
+      "offset": 252283,
+      "split": "train"
+    },
+    {
+      "global_episode": 925,
+      "root_index": 1,
+      "episode_index": 587,
+      "frames": 258,
+      "task": "fold towel",
+      "offset": 252574,
+      "split": "train"
+    },
+    {
+      "global_episode": 926,
+      "root_index": 1,
+      "episode_index": 588,
+      "frames": 236,
+      "task": "fold towel",
+      "offset": 252832,
+      "split": "train"
+    },
+    {
+      "global_episode": 927,
+      "root_index": 1,
+      "episode_index": 589,
+      "frames": 272,
+      "task": "fold towel",
+      "offset": 253068,
+      "split": "train"
+    },
+    {
+      "global_episode": 928,
+      "root_index": 1,
+      "episode_index": 590,
+      "frames": 252,
+      "task": "fold towel",
+      "offset": 253340,
+      "split": "train"
+    },
+    {
+      "global_episode": 929,
+      "root_index": 1,
+      "episode_index": 591,
+      "frames": 416,
+      "task": "fold towel",
+      "offset": 253592,
+      "split": "train"
+    },
+    {
+      "global_episode": 930,
+      "root_index": 1,
+      "episode_index": 592,
+      "frames": 324,
+      "task": "fold towel",
+      "offset": 254008,
+      "split": "train"
+    },
+    {
+      "global_episode": 931,
+      "root_index": 1,
+      "episode_index": 593,
+      "frames": 360,
+      "task": "fold towel",
+      "offset": 254332,
+      "split": "train"
+    },
+    {
+      "global_episode": 932,
+      "root_index": 1,
+      "episode_index": 594,
+      "frames": 252,
+      "task": "fold towel",
+      "offset": 254692,
+      "split": "train"
+    },
+    {
+      "global_episode": 933,
+      "root_index": 1,
+      "episode_index": 595,
+      "frames": 275,
+      "task": "fold towel",
+      "offset": 254944,
+      "split": "train"
+    },
+    {
+      "global_episode": 934,
+      "root_index": 1,
+      "episode_index": 596,
+      "frames": 271,
+      "task": "fold towel",
+      "offset": 255219,
+      "split": "train"
+    },
+    {
+      "global_episode": 935,
+      "root_index": 1,
+      "episode_index": 597,
+      "frames": 259,
+      "task": "fold towel",
+      "offset": 255490,
+      "split": "train"
+    },
+    {
+      "global_episode": 936,
+      "root_index": 1,
+      "episode_index": 598,
+      "frames": 272,
+      "task": "fold towel",
+      "offset": 255749,
+      "split": "train"
+    },
+    {
+      "global_episode": 937,
+      "root_index": 1,
+      "episode_index": 599,
+      "frames": 310,
+      "task": "fold towel",
+      "offset": 256021,
+      "split": "train"
+    },
+    {
+      "global_episode": 938,
+      "root_index": 1,
+      "episode_index": 600,
+      "frames": 235,
+      "task": "fold towel",
+      "offset": 256331,
+      "split": "train"
+    },
+    {
+      "global_episode": 939,
+      "root_index": 1,
+      "episode_index": 601,
+      "frames": 311,
+      "task": "fold towel",
+      "offset": 256566,
+      "split": "train"
+    },
+    {
+      "global_episode": 940,
+      "root_index": 1,
+      "episode_index": 602,
+      "frames": 259,
+      "task": "fold towel",
+      "offset": 256877,
+      "split": "train"
+    },
+    {
+      "global_episode": 941,
+      "root_index": 1,
+      "episode_index": 603,
+      "frames": 275,
+      "task": "fold towel",
+      "offset": 257136,
+      "split": "train"
+    },
+    {
+      "global_episode": 942,
+      "root_index": 1,
+      "episode_index": 604,
+      "frames": 299,
+      "task": "fold towel",
+      "offset": 257411,
+      "split": "train"
+    },
+    {
+      "global_episode": 943,
+      "root_index": 1,
+      "episode_index": 605,
+      "frames": 256,
+      "task": "fold towel",
+      "offset": 257710,
+      "split": "train"
+    },
+    {
+      "global_episode": 944,
+      "root_index": 1,
+      "episode_index": 606,
+      "frames": 288,
+      "task": "fold towel",
+      "offset": 257966,
+      "split": "train"
+    },
+    {
+      "global_episode": 945,
+      "root_index": 1,
+      "episode_index": 607,
+      "frames": 255,
+      "task": "fold towel",
+      "offset": 258254,
+      "split": "train"
+    },
+    {
+      "global_episode": 946,
+      "root_index": 1,
+      "episode_index": 608,
+      "frames": 246,
+      "task": "fold towel",
+      "offset": 258509,
+      "split": "train"
+    },
+    {
+      "global_episode": 948,
+      "root_index": 1,
+      "episode_index": 610,
+      "frames": 229,
+      "task": "fold towel",
+      "offset": 258755,
+      "split": "train"
+    },
+    {
+      "global_episode": 949,
+      "root_index": 1,
+      "episode_index": 611,
+      "frames": 285,
+      "task": "fold towel",
+      "offset": 258984,
+      "split": "train"
+    },
+    {
+      "global_episode": 950,
+      "root_index": 1,
+      "episode_index": 612,
+      "frames": 251,
+      "task": "fold towel",
+      "offset": 259269,
+      "split": "train"
+    },
+    {
+      "global_episode": 951,
+      "root_index": 1,
+      "episode_index": 613,
+      "frames": 367,
+      "task": "fold towel",
+      "offset": 259520,
+      "split": "train"
+    },
+    {
+      "global_episode": 953,
+      "root_index": 1,
+      "episode_index": 615,
+      "frames": 384,
+      "task": "fold towel",
+      "offset": 259887,
+      "split": "train"
+    },
+    {
+      "global_episode": 955,
+      "root_index": 1,
+      "episode_index": 617,
+      "frames": 252,
+      "task": "fold towel",
+      "offset": 260271,
+      "split": "train"
+    },
+    {
+      "global_episode": 956,
+      "root_index": 1,
+      "episode_index": 618,
+      "frames": 258,
+      "task": "fold towel",
+      "offset": 260523,
+      "split": "train"
+    },
+    {
+      "global_episode": 957,
+      "root_index": 1,
+      "episode_index": 619,
+      "frames": 283,
+      "task": "fold towel",
+      "offset": 260781,
+      "split": "train"
+    },
+    {
+      "global_episode": 958,
+      "root_index": 1,
+      "episode_index": 620,
+      "frames": 330,
+      "task": "fold towel",
+      "offset": 261064,
+      "split": "train"
+    },
+    {
+      "global_episode": 959,
+      "root_index": 1,
+      "episode_index": 621,
+      "frames": 251,
+      "task": "fold towel",
+      "offset": 261394,
+      "split": "train"
+    },
+    {
+      "global_episode": 960,
+      "root_index": 1,
+      "episode_index": 622,
+      "frames": 300,
+      "task": "fold towel",
+      "offset": 261645,
+      "split": "train"
+    },
+    {
+      "global_episode": 961,
+      "root_index": 1,
+      "episode_index": 623,
+      "frames": 276,
+      "task": "fold towel",
+      "offset": 261945,
+      "split": "train"
+    },
+    {
+      "global_episode": 962,
+      "root_index": 1,
+      "episode_index": 624,
+      "frames": 254,
+      "task": "fold towel",
+      "offset": 262221,
+      "split": "train"
+    },
+    {
+      "global_episode": 963,
+      "root_index": 1,
+      "episode_index": 625,
+      "frames": 324,
+      "task": "fold towel",
+      "offset": 262475,
+      "split": "train"
+    },
+    {
+      "global_episode": 964,
+      "root_index": 1,
+      "episode_index": 626,
+      "frames": 295,
+      "task": "fold towel",
+      "offset": 262799,
+      "split": "train"
+    },
+    {
+      "global_episode": 965,
+      "root_index": 1,
+      "episode_index": 627,
+      "frames": 262,
+      "task": "fold towel",
+      "offset": 263094,
+      "split": "train"
+    },
+    {
+      "global_episode": 966,
+      "root_index": 1,
+      "episode_index": 628,
+      "frames": 247,
+      "task": "fold towel",
+      "offset": 263356,
+      "split": "train"
+    },
+    {
+      "global_episode": 967,
+      "root_index": 1,
+      "episode_index": 629,
+      "frames": 238,
+      "task": "fold towel",
+      "offset": 263603,
+      "split": "train"
+    },
+    {
+      "global_episode": 968,
+      "root_index": 1,
+      "episode_index": 630,
+      "frames": 248,
+      "task": "fold towel",
+      "offset": 263841,
+      "split": "train"
+    },
+    {
+      "global_episode": 969,
+      "root_index": 1,
+      "episode_index": 631,
+      "frames": 224,
+      "task": "fold towel",
+      "offset": 264089,
+      "split": "train"
+    },
+    {
+      "global_episode": 970,
+      "root_index": 1,
+      "episode_index": 632,
+      "frames": 296,
+      "task": "fold towel",
+      "offset": 264313,
+      "split": "train"
+    },
+    {
+      "global_episode": 971,
+      "root_index": 1,
+      "episode_index": 633,
+      "frames": 255,
+      "task": "fold towel",
+      "offset": 264609,
+      "split": "train"
+    },
+    {
+      "global_episode": 972,
+      "root_index": 1,
+      "episode_index": 634,
+      "frames": 312,
+      "task": "fold towel",
+      "offset": 264864,
+      "split": "train"
+    },
+    {
+      "global_episode": 973,
+      "root_index": 1,
+      "episode_index": 635,
+      "frames": 311,
+      "task": "fold towel",
+      "offset": 265176,
+      "split": "train"
+    },
+    {
+      "global_episode": 975,
+      "root_index": 1,
+      "episode_index": 637,
+      "frames": 312,
+      "task": "fold towel",
+      "offset": 265487,
+      "split": "train"
+    },
+    {
+      "global_episode": 976,
+      "root_index": 1,
+      "episode_index": 638,
+      "frames": 223,
+      "task": "fold towel",
+      "offset": 265799,
+      "split": "train"
+    },
+    {
+      "global_episode": 3,
+      "root_index": 0,
+      "episode_index": 3,
+      "frames": 289,
+      "task": "fold towel",
+      "offset": 266022,
+      "split": "validation"
+    },
+    {
+      "global_episode": 14,
+      "root_index": 0,
+      "episode_index": 14,
+      "frames": 275,
+      "task": "fold towel",
+      "offset": 266311,
+      "split": "validation"
+    },
+    {
+      "global_episode": 20,
+      "root_index": 0,
+      "episode_index": 20,
+      "frames": 281,
+      "task": "fold towel",
+      "offset": 266586,
+      "split": "validation"
+    },
+    {
+      "global_episode": 112,
+      "root_index": 0,
+      "episode_index": 112,
+      "frames": 392,
+      "task": "fold towel",
+      "offset": 266867,
+      "split": "validation"
+    },
+    {
+      "global_episode": 133,
+      "root_index": 0,
+      "episode_index": 133,
+      "frames": 268,
+      "task": "fold towel",
+      "offset": 267259,
+      "split": "validation"
+    },
+    {
+      "global_episode": 139,
+      "root_index": 0,
+      "episode_index": 139,
+      "frames": 225,
+      "task": "fold towel",
+      "offset": 267527,
+      "split": "validation"
+    },
+    {
+      "global_episode": 152,
+      "root_index": 0,
+      "episode_index": 152,
+      "frames": 264,
+      "task": "fold towel",
+      "offset": 267752,
+      "split": "validation"
+    },
+    {
+      "global_episode": 156,
+      "root_index": 0,
+      "episode_index": 156,
+      "frames": 263,
+      "task": "fold towel",
+      "offset": 268016,
+      "split": "validation"
+    },
+    {
+      "global_episode": 172,
+      "root_index": 0,
+      "episode_index": 172,
+      "frames": 266,
+      "task": "fold towel",
+      "offset": 268279,
+      "split": "validation"
+    },
+    {
+      "global_episode": 180,
+      "root_index": 0,
+      "episode_index": 180,
+      "frames": 317,
+      "task": "fold towel",
+      "offset": 268545,
+      "split": "validation"
+    },
+    {
+      "global_episode": 194,
+      "root_index": 0,
+      "episode_index": 194,
+      "frames": 229,
+      "task": "fold towel",
+      "offset": 268862,
+      "split": "validation"
+    },
+    {
+      "global_episode": 199,
+      "root_index": 0,
+      "episode_index": 199,
+      "frames": 359,
+      "task": "fold towel",
+      "offset": 269091,
+      "split": "validation"
+    },
+    {
+      "global_episode": 214,
+      "root_index": 0,
+      "episode_index": 214,
+      "frames": 285,
+      "task": "fold towel",
+      "offset": 269450,
+      "split": "validation"
+    },
+    {
+      "global_episode": 223,
+      "root_index": 0,
+      "episode_index": 223,
+      "frames": 244,
+      "task": "fold towel",
+      "offset": 269735,
+      "split": "validation"
+    },
+    {
+      "global_episode": 244,
+      "root_index": 0,
+      "episode_index": 244,
+      "frames": 248,
+      "task": "fold towel",
+      "offset": 269979,
+      "split": "validation"
+    },
+    {
+      "global_episode": 248,
+      "root_index": 0,
+      "episode_index": 248,
+      "frames": 341,
+      "task": "fold towel",
+      "offset": 270227,
+      "split": "validation"
+    },
+    {
+      "global_episode": 249,
+      "root_index": 0,
+      "episode_index": 249,
+      "frames": 313,
+      "task": "fold towel",
+      "offset": 270568,
+      "split": "validation"
+    },
+    {
+      "global_episode": 264,
+      "root_index": 0,
+      "episode_index": 264,
+      "frames": 357,
+      "task": "fold towel",
+      "offset": 270881,
+      "split": "validation"
+    },
+    {
+      "global_episode": 275,
+      "root_index": 0,
+      "episode_index": 275,
+      "frames": 327,
+      "task": "fold towel",
+      "offset": 271238,
+      "split": "validation"
+    },
+    {
+      "global_episode": 279,
+      "root_index": 0,
+      "episode_index": 279,
+      "frames": 248,
+      "task": "fold towel",
+      "offset": 271565,
+      "split": "validation"
+    },
+    {
+      "global_episode": 294,
+      "root_index": 0,
+      "episode_index": 294,
+      "frames": 372,
+      "task": "fold towel",
+      "offset": 271813,
+      "split": "validation"
+    },
+    {
+      "global_episode": 308,
+      "root_index": 0,
+      "episode_index": 308,
+      "frames": 230,
+      "task": "fold towel",
+      "offset": 272185,
+      "split": "validation"
+    },
+    {
+      "global_episode": 314,
+      "root_index": 0,
+      "episode_index": 314,
+      "frames": 226,
+      "task": "fold towel",
+      "offset": 272415,
+      "split": "validation"
+    },
+    {
+      "global_episode": 326,
+      "root_index": 0,
+      "episode_index": 326,
+      "frames": 299,
+      "task": "fold towel",
+      "offset": 272641,
+      "split": "validation"
+    },
+    {
+      "global_episode": 331,
+      "root_index": 0,
+      "episode_index": 331,
+      "frames": 268,
+      "task": "fold towel",
+      "offset": 272940,
+      "split": "validation"
+    },
+    {
+      "global_episode": 364,
+      "root_index": 1,
+      "episode_index": 26,
+      "frames": 304,
+      "task": "fold towel",
+      "offset": 273208,
+      "split": "validation"
+    },
+    {
+      "global_episode": 382,
+      "root_index": 1,
+      "episode_index": 44,
+      "frames": 369,
+      "task": "fold towel",
+      "offset": 273512,
+      "split": "validation"
+    },
+    {
+      "global_episode": 383,
+      "root_index": 1,
+      "episode_index": 45,
+      "frames": 254,
+      "task": "fold towel",
+      "offset": 273881,
+      "split": "validation"
+    },
+    {
+      "global_episode": 436,
+      "root_index": 1,
+      "episode_index": 98,
+      "frames": 238,
+      "task": "fold towel",
+      "offset": 274135,
+      "split": "validation"
+    },
+    {
+      "global_episode": 438,
+      "root_index": 1,
+      "episode_index": 100,
+      "frames": 348,
+      "task": "fold towel",
+      "offset": 274373,
+      "split": "validation"
+    },
+    {
+      "global_episode": 444,
+      "root_index": 1,
+      "episode_index": 106,
+      "frames": 251,
+      "task": "fold towel",
+      "offset": 274721,
+      "split": "validation"
+    },
+    {
+      "global_episode": 445,
+      "root_index": 1,
+      "episode_index": 107,
+      "frames": 324,
+      "task": "fold towel",
+      "offset": 274972,
+      "split": "validation"
+    },
+    {
+      "global_episode": 472,
+      "root_index": 1,
+      "episode_index": 134,
+      "frames": 241,
+      "task": "fold towel",
+      "offset": 275296,
+      "split": "validation"
+    },
+    {
+      "global_episode": 534,
+      "root_index": 1,
+      "episode_index": 196,
+      "frames": 300,
+      "task": "fold towel",
+      "offset": 275537,
+      "split": "validation"
+    },
+    {
+      "global_episode": 555,
+      "root_index": 1,
+      "episode_index": 217,
+      "frames": 288,
+      "task": "fold towel",
+      "offset": 275837,
+      "split": "validation"
+    },
+    {
+      "global_episode": 582,
+      "root_index": 1,
+      "episode_index": 244,
+      "frames": 240,
+      "task": "fold towel",
+      "offset": 276125,
+      "split": "validation"
+    },
+    {
+      "global_episode": 587,
+      "root_index": 1,
+      "episode_index": 249,
+      "frames": 305,
+      "task": "fold towel",
+      "offset": 276365,
+      "split": "validation"
+    },
+    {
+      "global_episode": 589,
+      "root_index": 1,
+      "episode_index": 251,
+      "frames": 332,
+      "task": "fold towel",
+      "offset": 276670,
+      "split": "validation"
+    },
+    {
+      "global_episode": 648,
+      "root_index": 1,
+      "episode_index": 310,
+      "frames": 257,
+      "task": "fold towel",
+      "offset": 277002,
+      "split": "validation"
+    },
+    {
+      "global_episode": 657,
+      "root_index": 1,
+      "episode_index": 319,
+      "frames": 322,
+      "task": "fold towel",
+      "offset": 277259,
+      "split": "validation"
+    },
+    {
+      "global_episode": 689,
+      "root_index": 1,
+      "episode_index": 351,
+      "frames": 296,
+      "task": "fold towel",
+      "offset": 277581,
+      "split": "validation"
+    },
+    {
+      "global_episode": 707,
+      "root_index": 1,
+      "episode_index": 369,
+      "frames": 284,
+      "task": "fold towel",
+      "offset": 277877,
+      "split": "validation"
+    },
+    {
+      "global_episode": 721,
+      "root_index": 1,
+      "episode_index": 383,
+      "frames": 246,
+      "task": "fold towel",
+      "offset": 278161,
+      "split": "validation"
+    },
+    {
+      "global_episode": 780,
+      "root_index": 1,
+      "episode_index": 442,
+      "frames": 280,
+      "task": "fold towel",
+      "offset": 278407,
+      "split": "validation"
+    },
+    {
+      "global_episode": 834,
+      "root_index": 1,
+      "episode_index": 496,
+      "frames": 288,
+      "task": "fold towel",
+      "offset": 278687,
+      "split": "validation"
+    },
+    {
+      "global_episode": 947,
+      "root_index": 1,
+      "episode_index": 609,
+      "frames": 256,
+      "task": "fold towel",
+      "offset": 278975,
+      "split": "validation"
+    },
+    {
+      "global_episode": 952,
+      "root_index": 1,
+      "episode_index": 614,
+      "frames": 296,
+      "task": "fold towel",
+      "offset": 279231,
+      "split": "validation"
+    },
+    {
+      "global_episode": 954,
+      "root_index": 1,
+      "episode_index": 616,
+      "frames": 302,
+      "task": "fold towel",
+      "offset": 279527,
+      "split": "validation"
+    },
+    {
+      "global_episode": 974,
+      "root_index": 1,
+      "episode_index": 636,
+      "frames": 317,
+      "task": "fold towel",
+      "offset": 279829,
+      "split": "validation"
+    },
+    {
+      "global_episode": 977,
+      "root_index": 1,
+      "episode_index": 639,
+      "frames": 270,
+      "task": "fold towel",
+      "offset": 280146,
+      "split": "validation"
+    }
+  ],
+  "split_counts": {
+    "train": {
+      "windows": 266022,
+      "two_d_any_valid": 259985,
+      "three_d_valid": 59699
+    },
+    "validation": {
+      "windows": 14394,
+      "two_d_any_valid": 14019,
+      "three_d_valid": 3537
+    }
+  },
+  "note": "2D: saved values[:9]; 3D: candidate_xyz_normalized. Same exported confidence/validity; all image/action windows retained. Target role only, including pack_gift; container role not added."
+}

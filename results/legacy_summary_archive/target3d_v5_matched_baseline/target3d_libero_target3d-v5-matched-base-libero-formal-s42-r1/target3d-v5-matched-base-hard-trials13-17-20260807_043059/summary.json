@@ -1,0 +1,98 @@
+{
+    "run_id": "target3d-v5-matched-base-hard-trials13-17-20260807_043059",
+    "ckpt": "/data/user/gae_wam/ImageWAM/runs/target3d/libero/target3d-v5-matched-base-libero-formal-s42-r1/checkpoints/weights/step_030000.pt",
+    "config": "libero_flux2_klein_4b_target3d_v5_matched_base_imagewam",
+    "suite_stats": {
+        "libero_spatial": {
+            "total_tasks": 2,
+            "total_trials": 10,
+            "total_successes": 10,
+            "total_time": 494.09424328804016,
+            "max_time": 255.24675297737122
+        },
+        "libero_object": {
+            "total_tasks": 1,
+            "total_trials": 5,
+            "total_successes": 5,
+            "total_time": 213.22568011283875,
+            "max_time": 213.22568011283875
+        },
+        "libero_goal": {
+            "total_tasks": 2,
+            "total_trials": 10,
+            "total_successes": 10,
+            "total_time": 568.4516038894653,
+            "max_time": 339.57544445991516
+        },
+        "libero_10": {
+            "total_tasks": 3,
+            "total_trials": 15,
+            "total_successes": 15,
+            "total_time": 996.2707438468933,
+            "max_time": 502.9192442893982
+        }
+    },
+    "task_results": {
+        "libero_spatial_4": {
+            "success_rate": 100.0,
+            "duration": 255.24675297737122,
+            "total_episodes": 5,
+            "successes": 5,
+            "task_description": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate"
+        },
+        "libero_spatial_5": {
+            "success_rate": 100.0,
+            "duration": 238.84749031066895,
+            "total_episodes": 5,
+            "successes": 5,
+            "task_description": "pick up the black bowl on the ramekin and place it on the plate"
+        },
+        "libero_object_0": {
+            "success_rate": 100.0,
+            "duration": 213.22568011283875,
+            "total_episodes": 5,
+            "successes": 5,
+            "task_description": "pick up the alphabet soup and place it in the basket"
+        },
+        "libero_goal_3": {
+            "success_rate": 100.0,
+            "duration": 339.57544445991516,
+            "total_episodes": 5,
+            "successes": 5,
+            "task_description": "open the top drawer and put the bowl inside"
+        },
+        "libero_goal_9": {
+            "success_rate": 100.0,
+            "duration": 228.87615942955017,
+            "total_episodes": 5,
+            "successes": 5,
+            "task_description": "put the wine bottle on the rack"
+        },
+        "libero_10_9": {
+            "success_rate": 100.0,
+            "duration": 285.9782054424286,
+            "total_episodes": 5,
+            "successes": 5,
+            "task_description": "put the yellow and white mug in the microwave and close it"
+        },
+        "libero_10_8": {
+            "success_rate": 100.0,
+            "duration": 502.9192442893982,
+            "total_episodes": 5,
+            "successes": 5,
+            "task_description": "put both moka pots on the stove"
+        },
+        "libero_10_4": {
+            "success_rate": 100.0,
+            "duration": 207.37329411506653,
+            "total_episodes": 5,
+            "successes": 5,
+            "task_description": "put the white mug on the left plate and put the yellow and white mug on the right plate"
+        }
+    },
+    "overall": {
+        "average_success_rate": 100.0,
+        "total_time": 2272.0422711372375,
+        "average_task_time": 284.0052838921547
+    }
+}

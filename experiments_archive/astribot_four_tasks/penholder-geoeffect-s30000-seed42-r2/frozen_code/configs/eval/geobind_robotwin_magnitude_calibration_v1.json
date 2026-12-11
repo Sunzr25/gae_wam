@@ -1,0 +1,118 @@
+{
+  "format": "robotwin2_geobind_magnitude_calibration_preregistration_v1",
+  "protocol_id": "geobind_robotwin_magnitude_calibration_v1",
+  "purpose": "development_only_task_and_shift_selection",
+  "scientific_evidence": false,
+  "tasks": [
+    "beat_block_hammer",
+    "handover_block",
+    "place_cans_plasticbox",
+    "move_pillbottle_pad",
+    "place_container_plate"
+  ],
+  "retained_primary_tasks": [
+    "beat_block_hammer",
+    "handover_block",
+    "place_cans_plasticbox"
+  ],
+  "replacement_candidate_tasks": [
+    "move_pillbottle_pad",
+    "place_container_plate"
+  ],
+  "candidate_seed_schedule": {
+    "kind": "explicit",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "confirmatory_seed_policy": {
+    "must_be_disjoint_from_calibration": true,
+    "minimum_seed": 100
+  },
+  "magnitudes_m": [
+    0.01,
+    0.02,
+    0.04
+  ],
+  "task_config": "demo_clean_role_pair_pilot",
+  "runtime_task_config_sha256_by_task": {
+    "beat_block_hammer": "511f4b70ee50751ad83eb104bc6a3c923fc8ee940b5076c1366d4a531117a111",
+    "handover_block": "9f35fbe38005c9378c347664fcbea922f6a92a04d211116d0d4f69d44ce29798",
+    "place_cans_plasticbox": "aaa50e178fb327a20d613d4875aa49d309877f33269db71a05f72e3108c5f68c",
+    "move_pillbottle_pad": "35fb23f84c2e8702b77107525038d38616d5fb0477cd56aa94efb6c10d5df80d",
+    "place_container_plate": "068a5e1d73fc23051bd68e78cb323eb1c2a2d1fa79ed744ac7d2cbcd2bdef841"
+  },
+  "role_schema_sha256_by_task": {
+    "beat_block_hammer": "24284bf5f1197c192fe3eb79d5cf3b5928559b32c676580d96260679525fa5d9",
+    "handover_block": "a17b12aab18ccfd37d67fc311567b7037ca1862e0523fe51b2068b77e9e005a5",
+    "place_cans_plasticbox": "d74cf7eebc74da73fe593315f19098ff426da448abd1124df9ac37dc7ad33def",
+    "move_pillbottle_pad": "2128e72e8d6576ff04a54fed9cebb347bd6679588c6679034681bc844d0e7c86",
+    "place_container_plate": "8594ca0a431292790700b9341f09aee7998e8548b5dda203d30acf1d7da3f7ff"
+  },
+  "branch_contract": {
+    "canonical_order": [
+      "base",
+      "sham_replan",
+      "m_shift_01cm",
+      "g_shift_01cm",
+      "m_shift_02cm",
+      "g_shift_02cm",
+      "m_shift_04cm",
+      "g_shift_04cm"
+    ],
+    "order_protocol": "task_seed_global_ordinal_cyclic_latin_8branch_v1",
+    "rotation": "global_bundle_ordinal_mod_8",
+    "fresh_environment_and_official_replan_per_branch": true,
+    "continue_after_planner_task_failure": true,
+    "abort_after_protocol_or_infrastructure_failure": true,
+    "partial_bundle_scientific_evidence": false
+  },
+  "intervention_axes_by_task": {
+    "beat_block_hammer": {
+      "M_SHIFT": 1,
+      "G_SHIFT": 0
+    },
+    "handover_block": {
+      "M_SHIFT": 1,
+      "G_SHIFT": 0
+    },
+    "place_cans_plasticbox": {
+      "M_SHIFT": 1,
+      "G_SHIFT": 0
+    },
+    "move_pillbottle_pad": {
+      "M_SHIFT": 1,
+      "G_SHIFT": 0
+    },
+    "place_container_plate": {
+      "M_SHIFT": 1,
+      "G_SHIFT": 0
+    }
+  },
+  "magnitude_group_required_branches": [
+    "base",
+    "sham_replan",
+    "m_shift",
+    "g_shift"
+  ],
+  "failure_policy": {
+    "planner_task_failure": "terminal_branch_continue_other_preregistered_branches",
+    "infrastructure_failure": "abort_shard_retry_same_branch",
+    "protocol_failure": "abort_shard_require_new_resolved_protocol_run"
+  },
+  "selection_gate": {
+    "minimum_base_successes_of_8": 6,
+    "minimum_sham_successes_of_8": 6,
+    "minimum_complete_groups_of_8": 5,
+    "minimum_positive_delta_m_fraction": 0.8,
+    "choose_smallest_passing_magnitude": true,
+    "frame0_g_shift_is_diagnostic_not_positive_gate": true
+  }
+}

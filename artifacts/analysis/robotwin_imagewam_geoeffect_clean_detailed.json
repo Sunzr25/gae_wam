@@ -1,0 +1,510 @@
+{
+  "format": "robotwin_imagewam_geoeffect_detailed_eval_v1",
+  "phases": {
+    "clean": {
+      "arms": {
+        "geoeffect_imagewam": {
+          "checkpoint": "/data/user/gae_wam/ImageWAM/runs/robotwin_geoeffect_scaleup15_resolved_v2/robotwin-geoeffect-scaleup15-resolved-epoch5-seed42-r1/geoeffect_imagewam/checkpoints/weights/step_002345.pt",
+          "efficiency": {
+            "mean_action_steps": 323.0566666666667,
+            "mean_action_steps_failure": 991.6666666666666,
+            "mean_action_steps_success": 264.9166666666667,
+            "median_action_steps": 232.5,
+            "p90_action_steps": 656.0,
+            "timeout_count": 24,
+            "timeout_fraction": 0.08
+          },
+          "episodes": 300,
+          "success_rate": 0.92,
+          "successes": 276,
+          "wilson_95ci": [
+            0.8837267595665261,
+            0.9456531446048553
+          ]
+        },
+        "imagewam": {
+          "checkpoint": "/data/user/gae_wam/ImageWAM/runs/robotwin_geoeffect_scaleup15_resolved_v2/robotwin-geoeffect-scaleup15-resolved-epoch5-seed42-r1/gae_wam/checkpoints/weights/step_002345.pt",
+          "efficiency": {
+            "mean_action_steps": 348.9166666666667,
+            "mean_action_steps_failure": 1058.974358974359,
+            "mean_action_steps_success": 242.816091954023,
+            "median_action_steps": 235.0,
+            "p90_action_steps": 700.0,
+            "timeout_count": 39,
+            "timeout_fraction": 0.13
+          },
+          "episodes": 300,
+          "success_rate": 0.87,
+          "successes": 261,
+          "wilson_95ci": [
+            0.8272195707065882,
+            0.9034246305872476
+          ]
+        }
+      },
+      "contract": {
+        "action_horizon": 16,
+        "episodes_per_task": 20,
+        "num_inference_steps": 10,
+        "replan_steps": 16,
+        "seed_manifest": "/data/user/gae_wam/ImageWAM/runs/robotwin_geoeffect_scaleup15_resolved_v2/protocol_prep/clean_seed_manifest/robotwin_expert_eval_seeds_v1.json",
+        "seed_manifest_sha256": "4d2be09f89af24517ec676ac70d6ea62f761db58229945ef56aaf5b4fbad8c23",
+        "tasks": 15
+      },
+      "paired": {
+        "exact_mcnemar_p": 0.013530986849218607,
+        "geoeffect_losses": 9,
+        "geoeffect_wins": 24,
+        "success_rate_delta": 0.050000000000000044,
+        "task_stratified_bootstrap_95ci": [
+          -0.0033333333333333335,
+          0.12
+        ],
+        "ties": 267
+      },
+      "per_task": {
+        "adjust_bottle": {
+          "episodes": 20,
+          "geoeffect_efficiency": {
+            "mean_action_steps": 124.55,
+            "mean_action_steps_failure": null,
+            "mean_action_steps_success": 124.55,
+            "median_action_steps": 125.5,
+            "p90_action_steps": 128.0,
+            "timeout_count": 0,
+            "timeout_fraction": 0.0
+          },
+          "geoeffect_losses": 0,
+          "geoeffect_success_rate": 1.0,
+          "geoeffect_successes": 20,
+          "geoeffect_wins": 0,
+          "imagewam_efficiency": {
+            "mean_action_steps": 123.8,
+            "mean_action_steps_failure": null,
+            "mean_action_steps_success": 123.8,
+            "median_action_steps": 126.0,
+            "p90_action_steps": 129.0,
+            "timeout_count": 0,
+            "timeout_fraction": 0.0
+          },
+          "imagewam_success_rate": 1.0,
+          "imagewam_successes": 20,
+          "paired_delta": 0.0,
+          "ties": 20
+        },
+        "beat_block_hammer": {
+          "episodes": 20,
+          "geoeffect_efficiency": {
+            "mean_action_steps": 112.95,
+            "mean_action_steps_failure": null,
+            "mean_action_steps_success": 112.95,
+            "median_action_steps": 113.5,
+            "p90_action_steps": 118.0,
+            "timeout_count": 0,
+            "timeout_fraction": 0.0
+          },
+          "geoeffect_losses": 0,
+          "geoeffect_success_rate": 1.0,
+          "geoeffect_successes": 20,
+          "geoeffect_wins": 1,
+          "imagewam_efficiency": {
+            "mean_action_steps": 128.0,
+            "mean_action_steps_failure": 400.0,
+            "mean_action_steps_success": 113.6842105263158,
+            "median_action_steps": 115.5,
+            "p90_action_steps": 120.0,
+            "timeout_count": 1,
+            "timeout_fraction": 0.05
+          },
+          "imagewam_success_rate": 0.95,
+          "imagewam_successes": 19,
+          "paired_delta": 0.05,
+          "ties": 19
+        },
+        "blocks_ranking_size": {
+          "episodes": 20,
+          "geoeffect_efficiency": {
+            "mean_action_steps": 595.2,
+            "mean_action_steps_failure": 1200.0,
+            "mean_action_steps_success": 488.47058823529414,
+            "median_action_steps": 465.5,
+            "p90_action_steps": 1200.0,
+            "timeout_count": 3,
+            "timeout_fraction": 0.15
+          },
+          "geoeffect_losses": 2,
+          "geoeffect_success_rate": 0.85,
+          "geoeffect_successes": 17,
+          "geoeffect_wins": 3,
+          "imagewam_efficiency": {
+            "mean_action_steps": 603.3,
+            "mean_action_steps_failure": 1200.0,
+            "mean_action_steps_success": 454.125,
+            "median_action_steps": 458.0,
+            "p90_action_steps": 1200.0,
+            "timeout_count": 4,
+            "timeout_fraction": 0.2
+          },
+          "imagewam_success_rate": 0.8,
+          "imagewam_successes": 16,
+          "paired_delta": 0.05,
+          "ties": 15
+        },
+        "dump_bin_bigbin": {
+          "episodes": 20,
+          "geoeffect_efficiency": {
+            "mean_action_steps": 189.15,
+            "mean_action_steps_failure": null,
+            "mean_action_steps_success": 189.15,
+            "median_action_steps": 121.5,
+            "p90_action_steps": 296.0,
+            "timeout_count": 0,
+            "timeout_fraction": 0.0
+          },
+          "geoeffect_losses": 0,
+          "geoeffect_success_rate": 1.0,
+          "geoeffect_successes": 20,
+          "geoeffect_wins": 1,
+          "imagewam_efficiency": {
+            "mean_action_steps": 216.2,
+            "mean_action_steps_failure": 600.0,
+            "mean_action_steps_success": 196.0,
+            "median_action_steps": 129.5,
+            "p90_action_steps": 300.0,
+            "timeout_count": 1,
+            "timeout_fraction": 0.05
+          },
+          "imagewam_success_rate": 0.95,
+          "imagewam_successes": 19,
+          "paired_delta": 0.05,
+          "ties": 19
+        },
+        "handover_block": {
+          "episodes": 20,
+          "geoeffect_efficiency": {
+            "mean_action_steps": 353.55,
+            "mean_action_steps_failure": 800.0,
+            "mean_action_steps_success": 274.7647058823529,
+            "median_action_steps": 279.0,
+            "p90_action_steps": 800.0,
+            "timeout_count": 3,
+            "timeout_fraction": 0.15
+          },
+          "geoeffect_losses": 0,
+          "geoeffect_success_rate": 0.85,
+          "geoeffect_successes": 17,
+          "geoeffect_wins": 2,
+          "imagewam_efficiency": {
+            "mean_action_steps": 404.75,
+            "mean_action_steps_failure": 800.0,
+            "mean_action_steps_success": 273.0,
+            "median_action_steps": 273.0,
+            "p90_action_steps": 800.0,
+            "timeout_count": 5,
+            "timeout_fraction": 0.25
+          },
+          "imagewam_success_rate": 0.75,
+          "imagewam_successes": 15,
+          "paired_delta": 0.1,
+          "ties": 18
+        },
+        "open_microwave": {
+          "episodes": 20,
+          "geoeffect_efficiency": {
+            "mean_action_steps": 1055.1,
+            "mean_action_steps_failure": 1500.0,
+            "mean_action_steps_success": 864.4285714285714,
+            "median_action_steps": 1015.0,
+            "p90_action_steps": 1500.0,
+            "timeout_count": 6,
+            "timeout_fraction": 0.3
+          },
+          "geoeffect_losses": 2,
+          "geoeffect_success_rate": 0.7,
+          "geoeffect_successes": 14,
+          "geoeffect_wins": 9,
+          "imagewam_efficiency": {
+            "mean_action_steps": 1250.4,
+            "mean_action_steps_failure": 1500.0,
+            "mean_action_steps_success": 786.8571428571429,
+            "median_action_steps": 1500.0,
+            "p90_action_steps": 1500.0,
+            "timeout_count": 13,
+            "timeout_fraction": 0.65
+          },
+          "imagewam_success_rate": 0.35,
+          "imagewam_successes": 7,
+          "paired_delta": 0.35,
+          "ties": 9
+        },
+        "pick_dual_bottles": {
+          "episodes": 20,
+          "geoeffect_efficiency": {
+            "mean_action_steps": 104.25,
+            "mean_action_steps_failure": null,
+            "mean_action_steps_success": 104.25,
+            "median_action_steps": 102.5,
+            "p90_action_steps": 117.0,
+            "timeout_count": 0,
+            "timeout_fraction": 0.0
+          },
+          "geoeffect_losses": 0,
+          "geoeffect_success_rate": 1.0,
+          "geoeffect_successes": 20,
+          "geoeffect_wins": 0,
+          "imagewam_efficiency": {
+            "mean_action_steps": 104.6,
+            "mean_action_steps_failure": null,
+            "mean_action_steps_success": 104.6,
+            "median_action_steps": 103.0,
+            "p90_action_steps": 115.0,
+            "timeout_count": 0,
+            "timeout_fraction": 0.0
+          },
+          "imagewam_success_rate": 1.0,
+          "imagewam_successes": 20,
+          "paired_delta": 0.0,
+          "ties": 20
+        },
+        "place_can_basket": {
+          "episodes": 20,
+          "geoeffect_efficiency": {
+            "mean_action_steps": 336.85,
+            "mean_action_steps_failure": 700.0,
+            "mean_action_steps_success": 246.0625,
+            "median_action_steps": 230.0,
+            "p90_action_steps": 700.0,
+            "timeout_count": 4,
+            "timeout_fraction": 0.2
+          },
+          "geoeffect_losses": 1,
+          "geoeffect_success_rate": 0.8,
+          "geoeffect_successes": 16,
+          "geoeffect_wins": 4,
+          "imagewam_efficiency": {
+            "mean_action_steps": 394.15,
+            "mean_action_steps_failure": 700.0,
+            "mean_action_steps_success": 229.46153846153845,
+            "median_action_steps": 240.5,
+            "p90_action_steps": 700.0,
+            "timeout_count": 7,
+            "timeout_fraction": 0.35
+          },
+          "imagewam_success_rate": 0.65,
+          "imagewam_successes": 13,
+          "paired_delta": 0.15,
+          "ties": 15
+        },
+        "place_cans_plasticbox": {
+          "episodes": 20,
+          "geoeffect_efficiency": {
+            "mean_action_steps": 264.25,
+            "mean_action_steps_failure": 800.0,
+            "mean_action_steps_success": 236.05263157894737,
+            "median_action_steps": 237.0,
+            "p90_action_steps": 243.0,
+            "timeout_count": 1,
+            "timeout_fraction": 0.05
+          },
+          "geoeffect_losses": 1,
+          "geoeffect_success_rate": 0.95,
+          "geoeffect_successes": 19,
+          "geoeffect_wins": 0,
+          "imagewam_efficiency": {
+            "mean_action_steps": 237.8,
+            "mean_action_steps_failure": null,
+            "mean_action_steps_success": 237.8,
+            "median_action_steps": 237.0,
+            "p90_action_steps": 241.0,
+            "timeout_count": 0,
+            "timeout_fraction": 0.0
+          },
+          "imagewam_success_rate": 1.0,
+          "imagewam_successes": 20,
+          "paired_delta": -0.05,
+          "ties": 19
+        },
+        "place_dual_shoes": {
+          "episodes": 20,
+          "geoeffect_efficiency": {
+            "mean_action_steps": 312.8,
+            "mean_action_steps_failure": 600.0,
+            "mean_action_steps_success": 241.0,
+            "median_action_steps": 235.5,
+            "p90_action_steps": 600.0,
+            "timeout_count": 4,
+            "timeout_fraction": 0.2
+          },
+          "geoeffect_losses": 1,
+          "geoeffect_success_rate": 0.8,
+          "geoeffect_successes": 16,
+          "geoeffect_wins": 0,
+          "imagewam_efficiency": {
+            "mean_action_steps": 285.4,
+            "mean_action_steps_failure": 600.0,
+            "mean_action_steps_success": 229.88235294117646,
+            "median_action_steps": 227.0,
+            "p90_action_steps": 600.0,
+            "timeout_count": 3,
+            "timeout_fraction": 0.15
+          },
+          "imagewam_success_rate": 0.85,
+          "imagewam_successes": 17,
+          "paired_delta": -0.05,
+          "ties": 19
+        },
+        "place_phone_stand": {
+          "episodes": 20,
+          "geoeffect_efficiency": {
+            "mean_action_steps": 135.25,
+            "mean_action_steps_failure": 400.0,
+            "mean_action_steps_success": 121.3157894736842,
+            "median_action_steps": 122.5,
+            "p90_action_steps": 125.0,
+            "timeout_count": 1,
+            "timeout_fraction": 0.05
+          },
+          "geoeffect_losses": 1,
+          "geoeffect_success_rate": 0.95,
+          "geoeffect_successes": 19,
+          "geoeffect_wins": 0,
+          "imagewam_efficiency": {
+            "mean_action_steps": 120.85,
+            "mean_action_steps_failure": null,
+            "mean_action_steps_success": 120.85,
+            "median_action_steps": 120.5,
+            "p90_action_steps": 125.0,
+            "timeout_count": 0,
+            "timeout_fraction": 0.0
+          },
+          "imagewam_success_rate": 1.0,
+          "imagewam_successes": 20,
+          "paired_delta": -0.05,
+          "ties": 19
+        },
+        "press_stapler": {
+          "episodes": 20,
+          "geoeffect_efficiency": {
+            "mean_action_steps": 88.15,
+            "mean_action_steps_failure": null,
+            "mean_action_steps_success": 88.15,
+            "median_action_steps": 89.0,
+            "p90_action_steps": 97.0,
+            "timeout_count": 0,
+            "timeout_fraction": 0.0
+          },
+          "geoeffect_losses": 0,
+          "geoeffect_success_rate": 1.0,
+          "geoeffect_successes": 20,
+          "geoeffect_wins": 0,
+          "imagewam_efficiency": {
+            "mean_action_steps": 94.25,
+            "mean_action_steps_failure": null,
+            "mean_action_steps_success": 94.25,
+            "median_action_steps": 92.5,
+            "p90_action_steps": 108.0,
+            "timeout_count": 0,
+            "timeout_fraction": 0.0
+          },
+          "imagewam_success_rate": 1.0,
+          "imagewam_successes": 20,
+          "paired_delta": 0.0,
+          "ties": 20
+        },
+        "scan_object": {
+          "episodes": 20,
+          "geoeffect_efficiency": {
+            "mean_action_steps": 180.3,
+            "mean_action_steps_failure": null,
+            "mean_action_steps_success": 180.3,
+            "median_action_steps": 170.0,
+            "p90_action_steps": 197.0,
+            "timeout_count": 0,
+            "timeout_fraction": 0.0
+          },
+          "geoeffect_losses": 0,
+          "geoeffect_success_rate": 1.0,
+          "geoeffect_successes": 20,
+          "geoeffect_wins": 1,
+          "imagewam_efficiency": {
+            "mean_action_steps": 198.15,
+            "mean_action_steps_failure": 500.0,
+            "mean_action_steps_success": 182.26315789473685,
+            "median_action_steps": 171.5,
+            "p90_action_steps": 241.0,
+            "timeout_count": 1,
+            "timeout_fraction": 0.05
+          },
+          "imagewam_success_rate": 0.95,
+          "imagewam_successes": 19,
+          "paired_delta": 0.05,
+          "ties": 19
+        },
+        "stack_blocks_three": {
+          "episodes": 20,
+          "geoeffect_efficiency": {
+            "mean_action_steps": 459.3,
+            "mean_action_steps_failure": null,
+            "mean_action_steps_success": 459.3,
+            "median_action_steps": 461.5,
+            "p90_action_steps": 474.0,
+            "timeout_count": 0,
+            "timeout_fraction": 0.0
+          },
+          "geoeffect_losses": 0,
+          "geoeffect_success_rate": 1.0,
+          "geoeffect_successes": 20,
+          "geoeffect_wins": 0,
+          "imagewam_efficiency": {
+            "mean_action_steps": 460.95,
+            "mean_action_steps_failure": null,
+            "mean_action_steps_success": 460.95,
+            "median_action_steps": 463.0,
+            "p90_action_steps": 474.0,
+            "timeout_count": 0,
+            "timeout_fraction": 0.0
+          },
+          "imagewam_success_rate": 1.0,
+          "imagewam_successes": 20,
+          "paired_delta": 0.0,
+          "ties": 20
+        },
+        "stack_bowls_three": {
+          "episodes": 20,
+          "geoeffect_efficiency": {
+            "mean_action_steps": 534.2,
+            "mean_action_steps_failure": 1200.0,
+            "mean_action_steps_success": 460.22222222222223,
+            "median_action_steps": 461.5,
+            "p90_action_steps": 500.0,
+            "timeout_count": 2,
+            "timeout_fraction": 0.1
+          },
+          "geoeffect_losses": 1,
+          "geoeffect_success_rate": 0.9,
+          "geoeffect_successes": 18,
+          "geoeffect_wins": 3,
+          "imagewam_efficiency": {
+            "mean_action_steps": 611.15,
+            "mean_action_steps_failure": 1200.0,
+            "mean_action_steps_success": 463.9375,
+            "median_action_steps": 465.5,
+            "p90_action_steps": 1200.0,
+            "timeout_count": 4,
+            "timeout_fraction": 0.2
+          },
+          "imagewam_success_rate": 0.8,
+          "imagewam_successes": 16,
+          "paired_delta": 0.1,
+          "ties": 16
+        }
+      },
+      "phase": "clean",
+      "summary_files": {
+        "geoeffect_imagewam": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoeffect_scaleup15_resolved_v2_robotwin-geoeffect-scaleup15-resolved-epoch5-seed42-r1/closed_loop_geoeffect_imagewam_clean_epoch5_v1/summary.json",
+        "imagewam": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/robotwin/robotwin_geoeffect_scaleup15_resolved_v2_robotwin-geoeffect-scaleup15-resolved-epoch5-seed42-r1/closed_loop_imagewam_clean_epoch5_v1/summary.json"
+      }
+    }
+  },
+  "status": "CLEAN_COMPLETE_RANDOM_PENDING"
+}

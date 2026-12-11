@@ -1,0 +1,62 @@
+{
+  "format": "robotwin_geoeffect_scaleup_sidecars_v1",
+  "status": "preregistered_before_full_sidecar_collection",
+  "created_utc": "2026-08-18T04:28:00Z",
+  "parent_protocol": "configs/eval/robotwin_geoeffect_scaleup_v1.json",
+  "purpose": "Build and fail-closed audit the exact 15-task clean native-mask and calibration sidecars after one-episode compatibility passes.",
+  "dataset": {
+    "source": "lerobot/robotwin_unified",
+    "variant": "official_clean",
+    "task_stride": 550,
+    "episodes_per_task": 50,
+    "task_indices": [0, 1, 3, 6, 8, 11, 17, 19, 26, 28, 35, 37, 41, 44, 46],
+    "task_names": [
+      "adjust_bottle",
+      "beat_block_hammer",
+      "blocks_ranking_size",
+      "dump_bin_bigbin",
+      "handover_block",
+      "lift_pot",
+      "open_microwave",
+      "pick_dual_bottles",
+      "place_cans_plasticbox",
+      "place_dual_shoes",
+      "place_phone_stand",
+      "press_stapler",
+      "scan_object",
+      "stack_blocks_three",
+      "stack_bowls_three"
+    ],
+    "target_policy": "all_manipulated_task_objects_no_robot_arm_gripper_or_receptacle",
+    "expected_episodes": 750
+  },
+  "geometry_teacher": {
+    "inputs": [
+      "simulator_native_target_only_masks",
+      "official_raw_exact_intrinsics",
+      "official_raw_exact_world_to_camera"
+    ],
+    "forbidden_inputs": [
+      "sensor_depth",
+      "simulator_object_pose",
+      "robot_or_gripper_mask"
+    ],
+    "quality_gate": {
+      "sample_frames": 4096,
+      "seed": 42,
+      "libero_reference_row_valid_fraction": 0.3008,
+      "min_row_valid_fraction": 0.5,
+      "min_mean_points_per_row": 4.0,
+      "min_per_task_row_valid_fraction": 0.2,
+      "min_per_task_mean_points_per_row": 1.5,
+      "min_tasks_meeting_primary_quality": 13
+    }
+  },
+  "guardrails": {
+    "compatibility_report_must_pass_before_collection": true,
+    "all_750_episode_camera_pairs_must_be_processed": true,
+    "rgb_alignment_must_fail_closed": true,
+    "no_silent_task_exclusion": true,
+    "fallback_requires_recorded_primary_failure": true
+  }
+}

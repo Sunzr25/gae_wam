@@ -1,0 +1,30 @@
+defaults:
+  - imagewam_flux2_klein_4b_base
+  - _self_
+
+
+geometric_effect:
+  enabled: true
+  supervision_mode: direct_alignment
+  effect_dim: 12
+
+  alignment:
+    architecture_version: conditional_difference_rms_v1
+    hidden_dim: 256
+    edit_weight: 0.0
+    action_weight: 0.0
+    agreement_weight: 0.5
+    shuffled_action_weight: 0.0
+    shuffled_action_margin: 0.05
+    shuffled_target_min_distance: 0.05
+    huber_beta: 0.10
+    detach_context: true
+    global_weighted_mean_enabled: true
+
+  loss_weight: 0.02
+  loss_start_step: 0
+  loss_ramp_steps: 100
+  min_training_sigma: 0.05
+  max_training_sigma: 0.90
+  noise_weight_mode: uniform_in_band
+

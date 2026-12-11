@@ -1,0 +1,11 @@
+{
+  "trial": "i1_matched-seed42-sched30000-stop6000-r1",
+  "step": 6000,
+  "scheduler_horizon": 30000,
+  "stop_after_steps": 6000,
+  "initialized_from_base": true,
+  "final_weights": "/data/user/mask3dimagewam/runs/robotwin-h-tuning-clean-20260917/i1_matched-seed42-sched30000-stop6000-r1/checkpoints/weights/step_006000.pt",
+  "intermediate_checkpoints": false,
+  "optimizer_state": false,
+  "evaluation_started": false
+}

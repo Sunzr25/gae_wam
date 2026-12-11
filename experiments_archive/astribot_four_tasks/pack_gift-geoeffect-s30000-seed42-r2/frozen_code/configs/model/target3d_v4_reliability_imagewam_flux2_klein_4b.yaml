@@ -1,0 +1,49 @@
+defaults:
+  - target3d_v2_imagewam_flux2_klein_4b
+  - _self_
+
+target_module:
+
+
+  semantic_reliability_enabled: true
+  semantic_reliability_feature_version: v2
+  semantic_reliability_detach_features: false
+  semantic_reliability_target_sigma: 0.05
+  semantic_reliability_low_threshold: 0.25
+  semantic_reliability_high_threshold: 0.60
+
+
+  semantic_reliability_low_weight: 1.0
+  semantic_reliability_middle_weight: 1.25
+  semantic_reliability_high_weight: 1.0
+  semantic_reliability_ranking_margin: 0.15
+  semantic_reliability_ranking_min_delta: 0.25
+  checkpoint_allowed_missing_prefixes: [semantic_reliability_head.]
+
+
+  semantic_reliability_ramp_start_step: 1000
+  semantic_reliability_ramp_end_step: 3000
+
+
+  target_reliability_gate_enabled: true
+  target_reliability_score_mode: semantic_with_geometry_bypass
+  target_reliability_low: 0.25
+  target_reliability_high: 0.60
+  target_reliability_floor: 0.0
+
+
+  utilization_teacher_reliability_min: 0.60
+  utilization_shuffle_start_step: 250
+  utilization_shuffle_every: 2
+  utilization_shuffle_batch_size: 1
+  utilization_shuffle_strategy: farthest_reference
+  utilization_shuffle_force_ungated: true
+  utilization_shuffle_margin: 0.003
+  utilization_shuffle_weight: 0.25
+
+
+  safe_bypass_enabled: false
+
+  loss_weights:
+    semantic_reliability_calibration: 0.10
+    semantic_reliability_ranking: 0.05

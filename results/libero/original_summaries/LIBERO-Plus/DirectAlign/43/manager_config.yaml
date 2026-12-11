@@ -1,0 +1,292 @@
+output_dir: ./runs/train/${now:%Y-%m-%d}_${now:%H-%M-%S}
+batch_size: 10
+num_workers: 24
+prefetch_factor: 2
+persistent_workers: true
+lr_scheduler_type: cosine
+learning_rate: 0.0001
+action_learning_rate: null
+video_learning_rate: null
+target_learning_rate: null
+target_action_learning_rate: null
+geometry_alignment_learning_rate: null
+cross_view_fusion_learning_rate: null
+geometric_effect_learning_rate: null
+proprio_learning_rate: null
+warmup_steps: null
+num_epochs: 10
+max_steps: null
+stop_after_steps: null
+stop_after_shared_prefix: false
+log_every: 10
+log_window_aggregation_enabled: false
+save_every: 1000
+keep_latest_state_only: true
+save_training_state: true
+eval_every: 100
+eval_num_inference_steps: 10
+eval_num_samples: 8
+rank_timer_every: 10
+rank_timer_sync_cuda: true
+qwen_cache_batch_size: 32
+qwen_cache_overwrite: false
+qwen_cache_save_workers: 8
+qwen_cache_compact: false
+flux2_qwen3_model_spec: null
+precache_arrow: true
+precache_num_workers: 4
+build_lerobot_meta_cache: true
+build_norm_stats: true
+precache_fuse_norm_stats: true
+force_rebuild_norm_stats: false
+norm_stats_use_arrow_cache: true
+norm_stats_bulk_read_arrow: true
+norm_stats_cache_enabled: true
+norm_stats_cache_dir: null
+precache_profile: false
+precache_profile_min_sec: 0.0
+gradient_accumulation_steps: 1
+mixed_precision: bf16
+seed: 43
+max_grad_norm: 1.0
+weight_decay: 0.01
+resume: null
+target_component_resume: null
+wandb:
+  enabled: true
+  workspace: arisilin
+  project: imagewam
+  name: libero_flux2_klein_4b_base_imagewam
+  group: null
+  mode: online
+tensorboard:
+  enabled: true
+  log_dir: null
+  flush_secs: 30
+data:
+  train:
+    _target_: gae_wam.datasets.lerobot.robot_video_dataset.RobotVideoDataset
+    dataset_dirs: ???
+    shape_meta:
+      images:
+      - key: image
+        raw_shape:
+        - 3
+        - 512
+        - 512
+        shape:
+        - 3
+        - 224
+        - 224
+      - key: wrist_image
+        raw_shape:
+        - 3
+        - 512
+        - 512
+        shape:
+        - 3
+        - 224
+        - 224
+      action:
+      - key: default
+        raw_shape: 7
+        shape: 7
+      state:
+      - key: default
+        raw_shape: 8
+        shape: 8
+    num_frames: 17
+    global_sample_stride: 1
+    action_video_freq_ratio: 1
+    video_size:
+    - 224
+    - 448
+    camera_key: null
+    val_set_proportion: 0.0
+    is_training_set: true
+    skip_padding_as_possible: false
+    concat_multi_camera: horizontal
+    video_augmentation:
+      _target_: gae_wam.datasets.lerobot.transforms.image.VideoAugmentation
+      p: 0.65
+      augment_types:
+      - corrupt_only
+      - color_only
+      - both
+      - both
+      color_jitter:
+        brightness: 0.3
+        contrast: 0.3
+        saturation: 0.25
+        hue: 0.04
+      gamma:
+        range:
+        - 0.8
+        - 1.25
+      gaussian_noise:
+        std: 0.015
+      random_resized_crop:
+        scale:
+        - 0.92
+        - 1.0
+        ratio: preserve
+      rotate:
+        degrees: 8.0
+        fill: mean
+      exposure:
+        ev_range:
+        - -0.25
+        - 0.25
+    require_text_cache: false
+    endpoint_frames_only: true
+    qwen_text_cache_dir: /data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/flux2_qwen3_cache_4b_len512
+    qwen_context_len: 512
+    pretrained_norm_stats: null
+    processor:
+      _target_: gae_wam.datasets.lerobot.processors.imagewam_processor.ImageWAMProcessor
+      shape_meta: ${data.train.shape_meta}
+      num_obs_steps: ${data.train.num_frames}
+      image_obs_steps: 2
+      num_output_cameras: 2
+      action_output_dim: 7
+      proprio_output_dim: 8
+      delta_action_dim_mask:
+        default:
+        - true
+        - true
+        - true
+        - true
+        - true
+        - true
+        - false
+      action_state_transforms: null
+      use_stepwise_action_norm: false
+      norm_default_mode: min/max
+      norm_exception_mode: null
+      action_state_merger:
+        _target_: gae_wam.datasets.lerobot.transforms.action_state_merger.ConcatLeftAlign
+      train_transforms:
+      - _target_: gae_wam.datasets.lerobot.transforms.image.ToTensor
+      - _target_: torchvision.transforms.Resize
+        size:
+        - 224
+        - 224
+      val_transforms:
+      - _target_: gae_wam.datasets.lerobot.transforms.image.ToTensor
+      - _target_: torchvision.transforms.Resize
+        size:
+        - 224
+        - 224
+    text_embedding_cache_dir: null
+    context_len: 128
+    qwen_text_cache_format: qwen3_flux2
+model:
+  _target_: gae_wam.runtime.create_imagewam_flux2_klein
+  flux2_src_path: /data/user/gae_wam/ImageWAM/third_party/flux2
+  flux2_model_path: /data/user/gae_wam/ImageWAM/checkpoints/flux2/FLUX.2-klein-base-4B/flux-2-klein-base-4b.safetensors
+  ae_model_path: /data/user/gae_wam/ImageWAM/checkpoints/flux2/FLUX.2-dev/ae.safetensors
+  variant: klein-base-4b
+  qwen3_model_spec: /data/user/gae_wam/ImageWAM/checkpoints/qwen/Qwen3-4B
+  qwen_context_len: 512
+  load_text_encoder: true
+  proprio_dim: 8
+  mot_checkpoint_mixed_attn: true
+  mot_gqa_implementation: repeat
+  mot_force_flash_attention: false
+  pack_proprio_after_text: true
+  action_dit_pretrained_path: null
+  flux2_lora_config:
+    enabled: false
+    rank: 16
+    alpha: 16.0
+    dropout: 0.0
+    save_lora_merged: false
+    save_trainable_only: false
+    target_suffixes:
+    - qkv
+    - proj
+    - linear1
+    - linear2
+    - img_mlp.0
+    - img_mlp.2
+    - txt_mlp.0
+    - txt_mlp.2
+  action_dit_config:
+    action_dim: ${data.train.processor.action_output_dim}
+    hidden_dim: 1024
+    num_heads: 24
+    attn_head_dim: 128
+    num_layers_double: 5
+    num_layers_single: 20
+    mlp_ratio: 4.0
+    max_action_horizon: 64
+    use_gradient_checkpointing: ${model.mot_checkpoint_mixed_attn}
+  video_scheduler:
+    train_shift: 5.0
+    infer_shift: 5.0
+    num_train_timesteps: 1000
+  action_scheduler:
+    train_shift: 5.0
+    infer_shift: 5.0
+    num_train_timesteps: 1000
+  loss:
+    lambda_video: 0.5
+    lambda_action: 1.0
+ckpt: /data/user/gae_wam/ImageWAM/runs/libero-geoeffect-direct-paper-matched-e10-lw0p02-seed42-r1/checkpoints/weights/step_034720.pt
+gpu_id: 0
+model_overrides: null
+model_overrides_path: null
+EVALUATION:
+  task_suite_name: libero_spatial
+  task_id: 0
+  task_chunk_file: null
+  num_trials: 1
+  trial_start: 0
+  output_dir: /data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_plus_fourway_eval_seed43_full10030/libero-plus-fourway-eval-seed43-full10030-r1-directalign
+  env_num: 1
+  num_steps_wait: 30
+  replan_steps: 12
+  binarize_gripper: true
+  use_action_ensembler: false
+  visualize_future_video: false
+  save_rollout_video: false
+  action_horizon: 16
+  num_inference_steps: ${eval_num_inference_steps}
+  sigma_shift: null
+  text_cfg_scale: 1.0
+  negative_prompt: ''
+  rand_device: cpu
+  tiled: false
+  mask_provider: none
+  dataset_stats_path: /data/user/gae_wam/ImageWAM/runs/libero-geoeffect-direct-paper-matched-e10-lw0p02-seed42-r1/dataset_stats.json
+  device: cuda
+  target3d_runtime:
+    camera_drop_count: 0
+    calibration_rotation_std_deg: 0.0
+    calibration_translation_std_m: 0.0
+    calibration_intrinsics_std_fraction: 0.0
+    calibration_principal_point_std_px: 0.0
+    perturbation_seed: ${seed}
+    allow_initial_mask: false
+    latency_warmup_replans: 20
+    latency_measure_replans: 100
+    log_diagnostics: true
+    save_action_trace: false
+    save_trace: false
+    save_projection_frames: false
+  action_mode: baseline
+  checkpoint_fingerprint: sha256-sampled-v1:a6e264a86249673a6e881f913eb6255ec86d862504631f23e2608c1c49313dc5
+MULTIRUN:
+  create_only: false
+  task_file: /data/user/mask3dimagewam/maskimagewam/artifacts/libero_plus/protocol/full10030_v1/tasks.list
+  task_suite_names:
+  - libero_10
+  - libero_goal
+  - libero_spatial
+  - libero_object
+  num_gpus: 8
+  gpu_ids: null
+  max_tasks_per_gpu: 1
+  chunk_size: 20
+  task_sample_ratio: 1.0
+  task_sample_seed: 42

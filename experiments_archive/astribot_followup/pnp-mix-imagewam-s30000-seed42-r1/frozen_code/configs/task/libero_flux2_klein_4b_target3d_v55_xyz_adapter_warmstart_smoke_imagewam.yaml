@@ -1,0 +1,35 @@
+# @package _global_
+
+defaults:
+  - libero_flux2_klein_4b_target3d_v54_geometry_contrast_imagewam
+  - override /model: target3d_v55_xyz_adapter_imagewam_flux2_klein_4b
+  - _self_
+
+
+max_steps: 1000
+save_every: 1000
+eval_every: 0
+warmup_steps: 50
+lr_scheduler_type: constant
+batch_size: 6
+gradient_accumulation_steps: 1
+target_action_learning_rate: 1.0e-4
+target_learning_rate: 1.0e-4
+log_every: 10
+log_window_aggregation_enabled: true
+resume: null
+target_component_resume: null
+
+model:
+  target_module:
+    target_action_freeze_base: true
+    target_action_freeze_target_condition: false
+
+wandb:
+  enabled: false
+  mode: offline
+  name: libero_flux2_klein_4b_target3d_v55_xyz_adapter_warmstart_smoke
+
+tensorboard:
+  enabled: false
+

@@ -1,0 +1,57 @@
+# @package _global_
+
+defaults:
+  - robotwin_flux2_klein_4b_from_init_full50_imagewam
+  - _self_
+
+output_dir: /data/user/mask3dimagewam/runs/robotwin-full50-foundation-e5-seed42-20260907-r1/imagewam
+batch_size: 8
+gradient_accumulation_steps: 6
+num_workers: 4
+max_steps: 7100
+warmup_steps: 355
+num_epochs: 5
+save_every: 1420
+eval_every: 0
+precache_arrow: false
+build_lerobot_meta_cache: false
+build_norm_stats: false
+resume: null
+stop_after_steps: null
+
+model:
+  flux2_src_path: /data/user/gae_wam/ImageWAM/third_party/flux2
+  flux2_model_path: /data/user/gae_wam/ImageWAM/checkpoints/flux2/FLUX.2-klein-base-4B/flux-2-klein-base-4b.safetensors
+  ae_model_path: /data/user/gae_wam/ImageWAM/checkpoints/flux2/FLUX.2-dev/ae.safetensors
+  qwen3_model_spec: /data/user/gae_wam/ImageWAM/checkpoints/qwen/Qwen3-4B
+  qwen_context_len: 512
+  action_dit_pretrained_path: /data/user/gae_wam/ImageWAM/checkpoints/action_dit_flux2_4b_robotwin_init.pt
+  mask_enabled: false
+
+data:
+  train:
+    _target_: gae_wam.datasets.robotwin_full50.RobotwinFull50Dataset
+    dataset_dirs: [/data/user/gae_wam/ImageWAM/data/robotwin2.0/robotwin_unified]
+    pretrained_norm_stats: /data/user/gae_wam/ImageWAM/data/robotwin2.0/imagewam_prepared/dataset_stats_clean.json
+    qwen_text_cache_dir: /data/user/gae_wam/ImageWAM/data/robotwin2.0/imagewam_prepared/flux2_qwen3_cache_4b_len512_compact
+    qwen_context_len: 512
+    lerobot_v3_index_cache: null
+    episode_index_filter:
+      mode: periodic_task_prefix
+      period: 550
+      keep_first: 50
+      task_indices: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49]
+  val:
+    _target_: gae_wam.datasets.robotwin_full50.RobotwinFull50Dataset
+    dataset_dirs: ${data.train.dataset_dirs}
+    pretrained_norm_stats: ${data.train.pretrained_norm_stats}
+    qwen_text_cache_dir: ${data.train.qwen_text_cache_dir}
+    qwen_context_len: 512
+    lerobot_v3_index_cache: null
+    episode_index_filter: ${data.train.episode_index_filter}
+
+wandb:
+  enabled: false
+  name: robotwin_full50_imagewam_20260907
+tensorboard:
+  enabled: true

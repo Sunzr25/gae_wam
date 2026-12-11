@@ -1,0 +1,38 @@
+{
+  "status": "READY",
+  "source": "initial_state_plus_validated_mujoco_3_3_2_filtered_action_replay",
+  "extraction_passes": 1,
+  "full_dataset_replay_validation": false,
+  "training_started": false,
+  "tasks": 40,
+  "episodes": 1712,
+  "frames": 277713,
+  "units": "metre",
+  "frame": "world",
+  "observation_offsets": [
+    0,
+    16
+  ],
+  "dataset_dirs": [
+    "/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_spatial_no_noops_lerobot",
+    "/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_object_no_noops_lerobot",
+    "/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_goal_no_noops_lerobot",
+    "/data/user/gae_wam/ImageWAM/data/libero_mujoco3.3.2/libero_10_no_noops_lerobot"
+  ],
+  "repair": {
+    "task": "libero_10__03",
+    "cause": "download timeout, not mapping mismatch",
+    "resumed_from_bytes": 1541077672,
+    "source_bytes": 2061429892,
+    "reused_completed_tasks": 39,
+    "replayed_completed_tasks": 0,
+    "result": {
+      "task": "libero_10__03",
+      "episodes": 33,
+      "frames": 13405,
+      "elapsed_seconds": 216.03634643927217,
+      "source_bytes": 2061429892
+    },
+    "previous_failure": "/data/user/mask3dimagewam/maskimagewam/artifacts/libero_gt_displacement_full_20260911_r3/completion_failed_download_20260911.json"
+  }
+}

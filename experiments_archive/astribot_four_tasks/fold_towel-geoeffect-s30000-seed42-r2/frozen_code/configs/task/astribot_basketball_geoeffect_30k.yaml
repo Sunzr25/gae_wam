@@ -1,0 +1,16 @@
+# @package _global_
+defaults:
+  - astribot_basketball_imagewam_30k
+  - override /model: geoeffect_imagewam_flux2_klein_4b
+  - _self_
+
+
+data:
+  train:
+    _target_: gae_wam.datasets.astribot_cached_effect.AstribotCachedEffectDataset
+    teacher_cache_root: ${output_dir}/assets/teacher_candidate_fk_v1
+  val:
+    _target_: gae_wam.datasets.astribot_cached_effect.AstribotCachedEffectDataset
+    teacher_cache_root: ${data.train.teacher_cache_root}
+wandb:
+  name: astribot_basketball_geoeffect_30k_seed42

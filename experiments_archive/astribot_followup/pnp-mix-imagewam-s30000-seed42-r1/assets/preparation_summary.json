@@ -1,0 +1,31 @@
+{
+  "episodes": {
+    "train": 900,
+    "validation": 80
+  },
+  "frames": {
+    "train": 149963,
+    "validation": 12014
+  },
+  "steps_per_epoch": 2344,
+  "prompts": [
+    "put the green lemon in woven basket",
+    "put the yellow lemon in woven basket",
+    "put the cola can in woven basket",
+    "put the sprite can in woven basket",
+    "put the plastic strawberry in woven basket",
+    "put the plastic carrot in woven basket",
+    "put the yellow rubber duck in woven basket",
+    "put the blue rubber duck in woven basket"
+  ],
+  "action_dim": 34,
+  "horizon": 16,
+  "action_fps": 30,
+  "video_size": [
+    288,
+    320
+  ],
+  "mask_used": false,
+  "teacher_used": false,
+  "normalization": "Train-only valid relative action targets; q01/q99"
+}

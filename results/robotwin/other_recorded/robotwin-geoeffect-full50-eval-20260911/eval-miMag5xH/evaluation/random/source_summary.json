@@ -1,0 +1,276 @@
+{
+  "contract": {
+    "checkpoint": "/data/user/mask3dimagewam/runs/robotwin-partial-training-20260909/geoeffect-30k-8gpu-seed42-r1/checkpoints/weights/step_030000.pt",
+    "seed": 42,
+    "eval_num_episodes": 100,
+    "instruction_type": "unseen",
+    "action_horizon": 16,
+    "replan_steps": 16,
+    "num_inference_steps": 10,
+    "robotwin_camera_layout": "compact_288x256",
+    "eval_seed_manifest": null,
+    "eval_seed_manifest_sha256": null,
+    "task_configs": {
+      "random": "demo_randomized"
+    }
+  },
+  "phases": [
+    "random"
+  ],
+  "per_task": [
+    {
+      "task_name": "adjust_bottle",
+      "clean_success_rate": null,
+      "random_success_rate": 0.11
+    },
+    {
+      "task_name": "beat_block_hammer",
+      "clean_success_rate": null,
+      "random_success_rate": 0.13
+    },
+    {
+      "task_name": "blocks_ranking_rgb",
+      "clean_success_rate": null,
+      "random_success_rate": 0.06
+    },
+    {
+      "task_name": "blocks_ranking_size",
+      "clean_success_rate": null,
+      "random_success_rate": 0.01
+    },
+    {
+      "task_name": "click_alarmclock",
+      "clean_success_rate": null,
+      "random_success_rate": 0.31
+    },
+    {
+      "task_name": "click_bell",
+      "clean_success_rate": null,
+      "random_success_rate": 0.3
+    },
+    {
+      "task_name": "dump_bin_bigbin",
+      "clean_success_rate": null,
+      "random_success_rate": 0.7
+    },
+    {
+      "task_name": "grab_roller",
+      "clean_success_rate": null,
+      "random_success_rate": 0.12
+    },
+    {
+      "task_name": "handover_block",
+      "clean_success_rate": null,
+      "random_success_rate": 0.02
+    },
+    {
+      "task_name": "handover_mic",
+      "clean_success_rate": null,
+      "random_success_rate": 0.04
+    },
+    {
+      "task_name": "lift_pot",
+      "clean_success_rate": null,
+      "random_success_rate": 0.0
+    },
+    {
+      "task_name": "move_can_pot",
+      "clean_success_rate": null,
+      "random_success_rate": 0.02
+    },
+    {
+      "task_name": "move_playingcard_away",
+      "clean_success_rate": null,
+      "random_success_rate": 0.06
+    },
+    {
+      "task_name": "move_stapler_pad",
+      "clean_success_rate": null,
+      "random_success_rate": 0.0
+    },
+    {
+      "task_name": "hanging_mug",
+      "clean_success_rate": null,
+      "random_success_rate": 0.01
+    },
+    {
+      "task_name": "open_laptop",
+      "clean_success_rate": null,
+      "random_success_rate": 0.07
+    },
+    {
+      "task_name": "open_microwave",
+      "clean_success_rate": null,
+      "random_success_rate": 0.07
+    },
+    {
+      "task_name": "pick_diverse_bottles",
+      "clean_success_rate": null,
+      "random_success_rate": 0.36
+    },
+    {
+      "task_name": "pick_dual_bottles",
+      "clean_success_rate": null,
+      "random_success_rate": 0.49
+    },
+    {
+      "task_name": "place_a2b_left",
+      "clean_success_rate": null,
+      "random_success_rate": 0.11
+    },
+    {
+      "task_name": "place_a2b_right",
+      "clean_success_rate": null,
+      "random_success_rate": 0.03
+    },
+    {
+      "task_name": "place_bread_basket",
+      "clean_success_rate": null,
+      "random_success_rate": 0.19
+    },
+    {
+      "task_name": "place_bread_skillet",
+      "clean_success_rate": null,
+      "random_success_rate": 0.08
+    },
+    {
+      "task_name": "place_can_basket",
+      "clean_success_rate": null,
+      "random_success_rate": 0.1
+    },
+    {
+      "task_name": "place_cans_plasticbox",
+      "clean_success_rate": null,
+      "random_success_rate": 0.05
+    },
+    {
+      "task_name": "place_container_plate",
+      "clean_success_rate": null,
+      "random_success_rate": 0.36
+    },
+    {
+      "task_name": "place_dual_shoes",
+      "clean_success_rate": null,
+      "random_success_rate": 0.1
+    },
+    {
+      "task_name": "place_empty_cup",
+      "clean_success_rate": null,
+      "random_success_rate": 0.03
+    },
+    {
+      "task_name": "place_fan",
+      "clean_success_rate": null,
+      "random_success_rate": 0.0
+    },
+    {
+      "task_name": "place_burger_fries",
+      "clean_success_rate": null,
+      "random_success_rate": 0.04
+    },
+    {
+      "task_name": "place_mouse_pad",
+      "clean_success_rate": null,
+      "random_success_rate": 0.01
+    },
+    {
+      "task_name": "place_object_basket",
+      "clean_success_rate": null,
+      "random_success_rate": 0.16
+    },
+    {
+      "task_name": "place_object_scale",
+      "clean_success_rate": null,
+      "random_success_rate": 0.11
+    },
+    {
+      "task_name": "place_object_stand",
+      "clean_success_rate": null,
+      "random_success_rate": 0.36
+    },
+    {
+      "task_name": "place_phone_stand",
+      "clean_success_rate": null,
+      "random_success_rate": 0.02
+    },
+    {
+      "task_name": "move_pillbottle_pad",
+      "clean_success_rate": null,
+      "random_success_rate": 0.04
+    },
+    {
+      "task_name": "place_shoe",
+      "clean_success_rate": null,
+      "random_success_rate": 0.13
+    },
+    {
+      "task_name": "press_stapler",
+      "clean_success_rate": null,
+      "random_success_rate": 0.21
+    },
+    {
+      "task_name": "put_bottles_dustbin",
+      "clean_success_rate": null,
+      "random_success_rate": 0.45
+    },
+    {
+      "task_name": "put_object_cabinet",
+      "clean_success_rate": null,
+      "random_success_rate": 0.01
+    },
+    {
+      "task_name": "rotate_qrcode",
+      "clean_success_rate": null,
+      "random_success_rate": 0.01
+    },
+    {
+      "task_name": "scan_object",
+      "clean_success_rate": null,
+      "random_success_rate": 0.22
+    },
+    {
+      "task_name": "shake_bottle",
+      "clean_success_rate": null,
+      "random_success_rate": 0.78
+    },
+    {
+      "task_name": "shake_bottle_horizontally",
+      "clean_success_rate": null,
+      "random_success_rate": 0.74
+    },
+    {
+      "task_name": "stack_blocks_three",
+      "clean_success_rate": null,
+      "random_success_rate": 0.02
+    },
+    {
+      "task_name": "stack_blocks_two",
+      "clean_success_rate": null,
+      "random_success_rate": 0.1
+    },
+    {
+      "task_name": "stack_bowls_three",
+      "clean_success_rate": null,
+      "random_success_rate": 0.13
+    },
+    {
+      "task_name": "stack_bowls_two",
+      "clean_success_rate": null,
+      "random_success_rate": 0.28
+    },
+    {
+      "task_name": "stamp_seal",
+      "clean_success_rate": null,
+      "random_success_rate": 0.05
+    },
+    {
+      "task_name": "turn_switch",
+      "clean_success_rate": null,
+      "random_success_rate": 0.05
+    }
+  ],
+  "overall": {
+    "clean_mean_success_rate": null,
+    "random_mean_success_rate": 0.15699999999999995
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "main_result_groups": 36,
+  "main_rollouts": 198540,
+  "raw_task_result_files": 181260,
+  "rerun_rollouts_separate": 1000,
+  "all_marginals_and_subgroups_reconciled": true,
+  "policy_inference_protocol_identical": true,
+  "historical_evaluator_versions_fully_identical": false,
+  "constructor_repair_disclosed": true,
+  "no_new_rollouts": true,
+  "no_model_inference": true,
+  "no_training": true
+}

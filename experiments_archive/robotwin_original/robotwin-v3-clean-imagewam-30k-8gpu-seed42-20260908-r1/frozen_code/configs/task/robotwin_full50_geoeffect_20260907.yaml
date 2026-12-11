@@ -1,0 +1,23 @@
+# @package _global_
+
+defaults:
+  - robotwin_full50_imagewam_20260907
+  - override /data: robotwin_target3d_clean
+  - override /model: geoeffect_imagewam_flux2_klein_4b
+  - _self_
+
+output_dir: /data/user/mask3dimagewam/runs/robotwin-full50-foundation-e5-seed42-20260907-r1/geoeffect
+geometric_effect_learning_rate: 1.0e-4
+model:
+  mask_enabled: false
+data:
+  train:
+    processor:
+      mask_sidecar_dir: /data/user/gae_wam/ImageWAM/data/robotwin2.0/imagewam_prepared/robotwin_target_masks_geoeffect_full50_clean_v1
+      geometry_sidecar_dir: /data/user/gae_wam/ImageWAM/data/robotwin2.0/imagewam_prepared/robotwin_target_geometry_geoeffect_full50_clean_v1
+  val:
+    processor:
+      mask_sidecar_dir: ${data.train.processor.mask_sidecar_dir}
+      geometry_sidecar_dir: ${data.train.processor.geometry_sidecar_dir}
+wandb:
+  name: robotwin_full50_geoeffect_20260907

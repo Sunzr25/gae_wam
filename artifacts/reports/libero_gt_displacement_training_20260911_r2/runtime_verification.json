@@ -1,0 +1,35 @@
+{
+  "observed_at_utc": "2026-09-11T12:53:55Z",
+  "queue_task_id": "20260911T124530064779Z__libero-gt-eval-index-fixed-34720-r2-20260911__46ab",
+  "worker": "GM302-6",
+  "visible_gpus": 8,
+  "queue_state": "running",
+  "run": "/data/user/gae_wam/ImageWAM/runs/libero-geoeffect-gt-displacement-e10-lw0p02-seed42-r2",
+  "cpu_tests_passed": 44,
+  "first_validation": {
+    "step": 100,
+    "time_utc": "2026-09-11T12:53:06Z",
+    "samples": 64,
+    "val_loss": 0.5660,
+    "infer_psnr": 15.2689,
+    "infer_ssim": 0.6914,
+    "action_l2": 0.1477,
+    "action_l1": 0.2646
+  },
+  "post_validation_training": {
+    "step": 120,
+    "total_steps": 34720,
+    "time_utc": "2026-09-11T12:53:53Z",
+    "loss": 0.4654,
+    "loss_action": 0.2898,
+    "loss_video": 0.1711,
+    "loss_geometric_effect": 0.0044,
+    "grad_norm": 6.1482,
+    "rank_mean_step_compute_seconds": 2.372
+  },
+  "validation_disabled": false,
+  "old_failed_run_preserved": true,
+  "gt_reexported": false,
+  "other_tasks_modified_or_stopped": false,
+  "new_policy_rollouts_started": false
+}

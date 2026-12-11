@@ -1,0 +1,66 @@
+defaults:
+  - imagewam_flux2_klein_4b_base
+  - _self_
+
+
+mask_enabled: false
+qwen_context_len: 512
+
+target_module:
+  enabled: true
+  mode: target_3d
+  freeze_video_backbone: true
+  num_tokens: 8
+  token_dim: 256
+  num_refine_layers: 2
+  samples_per_view: 4
+  max_views: 3
+  view_layout: auto
+  robotwin_layout: robotwin
+  view_feature_size: [14, 14]
+  workspace_center: [0.0, 0.0, 0.5]
+  fallback_depth: 0.7
+
+
+  min_update_range: 0.005
+  max_update_range: 0.04
+  total_trust_radius: 0.03
+  fallback_kv_confidence: 0.25
+  trust_boundary_kv_confidence: 0.50
+
+
+  temporal_reference_mode: fuse
+  temporal_previous_max_weight: 0.35
+  temporal_reprojection_temperature: 0.25
+
+
+  temporal_state_augmentation_prob: 0.50
+  temporal_state_noise_std: 0.015
+  temporal_state_noise_max: 0.04
+  predict_future_tokens: true
+  mask_projection_aux: true
+  mask_projection_size: [16, 16]
+  camera_dropout: 0.3
+  initial_mask_dropout: 0.5
+  pseudo_depth_dropout: 0.2
+  uncertainty_temperature: 1.0
+  repulsion_distance: 0.1
+  mask_distance_size: [32, 32]
+  mask_foreground_threshold: 0.01
+  cross_view_mask_radius: 0.20
+  loss_weights:
+    current_mask_projection: 0.20
+    future_mask_projection: 0.20
+    cross_view_consistency: 0.10
+    current_reference_to_mask: 0.20
+    future_reference_to_mask: 0.10
+    current_reference_frustum: 0.10
+    future_reference_frustum: 0.05
+    pseudo_depth_prior: 0.05
+    token_repulsion: 0.01
+    reference_regularization: 0.05
+    uncertainty_calibration: 0.01
+
+loss:
+  lambda_video: 0.5
+  lambda_action: 1.0

@@ -1,0 +1,43 @@
+defaults:
+  - target3d_v51_residual_imagewam_flux2_klein_4b
+  - _self_
+
+target_module:
+
+
+  target_action_conditional_minus_null_enabled: true
+  target_action_geometry_contrast_enabled: true
+  target_action_require_triangulated_reference: true
+  target_action_residual_math_version: fp32_delta_v2
+  target_action_detach_target_condition: true
+
+
+  target_action_global_masked_mean_enabled: true
+  target_geometry_global_masked_mean_enabled: true
+  joint_stream_global_masked_mean_enabled: true
+
+
+  refinement_input_normalization_enabled: true
+  teacher_visual_hull_multi_point_enabled: true
+
+
+  total_trust_radius: 0.05
+
+
+  loss_weights:
+    teacher_reference_set_matching: 0.01
+
+
+  target_action_supervision_scope: geometry_valid
+  target_action_shuffled_objective: fallback
+  target_action_low_bypass_weight: 0.0
+  target_action_invalid_bypass_weight: 0.0
+
+
+  target_action_counterfactual_decomposition_enabled: true
+  target_action_local_reference_probe_enabled: true
+
+
+  target_action_utility_enabled: false
+  target_action_utility_weight: 0.0
+  target_action_utility_runtime_gate_enabled: false

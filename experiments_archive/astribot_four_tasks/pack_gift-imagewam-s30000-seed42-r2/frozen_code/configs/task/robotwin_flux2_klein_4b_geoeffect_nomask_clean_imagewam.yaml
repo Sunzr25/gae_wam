@@ -1,0 +1,21 @@
+# @package _global_
+
+
+defaults:
+  - robotwin_flux2_klein_4b_matched_clean_imagewam
+  - override /data: robotwin_target3d_clean
+  - override /model: geoeffect_imagewam_flux2_klein_4b
+  - _self_
+
+geometric_effect_learning_rate: 1.0e-4
+
+model:
+  proprio_dim: ${data.train.processor.proprio_output_dim}
+
+wandb:
+  enabled: false
+  project: geoeffect-imagewam
+  name: robotwin_flux2_klein_4b_geoeffect_nomask_clean
+
+tensorboard:
+  enabled: false

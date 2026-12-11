@@ -1,0 +1,62 @@
+{
+  "format": "robotwin_geoeffect_checkpoint_sweep_v1",
+  "status": "preregistered_before_first_run",
+  "created_utc": "2026-08-18T03:50:00Z",
+  "purpose": "Diagnose whether continued five-task GeoEffect post-training preserves held-out endpoint editing quality before spending more compute on matched long baselines.",
+  "interpretation": "This is a validation diagnostic, not a closed-loop policy comparison and not a checkpoint-selection result by itself.",
+  "source_run": {
+    "id": "robotwin-geoeffect-threeway-s30000-seed42-r1",
+    "arm": "geoeffect_imagewam",
+    "initialization": "released RoboTwin FLUX.2 Klein 4B ImageWAM checkpoint",
+    "paused_training_step": 22950,
+    "last_complete_state_step": 22500
+  },
+  "checkpoints": [2500, 5000, 7500, 10000, 12500, 15000, 17500, 20000, 22500],
+  "dataset": {
+    "variant": "five-task clean post-training subset",
+    "task_indices": [0, 1, 8, 17, 41],
+    "task_names": [
+      "adjust_bottle",
+      "beat_block_hammer",
+      "handover_block",
+      "open_microwave",
+      "scan_object"
+    ],
+    "episodes": 250,
+    "frames": 59750,
+    "val_split_level": "episode",
+    "val_set_proportion": 0.1
+  },
+  "endpoint_evaluation": {
+    "geometry_eligible_samples": 128,
+    "selection_seed": 42,
+    "num_inference_steps": 10,
+    "mask_provider": "none",
+    "calibrated_geometry": "required",
+    "require_identical_heldout_indices": true,
+    "required_metrics": [
+      "rgb_psnr",
+      "rgb_ssim",
+      "target_mask_region_rgb_mae",
+      "target_mask_region_rgb_rmse",
+      "background_rgb_mae",
+      "background_rgb_rmse",
+      "cross_view_residual_disagreement_l1",
+      "pred_minus_gt_cross_view_rgb_l1",
+      "future_mask_dice",
+      "future_mask_iou"
+    ]
+  },
+  "guardrails": {
+    "do_not_use_closed_loop_test_success_for_checkpoint_selection": true,
+    "do_not_compare_unmatched_training_steps_across_methods": true,
+    "do_not_call_endpoint_improvement_a_policy_improvement": true,
+    "resume_to_30000_only_after_validation_gate": true
+  },
+  "next_required_evidence": [
+    "deterministic held-out action and joint-loss sweep",
+    "matched ImageWAM and Mask-ImageWAM checkpoints at any selected long step",
+    "frozen-seed paired closed-loop evaluation",
+    "off-subset forgetting evaluation"
+  ]
+}

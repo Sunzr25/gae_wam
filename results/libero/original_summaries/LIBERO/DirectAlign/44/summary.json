@@ -1,0 +1,322 @@
+{
+    "run_id": "libero-fourway-eval-seed44-full40-t0-24-r1-directalign",
+    "ckpt": "/data/user/gae_wam/ImageWAM/runs/libero-geoeffect-direct-paper-matched-e10-lw0p02-seed42-r1/checkpoints/weights/step_034720.pt",
+    "config": "libero_flux2_klein_4b_base_imagewam",
+    "suite_stats": {
+        "libero_spatial": {
+            "total_tasks": 10,
+            "total_trials": 250,
+            "total_successes": 244,
+            "total_time": 8975.603244781494,
+            "max_time": 1134.9559440612793
+        },
+        "libero_object": {
+            "total_tasks": 10,
+            "total_trials": 250,
+            "total_successes": 248,
+            "total_time": 6742.333828687668,
+            "max_time": 750.6199645996094
+        },
+        "libero_goal": {
+            "total_tasks": 10,
+            "total_trials": 250,
+            "total_successes": 242,
+            "total_time": 8388.94602060318,
+            "max_time": 1292.16801571846
+        },
+        "libero_10": {
+            "total_tasks": 10,
+            "total_trials": 250,
+            "total_successes": 237,
+            "total_time": 12971.113003015518,
+            "max_time": 2477.933696746826
+        }
+    },
+    "task_results": {
+        "libero_spatial_6": {
+            "success_rate": 100.0,
+            "duration": 863.734099149704,
+            "total_episodes": 25,
+            "successes": 25,
+            "task_description": "pick up the black bowl next to the cookie box and place it on the plate"
+        },
+        "libero_spatial_0": {
+            "success_rate": 100.0,
+            "duration": 696.9173047542572,
+            "total_episodes": 25,
+            "successes": 25,
+            "task_description": "pick up the black bowl between the plate and the ramekin and place it on the plate"
+        },
+        "libero_spatial_1": {
+            "success_rate": 100.0,
+            "duration": 887.6181795597076,
+            "total_episodes": 25,
+            "successes": 25,
+            "task_description": "pick up the black bowl next to the ramekin and place it on the plate"
+        },
+        "libero_spatial_5": {
+            "success_rate": 100.0,
+            "duration": 937.5869150161743,
+            "total_episodes": 25,
+            "successes": 25,
+            "task_description": "pick up the black bowl on the ramekin and place it on the plate"
+        },
+        "libero_spatial_4": {
+            "success_rate": 92.0,
+            "duration": 1134.9559440612793,
+            "total_episodes": 25,
+            "successes": 23,
+            "task_description": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate"
+        },
+        "libero_spatial_9": {
+            "success_rate": 96.0,
+            "duration": 1013.4134759902954,
+            "total_episodes": 25,
+            "successes": 24,
+            "task_description": "pick up the black bowl on the wooden cabinet and place it on the plate"
+        },
+        "libero_spatial_3": {
+            "success_rate": 100.0,
+            "duration": 738.3268237113953,
+            "total_episodes": 25,
+            "successes": 25,
+            "task_description": "pick up the black bowl on the cookie box and place it on the plate"
+        },
+        "libero_spatial_2": {
+            "success_rate": 100.0,
+            "duration": 802.7109997272491,
+            "total_episodes": 25,
+            "successes": 25,
+            "task_description": "pick up the black bowl from table center and place it on the plate"
+        },
+        "libero_spatial_8": {
+            "success_rate": 100.0,
+            "duration": 784.7271423339844,
+            "total_episodes": 25,
+            "successes": 25,
+            "task_description": "pick up the black bowl next to the plate and place it on the plate"
+        },
+        "libero_spatial_7": {
+            "success_rate": 88.0,
+            "duration": 1115.6123604774475,
+            "total_episodes": 25,
+            "successes": 22,
+            "task_description": "pick up the black bowl on the stove and place it on the plate"
+        },
+        "libero_object_0": {
+            "success_rate": 100.0,
+            "duration": 717.2292850017548,
+            "total_episodes": 25,
+            "successes": 25,
+            "task_description": "pick up the alphabet soup and place it in the basket"
+        },
+        "libero_object_2": {
+            "success_rate": 100.0,
+            "duration": 617.2916989326477,
+            "total_episodes": 25,
+            "successes": 25,
+            "task_description": "pick up the salad dressing and place it in the basket"
+        },
+        "libero_object_6": {
+            "success_rate": 96.0,
+            "duration": 750.6199645996094,
+            "total_episodes": 25,
+            "successes": 24,
+            "task_description": "pick up the butter and place it in the basket"
+        },
+        "libero_object_3": {
+            "success_rate": 96.0,
+            "duration": 707.0394446849823,
+            "total_episodes": 25,
+            "successes": 24,
+            "task_description": "pick up the bbq sauce and place it in the basket"
+        },
+        "libero_object_7": {
+            "success_rate": 100.0,
+            "duration": 647.9432106018066,
+            "total_episodes": 25,
+            "successes": 25,
+            "task_description": "pick up the milk and place it in the basket"
+        },
+        "libero_object_9": {
+            "success_rate": 100.0,
+            "duration": 616.482693195343,
+            "total_episodes": 25,
+            "successes": 25,
+            "task_description": "pick up the orange juice and place it in the basket"
+        },
+        "libero_object_8": {
+            "success_rate": 100.0,
+            "duration": 676.6327052116394,
+            "total_episodes": 25,
+            "successes": 25,
+            "task_description": "pick up the chocolate pudding and place it in the basket"
+        },
+        "libero_object_1": {
+            "success_rate": 100.0,
+            "duration": 653.258688211441,
+            "total_episodes": 25,
+            "successes": 25,
+            "task_description": "pick up the cream cheese and place it in the basket"
+        },
+        "libero_object_4": {
+            "success_rate": 100.0,
+            "duration": 698.1845917701721,
+            "total_episodes": 25,
+            "successes": 25,
+            "task_description": "pick up the ketchup and place it in the basket"
+        },
+        "libero_object_5": {
+            "success_rate": 100.0,
+            "duration": 657.6515464782715,
+            "total_episodes": 25,
+            "successes": 25,
+            "task_description": "pick up the tomato sauce and place it in the basket"
+        },
+        "libero_goal_1": {
+            "success_rate": 96.0,
+            "duration": 736.6602530479431,
+            "total_episodes": 25,
+            "successes": 24,
+            "task_description": "put the bowl on the stove"
+        },
+        "libero_goal_9": {
+            "success_rate": 92.0,
+            "duration": 1028.2616648674011,
+            "total_episodes": 25,
+            "successes": 23,
+            "task_description": "put the wine bottle on the rack"
+        },
+        "libero_goal_2": {
+            "success_rate": 92.0,
+            "duration": 832.0908246040344,
+            "total_episodes": 25,
+            "successes": 23,
+            "task_description": "put the wine bottle on top of the cabinet"
+        },
+        "libero_goal_5": {
+            "success_rate": 96.0,
+            "duration": 923.2154223918915,
+            "total_episodes": 25,
+            "successes": 24,
+            "task_description": "push the plate to the front of the stove"
+        },
+        "libero_goal_0": {
+            "success_rate": 100.0,
+            "duration": 853.5724363327026,
+            "total_episodes": 25,
+            "successes": 25,
+            "task_description": "open the middle drawer of the cabinet"
+        },
+        "libero_goal_7": {
+            "success_rate": 100.0,
+            "duration": 593.4463517665863,
+            "total_episodes": 25,
+            "successes": 25,
+            "task_description": "turn on the stove"
+        },
+        "libero_goal_4": {
+            "success_rate": 96.0,
+            "duration": 750.3241221904755,
+            "total_episodes": 25,
+            "successes": 24,
+            "task_description": "put the bowl on top of the cabinet"
+        },
+        "libero_goal_3": {
+            "success_rate": 96.0,
+            "duration": 1292.16801571846,
+            "total_episodes": 25,
+            "successes": 24,
+            "task_description": "open the top drawer and put the bowl inside"
+        },
+        "libero_goal_6": {
+            "success_rate": 100.0,
+            "duration": 700.4738142490387,
+            "total_episodes": 25,
+            "successes": 25,
+            "task_description": "put the cream cheese in the bowl"
+        },
+        "libero_goal_8": {
+            "success_rate": 100.0,
+            "duration": 678.7331154346466,
+            "total_episodes": 25,
+            "successes": 25,
+            "task_description": "put the bowl on the plate"
+        },
+        "libero_10_3": {
+            "success_rate": 80.0,
+            "duration": 1434.9615738391876,
+            "total_episodes": 25,
+            "successes": 20,
+            "task_description": "put the black bowl in the bottom drawer of the cabinet and close it"
+        },
+        "libero_10_7": {
+            "success_rate": 100.0,
+            "duration": 1138.1631195545197,
+            "total_episodes": 25,
+            "successes": 25,
+            "task_description": "put both the alphabet soup and the cream cheese box in the basket"
+        },
+        "libero_10_1": {
+            "success_rate": 100.0,
+            "duration": 1247.041294336319,
+            "total_episodes": 25,
+            "successes": 25,
+            "task_description": "put both the cream cheese box and the butter in the basket"
+        },
+        "libero_10_2": {
+            "success_rate": 100.0,
+            "duration": 1571.7399950027466,
+            "total_episodes": 25,
+            "successes": 25,
+            "task_description": "turn on the stove and put the moka pot on it"
+        },
+        "libero_10_8": {
+            "success_rate": 88.0,
+            "duration": 2477.933696746826,
+            "total_episodes": 25,
+            "successes": 22,
+            "task_description": "put both moka pots on the stove"
+        },
+        "libero_10_9": {
+            "success_rate": 92.0,
+            "duration": 1181.1565129756927,
+            "total_episodes": 25,
+            "successes": 23,
+            "task_description": "put the yellow and white mug in the microwave and close it"
+        },
+        "libero_10_5": {
+            "success_rate": 100.0,
+            "duration": 730.2852566242218,
+            "total_episodes": 25,
+            "successes": 25,
+            "task_description": "pick up the book and place it in the back compartment of the caddy"
+        },
+        "libero_10_4": {
+            "success_rate": 100.0,
+            "duration": 792.7010307312012,
+            "total_episodes": 25,
+            "successes": 25,
+            "task_description": "put the white mug on the left plate and put the yellow and white mug on the right plate"
+        },
+        "libero_10_6": {
+            "success_rate": 88.0,
+            "duration": 1058.7048435211182,
+            "total_episodes": 25,
+            "successes": 22,
+            "task_description": "put the white mug on the plate and put the chocolate pudding to the right of the plate"
+        },
+        "libero_10_0": {
+            "success_rate": 100.0,
+            "duration": 1338.4256796836853,
+            "total_episodes": 25,
+            "successes": 25,
+            "task_description": "put both the alphabet soup and the tomato sauce in the basket"
+        }
+    },
+    "overall": {
+        "average_success_rate": 97.10000000000001,
+        "total_time": 37077.99609708786,
+        "average_task_time": 926.9499024271965
+    }
+}

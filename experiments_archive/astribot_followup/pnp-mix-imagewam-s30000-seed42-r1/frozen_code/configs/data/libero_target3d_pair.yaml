@@ -1,0 +1,9 @@
+defaults:
+  - libero_mask_pair
+  - _self_
+
+train:
+  processor:
+    geometry_sidecar_dir: ???
+    geometry_required: true
+

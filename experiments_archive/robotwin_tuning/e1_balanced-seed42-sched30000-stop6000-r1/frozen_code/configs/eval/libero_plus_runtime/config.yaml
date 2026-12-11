@@ -1,0 +1,5 @@
+assets: /data/user/mask3dimagewam/maskimagewam/third_party/LIBERO-plus/libero/libero/assets
+bddl_files: /data/user/mask3dimagewam/maskimagewam/third_party/LIBERO-plus/libero/libero/bddl_files
+benchmark_root: /data/user/mask3dimagewam/maskimagewam/third_party/LIBERO-plus/libero/libero
+datasets: /data/user/mask3dimagewam/maskimagewam/third_party/LIBERO-plus/libero/datasets
+init_states: /data/user/mask3dimagewam/maskimagewam/third_party/LIBERO-plus/libero/libero/init_files

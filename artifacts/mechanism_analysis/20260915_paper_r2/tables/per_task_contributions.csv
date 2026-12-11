@@ -1,0 +1,1201 @@
+benchmark,control,scope,suite,original_task_id,original_task_name,N,M_success,C_success,net_success,n10,n01,task_delta_pp
+LIBERO-Plus,Grounding-only,overall,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,424,381,390,-9,5,14,-2.1226415094339623
+LIBERO-Plus,Grounding-only,overall,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,420,367,358,9,25,16,2.142857142857143
+LIBERO-Plus,Grounding-only,overall,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,562,512,476,36,52,16,6.405693950177936
+LIBERO-Plus,Grounding-only,overall,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,608,486,471,15,51,36,2.4671052631578947
+LIBERO-Plus,Grounding-only,overall,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,574,375,409,-34,21,55,-5.923344947735192
+LIBERO-Plus,Grounding-only,overall,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,474,410,404,6,23,17,1.2658227848101267
+LIBERO-Plus,Grounding-only,overall,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,566,415,394,21,67,46,3.7102473498233217
+LIBERO-Plus,Grounding-only,overall,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,388,298,292,6,19,13,1.5463917525773196
+LIBERO-Plus,Grounding-only,overall,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,466,238,238,0,63,63,0.0
+LIBERO-Plus,Grounding-only,overall,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,556,408,451,-43,22,65,-7.733812949640288
+LIBERO-Plus,Grounding-only,overall,libero_goal,0,open_the_middle_drawer_of_the_cabinet,536,370,389,-19,23,42,-3.544776119402985
+LIBERO-Plus,Grounding-only,overall,libero_goal,1,put_the_bowl_on_the_stove,312,234,233,1,22,21,0.32051282051282054
+LIBERO-Plus,Grounding-only,overall,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,540,442,435,7,33,26,1.2962962962962963
+LIBERO-Plus,Grounding-only,overall,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,648,467,400,67,90,23,10.339506172839506
+LIBERO-Plus,Grounding-only,overall,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,486,384,365,19,54,35,3.909465020576132
+LIBERO-Plus,Grounding-only,overall,libero_goal,5,push_the_plate_to_the_front_of_the_stove,540,375,343,32,58,26,5.925925925925926
+LIBERO-Plus,Grounding-only,overall,libero_goal,6,put_the_cream_cheese_in_the_bowl,582,460,411,49,55,6,8.419243986254296
+LIBERO-Plus,Grounding-only,overall,libero_goal,7,turn_on_the_stove,464,389,376,13,13,0,2.8017241379310347
+LIBERO-Plus,Grounding-only,overall,libero_goal,8,put_the_bowl_on_the_plate,470,379,384,-5,21,26,-1.0638297872340425
+LIBERO-Plus,Grounding-only,overall,libero_goal,9,put_the_wine_bottle_on_the_rack,604,476,493,-17,18,35,-2.814569536423841
+LIBERO-Plus,Grounding-only,overall,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,484,406,411,-5,4,9,-1.0330578512396693
+LIBERO-Plus,Grounding-only,overall,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,346,315,315,0,3,3,0.0
+LIBERO-Plus,Grounding-only,overall,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,528,477,480,-3,7,10,-0.5681818181818182
+LIBERO-Plus,Grounding-only,overall,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,584,497,512,-15,22,37,-2.5684931506849313
+LIBERO-Plus,Grounding-only,overall,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,428,285,289,-4,9,13,-0.9345794392523364
+LIBERO-Plus,Grounding-only,overall,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,502,443,453,-10,15,25,-1.9920318725099602
+LIBERO-Plus,Grounding-only,overall,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,546,445,476,-31,6,37,-5.677655677655678
+LIBERO-Plus,Grounding-only,overall,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,544,429,446,-17,19,36,-3.125
+LIBERO-Plus,Grounding-only,overall,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,514,409,448,-39,4,43,-7.587548638132295
+LIBERO-Plus,Grounding-only,overall,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,560,498,503,-5,11,16,-0.8928571428571429
+LIBERO-Plus,Grounding-only,overall,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,462,434,421,13,20,7,2.813852813852814
+LIBERO-Plus,Grounding-only,overall,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,396,321,316,5,20,15,1.2626262626262625
+LIBERO-Plus,Grounding-only,overall,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,534,499,472,27,42,15,5.056179775280899
+LIBERO-Plus,Grounding-only,overall,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,492,469,457,12,24,12,2.4390243902439024
+LIBERO-Plus,Grounding-only,overall,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,560,468,418,50,81,31,8.928571428571429
+LIBERO-Plus,Grounding-only,overall,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,512,383,396,-13,65,78,-2.5390625
+LIBERO-Plus,Grounding-only,overall,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,464,432,415,17,26,9,3.663793103448276
+LIBERO-Plus,Grounding-only,overall,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,538,491,490,1,24,23,0.18587360594795538
+LIBERO-Plus,Grounding-only,overall,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,360,338,335,3,15,12,0.8333333333333334
+LIBERO-Plus,Grounding-only,overall,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,486,403,417,-14,23,37,-2.880658436213992
+LIBERO-Plus,Grounding-only,Background Textures,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,26,26,26,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Background Textures,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,70,70,70,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Background Textures,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,66,60,62,-2,3,5,-3.0303030303030303
+LIBERO-Plus,Grounding-only,Background Textures,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,90,46,59,-13,9,22,-14.444444444444445
+LIBERO-Plus,Grounding-only,Background Textures,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,88,49,54,-5,11,16,-5.681818181818182
+LIBERO-Plus,Grounding-only,Background Textures,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,26,24,26,-2,0,2,-7.6923076923076925
+LIBERO-Plus,Grounding-only,Background Textures,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,78,53,50,3,15,12,3.8461538461538463
+LIBERO-Plus,Grounding-only,Background Textures,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,16,16,16,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Background Textures,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,62,5,14,-9,2,11,-14.516129032258064
+LIBERO-Plus,Grounding-only,Background Textures,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,56,18,31,-13,6,19,-23.214285714285715
+LIBERO-Plus,Grounding-only,Background Textures,libero_goal,0,open_the_middle_drawer_of_the_cabinet,60,55,53,2,7,5,3.3333333333333335
+LIBERO-Plus,Grounding-only,Background Textures,libero_goal,1,put_the_bowl_on_the_stove,12,10,7,3,5,2,25.0
+LIBERO-Plus,Grounding-only,Background Textures,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,82,82,82,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Background Textures,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,90,90,65,25,25,0,27.77777777777778
+LIBERO-Plus,Grounding-only,Background Textures,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,26,23,25,-2,1,3,-7.6923076923076925
+LIBERO-Plus,Grounding-only,Background Textures,libero_goal,5,push_the_plate_to_the_front_of_the_stove,54,45,38,7,14,7,12.962962962962964
+LIBERO-Plus,Grounding-only,Background Textures,libero_goal,6,put_the_cream_cheese_in_the_bowl,64,45,27,18,22,4,28.125
+LIBERO-Plus,Grounding-only,Background Textures,libero_goal,7,turn_on_the_stove,22,22,21,1,1,0,4.545454545454546
+LIBERO-Plus,Grounding-only,Background Textures,libero_goal,8,put_the_bowl_on_the_plate,60,55,56,-1,3,4,-1.6666666666666667
+LIBERO-Plus,Grounding-only,Background Textures,libero_goal,9,put_the_wine_bottle_on_the_rack,92,90,92,-2,0,2,-2.1739130434782608
+LIBERO-Plus,Grounding-only,Background Textures,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,64,63,64,-1,0,1,-1.5625
+LIBERO-Plus,Grounding-only,Background Textures,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,10,10,10,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Background Textures,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,50,50,50,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Background Textures,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,94,91,86,5,8,3,5.319148936170213
+LIBERO-Plus,Grounding-only,Background Textures,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,22,20,20,0,1,1,0.0
+LIBERO-Plus,Grounding-only,Background Textures,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,26,26,26,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Background Textures,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,42,42,42,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Background Textures,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,64,64,51,13,13,0,20.3125
+LIBERO-Plus,Grounding-only,Background Textures,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,44,44,44,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Background Textures,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,80,78,77,1,2,1,1.25
+LIBERO-Plus,Grounding-only,Background Textures,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,58,58,57,1,1,0,1.7241379310344827
+LIBERO-Plus,Grounding-only,Background Textures,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,20,19,18,1,2,1,5.0
+LIBERO-Plus,Grounding-only,Background Textures,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,92,90,90,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Background Textures,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,62,61,61,0,1,1,0.0
+LIBERO-Plus,Grounding-only,Background Textures,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,52,52,49,3,3,0,5.769230769230769
+LIBERO-Plus,Grounding-only,Background Textures,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,70,29,60,-31,4,35,-44.285714285714285
+LIBERO-Plus,Grounding-only,Background Textures,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,40,39,36,3,4,1,7.5
+LIBERO-Plus,Grounding-only,Background Textures,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,82,82,81,1,1,0,1.2195121951219512
+LIBERO-Plus,Grounding-only,Background Textures,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,12,12,11,1,1,0,8.333333333333334
+LIBERO-Plus,Grounding-only,Background Textures,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,28,27,28,-1,0,1,-3.5714285714285716
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,40,40,39,1,1,0,2.5
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,64,64,47,17,17,0,26.5625
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,94,86,64,22,23,1,23.404255319148938
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,96,72,57,15,18,3,15.625
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,94,40,35,5,7,2,5.319148936170213
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,92,56,53,3,9,6,3.260869565217391
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,92,41,30,11,14,3,11.956521739130435
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,100,62,57,5,13,8,5.0
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,86,17,22,-5,8,13,-5.813953488372093
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,80,43,58,-15,3,18,-18.75
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_goal,0,open_the_middle_drawer_of_the_cabinet,42,35,38,-3,3,6,-7.142857142857143
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_goal,1,put_the_bowl_on_the_stove,64,61,64,-3,0,3,-4.6875
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,80,76,72,4,8,4,5.0
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,96,36,35,1,9,8,1.0416666666666667
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,100,90,66,24,30,6,24.0
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_goal,5,push_the_plate_to_the_front_of_the_stove,98,36,16,20,20,0,20.408163265306122
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_goal,6,put_the_cream_cheese_in_the_bowl,98,96,74,22,22,0,22.448979591836736
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_goal,7,turn_on_the_stove,92,92,92,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_goal,8,put_the_bowl_on_the_plate,62,59,60,-1,2,3,-1.6129032258064515
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_goal,9,put_the_wine_bottle_on_the_rack,84,78,76,2,7,5,2.380952380952381
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,42,42,42,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,40,40,40,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,94,94,94,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,94,90,92,-2,2,4,-2.127659574468085
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,94,44,44,0,4,4,0.0
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,100,88,96,-8,4,12,-8.0
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,98,97,92,5,5,0,5.1020408163265305
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,96,93,95,-2,1,3,-2.0833333333333335
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,82,81,82,-1,0,1,-1.2195121951219512
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,52,52,52,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,12,12,12,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,74,70,70,0,4,4,0.0
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,70,62,46,16,18,2,22.857142857142858
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,98,94,75,19,21,2,19.387755102040817
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,96,69,84,-15,10,25,-15.625
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,92,68,48,20,33,13,21.73913043478261
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,84,84,80,4,4,0,4.761904761904762
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,86,79,84,-5,1,6,-5.813953488372093
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,66,63,65,-2,1,3,-3.0303030303030303
+LIBERO-Plus,Grounding-only,Camera Viewpoints,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,74,54,72,-18,2,20,-24.324324324324323
+LIBERO-Plus,Grounding-only,Language Instructions,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,90,89,90,-1,0,1,-1.1111111111111112
+LIBERO-Plus,Grounding-only,Language Instructions,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,42,37,42,-5,0,5,-11.904761904761905
+LIBERO-Plus,Grounding-only,Language Instructions,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,82,82,82,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Language Instructions,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,94,94,94,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Language Instructions,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,84,84,84,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Language Instructions,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,56,56,56,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Language Instructions,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,92,84,81,3,11,8,3.260869565217391
+LIBERO-Plus,Grounding-only,Language Instructions,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,82,82,82,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Language Instructions,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,60,55,45,10,14,4,16.666666666666668
+LIBERO-Plus,Grounding-only,Language Instructions,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,84,84,84,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Language Instructions,libero_goal,0,open_the_middle_drawer_of_the_cabinet,92,66,74,-8,7,15,-8.695652173913043
+LIBERO-Plus,Grounding-only,Language Instructions,libero_goal,1,put_the_bowl_on_the_stove,38,34,38,-4,0,4,-10.526315789473685
+LIBERO-Plus,Grounding-only,Language Instructions,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,78,46,37,9,9,0,11.538461538461538
+LIBERO-Plus,Grounding-only,Language Instructions,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,100,89,56,33,39,6,33.0
+LIBERO-Plus,Grounding-only,Language Instructions,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,88,71,71,0,7,7,0.0
+LIBERO-Plus,Grounding-only,Language Instructions,libero_goal,5,push_the_plate_to_the_front_of_the_stove,78,41,45,-4,0,4,-5.128205128205129
+LIBERO-Plus,Grounding-only,Language Instructions,libero_goal,6,put_the_cream_cheese_in_the_bowl,96,68,68,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Language Instructions,libero_goal,7,turn_on_the_stove,80,50,50,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Language Instructions,libero_goal,8,put_the_bowl_on_the_plate,70,69,66,3,4,1,4.285714285714286
+LIBERO-Plus,Grounding-only,Language Instructions,libero_goal,9,put_the_wine_bottle_on_the_rack,100,78,83,-5,0,5,-5.0
+LIBERO-Plus,Grounding-only,Language Instructions,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,46,42,42,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Language Instructions,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,68,68,68,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Language Instructions,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,72,72,70,2,2,0,2.7777777777777777
+LIBERO-Plus,Grounding-only,Language Instructions,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,52,49,52,-3,0,3,-5.769230769230769
+LIBERO-Plus,Grounding-only,Language Instructions,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,74,52,52,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Language Instructions,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,72,72,72,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Language Instructions,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,56,32,54,-22,0,22,-39.285714285714285
+LIBERO-Plus,Grounding-only,Language Instructions,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,84,62,82,-20,1,21,-23.80952380952381
+LIBERO-Plus,Grounding-only,Language Instructions,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,98,66,97,-31,0,31,-31.632653061224488
+LIBERO-Plus,Grounding-only,Language Instructions,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,86,86,86,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Language Instructions,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,92,92,92,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Language Instructions,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,64,47,44,3,3,0,4.6875
+LIBERO-Plus,Grounding-only,Language Instructions,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,56,53,43,10,13,3,17.857142857142858
+LIBERO-Plus,Grounding-only,Language Instructions,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,84,83,84,-1,0,1,-1.1904761904761905
+LIBERO-Plus,Grounding-only,Language Instructions,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,74,74,71,3,3,0,4.054054054054054
+LIBERO-Plus,Grounding-only,Language Instructions,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,64,55,59,-4,4,8,-6.25
+LIBERO-Plus,Grounding-only,Language Instructions,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,92,90,90,0,2,2,0.0
+LIBERO-Plus,Grounding-only,Language Instructions,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,70,69,67,2,3,1,2.857142857142857
+LIBERO-Plus,Grounding-only,Language Instructions,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,90,90,83,7,7,0,7.777777777777778
+LIBERO-Plus,Grounding-only,Language Instructions,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,94,93,84,9,9,0,9.574468085106384
+LIBERO-Plus,Grounding-only,Light Conditions,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,26,24,25,-1,1,2,-3.8461538461538463
+LIBERO-Plus,Grounding-only,Light Conditions,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,36,36,35,1,1,0,2.7777777777777777
+LIBERO-Plus,Grounding-only,Light Conditions,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,84,84,84,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Light Conditions,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,98,92,95,-3,3,6,-3.061224489795918
+LIBERO-Plus,Grounding-only,Light Conditions,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,66,66,66,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Light Conditions,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,44,44,44,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Light Conditions,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,62,59,53,6,8,2,9.67741935483871
+LIBERO-Plus,Grounding-only,Light Conditions,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,8,8,8,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Light Conditions,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,48,24,34,-10,3,13,-20.833333333333332
+LIBERO-Plus,Grounding-only,Light Conditions,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,76,58,71,-13,2,15,-17.105263157894736
+LIBERO-Plus,Grounding-only,Light Conditions,libero_goal,0,open_the_middle_drawer_of_the_cabinet,84,82,84,-2,0,2,-2.380952380952381
+LIBERO-Plus,Grounding-only,Light Conditions,libero_goal,1,put_the_bowl_on_the_stove,8,8,8,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Light Conditions,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,56,56,56,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Light Conditions,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,100,100,90,10,10,0,10.0
+LIBERO-Plus,Grounding-only,Light Conditions,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,26,19,26,-7,0,7,-26.923076923076923
+LIBERO-Plus,Grounding-only,Light Conditions,libero_goal,5,push_the_plate_to_the_front_of_the_stove,72,72,72,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Light Conditions,libero_goal,6,put_the_cream_cheese_in_the_bowl,50,50,50,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Light Conditions,libero_goal,7,turn_on_the_stove,42,42,42,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Light Conditions,libero_goal,8,put_the_bowl_on_the_plate,52,52,52,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Light Conditions,libero_goal,9,put_the_wine_bottle_on_the_rack,68,68,68,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Light Conditions,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,82,82,82,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Light Conditions,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,8,8,8,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Light Conditions,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,64,64,64,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Light Conditions,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,98,92,98,-6,0,6,-6.122448979591836
+LIBERO-Plus,Grounding-only,Light Conditions,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,26,26,26,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Light Conditions,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,44,44,44,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Light Conditions,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,90,90,90,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Light Conditions,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,52,48,52,-4,0,4,-7.6923076923076925
+LIBERO-Plus,Grounding-only,Light Conditions,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,62,62,62,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Light Conditions,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,68,68,68,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Light Conditions,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,84,84,77,7,7,0,8.333333333333334
+LIBERO-Plus,Grounding-only,Light Conditions,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,20,20,17,3,3,0,15.0
+LIBERO-Plus,Grounding-only,Light Conditions,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,100,94,94,0,6,6,0.0
+LIBERO-Plus,Grounding-only,Light Conditions,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,48,48,48,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Light Conditions,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,88,88,73,15,15,0,17.045454545454547
+LIBERO-Plus,Grounding-only,Light Conditions,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,68,60,55,5,13,8,7.352941176470588
+LIBERO-Plus,Grounding-only,Light Conditions,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,62,62,61,1,1,0,1.6129032258064515
+LIBERO-Plus,Grounding-only,Light Conditions,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,64,63,64,-1,0,1,-1.5625
+LIBERO-Plus,Grounding-only,Light Conditions,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,8,8,8,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Light Conditions,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,42,42,42,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Objects Layout,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,68,67,68,-1,0,1,-1.4705882352941178
+LIBERO-Plus,Grounding-only,Objects Layout,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,68,61,65,-4,1,5,-5.882352941176471
+LIBERO-Plus,Grounding-only,Objects Layout,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,52,37,33,4,9,5,7.6923076923076925
+LIBERO-Plus,Grounding-only,Objects Layout,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,46,46,46,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Objects Layout,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,70,31,53,-22,1,23,-31.428571428571427
+LIBERO-Plus,Grounding-only,Objects Layout,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,96,89,86,3,4,1,3.125
+LIBERO-Plus,Grounding-only,Objects Layout,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,70,47,50,-3,8,11,-4.285714285714286
+LIBERO-Plus,Grounding-only,Objects Layout,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,26,22,20,2,2,0,7.6923076923076925
+LIBERO-Plus,Grounding-only,Objects Layout,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,50,44,39,5,8,3,10.0
+LIBERO-Plus,Grounding-only,Objects Layout,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,78,67,69,-2,6,8,-2.5641025641025643
+LIBERO-Plus,Grounding-only,Objects Layout,libero_goal,0,open_the_middle_drawer_of_the_cabinet,88,51,50,1,1,0,1.1363636363636365
+LIBERO-Plus,Grounding-only,Objects Layout,libero_goal,1,put_the_bowl_on_the_stove,56,16,20,-4,0,4,-7.142857142857143
+LIBERO-Plus,Grounding-only,Objects Layout,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,88,68,72,-4,11,15,-4.545454545454546
+LIBERO-Plus,Grounding-only,Objects Layout,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,90,54,54,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Objects Layout,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,68,32,32,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Objects Layout,libero_goal,5,push_the_plate_to_the_front_of_the_stove,92,70,67,3,9,6,3.260869565217391
+LIBERO-Plus,Grounding-only,Objects Layout,libero_goal,6,put_the_cream_cheese_in_the_bowl,86,50,50,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Objects Layout,libero_goal,7,turn_on_the_stove,96,94,94,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Objects Layout,libero_goal,8,put_the_bowl_on_the_plate,88,32,42,-10,2,12,-11.363636363636363
+LIBERO-Plus,Grounding-only,Objects Layout,libero_goal,9,put_the_wine_bottle_on_the_rack,98,52,59,-7,1,8,-7.142857142857143
+LIBERO-Plus,Grounding-only,Objects Layout,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,82,73,75,-2,0,2,-2.4390243902439024
+LIBERO-Plus,Grounding-only,Objects Layout,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,54,49,48,1,2,1,1.8518518518518519
+LIBERO-Plus,Grounding-only,Objects Layout,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,84,72,74,-2,0,2,-2.380952380952381
+LIBERO-Plus,Grounding-only,Objects Layout,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,88,76,79,-3,2,5,-3.409090909090909
+LIBERO-Plus,Grounding-only,Objects Layout,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,50,41,38,3,4,1,6.0
+LIBERO-Plus,Grounding-only,Objects Layout,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,96,88,87,1,2,1,1.0416666666666667
+LIBERO-Plus,Grounding-only,Objects Layout,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,88,69,76,-7,0,7,-7.954545454545454
+LIBERO-Plus,Grounding-only,Objects Layout,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,90,70,73,-3,0,3,-3.3333333333333335
+LIBERO-Plus,Grounding-only,Objects Layout,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,76,60,61,-1,2,3,-1.3157894736842106
+LIBERO-Plus,Grounding-only,Objects Layout,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,98,84,90,-6,1,7,-6.122448979591836
+LIBERO-Plus,Grounding-only,Objects Layout,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,88,88,86,2,2,0,2.272727272727273
+LIBERO-Plus,Grounding-only,Objects Layout,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,74,74,74,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Objects Layout,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,76,75,76,-1,0,1,-1.3157894736842106
+LIBERO-Plus,Grounding-only,Objects Layout,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,90,85,87,-2,2,4,-2.2222222222222223
+LIBERO-Plus,Grounding-only,Objects Layout,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,90,75,52,23,25,2,25.555555555555557
+LIBERO-Plus,Grounding-only,Objects Layout,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,80,80,79,1,1,0,1.25
+LIBERO-Plus,Grounding-only,Objects Layout,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,64,61,51,10,10,0,15.625
+LIBERO-Plus,Grounding-only,Objects Layout,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,68,68,65,3,3,0,4.411764705882353
+LIBERO-Plus,Grounding-only,Objects Layout,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,54,50,52,-2,0,2,-3.7037037037037037
+LIBERO-Plus,Grounding-only,Objects Layout,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,86,71,84,-13,1,14,-15.116279069767442
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,82,44,51,-7,2,9,-8.536585365853659
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,70,35,39,-4,1,5,-5.714285714285714
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,88,68,67,1,5,4,1.1363636363636365
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,88,56,51,5,9,4,5.681818181818182
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,76,25,33,-8,2,10,-10.526315789473685
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,68,49,47,2,10,8,2.9411764705882355
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,84,46,47,-1,6,7,-1.1904761904761905
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,78,30,31,-1,4,5,-1.2820512820512822
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,68,25,22,3,11,8,4.411764705882353
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,84,40,43,-3,2,5,-3.5714285714285716
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_goal,0,open_the_middle_drawer_of_the_cabinet,86,8,8,0,4,4,0.0
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_goal,1,put_the_bowl_on_the_stove,76,50,39,11,16,5,14.473684210526315
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,80,38,40,-2,5,7,-2.5
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,90,22,21,1,7,6,1.1111111111111112
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,86,61,53,8,16,8,9.30232558139535
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_goal,5,push_the_plate_to_the_front_of_the_stove,80,48,40,8,14,6,10.0
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_goal,6,put_the_cream_cheese_in_the_bowl,94,58,49,9,10,1,9.574468085106384
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_goal,7,turn_on_the_stove,74,31,19,12,12,0,16.216216216216218
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_goal,8,put_the_bowl_on_the_plate,74,49,46,3,8,5,4.054054054054054
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_goal,9,put_the_wine_bottle_on_the_rack,78,33,42,-9,3,12,-11.538461538461538
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,84,23,22,1,4,3,1.1904761904761905
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,78,52,53,-1,1,2,-1.2820512820512822
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,80,41,49,-8,0,8,-10.0
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,76,26,27,-1,6,7,-1.3157894736842106
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,76,16,23,-7,0,7,-9.210526315789474
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,76,39,47,-8,3,11,-10.526315789473685
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,84,27,34,-7,1,8,-8.333333333333334
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,80,14,15,-1,4,5,-1.25
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,68,14,18,-4,2,6,-5.882352941176471
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,94,48,48,0,8,8,0.0
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,64,41,34,7,9,2,10.9375
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,76,26,27,-1,6,7,-1.3157894736842106
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,70,55,55,0,3,3,0.0
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,48,36,40,-4,0,4,-8.333333333333334
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,80,31,23,8,12,4,10.0
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,64,27,24,3,7,4,4.6875
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,54,28,30,-2,4,6,-3.7037037037037037
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,86,58,50,8,13,5,9.30232558139535
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,74,64,61,3,5,2,4.054054054054054
+LIBERO-Plus,Grounding-only,Robot Initial States,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,84,39,30,9,10,1,10.714285714285714
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,92,91,91,0,1,1,0.0
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,70,64,60,4,5,1,5.714285714285714
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,96,95,84,11,12,1,11.458333333333334
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,96,80,69,11,12,1,11.458333333333334
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,96,80,84,-4,0,4,-4.166666666666667
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,92,92,92,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,88,85,83,2,5,3,2.272727272727273
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,78,78,78,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,92,68,62,6,17,11,6.521739130434782
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,98,98,95,3,3,0,3.061224489795918
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_goal,0,open_the_middle_drawer_of_the_cabinet,84,73,82,-9,1,10,-10.714285714285714
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_goal,1,put_the_bowl_on_the_stove,58,55,57,-2,1,3,-3.4482758620689653
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,76,76,76,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,82,76,79,-3,0,3,-3.658536585365854
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,92,88,92,-4,0,4,-4.3478260869565215
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_goal,5,push_the_plate_to_the_front_of_the_stove,66,63,65,-2,1,3,-3.0303030303030303
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_goal,6,put_the_cream_cheese_in_the_bowl,94,93,93,0,1,1,0.0
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_goal,7,turn_on_the_stove,58,58,58,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_goal,8,put_the_bowl_on_the_plate,64,63,62,1,2,1,1.5625
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_goal,9,put_the_wine_bottle_on_the_rack,84,77,73,4,7,3,4.761904761904762
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,84,81,84,-3,0,3,-3.5714285714285716
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,88,88,88,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,84,84,79,5,5,0,5.9523809523809526
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,82,73,78,-5,4,9,-6.097560975609756
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,86,86,86,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,88,86,81,5,6,1,5.681818181818182
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,88,88,88,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,78,78,78,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,84,82,84,-2,0,2,-2.380952380952381
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,82,82,82,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,64,59,63,-4,1,5,-6.25
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,68,65,66,-1,2,3,-1.4705882352941178
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,70,70,68,2,2,0,2.857142857142857
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,62,62,62,0,0,0,0.0
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,80,79,66,13,13,0,16.25
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,74,64,71,-7,3,10,-9.45945945945946
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,68,68,67,1,1,0,1.4705882352941178
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,82,72,79,-7,3,10,-8.536585365853659
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,56,51,55,-4,1,5,-7.142857142857143
+LIBERO-Plus,Grounding-only,Sensor Noise,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,78,77,77,0,1,1,0.0
+LIBERO-Plus,Grounding-only,other_six,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,384,341,351,-10,4,14,-2.6041666666666665
+LIBERO-Plus,Grounding-only,other_six,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,356,303,311,-8,8,16,-2.247191011235955
+LIBERO-Plus,Grounding-only,other_six,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,468,426,412,14,29,15,2.9914529914529915
+LIBERO-Plus,Grounding-only,other_six,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,512,414,414,0,33,33,0.0
+LIBERO-Plus,Grounding-only,other_six,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,480,335,374,-39,14,53,-8.125
+LIBERO-Plus,Grounding-only,other_six,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,382,354,351,3,14,11,0.7853403141361257
+LIBERO-Plus,Grounding-only,other_six,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,474,374,364,10,53,43,2.109704641350211
+LIBERO-Plus,Grounding-only,other_six,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,288,236,235,1,6,5,0.3472222222222222
+LIBERO-Plus,Grounding-only,other_six,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,380,221,216,5,55,50,1.3157894736842106
+LIBERO-Plus,Grounding-only,other_six,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,476,365,393,-28,19,47,-5.882352941176471
+LIBERO-Plus,Grounding-only,other_six,libero_goal,0,open_the_middle_drawer_of_the_cabinet,494,335,351,-16,20,36,-3.2388663967611335
+LIBERO-Plus,Grounding-only,other_six,libero_goal,1,put_the_bowl_on_the_stove,248,173,169,4,22,18,1.6129032258064515
+LIBERO-Plus,Grounding-only,other_six,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,460,366,363,3,25,22,0.6521739130434783
+LIBERO-Plus,Grounding-only,other_six,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,552,431,365,66,81,15,11.956521739130435
+LIBERO-Plus,Grounding-only,other_six,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,386,294,299,-5,24,29,-1.2953367875647668
+LIBERO-Plus,Grounding-only,other_six,libero_goal,5,push_the_plate_to_the_front_of_the_stove,442,339,327,12,38,26,2.7149321266968327
+LIBERO-Plus,Grounding-only,other_six,libero_goal,6,put_the_cream_cheese_in_the_bowl,484,364,337,27,33,6,5.578512396694215
+LIBERO-Plus,Grounding-only,other_six,libero_goal,7,turn_on_the_stove,372,297,284,13,13,0,3.4946236559139785
+LIBERO-Plus,Grounding-only,other_six,libero_goal,8,put_the_bowl_on_the_plate,408,320,324,-4,19,23,-0.9803921568627451
+LIBERO-Plus,Grounding-only,other_six,libero_goal,9,put_the_wine_bottle_on_the_rack,520,398,417,-19,11,30,-3.6538461538461537
+LIBERO-Plus,Grounding-only,other_six,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,442,364,369,-5,4,9,-1.1312217194570136
+LIBERO-Plus,Grounding-only,other_six,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,306,275,275,0,3,3,0.0
+LIBERO-Plus,Grounding-only,other_six,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,434,383,386,-3,7,10,-0.6912442396313364
+LIBERO-Plus,Grounding-only,other_six,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,490,407,420,-13,20,33,-2.6530612244897958
+LIBERO-Plus,Grounding-only,other_six,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,334,241,245,-4,5,9,-1.1976047904191616
+LIBERO-Plus,Grounding-only,other_six,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,402,355,357,-2,11,13,-0.4975124378109453
+LIBERO-Plus,Grounding-only,other_six,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,448,348,384,-36,1,37,-8.035714285714286
+LIBERO-Plus,Grounding-only,other_six,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,448,336,351,-15,18,33,-3.3482142857142856
+LIBERO-Plus,Grounding-only,other_six,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,432,328,366,-38,4,42,-8.796296296296296
+LIBERO-Plus,Grounding-only,other_six,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,508,446,451,-5,11,16,-0.984251968503937
+LIBERO-Plus,Grounding-only,other_six,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,450,422,409,13,20,7,2.888888888888889
+LIBERO-Plus,Grounding-only,other_six,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,322,251,246,5,16,11,1.5527950310559007
+LIBERO-Plus,Grounding-only,other_six,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,464,437,426,11,24,13,2.3706896551724137
+LIBERO-Plus,Grounding-only,other_six,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,394,375,382,-7,3,10,-1.7766497461928934
+LIBERO-Plus,Grounding-only,other_six,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,464,399,334,65,71,6,14.008620689655173
+LIBERO-Plus,Grounding-only,other_six,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,420,315,348,-33,32,65,-7.857142857142857
+LIBERO-Plus,Grounding-only,other_six,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,380,348,335,13,22,9,3.4210526315789473
+LIBERO-Plus,Grounding-only,other_six,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,452,412,406,6,23,17,1.3274336283185841
+LIBERO-Plus,Grounding-only,other_six,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,294,275,270,5,14,9,1.7006802721088434
+LIBERO-Plus,Grounding-only,other_six,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,412,349,345,4,21,17,0.970873786407767
+LIBERO,Grounding-only,overall,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,50,48,47,1,3,2,2.0
+LIBERO,Grounding-only,overall,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,50,49,50,-1,0,1,-2.0
+LIBERO,Grounding-only,overall,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,50,50,49,1,1,0,2.0
+LIBERO,Grounding-only,overall,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,50,49,47,2,3,1,4.0
+LIBERO,Grounding-only,overall,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,50,47,48,-1,1,2,-2.0
+LIBERO,Grounding-only,overall,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,50,49,50,-1,0,1,-2.0
+LIBERO,Grounding-only,overall,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,50,47,48,-1,2,3,-2.0
+LIBERO,Grounding-only,overall,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,50,48,50,-2,0,2,-4.0
+LIBERO,Grounding-only,overall,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,50,47,45,2,5,3,4.0
+LIBERO,Grounding-only,overall,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,50,45,48,-3,1,4,-6.0
+LIBERO,Grounding-only,overall,libero_goal,0,open_the_middle_drawer_of_the_cabinet,50,49,50,-1,0,1,-2.0
+LIBERO,Grounding-only,overall,libero_goal,1,put_the_bowl_on_the_stove,50,47,49,-2,1,3,-4.0
+LIBERO,Grounding-only,overall,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,50,46,49,-3,1,4,-6.0
+LIBERO,Grounding-only,overall,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,50,49,50,-1,0,1,-2.0
+LIBERO,Grounding-only,overall,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,50,50,50,0,0,0,0.0
+LIBERO,Grounding-only,overall,libero_goal,5,push_the_plate_to_the_front_of_the_stove,50,49,50,-1,0,1,-2.0
+LIBERO,Grounding-only,overall,libero_goal,6,put_the_cream_cheese_in_the_bowl,50,50,50,0,0,0,0.0
+LIBERO,Grounding-only,overall,libero_goal,7,turn_on_the_stove,50,50,50,0,0,0,0.0
+LIBERO,Grounding-only,overall,libero_goal,8,put_the_bowl_on_the_plate,50,49,50,-1,0,1,-2.0
+LIBERO,Grounding-only,overall,libero_goal,9,put_the_wine_bottle_on_the_rack,50,50,48,2,2,0,4.0
+LIBERO,Grounding-only,overall,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,50,50,50,0,0,0,0.0
+LIBERO,Grounding-only,overall,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,50,50,50,0,0,0,0.0
+LIBERO,Grounding-only,overall,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,50,50,50,0,0,0,0.0
+LIBERO,Grounding-only,overall,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,50,49,50,-1,0,1,-2.0
+LIBERO,Grounding-only,overall,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,50,50,50,0,0,0,0.0
+LIBERO,Grounding-only,overall,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,50,50,50,0,0,0,0.0
+LIBERO,Grounding-only,overall,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,50,50,50,0,0,0,0.0
+LIBERO,Grounding-only,overall,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,50,50,50,0,0,0,0.0
+LIBERO,Grounding-only,overall,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,50,50,50,0,0,0,0.0
+LIBERO,Grounding-only,overall,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,50,50,50,0,0,0,0.0
+LIBERO,Grounding-only,overall,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,50,50,48,2,2,0,4.0
+LIBERO,Grounding-only,overall,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,50,50,50,0,0,0,0.0
+LIBERO,Grounding-only,overall,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,50,50,49,1,1,0,2.0
+LIBERO,Grounding-only,overall,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,50,50,50,0,0,0,0.0
+LIBERO,Grounding-only,overall,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,50,47,45,2,4,2,4.0
+LIBERO,Grounding-only,overall,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,50,47,46,1,3,2,2.0
+LIBERO,Grounding-only,overall,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,50,50,49,1,1,0,2.0
+LIBERO,Grounding-only,overall,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,50,48,50,-2,0,2,-4.0
+LIBERO,Grounding-only,overall,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,50,50,49,1,1,0,2.0
+LIBERO,Grounding-only,overall,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,50,49,50,-1,0,1,-2.0
+LIBERO-Plus,2D-only,overall,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,424,381,389,-8,5,13,-1.8867924528301887
+LIBERO-Plus,2D-only,overall,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,420,367,355,12,29,17,2.857142857142857
+LIBERO-Plus,2D-only,overall,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,562,512,488,24,45,21,4.270462633451957
+LIBERO-Plus,2D-only,overall,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,608,486,472,14,49,35,2.3026315789473686
+LIBERO-Plus,2D-only,overall,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,574,375,378,-3,41,44,-0.5226480836236934
+LIBERO-Plus,2D-only,overall,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,474,410,380,30,39,9,6.329113924050633
+LIBERO-Plus,2D-only,overall,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,566,415,446,-31,30,61,-5.477031802120141
+LIBERO-Plus,2D-only,overall,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,388,298,326,-28,5,33,-7.216494845360825
+LIBERO-Plus,2D-only,overall,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,466,238,259,-21,49,70,-4.506437768240343
+LIBERO-Plus,2D-only,overall,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,556,408,427,-19,35,54,-3.41726618705036
+LIBERO-Plus,2D-only,overall,libero_goal,0,open_the_middle_drawer_of_the_cabinet,536,370,360,10,53,43,1.8656716417910448
+LIBERO-Plus,2D-only,overall,libero_goal,1,put_the_bowl_on_the_stove,312,234,216,18,36,18,5.769230769230769
+LIBERO-Plus,2D-only,overall,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,540,442,435,7,35,28,1.2962962962962963
+LIBERO-Plus,2D-only,overall,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,648,467,465,2,23,21,0.30864197530864196
+LIBERO-Plus,2D-only,overall,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,486,384,366,18,54,36,3.7037037037037037
+LIBERO-Plus,2D-only,overall,libero_goal,5,push_the_plate_to_the_front_of_the_stove,540,375,364,11,44,33,2.037037037037037
+LIBERO-Plus,2D-only,overall,libero_goal,6,put_the_cream_cheese_in_the_bowl,582,460,449,11,29,18,1.8900343642611683
+LIBERO-Plus,2D-only,overall,libero_goal,7,turn_on_the_stove,464,389,402,-13,10,23,-2.8017241379310347
+LIBERO-Plus,2D-only,overall,libero_goal,8,put_the_bowl_on_the_plate,470,379,355,24,46,22,5.1063829787234045
+LIBERO-Plus,2D-only,overall,libero_goal,9,put_the_wine_bottle_on_the_rack,604,476,477,-1,31,32,-0.16556291390728478
+LIBERO-Plus,2D-only,overall,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,484,406,420,-14,2,16,-2.8925619834710745
+LIBERO-Plus,2D-only,overall,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,346,315,309,6,7,1,1.7341040462427746
+LIBERO-Plus,2D-only,overall,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,528,477,477,0,5,5,0.0
+LIBERO-Plus,2D-only,overall,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,584,497,503,-6,35,41,-1.0273972602739727
+LIBERO-Plus,2D-only,overall,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,428,285,330,-45,4,49,-10.514018691588785
+LIBERO-Plus,2D-only,overall,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,502,443,419,24,42,18,4.780876494023905
+LIBERO-Plus,2D-only,overall,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,546,445,451,-6,32,38,-1.098901098901099
+LIBERO-Plus,2D-only,overall,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,544,429,453,-24,12,36,-4.411764705882353
+LIBERO-Plus,2D-only,overall,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,514,409,430,-21,8,29,-4.085603112840467
+LIBERO-Plus,2D-only,overall,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,560,498,484,14,24,10,2.5
+LIBERO-Plus,2D-only,overall,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,462,434,434,0,13,13,0.0
+LIBERO-Plus,2D-only,overall,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,396,321,325,-4,12,16,-1.0101010101010102
+LIBERO-Plus,2D-only,overall,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,534,499,507,-8,13,21,-1.4981273408239701
+LIBERO-Plus,2D-only,overall,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,492,469,435,34,43,9,6.9105691056910565
+LIBERO-Plus,2D-only,overall,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,560,468,390,78,107,29,13.928571428571429
+LIBERO-Plus,2D-only,overall,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,512,383,393,-10,66,76,-1.953125
+LIBERO-Plus,2D-only,overall,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,464,432,417,15,24,9,3.2327586206896552
+LIBERO-Plus,2D-only,overall,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,538,491,481,10,30,20,1.858736059479554
+LIBERO-Plus,2D-only,overall,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,360,338,304,34,43,9,9.444444444444445
+LIBERO-Plus,2D-only,overall,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,486,403,401,2,30,28,0.411522633744856
+LIBERO-Plus,2D-only,Background Textures,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,26,26,26,0,0,0,0.0
+LIBERO-Plus,2D-only,Background Textures,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,70,70,70,0,0,0,0.0
+LIBERO-Plus,2D-only,Background Textures,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,66,60,46,14,17,3,21.21212121212121
+LIBERO-Plus,2D-only,Background Textures,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,90,46,45,1,19,18,1.1111111111111112
+LIBERO-Plus,2D-only,Background Textures,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,88,49,61,-12,11,23,-13.636363636363637
+LIBERO-Plus,2D-only,Background Textures,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,26,24,26,-2,0,2,-7.6923076923076925
+LIBERO-Plus,2D-only,Background Textures,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,78,53,76,-23,1,24,-29.487179487179485
+LIBERO-Plus,2D-only,Background Textures,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,16,16,16,0,0,0,0.0
+LIBERO-Plus,2D-only,Background Textures,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,62,5,20,-15,2,17,-24.193548387096776
+LIBERO-Plus,2D-only,Background Textures,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,56,18,36,-18,5,23,-32.142857142857146
+LIBERO-Plus,2D-only,Background Textures,libero_goal,0,open_the_middle_drawer_of_the_cabinet,60,55,48,7,10,3,11.666666666666666
+LIBERO-Plus,2D-only,Background Textures,libero_goal,1,put_the_bowl_on_the_stove,12,10,4,6,6,0,50.0
+LIBERO-Plus,2D-only,Background Textures,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,82,82,80,2,2,0,2.4390243902439024
+LIBERO-Plus,2D-only,Background Textures,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,90,90,82,8,8,0,8.88888888888889
+LIBERO-Plus,2D-only,Background Textures,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,26,23,22,1,3,2,3.8461538461538463
+LIBERO-Plus,2D-only,Background Textures,libero_goal,5,push_the_plate_to_the_front_of_the_stove,54,45,52,-7,1,8,-12.962962962962964
+LIBERO-Plus,2D-only,Background Textures,libero_goal,6,put_the_cream_cheese_in_the_bowl,64,45,58,-13,0,13,-20.3125
+LIBERO-Plus,2D-only,Background Textures,libero_goal,7,turn_on_the_stove,22,22,22,0,0,0,0.0
+LIBERO-Plus,2D-only,Background Textures,libero_goal,8,put_the_bowl_on_the_plate,60,55,55,0,5,5,0.0
+LIBERO-Plus,2D-only,Background Textures,libero_goal,9,put_the_wine_bottle_on_the_rack,92,90,91,-1,1,2,-1.0869565217391304
+LIBERO-Plus,2D-only,Background Textures,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,64,63,64,-1,0,1,-1.5625
+LIBERO-Plus,2D-only,Background Textures,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,10,10,10,0,0,0,0.0
+LIBERO-Plus,2D-only,Background Textures,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,50,50,50,0,0,0,0.0
+LIBERO-Plus,2D-only,Background Textures,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,94,91,81,10,13,3,10.638297872340425
+LIBERO-Plus,2D-only,Background Textures,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,22,20,22,-2,0,2,-9.090909090909092
+LIBERO-Plus,2D-only,Background Textures,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,26,26,26,0,0,0,0.0
+LIBERO-Plus,2D-only,Background Textures,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,42,42,42,0,0,0,0.0
+LIBERO-Plus,2D-only,Background Textures,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,64,64,63,1,1,0,1.5625
+LIBERO-Plus,2D-only,Background Textures,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,44,44,44,0,0,0,0.0
+LIBERO-Plus,2D-only,Background Textures,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,80,78,74,4,5,1,5.0
+LIBERO-Plus,2D-only,Background Textures,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,58,58,57,1,1,0,1.7241379310344827
+LIBERO-Plus,2D-only,Background Textures,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,20,19,18,1,1,0,5.0
+LIBERO-Plus,2D-only,Background Textures,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,92,90,92,-2,0,2,-2.1739130434782608
+LIBERO-Plus,2D-only,Background Textures,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,62,61,58,3,4,1,4.838709677419355
+LIBERO-Plus,2D-only,Background Textures,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,52,52,43,9,9,0,17.307692307692307
+LIBERO-Plus,2D-only,Background Textures,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,70,29,55,-26,8,34,-37.142857142857146
+LIBERO-Plus,2D-only,Background Textures,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,40,39,38,1,1,0,2.5
+LIBERO-Plus,2D-only,Background Textures,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,82,82,79,3,3,0,3.658536585365854
+LIBERO-Plus,2D-only,Background Textures,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,12,12,12,0,0,0,0.0
+LIBERO-Plus,2D-only,Background Textures,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,28,27,28,-1,0,1,-3.5714285714285716
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,40,40,39,1,1,0,2.5
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,64,64,51,13,13,0,20.3125
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,94,86,77,9,13,4,9.574468085106384
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,96,72,61,11,13,2,11.458333333333334
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,94,40,29,11,13,2,11.702127659574469
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,92,56,42,14,15,1,15.217391304347826
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,92,41,43,-2,6,8,-2.1739130434782608
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,100,62,90,-28,1,29,-28.0
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,86,17,25,-8,6,14,-9.30232558139535
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,80,43,47,-4,6,10,-5.0
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_goal,0,open_the_middle_drawer_of_the_cabinet,42,35,34,1,5,4,2.380952380952381
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_goal,1,put_the_bowl_on_the_stove,64,61,59,2,5,3,3.125
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,80,76,57,19,19,0,23.75
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,96,36,36,0,0,0,0.0
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,100,90,88,2,10,8,2.0
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_goal,5,push_the_plate_to_the_front_of_the_stove,98,36,25,11,18,7,11.224489795918368
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_goal,6,put_the_cream_cheese_in_the_bowl,98,96,77,19,19,0,19.387755102040817
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_goal,7,turn_on_the_stove,92,92,92,0,0,0,0.0
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_goal,8,put_the_bowl_on_the_plate,62,59,58,1,4,3,1.6129032258064515
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_goal,9,put_the_wine_bottle_on_the_rack,84,78,71,7,12,5,8.333333333333334
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,42,42,42,0,0,0,0.0
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,40,40,40,0,0,0,0.0
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,94,94,94,0,0,0,0.0
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,94,90,91,-1,3,4,-1.0638297872340425
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,94,44,60,-16,2,18,-17.02127659574468
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,100,88,63,25,30,5,25.0
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,98,97,68,29,30,1,29.591836734693878
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,96,93,88,5,8,3,5.208333333333333
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,82,81,79,2,3,1,2.4390243902439024
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,52,52,47,5,5,0,9.615384615384615
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,12,12,10,2,2,0,16.666666666666668
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,74,70,70,0,4,4,0.0
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,70,62,63,-1,5,6,-1.4285714285714286
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,98,94,71,23,23,0,23.46938775510204
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,96,69,72,-3,18,21,-3.125
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,92,68,43,25,37,12,27.17391304347826
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,84,84,84,0,0,0,0.0
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,86,79,77,2,8,6,2.3255813953488373
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,66,63,61,2,5,3,3.0303030303030303
+LIBERO-Plus,2D-only,Camera Viewpoints,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,74,54,60,-6,6,12,-8.108108108108109
+LIBERO-Plus,2D-only,Language Instructions,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,90,89,90,-1,0,1,-1.1111111111111112
+LIBERO-Plus,2D-only,Language Instructions,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,42,37,35,2,5,3,4.761904761904762
+LIBERO-Plus,2D-only,Language Instructions,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,82,82,82,0,0,0,0.0
+LIBERO-Plus,2D-only,Language Instructions,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,94,94,94,0,0,0,0.0
+LIBERO-Plus,2D-only,Language Instructions,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,84,84,84,0,0,0,0.0
+LIBERO-Plus,2D-only,Language Instructions,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,56,56,56,0,0,0,0.0
+LIBERO-Plus,2D-only,Language Instructions,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,92,84,92,-8,0,8,-8.695652173913043
+LIBERO-Plus,2D-only,Language Instructions,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,82,82,82,0,0,0,0.0
+LIBERO-Plus,2D-only,Language Instructions,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,60,55,57,-2,3,5,-3.3333333333333335
+LIBERO-Plus,2D-only,Language Instructions,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,84,84,84,0,0,0,0.0
+LIBERO-Plus,2D-only,Language Instructions,libero_goal,0,open_the_middle_drawer_of_the_cabinet,92,66,84,-18,2,20,-19.565217391304348
+LIBERO-Plus,2D-only,Language Instructions,libero_goal,1,put_the_bowl_on_the_stove,38,34,26,8,9,1,21.05263157894737
+LIBERO-Plus,2D-only,Language Instructions,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,78,46,46,0,1,1,0.0
+LIBERO-Plus,2D-only,Language Instructions,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,100,89,98,-9,2,11,-9.0
+LIBERO-Plus,2D-only,Language Instructions,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,88,71,48,23,27,4,26.136363636363637
+LIBERO-Plus,2D-only,Language Instructions,libero_goal,5,push_the_plate_to_the_front_of_the_stove,78,41,38,3,3,0,3.8461538461538463
+LIBERO-Plus,2D-only,Language Instructions,libero_goal,6,put_the_cream_cheese_in_the_bowl,96,68,67,1,1,0,1.0416666666666667
+LIBERO-Plus,2D-only,Language Instructions,libero_goal,7,turn_on_the_stove,80,50,69,-19,0,19,-23.75
+LIBERO-Plus,2D-only,Language Instructions,libero_goal,8,put_the_bowl_on_the_plate,70,69,46,23,23,0,32.857142857142854
+LIBERO-Plus,2D-only,Language Instructions,libero_goal,9,put_the_wine_bottle_on_the_rack,100,78,81,-3,1,4,-3.0
+LIBERO-Plus,2D-only,Language Instructions,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,46,42,44,-2,0,2,-4.3478260869565215
+LIBERO-Plus,2D-only,Language Instructions,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,68,68,68,0,0,0,0.0
+LIBERO-Plus,2D-only,Language Instructions,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,72,72,72,0,0,0,0.0
+LIBERO-Plus,2D-only,Language Instructions,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,52,49,50,-1,2,3,-1.9230769230769231
+LIBERO-Plus,2D-only,Language Instructions,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,74,52,74,-22,0,22,-29.72972972972973
+LIBERO-Plus,2D-only,Language Instructions,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,72,72,72,0,0,0,0.0
+LIBERO-Plus,2D-only,Language Instructions,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,56,32,54,-22,0,22,-39.285714285714285
+LIBERO-Plus,2D-only,Language Instructions,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,84,62,80,-18,0,18,-21.428571428571427
+LIBERO-Plus,2D-only,Language Instructions,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,98,66,81,-15,0,15,-15.306122448979592
+LIBERO-Plus,2D-only,Language Instructions,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,86,86,86,0,0,0,0.0
+LIBERO-Plus,2D-only,Language Instructions,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,92,92,92,0,0,0,0.0
+LIBERO-Plus,2D-only,Language Instructions,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,64,47,49,-2,1,3,-3.125
+LIBERO-Plus,2D-only,Language Instructions,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,56,53,51,2,5,3,3.5714285714285716
+LIBERO-Plus,2D-only,Language Instructions,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,84,83,83,0,1,1,0.0
+LIBERO-Plus,2D-only,Language Instructions,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,74,74,67,7,7,0,9.45945945945946
+LIBERO-Plus,2D-only,Language Instructions,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,64,55,62,-7,2,9,-10.9375
+LIBERO-Plus,2D-only,Language Instructions,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,92,90,90,0,2,2,0.0
+LIBERO-Plus,2D-only,Language Instructions,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,70,69,70,-1,0,1,-1.4285714285714286
+LIBERO-Plus,2D-only,Language Instructions,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,90,90,75,15,15,0,16.666666666666668
+LIBERO-Plus,2D-only,Language Instructions,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,94,93,87,6,6,0,6.382978723404255
+LIBERO-Plus,2D-only,Light Conditions,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,26,24,26,-2,0,2,-7.6923076923076925
+LIBERO-Plus,2D-only,Light Conditions,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,36,36,36,0,0,0,0.0
+LIBERO-Plus,2D-only,Light Conditions,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,84,84,84,0,0,0,0.0
+LIBERO-Plus,2D-only,Light Conditions,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,98,92,96,-4,2,6,-4.081632653061225
+LIBERO-Plus,2D-only,Light Conditions,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,66,66,66,0,0,0,0.0
+LIBERO-Plus,2D-only,Light Conditions,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,44,44,44,0,0,0,0.0
+LIBERO-Plus,2D-only,Light Conditions,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,62,59,60,-1,2,3,-1.6129032258064515
+LIBERO-Plus,2D-only,Light Conditions,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,8,8,8,0,0,0,0.0
+LIBERO-Plus,2D-only,Light Conditions,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,48,24,36,-12,3,15,-25.0
+LIBERO-Plus,2D-only,Light Conditions,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,76,58,59,-1,7,8,-1.3157894736842106
+LIBERO-Plus,2D-only,Light Conditions,libero_goal,0,open_the_middle_drawer_of_the_cabinet,84,82,52,30,32,2,35.714285714285715
+LIBERO-Plus,2D-only,Light Conditions,libero_goal,1,put_the_bowl_on_the_stove,8,8,8,0,0,0,0.0
+LIBERO-Plus,2D-only,Light Conditions,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,56,56,56,0,0,0,0.0
+LIBERO-Plus,2D-only,Light Conditions,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,100,100,100,0,0,0,0.0
+LIBERO-Plus,2D-only,Light Conditions,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,26,19,24,-5,1,6,-19.23076923076923
+LIBERO-Plus,2D-only,Light Conditions,libero_goal,5,push_the_plate_to_the_front_of_the_stove,72,72,72,0,0,0,0.0
+LIBERO-Plus,2D-only,Light Conditions,libero_goal,6,put_the_cream_cheese_in_the_bowl,50,50,50,0,0,0,0.0
+LIBERO-Plus,2D-only,Light Conditions,libero_goal,7,turn_on_the_stove,42,42,42,0,0,0,0.0
+LIBERO-Plus,2D-only,Light Conditions,libero_goal,8,put_the_bowl_on_the_plate,52,52,52,0,0,0,0.0
+LIBERO-Plus,2D-only,Light Conditions,libero_goal,9,put_the_wine_bottle_on_the_rack,68,68,68,0,0,0,0.0
+LIBERO-Plus,2D-only,Light Conditions,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,82,82,82,0,0,0,0.0
+LIBERO-Plus,2D-only,Light Conditions,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,8,8,8,0,0,0,0.0
+LIBERO-Plus,2D-only,Light Conditions,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,64,64,64,0,0,0,0.0
+LIBERO-Plus,2D-only,Light Conditions,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,98,92,97,-5,1,6,-5.1020408163265305
+LIBERO-Plus,2D-only,Light Conditions,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,26,26,26,0,0,0,0.0
+LIBERO-Plus,2D-only,Light Conditions,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,44,44,44,0,0,0,0.0
+LIBERO-Plus,2D-only,Light Conditions,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,90,90,90,0,0,0,0.0
+LIBERO-Plus,2D-only,Light Conditions,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,52,48,52,-4,0,4,-7.6923076923076925
+LIBERO-Plus,2D-only,Light Conditions,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,62,62,62,0,0,0,0.0
+LIBERO-Plus,2D-only,Light Conditions,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,68,68,65,3,3,0,4.411764705882353
+LIBERO-Plus,2D-only,Light Conditions,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,84,84,83,1,1,0,1.1904761904761905
+LIBERO-Plus,2D-only,Light Conditions,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,20,20,20,0,0,0,0.0
+LIBERO-Plus,2D-only,Light Conditions,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,100,94,100,-6,0,6,-6.0
+LIBERO-Plus,2D-only,Light Conditions,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,48,48,48,0,0,0,0.0
+LIBERO-Plus,2D-only,Light Conditions,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,88,88,53,35,35,0,39.77272727272727
+LIBERO-Plus,2D-only,Light Conditions,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,68,60,65,-5,3,8,-7.352941176470588
+LIBERO-Plus,2D-only,Light Conditions,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,62,62,61,1,1,0,1.6129032258064515
+LIBERO-Plus,2D-only,Light Conditions,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,64,63,61,2,2,0,3.125
+LIBERO-Plus,2D-only,Light Conditions,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,8,8,8,0,0,0,0.0
+LIBERO-Plus,2D-only,Light Conditions,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,42,42,39,3,3,0,7.142857142857143
+LIBERO-Plus,2D-only,Objects Layout,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,68,67,67,0,0,0,0.0
+LIBERO-Plus,2D-only,Objects Layout,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,68,61,63,-2,4,6,-2.9411764705882355
+LIBERO-Plus,2D-only,Objects Layout,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,52,37,36,1,9,8,1.9230769230769231
+LIBERO-Plus,2D-only,Objects Layout,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,46,46,45,1,1,0,2.1739130434782608
+LIBERO-Plus,2D-only,Objects Layout,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,70,31,36,-5,7,12,-7.142857142857143
+LIBERO-Plus,2D-only,Objects Layout,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,96,89,87,2,2,0,2.0833333333333335
+LIBERO-Plus,2D-only,Objects Layout,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,70,47,47,0,10,10,0.0
+LIBERO-Plus,2D-only,Objects Layout,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,26,22,19,3,3,0,11.538461538461538
+LIBERO-Plus,2D-only,Objects Layout,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,50,44,42,2,5,3,4.0
+LIBERO-Plus,2D-only,Objects Layout,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,78,67,65,2,12,10,2.5641025641025643
+LIBERO-Plus,2D-only,Objects Layout,libero_goal,0,open_the_middle_drawer_of_the_cabinet,88,51,51,0,1,1,0.0
+LIBERO-Plus,2D-only,Objects Layout,libero_goal,1,put_the_bowl_on_the_stove,56,16,15,1,3,2,1.7857142857142858
+LIBERO-Plus,2D-only,Objects Layout,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,88,68,81,-13,6,19,-14.772727272727273
+LIBERO-Plus,2D-only,Objects Layout,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,90,54,46,8,8,0,8.88888888888889
+LIBERO-Plus,2D-only,Objects Layout,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,68,32,32,0,0,0,0.0
+LIBERO-Plus,2D-only,Objects Layout,libero_goal,5,push_the_plate_to_the_front_of_the_stove,92,70,72,-2,8,10,-2.1739130434782608
+LIBERO-Plus,2D-only,Objects Layout,libero_goal,6,put_the_cream_cheese_in_the_bowl,86,50,50,0,0,0,0.0
+LIBERO-Plus,2D-only,Objects Layout,libero_goal,7,turn_on_the_stove,96,94,94,0,0,0,0.0
+LIBERO-Plus,2D-only,Objects Layout,libero_goal,8,put_the_bowl_on_the_plate,88,32,38,-6,3,9,-6.818181818181818
+LIBERO-Plus,2D-only,Objects Layout,libero_goal,9,put_the_wine_bottle_on_the_rack,98,52,60,-8,4,12,-8.16326530612245
+LIBERO-Plus,2D-only,Objects Layout,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,82,73,75,-2,1,3,-2.4390243902439024
+LIBERO-Plus,2D-only,Objects Layout,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,54,49,48,1,1,0,1.8518518518518519
+LIBERO-Plus,2D-only,Objects Layout,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,84,72,72,0,1,1,0.0
+LIBERO-Plus,2D-only,Objects Layout,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,88,76,76,0,5,5,0.0
+LIBERO-Plus,2D-only,Objects Layout,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,50,41,44,-3,0,3,-6.0
+LIBERO-Plus,2D-only,Objects Layout,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,96,88,88,0,3,3,0.0
+LIBERO-Plus,2D-only,Objects Layout,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,88,69,77,-8,0,8,-9.090909090909092
+LIBERO-Plus,2D-only,Objects Layout,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,90,70,73,-3,0,3,-3.3333333333333335
+LIBERO-Plus,2D-only,Objects Layout,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,76,60,62,-2,2,4,-2.6315789473684212
+LIBERO-Plus,2D-only,Objects Layout,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,98,84,86,-2,2,4,-2.0408163265306123
+LIBERO-Plus,2D-only,Objects Layout,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,88,88,86,2,2,0,2.272727272727273
+LIBERO-Plus,2D-only,Objects Layout,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,74,74,74,0,0,0,0.0
+LIBERO-Plus,2D-only,Objects Layout,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,76,75,75,0,1,1,0.0
+LIBERO-Plus,2D-only,Objects Layout,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,90,85,78,7,10,3,7.777777777777778
+LIBERO-Plus,2D-only,Objects Layout,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,90,75,53,22,25,3,24.444444444444443
+LIBERO-Plus,2D-only,Objects Layout,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,80,80,75,5,5,0,6.25
+LIBERO-Plus,2D-only,Objects Layout,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,64,61,44,17,17,0,26.5625
+LIBERO-Plus,2D-only,Objects Layout,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,68,68,63,5,5,0,7.352941176470588
+LIBERO-Plus,2D-only,Objects Layout,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,54,50,51,-1,1,2,-1.8518518518518519
+LIBERO-Plus,2D-only,Objects Layout,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,86,71,79,-8,2,10,-9.30232558139535
+LIBERO-Plus,2D-only,Robot Initial States,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,82,44,49,-5,4,9,-6.097560975609756
+LIBERO-Plus,2D-only,Robot Initial States,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,70,35,35,0,3,3,0.0
+LIBERO-Plus,2D-only,Robot Initial States,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,88,68,70,-2,3,5,-2.272727272727273
+LIBERO-Plus,2D-only,Robot Initial States,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,88,56,52,4,10,6,4.545454545454546
+LIBERO-Plus,2D-only,Robot Initial States,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,76,25,27,-2,4,6,-2.6315789473684212
+LIBERO-Plus,2D-only,Robot Initial States,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,68,49,34,15,21,6,22.058823529411764
+LIBERO-Plus,2D-only,Robot Initial States,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,84,46,43,3,8,5,3.5714285714285716
+LIBERO-Plus,2D-only,Robot Initial States,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,78,30,33,-3,1,4,-3.8461538461538463
+LIBERO-Plus,2D-only,Robot Initial States,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,68,25,25,0,9,9,0.0
+LIBERO-Plus,2D-only,Robot Initial States,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,84,40,40,0,3,3,0.0
+LIBERO-Plus,2D-only,Robot Initial States,libero_goal,0,open_the_middle_drawer_of_the_cabinet,86,8,7,1,3,2,1.1627906976744187
+LIBERO-Plus,2D-only,Robot Initial States,libero_goal,1,put_the_bowl_on_the_stove,76,50,48,2,11,9,2.6315789473684212
+LIBERO-Plus,2D-only,Robot Initial States,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,80,38,40,-2,6,8,-2.5
+LIBERO-Plus,2D-only,Robot Initial States,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,90,22,23,-1,3,4,-1.1111111111111112
+LIBERO-Plus,2D-only,Robot Initial States,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,86,61,61,0,12,12,0.0
+LIBERO-Plus,2D-only,Robot Initial States,libero_goal,5,push_the_plate_to_the_front_of_the_stove,80,48,42,6,12,6,7.5
+LIBERO-Plus,2D-only,Robot Initial States,libero_goal,6,put_the_cream_cheese_in_the_bowl,94,58,56,2,6,4,2.127659574468085
+LIBERO-Plus,2D-only,Robot Initial States,libero_goal,7,turn_on_the_stove,74,31,25,6,10,4,8.108108108108109
+LIBERO-Plus,2D-only,Robot Initial States,libero_goal,8,put_the_bowl_on_the_plate,74,49,42,7,11,4,9.45945945945946
+LIBERO-Plus,2D-only,Robot Initial States,libero_goal,9,put_the_wine_bottle_on_the_rack,78,33,35,-2,5,7,-2.5641025641025643
+LIBERO-Plus,2D-only,Robot Initial States,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,84,23,30,-7,0,7,-8.333333333333334
+LIBERO-Plus,2D-only,Robot Initial States,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,78,52,47,5,6,1,6.410256410256411
+LIBERO-Plus,2D-only,Robot Initial States,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,80,41,41,0,4,4,0.0
+LIBERO-Plus,2D-only,Robot Initial States,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,76,26,33,-7,5,12,-9.210526315789474
+LIBERO-Plus,2D-only,Robot Initial States,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,76,16,18,-2,2,4,-2.6315789473684212
+LIBERO-Plus,2D-only,Robot Initial States,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,76,39,45,-6,2,8,-7.894736842105263
+LIBERO-Plus,2D-only,Robot Initial States,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,84,27,32,-5,2,7,-5.9523809523809526
+LIBERO-Plus,2D-only,Robot Initial States,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,80,14,19,-5,3,8,-6.25
+LIBERO-Plus,2D-only,Robot Initial States,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,68,14,20,-6,1,7,-8.823529411764707
+LIBERO-Plus,2D-only,Robot Initial States,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,94,48,47,1,6,5,1.0638297872340425
+LIBERO-Plus,2D-only,Robot Initial States,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,64,41,42,-1,7,8,-1.5625
+LIBERO-Plus,2D-only,Robot Initial States,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,76,26,26,0,6,6,0.0
+LIBERO-Plus,2D-only,Robot Initial States,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,70,55,56,-1,2,3,-1.4285714285714286
+LIBERO-Plus,2D-only,Robot Initial States,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,48,36,35,1,5,4,2.0833333333333335
+LIBERO-Plus,2D-only,Robot Initial States,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,80,31,27,4,8,4,5.0
+LIBERO-Plus,2D-only,Robot Initial States,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,64,27,24,3,6,3,4.6875
+LIBERO-Plus,2D-only,Robot Initial States,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,54,28,32,-4,3,7,-7.407407407407407
+LIBERO-Plus,2D-only,Robot Initial States,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,86,58,50,8,11,3,9.30232558139535
+LIBERO-Plus,2D-only,Robot Initial States,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,74,64,45,19,19,0,25.675675675675677
+LIBERO-Plus,2D-only,Robot Initial States,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,84,39,32,7,11,4,8.333333333333334
+LIBERO-Plus,2D-only,Sensor Noise,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,92,91,92,-1,0,1,-1.0869565217391304
+LIBERO-Plus,2D-only,Sensor Noise,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,70,64,65,-1,4,5,-1.4285714285714286
+LIBERO-Plus,2D-only,Sensor Noise,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,96,95,93,2,3,1,2.0833333333333335
+LIBERO-Plus,2D-only,Sensor Noise,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,96,80,79,1,4,3,1.0416666666666667
+LIBERO-Plus,2D-only,Sensor Noise,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,96,80,75,5,6,1,5.208333333333333
+LIBERO-Plus,2D-only,Sensor Noise,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,92,92,91,1,1,0,1.0869565217391304
+LIBERO-Plus,2D-only,Sensor Noise,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,88,85,85,0,3,3,0.0
+LIBERO-Plus,2D-only,Sensor Noise,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,78,78,78,0,0,0,0.0
+LIBERO-Plus,2D-only,Sensor Noise,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,92,68,54,14,21,7,15.217391304347826
+LIBERO-Plus,2D-only,Sensor Noise,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,98,98,96,2,2,0,2.0408163265306123
+LIBERO-Plus,2D-only,Sensor Noise,libero_goal,0,open_the_middle_drawer_of_the_cabinet,84,73,84,-11,0,11,-13.095238095238095
+LIBERO-Plus,2D-only,Sensor Noise,libero_goal,1,put_the_bowl_on_the_stove,58,55,56,-1,2,3,-1.7241379310344827
+LIBERO-Plus,2D-only,Sensor Noise,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,76,76,75,1,1,0,1.3157894736842106
+LIBERO-Plus,2D-only,Sensor Noise,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,82,76,80,-4,2,6,-4.878048780487805
+LIBERO-Plus,2D-only,Sensor Noise,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,92,88,91,-3,1,4,-3.260869565217391
+LIBERO-Plus,2D-only,Sensor Noise,libero_goal,5,push_the_plate_to_the_front_of_the_stove,66,63,63,0,2,2,0.0
+LIBERO-Plus,2D-only,Sensor Noise,libero_goal,6,put_the_cream_cheese_in_the_bowl,94,93,91,2,3,1,2.127659574468085
+LIBERO-Plus,2D-only,Sensor Noise,libero_goal,7,turn_on_the_stove,58,58,58,0,0,0,0.0
+LIBERO-Plus,2D-only,Sensor Noise,libero_goal,8,put_the_bowl_on_the_plate,64,63,64,-1,0,1,-1.5625
+LIBERO-Plus,2D-only,Sensor Noise,libero_goal,9,put_the_wine_bottle_on_the_rack,84,77,71,6,8,2,7.142857142857143
+LIBERO-Plus,2D-only,Sensor Noise,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,84,81,83,-2,1,3,-2.380952380952381
+LIBERO-Plus,2D-only,Sensor Noise,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,88,88,88,0,0,0,0.0
+LIBERO-Plus,2D-only,Sensor Noise,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,84,84,84,0,0,0,0.0
+LIBERO-Plus,2D-only,Sensor Noise,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,82,73,75,-2,6,8,-2.4390243902439024
+LIBERO-Plus,2D-only,Sensor Noise,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,86,86,86,0,0,0,0.0
+LIBERO-Plus,2D-only,Sensor Noise,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,88,86,81,5,7,2,5.681818181818182
+LIBERO-Plus,2D-only,Sensor Noise,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,88,88,88,0,0,0,0.0
+LIBERO-Plus,2D-only,Sensor Noise,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,78,78,78,0,0,0,0.0
+LIBERO-Plus,2D-only,Sensor Noise,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,84,82,82,0,2,2,0.0
+LIBERO-Plus,2D-only,Sensor Noise,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,82,82,79,3,3,0,3.658536585365854
+LIBERO-Plus,2D-only,Sensor Noise,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,64,59,64,-5,0,5,-7.8125
+LIBERO-Plus,2D-only,Sensor Noise,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,68,65,68,-3,0,3,-4.411764705882353
+LIBERO-Plus,2D-only,Sensor Noise,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,70,70,70,0,0,0,0.0
+LIBERO-Plus,2D-only,Sensor Noise,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,62,62,62,0,0,0,0.0
+LIBERO-Plus,2D-only,Sensor Noise,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,80,79,75,4,5,1,5.0
+LIBERO-Plus,2D-only,Sensor Noise,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,74,64,69,-5,5,10,-6.756756756756757
+LIBERO-Plus,2D-only,Sensor Noise,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,68,68,68,0,0,0,0.0
+LIBERO-Plus,2D-only,Sensor Noise,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,82,72,81,-9,1,10,-10.975609756097562
+LIBERO-Plus,2D-only,Sensor Noise,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,56,51,52,-1,3,4,-1.7857142857142858
+LIBERO-Plus,2D-only,Sensor Noise,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,78,77,76,1,2,1,1.2820512820512822
+LIBERO-Plus,2D-only,other_six,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,384,341,350,-9,4,13,-2.34375
+LIBERO-Plus,2D-only,other_six,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,356,303,304,-1,16,17,-0.2808988764044944
+LIBERO-Plus,2D-only,other_six,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,468,426,411,15,32,17,3.2051282051282053
+LIBERO-Plus,2D-only,other_six,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,512,414,411,3,36,33,0.5859375
+LIBERO-Plus,2D-only,other_six,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,480,335,349,-14,28,42,-2.9166666666666665
+LIBERO-Plus,2D-only,other_six,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,382,354,338,16,24,8,4.18848167539267
+LIBERO-Plus,2D-only,other_six,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,474,374,403,-29,24,53,-6.118143459915612
+LIBERO-Plus,2D-only,other_six,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,288,236,236,0,4,4,0.0
+LIBERO-Plus,2D-only,other_six,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,380,221,234,-13,43,56,-3.4210526315789473
+LIBERO-Plus,2D-only,other_six,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,476,365,380,-15,29,44,-3.1512605042016806
+LIBERO-Plus,2D-only,other_six,libero_goal,0,open_the_middle_drawer_of_the_cabinet,494,335,326,9,48,39,1.8218623481781377
+LIBERO-Plus,2D-only,other_six,libero_goal,1,put_the_bowl_on_the_stove,248,173,157,16,31,15,6.451612903225806
+LIBERO-Plus,2D-only,other_six,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,460,366,378,-12,16,28,-2.608695652173913
+LIBERO-Plus,2D-only,other_six,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,552,431,429,2,23,21,0.36231884057971014
+LIBERO-Plus,2D-only,other_six,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,386,294,278,16,44,28,4.1450777202072535
+LIBERO-Plus,2D-only,other_six,libero_goal,5,push_the_plate_to_the_front_of_the_stove,442,339,339,0,26,26,0.0
+LIBERO-Plus,2D-only,other_six,libero_goal,6,put_the_cream_cheese_in_the_bowl,484,364,372,-8,10,18,-1.6528925619834711
+LIBERO-Plus,2D-only,other_six,libero_goal,7,turn_on_the_stove,372,297,310,-13,10,23,-3.4946236559139785
+LIBERO-Plus,2D-only,other_six,libero_goal,8,put_the_bowl_on_the_plate,408,320,297,23,42,19,5.637254901960785
+LIBERO-Plus,2D-only,other_six,libero_goal,9,put_the_wine_bottle_on_the_rack,520,398,406,-8,19,27,-1.5384615384615385
+LIBERO-Plus,2D-only,other_six,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,442,364,378,-14,2,16,-3.167420814479638
+LIBERO-Plus,2D-only,other_six,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,306,275,269,6,7,1,1.9607843137254901
+LIBERO-Plus,2D-only,other_six,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,434,383,383,0,5,5,0.0
+LIBERO-Plus,2D-only,other_six,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,490,407,412,-5,32,37,-1.0204081632653061
+LIBERO-Plus,2D-only,other_six,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,334,241,270,-29,2,31,-8.682634730538922
+LIBERO-Plus,2D-only,other_six,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,402,355,356,-1,12,13,-0.24875621890547264
+LIBERO-Plus,2D-only,other_six,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,448,348,383,-35,2,37,-7.8125
+LIBERO-Plus,2D-only,other_six,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,448,336,365,-29,4,33,-6.473214285714286
+LIBERO-Plus,2D-only,other_six,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,432,328,351,-23,5,28,-5.324074074074074
+LIBERO-Plus,2D-only,other_six,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,508,446,437,9,19,10,1.7716535433070866
+LIBERO-Plus,2D-only,other_six,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,450,422,424,-2,11,13,-0.4444444444444444
+LIBERO-Plus,2D-only,other_six,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,322,251,255,-4,8,12,-1.2422360248447204
+LIBERO-Plus,2D-only,other_six,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,464,437,444,-7,8,15,-1.5086206896551724
+LIBERO-Plus,2D-only,other_six,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,394,375,364,11,20,9,2.7918781725888326
+LIBERO-Plus,2D-only,other_six,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,464,399,318,81,89,8,17.45689655172414
+LIBERO-Plus,2D-only,other_six,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,420,315,350,-35,29,64,-8.333333333333334
+LIBERO-Plus,2D-only,other_six,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,380,348,333,15,24,9,3.9473684210526314
+LIBERO-Plus,2D-only,other_six,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,452,412,404,8,22,14,1.7699115044247788
+LIBERO-Plus,2D-only,other_six,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,294,275,243,32,38,6,10.884353741496598
+LIBERO-Plus,2D-only,other_six,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,412,349,341,8,24,16,1.941747572815534
+LIBERO,2D-only,overall,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,50,48,48,0,2,2,0.0
+LIBERO,2D-only,overall,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,50,49,49,0,1,1,0.0
+LIBERO,2D-only,overall,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,50,50,47,3,3,0,6.0
+LIBERO,2D-only,overall,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,50,49,50,-1,0,1,-2.0
+LIBERO,2D-only,overall,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,50,47,47,0,3,3,0.0
+LIBERO,2D-only,overall,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,50,49,50,-1,0,1,-2.0
+LIBERO,2D-only,overall,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,50,47,46,1,3,2,2.0
+LIBERO,2D-only,overall,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,50,48,49,-1,1,2,-2.0
+LIBERO,2D-only,overall,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,50,47,48,-1,2,3,-2.0
+LIBERO,2D-only,overall,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,50,45,46,-1,3,4,-2.0
+LIBERO,2D-only,overall,libero_goal,0,open_the_middle_drawer_of_the_cabinet,50,49,49,0,0,0,0.0
+LIBERO,2D-only,overall,libero_goal,1,put_the_bowl_on_the_stove,50,47,49,-2,1,3,-4.0
+LIBERO,2D-only,overall,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,50,46,46,0,4,4,0.0
+LIBERO,2D-only,overall,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,50,49,50,-1,0,1,-2.0
+LIBERO,2D-only,overall,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,50,50,50,0,0,0,0.0
+LIBERO,2D-only,overall,libero_goal,5,push_the_plate_to_the_front_of_the_stove,50,49,50,-1,0,1,-2.0
+LIBERO,2D-only,overall,libero_goal,6,put_the_cream_cheese_in_the_bowl,50,50,49,1,1,0,2.0
+LIBERO,2D-only,overall,libero_goal,7,turn_on_the_stove,50,50,50,0,0,0,0.0
+LIBERO,2D-only,overall,libero_goal,8,put_the_bowl_on_the_plate,50,49,49,0,1,1,0.0
+LIBERO,2D-only,overall,libero_goal,9,put_the_wine_bottle_on_the_rack,50,50,48,2,2,0,4.0
+LIBERO,2D-only,overall,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,50,50,50,0,0,0,0.0
+LIBERO,2D-only,overall,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,50,50,50,0,0,0,0.0
+LIBERO,2D-only,overall,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,50,50,50,0,0,0,0.0
+LIBERO,2D-only,overall,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,50,49,49,0,1,1,0.0
+LIBERO,2D-only,overall,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,50,50,50,0,0,0,0.0
+LIBERO,2D-only,overall,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,50,50,50,0,0,0,0.0
+LIBERO,2D-only,overall,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,50,50,50,0,0,0,0.0
+LIBERO,2D-only,overall,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,50,50,50,0,0,0,0.0
+LIBERO,2D-only,overall,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,50,50,50,0,0,0,0.0
+LIBERO,2D-only,overall,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,50,50,50,0,0,0,0.0
+LIBERO,2D-only,overall,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,50,50,50,0,0,0,0.0
+LIBERO,2D-only,overall,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,50,50,49,1,1,0,2.0
+LIBERO,2D-only,overall,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,50,50,50,0,0,0,0.0
+LIBERO,2D-only,overall,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,50,50,50,0,0,0,0.0
+LIBERO,2D-only,overall,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,50,47,46,1,3,2,2.0
+LIBERO,2D-only,overall,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,50,47,42,5,7,2,10.0
+LIBERO,2D-only,overall,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,50,50,50,0,0,0,0.0
+LIBERO,2D-only,overall,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,50,48,49,-1,1,2,-2.0
+LIBERO,2D-only,overall,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,50,50,49,1,1,0,2.0
+LIBERO,2D-only,overall,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,50,49,49,0,1,1,0.0
+LIBERO-Plus,DirectAlign,overall,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,424,381,395,-14,5,19,-3.30188679245283
+LIBERO-Plus,DirectAlign,overall,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,420,367,365,2,17,15,0.47619047619047616
+LIBERO-Plus,DirectAlign,overall,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,562,512,489,23,44,21,4.092526690391459
+LIBERO-Plus,DirectAlign,overall,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,608,486,474,12,57,45,1.9736842105263157
+LIBERO-Plus,DirectAlign,overall,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,574,375,374,1,40,39,0.17421602787456447
+LIBERO-Plus,DirectAlign,overall,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,474,410,385,25,38,13,5.274261603375527
+LIBERO-Plus,DirectAlign,overall,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,566,415,408,7,52,45,1.2367491166077738
+LIBERO-Plus,DirectAlign,overall,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,388,298,268,30,31,1,7.731958762886598
+LIBERO-Plus,DirectAlign,overall,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,466,238,246,-8,49,57,-1.7167381974248928
+LIBERO-Plus,DirectAlign,overall,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,556,408,407,1,51,50,0.17985611510791366
+LIBERO-Plus,DirectAlign,overall,libero_goal,0,open_the_middle_drawer_of_the_cabinet,536,370,393,-23,18,41,-4.291044776119403
+LIBERO-Plus,DirectAlign,overall,libero_goal,1,put_the_bowl_on_the_stove,312,234,237,-3,19,22,-0.9615384615384616
+LIBERO-Plus,DirectAlign,overall,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,540,442,452,-10,23,33,-1.8518518518518519
+LIBERO-Plus,DirectAlign,overall,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,648,467,455,12,32,20,1.8518518518518519
+LIBERO-Plus,DirectAlign,overall,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,486,384,399,-15,23,38,-3.0864197530864197
+LIBERO-Plus,DirectAlign,overall,libero_goal,5,push_the_plate_to_the_front_of_the_stove,540,375,375,0,54,54,0.0
+LIBERO-Plus,DirectAlign,overall,libero_goal,6,put_the_cream_cheese_in_the_bowl,582,460,450,10,21,11,1.7182130584192439
+LIBERO-Plus,DirectAlign,overall,libero_goal,7,turn_on_the_stove,464,389,392,-3,15,18,-0.646551724137931
+LIBERO-Plus,DirectAlign,overall,libero_goal,8,put_the_bowl_on_the_plate,470,379,385,-6,23,29,-1.2765957446808511
+LIBERO-Plus,DirectAlign,overall,libero_goal,9,put_the_wine_bottle_on_the_rack,604,476,490,-14,19,33,-2.3178807947019866
+LIBERO-Plus,DirectAlign,overall,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,484,406,408,-2,11,13,-0.4132231404958678
+LIBERO-Plus,DirectAlign,overall,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,346,315,313,2,4,2,0.5780346820809249
+LIBERO-Plus,DirectAlign,overall,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,528,477,485,-8,3,11,-1.5151515151515151
+LIBERO-Plus,DirectAlign,overall,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,584,497,498,-1,35,36,-0.17123287671232876
+LIBERO-Plus,DirectAlign,overall,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,428,285,298,-13,9,22,-3.0373831775700935
+LIBERO-Plus,DirectAlign,overall,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,502,443,437,6,23,17,1.1952191235059761
+LIBERO-Plus,DirectAlign,overall,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,546,445,463,-18,4,22,-3.2967032967032965
+LIBERO-Plus,DirectAlign,overall,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,544,429,444,-15,24,39,-2.7573529411764706
+LIBERO-Plus,DirectAlign,overall,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,514,409,411,-2,6,8,-0.38910505836575876
+LIBERO-Plus,DirectAlign,overall,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,560,498,473,25,36,11,4.464285714285714
+LIBERO-Plus,DirectAlign,overall,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,462,434,429,5,13,8,1.0822510822510822
+LIBERO-Plus,DirectAlign,overall,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,396,321,326,-5,13,18,-1.2626262626262625
+LIBERO-Plus,DirectAlign,overall,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,534,499,470,29,46,17,5.430711610486892
+LIBERO-Plus,DirectAlign,overall,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,492,469,435,34,41,7,6.9105691056910565
+LIBERO-Plus,DirectAlign,overall,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,560,468,442,26,56,30,4.642857142857143
+LIBERO-Plus,DirectAlign,overall,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,512,383,401,-18,45,63,-3.515625
+LIBERO-Plus,DirectAlign,overall,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,464,432,426,6,13,7,1.293103448275862
+LIBERO-Plus,DirectAlign,overall,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,538,491,489,2,25,23,0.37174721189591076
+LIBERO-Plus,DirectAlign,overall,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,360,338,337,1,13,12,0.2777777777777778
+LIBERO-Plus,DirectAlign,overall,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,486,403,403,0,29,29,0.0
+LIBERO-Plus,DirectAlign,Background Textures,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,26,26,26,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Background Textures,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,70,70,69,1,1,0,1.4285714285714286
+LIBERO-Plus,DirectAlign,Background Textures,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,66,60,64,-4,1,5,-6.0606060606060606
+LIBERO-Plus,DirectAlign,Background Textures,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,90,46,57,-11,11,22,-12.222222222222221
+LIBERO-Plus,DirectAlign,Background Textures,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,88,49,40,9,12,3,10.227272727272727
+LIBERO-Plus,DirectAlign,Background Textures,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,26,24,26,-2,0,2,-7.6923076923076925
+LIBERO-Plus,DirectAlign,Background Textures,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,78,53,57,-4,8,12,-5.128205128205129
+LIBERO-Plus,DirectAlign,Background Textures,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,16,16,16,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Background Textures,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,62,5,18,-13,2,15,-20.967741935483872
+LIBERO-Plus,DirectAlign,Background Textures,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,56,18,23,-5,11,16,-8.928571428571429
+LIBERO-Plus,DirectAlign,Background Textures,libero_goal,0,open_the_middle_drawer_of_the_cabinet,60,55,56,-1,3,4,-1.6666666666666667
+LIBERO-Plus,DirectAlign,Background Textures,libero_goal,1,put_the_bowl_on_the_stove,12,10,1,9,9,0,75.0
+LIBERO-Plus,DirectAlign,Background Textures,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,82,82,81,1,1,0,1.2195121951219512
+LIBERO-Plus,DirectAlign,Background Textures,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,90,90,79,11,11,0,12.222222222222221
+LIBERO-Plus,DirectAlign,Background Textures,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,26,23,26,-3,0,3,-11.538461538461538
+LIBERO-Plus,DirectAlign,Background Textures,libero_goal,5,push_the_plate_to_the_front_of_the_stove,54,45,44,1,10,9,1.8518518518518519
+LIBERO-Plus,DirectAlign,Background Textures,libero_goal,6,put_the_cream_cheese_in_the_bowl,64,45,32,13,17,4,20.3125
+LIBERO-Plus,DirectAlign,Background Textures,libero_goal,7,turn_on_the_stove,22,22,22,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Background Textures,libero_goal,8,put_the_bowl_on_the_plate,60,55,52,3,7,4,5.0
+LIBERO-Plus,DirectAlign,Background Textures,libero_goal,9,put_the_wine_bottle_on_the_rack,92,90,91,-1,1,2,-1.0869565217391304
+LIBERO-Plus,DirectAlign,Background Textures,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,64,63,60,3,4,1,4.6875
+LIBERO-Plus,DirectAlign,Background Textures,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,10,10,10,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Background Textures,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,50,50,50,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Background Textures,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,94,91,81,10,12,2,10.638297872340425
+LIBERO-Plus,DirectAlign,Background Textures,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,22,20,20,0,2,2,0.0
+LIBERO-Plus,DirectAlign,Background Textures,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,26,26,26,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Background Textures,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,42,42,42,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Background Textures,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,64,64,64,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Background Textures,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,44,44,44,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Background Textures,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,80,78,66,12,14,2,15.0
+LIBERO-Plus,DirectAlign,Background Textures,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,58,58,58,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Background Textures,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,20,19,20,-1,0,1,-5.0
+LIBERO-Plus,DirectAlign,Background Textures,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,92,90,91,-1,0,1,-1.0869565217391304
+LIBERO-Plus,DirectAlign,Background Textures,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,62,61,60,1,2,1,1.6129032258064515
+LIBERO-Plus,DirectAlign,Background Textures,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,52,52,50,2,2,0,3.8461538461538463
+LIBERO-Plus,DirectAlign,Background Textures,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,70,29,34,-5,11,16,-7.142857142857143
+LIBERO-Plus,DirectAlign,Background Textures,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,40,39,39,0,1,1,0.0
+LIBERO-Plus,DirectAlign,Background Textures,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,82,82,78,4,4,0,4.878048780487805
+LIBERO-Plus,DirectAlign,Background Textures,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,12,12,12,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Background Textures,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,28,27,28,-1,0,1,-3.5714285714285716
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,40,40,39,1,1,0,2.5
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,64,64,64,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,94,86,60,26,29,3,27.659574468085108
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,96,72,56,16,22,6,16.666666666666668
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,94,40,30,10,12,2,10.638297872340425
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,92,56,37,19,22,3,20.652173913043477
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,92,41,31,10,14,4,10.869565217391305
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,100,62,40,22,23,1,22.0
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,86,17,17,0,9,9,0.0
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,80,43,53,-10,7,17,-12.5
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_goal,0,open_the_middle_drawer_of_the_cabinet,42,35,42,-7,0,7,-16.666666666666668
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_goal,1,put_the_bowl_on_the_stove,64,61,64,-3,0,3,-4.6875
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,80,76,78,-2,2,4,-2.5
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,96,36,35,1,1,0,1.0416666666666667
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,100,90,92,-2,6,8,-2.0
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_goal,5,push_the_plate_to_the_front_of_the_stove,98,36,33,3,13,10,3.061224489795918
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_goal,6,put_the_cream_cheese_in_the_bowl,98,96,98,-2,0,2,-2.0408163265306123
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_goal,7,turn_on_the_stove,92,92,92,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_goal,8,put_the_bowl_on_the_plate,62,59,59,0,3,3,0.0
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_goal,9,put_the_wine_bottle_on_the_rack,84,78,80,-2,4,6,-2.380952380952381
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,42,42,42,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,40,40,40,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,94,94,94,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,94,90,89,1,5,4,1.0638297872340425
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,94,44,52,-8,4,12,-8.51063829787234
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,100,88,85,3,9,6,3.0
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,98,97,98,-1,0,1,-1.0204081632653061
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,96,93,74,19,22,3,19.791666666666668
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,82,81,82,-1,0,1,-1.2195121951219512
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,52,52,39,13,13,0,25.0
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,12,12,12,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,74,70,69,1,5,4,1.3513513513513513
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,70,62,51,11,16,5,15.714285714285714
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,98,94,75,19,20,1,19.387755102040817
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,96,69,85,-16,8,24,-16.666666666666668
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,92,68,67,1,19,18,1.0869565217391304
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,84,84,83,1,1,0,1.1904761904761905
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,86,79,86,-7,0,7,-8.13953488372093
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,66,63,63,0,2,2,0.0
+LIBERO-Plus,DirectAlign,Camera Viewpoints,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,74,54,59,-5,9,14,-6.756756756756757
+LIBERO-Plus,DirectAlign,Language Instructions,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,90,89,89,0,1,1,0.0
+LIBERO-Plus,DirectAlign,Language Instructions,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,42,37,36,1,4,3,2.380952380952381
+LIBERO-Plus,DirectAlign,Language Instructions,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,82,82,82,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Language Instructions,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,94,94,93,1,1,0,1.0638297872340425
+LIBERO-Plus,DirectAlign,Language Instructions,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,84,84,84,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Language Instructions,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,56,56,56,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Language Instructions,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,92,84,87,-3,4,7,-3.260869565217391
+LIBERO-Plus,DirectAlign,Language Instructions,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,82,82,82,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Language Instructions,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,60,55,52,3,7,4,5.0
+LIBERO-Plus,DirectAlign,Language Instructions,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,84,84,84,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Language Instructions,libero_goal,0,open_the_middle_drawer_of_the_cabinet,92,66,67,-1,10,11,-1.0869565217391304
+LIBERO-Plus,DirectAlign,Language Instructions,libero_goal,1,put_the_bowl_on_the_stove,38,34,36,-2,0,2,-5.2631578947368425
+LIBERO-Plus,DirectAlign,Language Instructions,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,78,46,36,10,10,0,12.820512820512821
+LIBERO-Plus,DirectAlign,Language Instructions,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,100,89,88,1,9,8,1.0
+LIBERO-Plus,DirectAlign,Language Instructions,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,88,71,73,-2,6,8,-2.272727272727273
+LIBERO-Plus,DirectAlign,Language Instructions,libero_goal,5,push_the_plate_to_the_front_of_the_stove,78,41,61,-20,0,20,-25.641025641025642
+LIBERO-Plus,DirectAlign,Language Instructions,libero_goal,6,put_the_cream_cheese_in_the_bowl,96,68,68,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Language Instructions,libero_goal,7,turn_on_the_stove,80,50,68,-18,0,18,-22.5
+LIBERO-Plus,DirectAlign,Language Instructions,libero_goal,8,put_the_bowl_on_the_plate,70,69,69,0,1,1,0.0
+LIBERO-Plus,DirectAlign,Language Instructions,libero_goal,9,put_the_wine_bottle_on_the_rack,100,78,82,-4,0,4,-4.0
+LIBERO-Plus,DirectAlign,Language Instructions,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,46,42,40,2,2,0,4.3478260869565215
+LIBERO-Plus,DirectAlign,Language Instructions,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,68,68,68,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Language Instructions,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,72,72,72,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Language Instructions,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,52,49,52,-3,0,3,-5.769230769230769
+LIBERO-Plus,DirectAlign,Language Instructions,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,74,52,52,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Language Instructions,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,72,72,72,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Language Instructions,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,56,32,38,-6,0,6,-10.714285714285714
+LIBERO-Plus,DirectAlign,Language Instructions,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,84,62,80,-18,0,18,-21.428571428571427
+LIBERO-Plus,DirectAlign,Language Instructions,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,98,66,66,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Language Instructions,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,86,86,85,1,1,0,1.1627906976744187
+LIBERO-Plus,DirectAlign,Language Instructions,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,92,92,92,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Language Instructions,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,64,47,46,1,3,2,1.5625
+LIBERO-Plus,DirectAlign,Language Instructions,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,56,53,44,9,11,2,16.071428571428573
+LIBERO-Plus,DirectAlign,Language Instructions,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,84,83,81,2,3,1,2.380952380952381
+LIBERO-Plus,DirectAlign,Language Instructions,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,74,74,74,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Language Instructions,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,64,55,58,-3,4,7,-4.6875
+LIBERO-Plus,DirectAlign,Language Instructions,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,92,90,92,-2,0,2,-2.1739130434782608
+LIBERO-Plus,DirectAlign,Language Instructions,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,70,69,68,1,2,1,1.4285714285714286
+LIBERO-Plus,DirectAlign,Language Instructions,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,90,90,90,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Language Instructions,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,94,93,86,7,7,0,7.446808510638298
+LIBERO-Plus,DirectAlign,Light Conditions,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,26,24,25,-1,1,2,-3.8461538461538463
+LIBERO-Plus,DirectAlign,Light Conditions,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,36,36,36,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Light Conditions,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,84,84,84,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Light Conditions,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,98,92,87,5,8,3,5.1020408163265305
+LIBERO-Plus,DirectAlign,Light Conditions,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,66,66,65,1,1,0,1.5151515151515151
+LIBERO-Plus,DirectAlign,Light Conditions,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,44,44,44,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Light Conditions,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,62,59,55,4,7,3,6.451612903225806
+LIBERO-Plus,DirectAlign,Light Conditions,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,8,8,8,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Light Conditions,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,48,24,30,-6,4,10,-12.5
+LIBERO-Plus,DirectAlign,Light Conditions,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,76,58,47,11,15,4,14.473684210526315
+LIBERO-Plus,DirectAlign,Light Conditions,libero_goal,0,open_the_middle_drawer_of_the_cabinet,84,82,84,-2,0,2,-2.380952380952381
+LIBERO-Plus,DirectAlign,Light Conditions,libero_goal,1,put_the_bowl_on_the_stove,8,8,8,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Light Conditions,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,56,56,56,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Light Conditions,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,100,100,100,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Light Conditions,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,26,19,26,-7,0,7,-26.923076923076923
+LIBERO-Plus,DirectAlign,Light Conditions,libero_goal,5,push_the_plate_to_the_front_of_the_stove,72,72,72,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Light Conditions,libero_goal,6,put_the_cream_cheese_in_the_bowl,50,50,50,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Light Conditions,libero_goal,7,turn_on_the_stove,42,42,42,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Light Conditions,libero_goal,8,put_the_bowl_on_the_plate,52,52,52,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Light Conditions,libero_goal,9,put_the_wine_bottle_on_the_rack,68,68,68,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Light Conditions,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,82,82,82,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Light Conditions,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,8,8,8,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Light Conditions,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,64,64,64,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Light Conditions,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,98,92,98,-6,0,6,-6.122448979591836
+LIBERO-Plus,DirectAlign,Light Conditions,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,26,26,26,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Light Conditions,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,44,44,44,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Light Conditions,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,90,90,90,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Light Conditions,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,52,48,50,-2,1,3,-3.8461538461538463
+LIBERO-Plus,DirectAlign,Light Conditions,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,62,62,62,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Light Conditions,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,68,68,67,1,1,0,1.4705882352941178
+LIBERO-Plus,DirectAlign,Light Conditions,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,84,84,84,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Light Conditions,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,20,20,20,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Light Conditions,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,100,94,95,-1,5,6,-1.0
+LIBERO-Plus,DirectAlign,Light Conditions,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,48,48,48,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Light Conditions,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,88,88,88,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Light Conditions,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,68,60,68,-8,0,8,-11.764705882352942
+LIBERO-Plus,DirectAlign,Light Conditions,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,62,62,62,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Light Conditions,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,64,63,64,-1,0,1,-1.5625
+LIBERO-Plus,DirectAlign,Light Conditions,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,8,8,7,1,1,0,12.5
+LIBERO-Plus,DirectAlign,Light Conditions,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,42,42,41,1,1,0,2.380952380952381
+LIBERO-Plus,DirectAlign,Objects Layout,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,68,67,68,-1,0,1,-1.4705882352941178
+LIBERO-Plus,DirectAlign,Objects Layout,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,68,61,63,-2,4,6,-2.9411764705882355
+LIBERO-Plus,DirectAlign,Objects Layout,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,52,37,34,3,8,5,5.769230769230769
+LIBERO-Plus,DirectAlign,Objects Layout,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,46,46,43,3,3,0,6.521739130434782
+LIBERO-Plus,DirectAlign,Objects Layout,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,70,31,37,-6,9,15,-8.571428571428571
+LIBERO-Plus,DirectAlign,Objects Layout,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,96,89,85,4,4,0,4.166666666666667
+LIBERO-Plus,DirectAlign,Objects Layout,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,70,47,52,-5,7,12,-7.142857142857143
+LIBERO-Plus,DirectAlign,Objects Layout,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,26,22,20,2,2,0,7.6923076923076925
+LIBERO-Plus,DirectAlign,Objects Layout,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,50,44,38,6,10,4,12.0
+LIBERO-Plus,DirectAlign,Objects Layout,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,78,67,74,-7,4,11,-8.974358974358974
+LIBERO-Plus,DirectAlign,Objects Layout,libero_goal,0,open_the_middle_drawer_of_the_cabinet,88,51,50,1,1,0,1.1363636363636365
+LIBERO-Plus,DirectAlign,Objects Layout,libero_goal,1,put_the_bowl_on_the_stove,56,16,20,-4,0,4,-7.142857142857143
+LIBERO-Plus,DirectAlign,Objects Layout,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,88,68,79,-11,4,15,-12.5
+LIBERO-Plus,DirectAlign,Objects Layout,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,90,54,53,1,1,0,1.1111111111111112
+LIBERO-Plus,DirectAlign,Objects Layout,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,68,32,32,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Objects Layout,libero_goal,5,push_the_plate_to_the_front_of_the_stove,92,70,70,0,8,8,0.0
+LIBERO-Plus,DirectAlign,Objects Layout,libero_goal,6,put_the_cream_cheese_in_the_bowl,86,50,50,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Objects Layout,libero_goal,7,turn_on_the_stove,96,94,94,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Objects Layout,libero_goal,8,put_the_bowl_on_the_plate,88,32,42,-10,3,13,-11.363636363636363
+LIBERO-Plus,DirectAlign,Objects Layout,libero_goal,9,put_the_wine_bottle_on_the_rack,98,52,61,-9,0,9,-9.183673469387756
+LIBERO-Plus,DirectAlign,Objects Layout,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,82,73,74,-1,2,3,-1.2195121951219512
+LIBERO-Plus,DirectAlign,Objects Layout,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,54,49,46,3,3,0,5.555555555555555
+LIBERO-Plus,DirectAlign,Objects Layout,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,84,72,73,-1,0,1,-1.1904761904761905
+LIBERO-Plus,DirectAlign,Objects Layout,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,88,76,75,1,6,5,1.1363636363636365
+LIBERO-Plus,DirectAlign,Objects Layout,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,50,41,40,1,2,1,2.0
+LIBERO-Plus,DirectAlign,Objects Layout,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,96,88,88,0,3,3,0.0
+LIBERO-Plus,DirectAlign,Objects Layout,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,88,69,75,-6,1,7,-6.818181818181818
+LIBERO-Plus,DirectAlign,Objects Layout,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,90,70,73,-3,0,3,-3.3333333333333335
+LIBERO-Plus,DirectAlign,Objects Layout,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,76,60,57,3,4,1,3.9473684210526314
+LIBERO-Plus,DirectAlign,Objects Layout,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,98,84,85,-1,1,2,-1.0204081632653061
+LIBERO-Plus,DirectAlign,Objects Layout,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,88,88,87,1,1,0,1.1363636363636365
+LIBERO-Plus,DirectAlign,Objects Layout,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,74,74,73,1,1,0,1.3513513513513513
+LIBERO-Plus,DirectAlign,Objects Layout,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,76,75,74,1,2,1,1.3157894736842106
+LIBERO-Plus,DirectAlign,Objects Layout,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,90,85,78,7,8,1,7.777777777777778
+LIBERO-Plus,DirectAlign,Objects Layout,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,90,75,55,20,22,2,22.22222222222222
+LIBERO-Plus,DirectAlign,Objects Layout,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,80,80,77,3,3,0,3.75
+LIBERO-Plus,DirectAlign,Objects Layout,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,64,61,54,7,8,1,10.9375
+LIBERO-Plus,DirectAlign,Objects Layout,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,68,68,65,3,3,0,4.411764705882353
+LIBERO-Plus,DirectAlign,Objects Layout,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,54,50,52,-2,0,2,-3.7037037037037037
+LIBERO-Plus,DirectAlign,Objects Layout,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,86,71,79,-8,2,10,-9.30232558139535
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,82,44,56,-12,2,14,-14.634146341463415
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,70,35,35,0,3,3,0.0
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,88,68,69,-1,6,7,-1.1363636363636365
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,88,56,50,6,10,4,6.818181818181818
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,76,25,29,-4,3,7,-5.2631578947368425
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,68,49,45,4,12,8,5.882352941176471
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,84,46,42,4,8,4,4.761904761904762
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,78,30,24,6,6,0,7.6923076923076925
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,68,25,23,2,11,9,2.9411764705882355
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,84,40,41,-1,1,2,-1.1904761904761905
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_goal,0,open_the_middle_drawer_of_the_cabinet,86,8,12,-4,2,6,-4.651162790697675
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_goal,1,put_the_bowl_on_the_stove,76,50,50,0,10,10,0.0
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,80,38,46,-8,6,14,-10.0
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,90,22,29,-7,1,8,-7.777777777777778
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,86,61,59,2,10,8,2.3255813953488373
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_goal,5,push_the_plate_to_the_front_of_the_stove,80,48,41,7,13,6,8.75
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_goal,6,put_the_cream_cheese_in_the_bowl,94,58,58,0,4,4,0.0
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_goal,7,turn_on_the_stove,74,31,16,15,15,0,20.27027027027027
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_goal,8,put_the_bowl_on_the_plate,74,49,47,2,9,7,2.7027027027027026
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_goal,9,put_the_wine_bottle_on_the_rack,78,33,37,-4,4,8,-5.128205128205129
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,84,23,26,-3,3,6,-3.5714285714285716
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,78,52,53,-1,1,2,-1.2820512820512822
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,80,41,48,-7,3,10,-8.75
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,76,26,26,0,8,8,0.0
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,76,16,22,-6,1,7,-7.894736842105263
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,76,39,38,1,8,7,1.3157894736842106
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,84,27,32,-5,3,8,-5.9523809523809526
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,80,14,26,-12,0,12,-15.0
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,68,14,18,-4,1,5,-5.882352941176471
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,94,48,51,-3,4,7,-3.1914893617021276
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,64,41,32,9,12,3,14.0625
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,76,26,32,-6,2,8,-7.894736842105263
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,70,55,47,8,10,2,11.428571428571429
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,48,36,32,4,7,3,8.333333333333334
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,80,31,17,14,17,3,17.5
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,64,27,27,0,6,6,0.0
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,54,28,28,0,3,3,0.0
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,86,58,47,11,15,4,12.790697674418604
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,74,64,67,-3,2,5,-4.054054054054054
+LIBERO-Plus,DirectAlign,Robot Initial States,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,84,39,36,3,6,3,3.5714285714285716
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,92,91,92,-1,0,1,-1.0869565217391304
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,70,64,62,2,5,3,2.857142857142857
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,96,95,96,-1,0,1,-1.0416666666666667
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,96,80,88,-8,2,10,-8.333333333333334
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,96,80,89,-9,3,12,-9.375
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,92,92,92,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,88,85,84,1,4,3,1.1363636363636365
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,78,78,78,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,92,68,68,0,6,6,0.0
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,98,98,85,13,13,0,13.26530612244898
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_goal,0,open_the_middle_drawer_of_the_cabinet,84,73,82,-9,2,11,-10.714285714285714
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_goal,1,put_the_bowl_on_the_stove,58,55,58,-3,0,3,-5.172413793103448
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,76,76,76,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,82,76,71,5,9,4,6.097560975609756
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,92,88,91,-3,1,4,-3.260869565217391
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_goal,5,push_the_plate_to_the_front_of_the_stove,66,63,54,9,10,1,13.636363636363637
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_goal,6,put_the_cream_cheese_in_the_bowl,94,93,94,-1,0,1,-1.0638297872340425
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_goal,7,turn_on_the_stove,58,58,58,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_goal,8,put_the_bowl_on_the_plate,64,63,64,-1,0,1,-1.5625
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_goal,9,put_the_wine_bottle_on_the_rack,84,77,71,6,10,4,7.142857142857143
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,84,81,84,-3,0,3,-3.5714285714285716
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,88,88,88,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,84,84,84,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,82,73,77,-4,4,8,-4.878048780487805
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,86,86,86,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,88,86,84,2,3,1,2.272727272727273
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,88,88,88,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,78,78,77,1,1,0,1.2820512820512822
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,84,82,82,0,1,1,0.0
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,82,82,80,2,2,0,2.4390243902439024
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,64,59,64,-5,0,5,-7.8125
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,68,65,66,-1,2,3,-1.4705882352941178
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,70,70,68,2,2,0,2.857142857142857
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,62,62,61,1,1,0,1.6129032258064515
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,80,79,73,6,7,1,7.5
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,74,64,70,-6,2,8,-8.108108108108109
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,68,68,68,0,0,0,0.0
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,82,72,81,-9,1,10,-10.975609756097562
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,56,51,46,5,8,3,8.928571428571429
+LIBERO-Plus,DirectAlign,Sensor Noise,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,78,77,74,3,4,1,3.8461538461538463
+LIBERO-Plus,DirectAlign,other_six,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,384,341,356,-15,4,19,-3.90625
+LIBERO-Plus,DirectAlign,other_six,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,356,303,301,2,17,15,0.5617977528089888
+LIBERO-Plus,DirectAlign,other_six,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,468,426,429,-3,15,18,-0.6410256410256411
+LIBERO-Plus,DirectAlign,other_six,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,512,414,418,-4,35,39,-0.78125
+LIBERO-Plus,DirectAlign,other_six,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,480,335,344,-9,28,37,-1.875
+LIBERO-Plus,DirectAlign,other_six,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,382,354,348,6,16,10,1.5706806282722514
+LIBERO-Plus,DirectAlign,other_six,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,474,374,377,-3,38,41,-0.6329113924050633
+LIBERO-Plus,DirectAlign,other_six,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,288,236,228,8,8,0,2.7777777777777777
+LIBERO-Plus,DirectAlign,other_six,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,380,221,229,-8,40,48,-2.1052631578947367
+LIBERO-Plus,DirectAlign,other_six,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,476,365,354,11,44,33,2.310924369747899
+LIBERO-Plus,DirectAlign,other_six,libero_goal,0,open_the_middle_drawer_of_the_cabinet,494,335,351,-16,18,34,-3.2388663967611335
+LIBERO-Plus,DirectAlign,other_six,libero_goal,1,put_the_bowl_on_the_stove,248,173,173,0,19,19,0.0
+LIBERO-Plus,DirectAlign,other_six,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,460,366,374,-8,21,29,-1.7391304347826086
+LIBERO-Plus,DirectAlign,other_six,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,552,431,420,11,31,20,1.9927536231884058
+LIBERO-Plus,DirectAlign,other_six,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,386,294,307,-13,17,30,-3.3678756476683938
+LIBERO-Plus,DirectAlign,other_six,libero_goal,5,push_the_plate_to_the_front_of_the_stove,442,339,342,-3,41,44,-0.6787330316742082
+LIBERO-Plus,DirectAlign,other_six,libero_goal,6,put_the_cream_cheese_in_the_bowl,484,364,352,12,21,9,2.479338842975207
+LIBERO-Plus,DirectAlign,other_six,libero_goal,7,turn_on_the_stove,372,297,300,-3,15,18,-0.8064516129032258
+LIBERO-Plus,DirectAlign,other_six,libero_goal,8,put_the_bowl_on_the_plate,408,320,326,-6,20,26,-1.4705882352941178
+LIBERO-Plus,DirectAlign,other_six,libero_goal,9,put_the_wine_bottle_on_the_rack,520,398,410,-12,15,27,-2.3076923076923075
+LIBERO-Plus,DirectAlign,other_six,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,442,364,366,-2,11,13,-0.45248868778280543
+LIBERO-Plus,DirectAlign,other_six,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,306,275,273,2,4,2,0.6535947712418301
+LIBERO-Plus,DirectAlign,other_six,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,434,383,391,-8,3,11,-1.8433179723502304
+LIBERO-Plus,DirectAlign,other_six,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,490,407,409,-2,30,32,-0.40816326530612246
+LIBERO-Plus,DirectAlign,other_six,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,334,241,246,-5,5,10,-1.4970059880239521
+LIBERO-Plus,DirectAlign,other_six,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,402,355,352,3,14,11,0.746268656716418
+LIBERO-Plus,DirectAlign,other_six,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,448,348,365,-17,4,21,-3.794642857142857
+LIBERO-Plus,DirectAlign,other_six,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,448,336,370,-34,2,36,-7.589285714285714
+LIBERO-Plus,DirectAlign,other_six,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,432,328,329,-1,6,7,-0.23148148148148148
+LIBERO-Plus,DirectAlign,other_six,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,508,446,434,12,23,11,2.3622047244094486
+LIBERO-Plus,DirectAlign,other_six,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,450,422,417,5,13,8,1.1111111111111112
+LIBERO-Plus,DirectAlign,other_six,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,322,251,257,-6,8,14,-1.8633540372670807
+LIBERO-Plus,DirectAlign,other_six,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,464,437,419,18,30,12,3.8793103448275863
+LIBERO-Plus,DirectAlign,other_six,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,394,375,360,15,21,6,3.8071065989847717
+LIBERO-Plus,DirectAlign,other_six,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,464,399,357,42,48,6,9.051724137931034
+LIBERO-Plus,DirectAlign,other_six,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,420,315,334,-19,26,45,-4.523809523809524
+LIBERO-Plus,DirectAlign,other_six,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,380,348,343,5,12,7,1.3157894736842106
+LIBERO-Plus,DirectAlign,other_six,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,452,412,403,9,25,16,1.991150442477876
+LIBERO-Plus,DirectAlign,other_six,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,294,275,274,1,11,10,0.3401360544217687
+LIBERO-Plus,DirectAlign,other_six,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,412,349,344,5,20,15,1.2135922330097086
+LIBERO,DirectAlign,overall,libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,50,48,50,-2,0,2,-4.0
+LIBERO,DirectAlign,overall,libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,50,49,50,-1,0,1,-2.0
+LIBERO,DirectAlign,overall,libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,50,50,49,1,1,0,2.0
+LIBERO,DirectAlign,overall,libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,50,49,48,1,1,0,2.0
+LIBERO,DirectAlign,overall,libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,50,47,47,0,3,3,0.0
+LIBERO,DirectAlign,overall,libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,50,49,50,-1,0,1,-2.0
+LIBERO,DirectAlign,overall,libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,50,47,44,3,6,3,6.0
+LIBERO,DirectAlign,overall,libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,50,48,48,0,2,2,0.0
+LIBERO,DirectAlign,overall,libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,50,47,42,5,8,3,10.0
+LIBERO,DirectAlign,overall,libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,50,45,50,-5,0,5,-10.0
+LIBERO,DirectAlign,overall,libero_goal,0,open_the_middle_drawer_of_the_cabinet,50,49,50,-1,0,1,-2.0
+LIBERO,DirectAlign,overall,libero_goal,1,put_the_bowl_on_the_stove,50,47,47,0,3,3,0.0
+LIBERO,DirectAlign,overall,libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,50,46,44,2,4,2,4.0
+LIBERO,DirectAlign,overall,libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,50,49,49,0,1,1,0.0
+LIBERO,DirectAlign,overall,libero_goal,4,put_the_bowl_on_top_of_the_cabinet,50,50,50,0,0,0,0.0
+LIBERO,DirectAlign,overall,libero_goal,5,push_the_plate_to_the_front_of_the_stove,50,49,50,-1,0,1,-2.0
+LIBERO,DirectAlign,overall,libero_goal,6,put_the_cream_cheese_in_the_bowl,50,50,50,0,0,0,0.0
+LIBERO,DirectAlign,overall,libero_goal,7,turn_on_the_stove,50,50,50,0,0,0,0.0
+LIBERO,DirectAlign,overall,libero_goal,8,put_the_bowl_on_the_plate,50,49,48,1,2,1,2.0
+LIBERO,DirectAlign,overall,libero_goal,9,put_the_wine_bottle_on_the_rack,50,50,48,2,2,0,4.0
+LIBERO,DirectAlign,overall,libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,50,50,50,0,0,0,0.0
+LIBERO,DirectAlign,overall,libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,50,50,50,0,0,0,0.0
+LIBERO,DirectAlign,overall,libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,50,50,50,0,0,0,0.0
+LIBERO,DirectAlign,overall,libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,50,49,50,-1,0,1,-2.0
+LIBERO,DirectAlign,overall,libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,50,50,50,0,0,0,0.0
+LIBERO,DirectAlign,overall,libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,50,50,50,0,0,0,0.0
+LIBERO,DirectAlign,overall,libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,50,50,50,0,0,0,0.0
+LIBERO,DirectAlign,overall,libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,50,50,50,0,0,0,0.0
+LIBERO,DirectAlign,overall,libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,50,50,50,0,0,0,0.0
+LIBERO,DirectAlign,overall,libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,50,50,49,1,1,0,2.0
+LIBERO,DirectAlign,overall,libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,50,50,50,0,0,0,0.0
+LIBERO,DirectAlign,overall,libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,50,50,50,0,0,0,0.0
+LIBERO,DirectAlign,overall,libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,50,50,48,2,2,0,4.0
+LIBERO,DirectAlign,overall,libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,50,50,50,0,0,0,0.0
+LIBERO,DirectAlign,overall,libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,50,47,46,1,2,1,2.0
+LIBERO,DirectAlign,overall,libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,50,47,48,-1,1,2,-2.0
+LIBERO,DirectAlign,overall,libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,50,50,50,0,0,0,0.0
+LIBERO,DirectAlign,overall,libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,50,48,49,-1,1,2,-2.0
+LIBERO,DirectAlign,overall,libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,50,50,50,0,0,0,0.0
+LIBERO,DirectAlign,overall,libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,50,49,50,-1,0,1,-2.0

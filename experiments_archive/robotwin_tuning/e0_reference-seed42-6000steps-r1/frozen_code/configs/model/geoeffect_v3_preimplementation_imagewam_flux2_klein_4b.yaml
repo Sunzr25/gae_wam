@@ -1,0 +1,37 @@
+defaults:
+  - geoeffect_v2_preimplementation_imagewam_flux2_klein_4b
+  - _self_
+
+
+geometric_effect:
+  geo_loss:
+    mode: full_grounded_alignment
+
+  teacher_3d:
+    version: fast_v3
+    informativeness:
+      enabled: true
+
+      motion_scale: null
+
+
+  alignment:
+    mode: none
+
+  gradient_routing:
+    mode: full
+
+  training:
+    coupling_schedule: joint
+    geo_schedule: shared_prefix_staged
+    stage1_ratio: 0.20
+    geo_ramp_ratio: 0.20
+    stage2_ratio: 0.30
+    stage3_ratio: 0.50
+    save_shared_prefix_checkpoint: true
+
+  view_effect:
+    orientation: false
+
+  image_loss:
+    handoff: false

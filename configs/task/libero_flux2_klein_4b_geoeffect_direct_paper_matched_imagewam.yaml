@@ -1,0 +1,22 @@
+# @package _global_
+
+defaults:
+  - libero_flux2_klein_4b_base_imagewam
+  - override /model: geoeffect_direct_alignment_imagewam_flux2_klein_4b
+  - _self_
+
+
+geometric_effect_learning_rate: 1.0e-4
+resume: null
+
+model:
+  proprio_dim: ${data.train.processor.proprio_output_dim}
+  mask_enabled: false
+
+wandb:
+  enabled: false
+  project: geoeffect-imagewam
+  name: libero_geoeffect_direct_paper_matched
+
+tensorboard:
+  enabled: false

@@ -1,0 +1,6 @@
+{
+  "status": "TRAIN_LAUNCH_ENTERED",
+  "run": "/data/user/gae_wam/ImageWAM/runs/libero-geoeffect-gt-displacement-e10-lw0p02-seed42-r2",
+  "time_utc": "2026-09-11T12:45:36.937798+00:00",
+  "training_started": true
+}

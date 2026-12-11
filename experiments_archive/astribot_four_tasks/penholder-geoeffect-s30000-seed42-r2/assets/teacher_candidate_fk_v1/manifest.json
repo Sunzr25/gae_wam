@@ -1,0 +1,7246 @@
+{
+  "profile": "penholder",
+  "admission": "candidate_fk_uncalibrated_v1",
+  "calibration_verified": false,
+  "xyz_scale": [
+    0.2,
+    0.2,
+    0.2
+  ],
+  "source": "/data/user/mask3dimagewam/data/astribot_four_tasks_full_v1/teachers/penholder_target",
+  "source_descriptor": {
+    "format": "astribot_dense_effect_v1",
+    "mask_store": "/data/user/mask3dimagewam/data/astribot_four_tasks_full_v1/masks/penholder_target",
+    "generation_signature": "ad5f78f771eead02f3618aadd382ec2b8ddab9372c955e46d45ef3212cc71a93",
+    "endpoint_offset": 16,
+    "stride": 1,
+    "endpoint_rule": "min(t+offset, episode_length-1), matching AstribotBasketballDataset; all starts retained",
+    "augmentations": "none: spatial training augmentation requires online mask/K transform and teacher recomputation",
+    "effect_dim": 12,
+    "candidate_3d": true,
+    "candidate_model": "/data/user/projects/astribot_simulation/astribot_descriptions/mjcf/astribot_s1_mjcf/astribot_s1_with_gripper_without_texture.xml",
+    "candidate_reference_frame": "base-fixed FK, not verified metric/world displacement",
+    "calibration_verified": false,
+    "three_d_training_admission": "HOLD",
+    "teacher": "TargetGeometryEffectTeacher defaults; xyz_scale=[0.2,0.2,0.2]",
+    "invalid_windows": "retained; zero weights only, never remove image/action supervision"
+  },
+  "source_complete": {
+    "episodes": 799,
+    "completed_episodes": 799,
+    "windows": 320081,
+    "expected_windows": 320081,
+    "two_d_any_valid": 313254,
+    "candidate_three_d_valid": 59022,
+    "three_d_training_admission": "HOLD",
+    "finite": true,
+    "complete": true
+  },
+  "source_exports_modified": false,
+  "episodes": [
+    {
+      "global_episode": 1,
+      "root_index": 0,
+      "episode_index": 1,
+      "frames": 471,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 0,
+      "split": "train"
+    },
+    {
+      "global_episode": 2,
+      "root_index": 0,
+      "episode_index": 2,
+      "frames": 481,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 471,
+      "split": "train"
+    },
+    {
+      "global_episode": 4,
+      "root_index": 0,
+      "episode_index": 4,
+      "frames": 330,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 952,
+      "split": "train"
+    },
+    {
+      "global_episode": 5,
+      "root_index": 0,
+      "episode_index": 5,
+      "frames": 277,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 1282,
+      "split": "train"
+    },
+    {
+      "global_episode": 6,
+      "root_index": 0,
+      "episode_index": 6,
+      "frames": 339,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 1559,
+      "split": "train"
+    },
+    {
+      "global_episode": 7,
+      "root_index": 0,
+      "episode_index": 7,
+      "frames": 370,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 1898,
+      "split": "train"
+    },
+    {
+      "global_episode": 8,
+      "root_index": 0,
+      "episode_index": 8,
+      "frames": 346,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 2268,
+      "split": "train"
+    },
+    {
+      "global_episode": 9,
+      "root_index": 0,
+      "episode_index": 9,
+      "frames": 427,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 2614,
+      "split": "train"
+    },
+    {
+      "global_episode": 10,
+      "root_index": 0,
+      "episode_index": 10,
+      "frames": 316,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 3041,
+      "split": "train"
+    },
+    {
+      "global_episode": 11,
+      "root_index": 0,
+      "episode_index": 11,
+      "frames": 328,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 3357,
+      "split": "train"
+    },
+    {
+      "global_episode": 12,
+      "root_index": 0,
+      "episode_index": 12,
+      "frames": 426,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 3685,
+      "split": "train"
+    },
+    {
+      "global_episode": 13,
+      "root_index": 0,
+      "episode_index": 13,
+      "frames": 451,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 4111,
+      "split": "train"
+    },
+    {
+      "global_episode": 14,
+      "root_index": 0,
+      "episode_index": 14,
+      "frames": 419,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 4562,
+      "split": "train"
+    },
+    {
+      "global_episode": 15,
+      "root_index": 0,
+      "episode_index": 15,
+      "frames": 400,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 4981,
+      "split": "train"
+    },
+    {
+      "global_episode": 16,
+      "root_index": 0,
+      "episode_index": 16,
+      "frames": 389,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 5381,
+      "split": "train"
+    },
+    {
+      "global_episode": 17,
+      "root_index": 0,
+      "episode_index": 17,
+      "frames": 396,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 5770,
+      "split": "train"
+    },
+    {
+      "global_episode": 18,
+      "root_index": 0,
+      "episode_index": 18,
+      "frames": 411,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 6166,
+      "split": "train"
+    },
+    {
+      "global_episode": 19,
+      "root_index": 0,
+      "episode_index": 19,
+      "frames": 360,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 6577,
+      "split": "train"
+    },
+    {
+      "global_episode": 20,
+      "root_index": 0,
+      "episode_index": 20,
+      "frames": 532,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 6937,
+      "split": "train"
+    },
+    {
+      "global_episode": 21,
+      "root_index": 0,
+      "episode_index": 21,
+      "frames": 541,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 7469,
+      "split": "train"
+    },
+    {
+      "global_episode": 22,
+      "root_index": 0,
+      "episode_index": 22,
+      "frames": 495,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 8010,
+      "split": "train"
+    },
+    {
+      "global_episode": 23,
+      "root_index": 0,
+      "episode_index": 23,
+      "frames": 419,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 8505,
+      "split": "train"
+    },
+    {
+      "global_episode": 25,
+      "root_index": 0,
+      "episode_index": 25,
+      "frames": 340,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 8924,
+      "split": "train"
+    },
+    {
+      "global_episode": 26,
+      "root_index": 0,
+      "episode_index": 26,
+      "frames": 400,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 9264,
+      "split": "train"
+    },
+    {
+      "global_episode": 27,
+      "root_index": 0,
+      "episode_index": 27,
+      "frames": 414,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 9664,
+      "split": "train"
+    },
+    {
+      "global_episode": 28,
+      "root_index": 0,
+      "episode_index": 28,
+      "frames": 320,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 10078,
+      "split": "train"
+    },
+    {
+      "global_episode": 29,
+      "root_index": 0,
+      "episode_index": 29,
+      "frames": 346,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 10398,
+      "split": "train"
+    },
+    {
+      "global_episode": 30,
+      "root_index": 0,
+      "episode_index": 30,
+      "frames": 328,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 10744,
+      "split": "train"
+    },
+    {
+      "global_episode": 31,
+      "root_index": 0,
+      "episode_index": 31,
+      "frames": 397,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 11072,
+      "split": "train"
+    },
+    {
+      "global_episode": 32,
+      "root_index": 0,
+      "episode_index": 32,
+      "frames": 544,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 11469,
+      "split": "train"
+    },
+    {
+      "global_episode": 33,
+      "root_index": 0,
+      "episode_index": 33,
+      "frames": 432,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 12013,
+      "split": "train"
+    },
+    {
+      "global_episode": 34,
+      "root_index": 0,
+      "episode_index": 34,
+      "frames": 402,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 12445,
+      "split": "train"
+    },
+    {
+      "global_episode": 35,
+      "root_index": 0,
+      "episode_index": 35,
+      "frames": 433,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 12847,
+      "split": "train"
+    },
+    {
+      "global_episode": 36,
+      "root_index": 0,
+      "episode_index": 36,
+      "frames": 343,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 13280,
+      "split": "train"
+    },
+    {
+      "global_episode": 37,
+      "root_index": 0,
+      "episode_index": 37,
+      "frames": 457,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 13623,
+      "split": "train"
+    },
+    {
+      "global_episode": 38,
+      "root_index": 0,
+      "episode_index": 38,
+      "frames": 449,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 14080,
+      "split": "train"
+    },
+    {
+      "global_episode": 39,
+      "root_index": 0,
+      "episode_index": 39,
+      "frames": 338,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 14529,
+      "split": "train"
+    },
+    {
+      "global_episode": 40,
+      "root_index": 0,
+      "episode_index": 40,
+      "frames": 582,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 14867,
+      "split": "train"
+    },
+    {
+      "global_episode": 41,
+      "root_index": 0,
+      "episode_index": 41,
+      "frames": 435,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 15449,
+      "split": "train"
+    },
+    {
+      "global_episode": 42,
+      "root_index": 0,
+      "episode_index": 42,
+      "frames": 436,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 15884,
+      "split": "train"
+    },
+    {
+      "global_episode": 43,
+      "root_index": 0,
+      "episode_index": 43,
+      "frames": 589,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 16320,
+      "split": "train"
+    },
+    {
+      "global_episode": 45,
+      "root_index": 0,
+      "episode_index": 45,
+      "frames": 351,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 16909,
+      "split": "train"
+    },
+    {
+      "global_episode": 46,
+      "root_index": 0,
+      "episode_index": 46,
+      "frames": 391,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 17260,
+      "split": "train"
+    },
+    {
+      "global_episode": 47,
+      "root_index": 0,
+      "episode_index": 47,
+      "frames": 349,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 17651,
+      "split": "train"
+    },
+    {
+      "global_episode": 48,
+      "root_index": 0,
+      "episode_index": 48,
+      "frames": 323,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 18000,
+      "split": "train"
+    },
+    {
+      "global_episode": 49,
+      "root_index": 0,
+      "episode_index": 49,
+      "frames": 338,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 18323,
+      "split": "train"
+    },
+    {
+      "global_episode": 50,
+      "root_index": 0,
+      "episode_index": 50,
+      "frames": 375,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 18661,
+      "split": "train"
+    },
+    {
+      "global_episode": 51,
+      "root_index": 0,
+      "episode_index": 51,
+      "frames": 393,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 19036,
+      "split": "train"
+    },
+    {
+      "global_episode": 52,
+      "root_index": 0,
+      "episode_index": 52,
+      "frames": 462,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 19429,
+      "split": "train"
+    },
+    {
+      "global_episode": 53,
+      "root_index": 0,
+      "episode_index": 53,
+      "frames": 420,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 19891,
+      "split": "train"
+    },
+    {
+      "global_episode": 54,
+      "root_index": 0,
+      "episode_index": 54,
+      "frames": 360,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 20311,
+      "split": "train"
+    },
+    {
+      "global_episode": 55,
+      "root_index": 0,
+      "episode_index": 55,
+      "frames": 380,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 20671,
+      "split": "train"
+    },
+    {
+      "global_episode": 56,
+      "root_index": 0,
+      "episode_index": 56,
+      "frames": 400,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 21051,
+      "split": "train"
+    },
+    {
+      "global_episode": 57,
+      "root_index": 0,
+      "episode_index": 57,
+      "frames": 417,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 21451,
+      "split": "train"
+    },
+    {
+      "global_episode": 58,
+      "root_index": 0,
+      "episode_index": 58,
+      "frames": 352,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 21868,
+      "split": "train"
+    },
+    {
+      "global_episode": 59,
+      "root_index": 0,
+      "episode_index": 59,
+      "frames": 377,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 22220,
+      "split": "train"
+    },
+    {
+      "global_episode": 60,
+      "root_index": 0,
+      "episode_index": 60,
+      "frames": 496,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 22597,
+      "split": "train"
+    },
+    {
+      "global_episode": 61,
+      "root_index": 0,
+      "episode_index": 61,
+      "frames": 486,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 23093,
+      "split": "train"
+    },
+    {
+      "global_episode": 63,
+      "root_index": 0,
+      "episode_index": 63,
+      "frames": 647,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 23579,
+      "split": "train"
+    },
+    {
+      "global_episode": 64,
+      "root_index": 0,
+      "episode_index": 64,
+      "frames": 314,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 24226,
+      "split": "train"
+    },
+    {
+      "global_episode": 66,
+      "root_index": 0,
+      "episode_index": 66,
+      "frames": 397,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 24540,
+      "split": "train"
+    },
+    {
+      "global_episode": 67,
+      "root_index": 0,
+      "episode_index": 67,
+      "frames": 350,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 24937,
+      "split": "train"
+    },
+    {
+      "global_episode": 68,
+      "root_index": 0,
+      "episode_index": 68,
+      "frames": 439,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 25287,
+      "split": "train"
+    },
+    {
+      "global_episode": 69,
+      "root_index": 0,
+      "episode_index": 69,
+      "frames": 358,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 25726,
+      "split": "train"
+    },
+    {
+      "global_episode": 70,
+      "root_index": 0,
+      "episode_index": 70,
+      "frames": 420,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 26084,
+      "split": "train"
+    },
+    {
+      "global_episode": 71,
+      "root_index": 0,
+      "episode_index": 71,
+      "frames": 328,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 26504,
+      "split": "train"
+    },
+    {
+      "global_episode": 72,
+      "root_index": 0,
+      "episode_index": 72,
+      "frames": 488,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 26832,
+      "split": "train"
+    },
+    {
+      "global_episode": 73,
+      "root_index": 0,
+      "episode_index": 73,
+      "frames": 403,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 27320,
+      "split": "train"
+    },
+    {
+      "global_episode": 74,
+      "root_index": 0,
+      "episode_index": 74,
+      "frames": 391,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 27723,
+      "split": "train"
+    },
+    {
+      "global_episode": 75,
+      "root_index": 0,
+      "episode_index": 75,
+      "frames": 402,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 28114,
+      "split": "train"
+    },
+    {
+      "global_episode": 76,
+      "root_index": 0,
+      "episode_index": 76,
+      "frames": 405,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 28516,
+      "split": "train"
+    },
+    {
+      "global_episode": 77,
+      "root_index": 0,
+      "episode_index": 77,
+      "frames": 396,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 28921,
+      "split": "train"
+    },
+    {
+      "global_episode": 78,
+      "root_index": 0,
+      "episode_index": 78,
+      "frames": 442,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 29317,
+      "split": "train"
+    },
+    {
+      "global_episode": 79,
+      "root_index": 0,
+      "episode_index": 79,
+      "frames": 334,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 29759,
+      "split": "train"
+    },
+    {
+      "global_episode": 80,
+      "root_index": 0,
+      "episode_index": 80,
+      "frames": 383,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 30093,
+      "split": "train"
+    },
+    {
+      "global_episode": 81,
+      "root_index": 0,
+      "episode_index": 81,
+      "frames": 546,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 30476,
+      "split": "train"
+    },
+    {
+      "global_episode": 82,
+      "root_index": 0,
+      "episode_index": 82,
+      "frames": 527,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 31022,
+      "split": "train"
+    },
+    {
+      "global_episode": 83,
+      "root_index": 0,
+      "episode_index": 83,
+      "frames": 583,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 31549,
+      "split": "train"
+    },
+    {
+      "global_episode": 84,
+      "root_index": 0,
+      "episode_index": 84,
+      "frames": 314,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 32132,
+      "split": "train"
+    },
+    {
+      "global_episode": 85,
+      "root_index": 0,
+      "episode_index": 85,
+      "frames": 410,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 32446,
+      "split": "train"
+    },
+    {
+      "global_episode": 86,
+      "root_index": 0,
+      "episode_index": 86,
+      "frames": 396,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 32856,
+      "split": "train"
+    },
+    {
+      "global_episode": 87,
+      "root_index": 0,
+      "episode_index": 87,
+      "frames": 421,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 33252,
+      "split": "train"
+    },
+    {
+      "global_episode": 88,
+      "root_index": 0,
+      "episode_index": 88,
+      "frames": 346,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 33673,
+      "split": "train"
+    },
+    {
+      "global_episode": 89,
+      "root_index": 0,
+      "episode_index": 89,
+      "frames": 331,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 34019,
+      "split": "train"
+    },
+    {
+      "global_episode": 91,
+      "root_index": 0,
+      "episode_index": 91,
+      "frames": 558,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 34350,
+      "split": "train"
+    },
+    {
+      "global_episode": 92,
+      "root_index": 0,
+      "episode_index": 92,
+      "frames": 416,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 34908,
+      "split": "train"
+    },
+    {
+      "global_episode": 93,
+      "root_index": 0,
+      "episode_index": 93,
+      "frames": 410,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 35324,
+      "split": "train"
+    },
+    {
+      "global_episode": 94,
+      "root_index": 0,
+      "episode_index": 94,
+      "frames": 359,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 35734,
+      "split": "train"
+    },
+    {
+      "global_episode": 95,
+      "root_index": 0,
+      "episode_index": 95,
+      "frames": 387,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 36093,
+      "split": "train"
+    },
+    {
+      "global_episode": 96,
+      "root_index": 0,
+      "episode_index": 96,
+      "frames": 401,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 36480,
+      "split": "train"
+    },
+    {
+      "global_episode": 97,
+      "root_index": 0,
+      "episode_index": 97,
+      "frames": 448,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 36881,
+      "split": "train"
+    },
+    {
+      "global_episode": 98,
+      "root_index": 0,
+      "episode_index": 98,
+      "frames": 343,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 37329,
+      "split": "train"
+    },
+    {
+      "global_episode": 99,
+      "root_index": 0,
+      "episode_index": 99,
+      "frames": 402,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 37672,
+      "split": "train"
+    },
+    {
+      "global_episode": 100,
+      "root_index": 0,
+      "episode_index": 100,
+      "frames": 529,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 38074,
+      "split": "train"
+    },
+    {
+      "global_episode": 101,
+      "root_index": 0,
+      "episode_index": 101,
+      "frames": 522,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 38603,
+      "split": "train"
+    },
+    {
+      "global_episode": 102,
+      "root_index": 0,
+      "episode_index": 102,
+      "frames": 462,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 39125,
+      "split": "train"
+    },
+    {
+      "global_episode": 103,
+      "root_index": 0,
+      "episode_index": 103,
+      "frames": 379,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 39587,
+      "split": "train"
+    },
+    {
+      "global_episode": 104,
+      "root_index": 0,
+      "episode_index": 104,
+      "frames": 400,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 39966,
+      "split": "train"
+    },
+    {
+      "global_episode": 105,
+      "root_index": 0,
+      "episode_index": 105,
+      "frames": 429,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 40366,
+      "split": "train"
+    },
+    {
+      "global_episode": 106,
+      "root_index": 0,
+      "episode_index": 106,
+      "frames": 345,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 40795,
+      "split": "train"
+    },
+    {
+      "global_episode": 107,
+      "root_index": 0,
+      "episode_index": 107,
+      "frames": 384,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 41140,
+      "split": "train"
+    },
+    {
+      "global_episode": 108,
+      "root_index": 0,
+      "episode_index": 108,
+      "frames": 341,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 41524,
+      "split": "train"
+    },
+    {
+      "global_episode": 109,
+      "root_index": 0,
+      "episode_index": 109,
+      "frames": 323,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 41865,
+      "split": "train"
+    },
+    {
+      "global_episode": 110,
+      "root_index": 0,
+      "episode_index": 110,
+      "frames": 351,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 42188,
+      "split": "train"
+    },
+    {
+      "global_episode": 111,
+      "root_index": 0,
+      "episode_index": 111,
+      "frames": 572,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 42539,
+      "split": "train"
+    },
+    {
+      "global_episode": 112,
+      "root_index": 0,
+      "episode_index": 112,
+      "frames": 398,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 43111,
+      "split": "train"
+    },
+    {
+      "global_episode": 113,
+      "root_index": 0,
+      "episode_index": 113,
+      "frames": 356,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 43509,
+      "split": "train"
+    },
+    {
+      "global_episode": 114,
+      "root_index": 0,
+      "episode_index": 114,
+      "frames": 374,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 43865,
+      "split": "train"
+    },
+    {
+      "global_episode": 115,
+      "root_index": 0,
+      "episode_index": 115,
+      "frames": 384,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 44239,
+      "split": "train"
+    },
+    {
+      "global_episode": 116,
+      "root_index": 0,
+      "episode_index": 116,
+      "frames": 374,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 44623,
+      "split": "train"
+    },
+    {
+      "global_episode": 117,
+      "root_index": 0,
+      "episode_index": 117,
+      "frames": 372,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 44997,
+      "split": "train"
+    },
+    {
+      "global_episode": 118,
+      "root_index": 0,
+      "episode_index": 118,
+      "frames": 357,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 45369,
+      "split": "train"
+    },
+    {
+      "global_episode": 119,
+      "root_index": 0,
+      "episode_index": 119,
+      "frames": 361,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 45726,
+      "split": "train"
+    },
+    {
+      "global_episode": 121,
+      "root_index": 0,
+      "episode_index": 121,
+      "frames": 568,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 46087,
+      "split": "train"
+    },
+    {
+      "global_episode": 122,
+      "root_index": 0,
+      "episode_index": 122,
+      "frames": 524,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 46655,
+      "split": "train"
+    },
+    {
+      "global_episode": 123,
+      "root_index": 0,
+      "episode_index": 123,
+      "frames": 342,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 47179,
+      "split": "train"
+    },
+    {
+      "global_episode": 124,
+      "root_index": 0,
+      "episode_index": 124,
+      "frames": 381,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 47521,
+      "split": "train"
+    },
+    {
+      "global_episode": 125,
+      "root_index": 0,
+      "episode_index": 125,
+      "frames": 366,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 47902,
+      "split": "train"
+    },
+    {
+      "global_episode": 126,
+      "root_index": 0,
+      "episode_index": 126,
+      "frames": 496,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 48268,
+      "split": "train"
+    },
+    {
+      "global_episode": 127,
+      "root_index": 0,
+      "episode_index": 127,
+      "frames": 351,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 48764,
+      "split": "train"
+    },
+    {
+      "global_episode": 128,
+      "root_index": 0,
+      "episode_index": 128,
+      "frames": 332,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 49115,
+      "split": "train"
+    },
+    {
+      "global_episode": 129,
+      "root_index": 0,
+      "episode_index": 129,
+      "frames": 337,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 49447,
+      "split": "train"
+    },
+    {
+      "global_episode": 130,
+      "root_index": 0,
+      "episode_index": 130,
+      "frames": 337,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 49784,
+      "split": "train"
+    },
+    {
+      "global_episode": 131,
+      "root_index": 0,
+      "episode_index": 131,
+      "frames": 398,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 50121,
+      "split": "train"
+    },
+    {
+      "global_episode": 132,
+      "root_index": 0,
+      "episode_index": 132,
+      "frames": 424,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 50519,
+      "split": "train"
+    },
+    {
+      "global_episode": 133,
+      "root_index": 0,
+      "episode_index": 133,
+      "frames": 413,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 50943,
+      "split": "train"
+    },
+    {
+      "global_episode": 134,
+      "root_index": 0,
+      "episode_index": 134,
+      "frames": 471,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 51356,
+      "split": "train"
+    },
+    {
+      "global_episode": 135,
+      "root_index": 0,
+      "episode_index": 135,
+      "frames": 415,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 51827,
+      "split": "train"
+    },
+    {
+      "global_episode": 136,
+      "root_index": 0,
+      "episode_index": 136,
+      "frames": 342,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 52242,
+      "split": "train"
+    },
+    {
+      "global_episode": 138,
+      "root_index": 0,
+      "episode_index": 138,
+      "frames": 390,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 52584,
+      "split": "train"
+    },
+    {
+      "global_episode": 139,
+      "root_index": 0,
+      "episode_index": 139,
+      "frames": 383,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 52974,
+      "split": "train"
+    },
+    {
+      "global_episode": 140,
+      "root_index": 0,
+      "episode_index": 140,
+      "frames": 519,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 53357,
+      "split": "train"
+    },
+    {
+      "global_episode": 141,
+      "root_index": 0,
+      "episode_index": 141,
+      "frames": 476,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 53876,
+      "split": "train"
+    },
+    {
+      "global_episode": 142,
+      "root_index": 0,
+      "episode_index": 142,
+      "frames": 439,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 54352,
+      "split": "train"
+    },
+    {
+      "global_episode": 143,
+      "root_index": 0,
+      "episode_index": 143,
+      "frames": 489,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 54791,
+      "split": "train"
+    },
+    {
+      "global_episode": 144,
+      "root_index": 0,
+      "episode_index": 144,
+      "frames": 281,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 55280,
+      "split": "train"
+    },
+    {
+      "global_episode": 145,
+      "root_index": 0,
+      "episode_index": 145,
+      "frames": 334,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 55561,
+      "split": "train"
+    },
+    {
+      "global_episode": 146,
+      "root_index": 0,
+      "episode_index": 146,
+      "frames": 367,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 55895,
+      "split": "train"
+    },
+    {
+      "global_episode": 147,
+      "root_index": 0,
+      "episode_index": 147,
+      "frames": 407,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 56262,
+      "split": "train"
+    },
+    {
+      "global_episode": 148,
+      "root_index": 0,
+      "episode_index": 148,
+      "frames": 407,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 56669,
+      "split": "train"
+    },
+    {
+      "global_episode": 151,
+      "root_index": 0,
+      "episode_index": 151,
+      "frames": 397,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 57076,
+      "split": "train"
+    },
+    {
+      "global_episode": 152,
+      "root_index": 0,
+      "episode_index": 152,
+      "frames": 458,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 57473,
+      "split": "train"
+    },
+    {
+      "global_episode": 153,
+      "root_index": 0,
+      "episode_index": 153,
+      "frames": 401,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 57931,
+      "split": "train"
+    },
+    {
+      "global_episode": 154,
+      "root_index": 0,
+      "episode_index": 154,
+      "frames": 343,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 58332,
+      "split": "train"
+    },
+    {
+      "global_episode": 155,
+      "root_index": 0,
+      "episode_index": 155,
+      "frames": 366,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 58675,
+      "split": "train"
+    },
+    {
+      "global_episode": 157,
+      "root_index": 0,
+      "episode_index": 157,
+      "frames": 339,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 59041,
+      "split": "train"
+    },
+    {
+      "global_episode": 158,
+      "root_index": 0,
+      "episode_index": 158,
+      "frames": 398,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 59380,
+      "split": "train"
+    },
+    {
+      "global_episode": 159,
+      "root_index": 0,
+      "episode_index": 159,
+      "frames": 466,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 59778,
+      "split": "train"
+    },
+    {
+      "global_episode": 160,
+      "root_index": 0,
+      "episode_index": 160,
+      "frames": 532,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 60244,
+      "split": "train"
+    },
+    {
+      "global_episode": 161,
+      "root_index": 0,
+      "episode_index": 161,
+      "frames": 510,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 60776,
+      "split": "train"
+    },
+    {
+      "global_episode": 162,
+      "root_index": 0,
+      "episode_index": 162,
+      "frames": 486,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 61286,
+      "split": "train"
+    },
+    {
+      "global_episode": 163,
+      "root_index": 0,
+      "episode_index": 163,
+      "frames": 353,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 61772,
+      "split": "train"
+    },
+    {
+      "global_episode": 164,
+      "root_index": 0,
+      "episode_index": 164,
+      "frames": 364,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 62125,
+      "split": "train"
+    },
+    {
+      "global_episode": 165,
+      "root_index": 0,
+      "episode_index": 165,
+      "frames": 401,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 62489,
+      "split": "train"
+    },
+    {
+      "global_episode": 166,
+      "root_index": 0,
+      "episode_index": 166,
+      "frames": 331,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 62890,
+      "split": "train"
+    },
+    {
+      "global_episode": 168,
+      "root_index": 0,
+      "episode_index": 168,
+      "frames": 324,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 63221,
+      "split": "train"
+    },
+    {
+      "global_episode": 169,
+      "root_index": 0,
+      "episode_index": 169,
+      "frames": 323,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 63545,
+      "split": "train"
+    },
+    {
+      "global_episode": 170,
+      "root_index": 0,
+      "episode_index": 170,
+      "frames": 336,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 63868,
+      "split": "train"
+    },
+    {
+      "global_episode": 171,
+      "root_index": 0,
+      "episode_index": 171,
+      "frames": 456,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 64204,
+      "split": "train"
+    },
+    {
+      "global_episode": 172,
+      "root_index": 0,
+      "episode_index": 172,
+      "frames": 460,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 64660,
+      "split": "train"
+    },
+    {
+      "global_episode": 173,
+      "root_index": 0,
+      "episode_index": 173,
+      "frames": 414,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 65120,
+      "split": "train"
+    },
+    {
+      "global_episode": 174,
+      "root_index": 0,
+      "episode_index": 174,
+      "frames": 453,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 65534,
+      "split": "train"
+    },
+    {
+      "global_episode": 175,
+      "root_index": 0,
+      "episode_index": 175,
+      "frames": 382,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 65987,
+      "split": "train"
+    },
+    {
+      "global_episode": 176,
+      "root_index": 0,
+      "episode_index": 176,
+      "frames": 390,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 66369,
+      "split": "train"
+    },
+    {
+      "global_episode": 177,
+      "root_index": 0,
+      "episode_index": 177,
+      "frames": 550,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 66759,
+      "split": "train"
+    },
+    {
+      "global_episode": 178,
+      "root_index": 0,
+      "episode_index": 178,
+      "frames": 387,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 67309,
+      "split": "train"
+    },
+    {
+      "global_episode": 179,
+      "root_index": 0,
+      "episode_index": 179,
+      "frames": 367,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 67696,
+      "split": "train"
+    },
+    {
+      "global_episode": 180,
+      "root_index": 0,
+      "episode_index": 180,
+      "frames": 449,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 68063,
+      "split": "train"
+    },
+    {
+      "global_episode": 181,
+      "root_index": 0,
+      "episode_index": 181,
+      "frames": 557,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 68512,
+      "split": "train"
+    },
+    {
+      "global_episode": 182,
+      "root_index": 0,
+      "episode_index": 182,
+      "frames": 495,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 69069,
+      "split": "train"
+    },
+    {
+      "global_episode": 183,
+      "root_index": 0,
+      "episode_index": 183,
+      "frames": 345,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 69564,
+      "split": "train"
+    },
+    {
+      "global_episode": 184,
+      "root_index": 0,
+      "episode_index": 184,
+      "frames": 298,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 69909,
+      "split": "train"
+    },
+    {
+      "global_episode": 185,
+      "root_index": 0,
+      "episode_index": 185,
+      "frames": 362,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 70207,
+      "split": "train"
+    },
+    {
+      "global_episode": 186,
+      "root_index": 0,
+      "episode_index": 186,
+      "frames": 323,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 70569,
+      "split": "train"
+    },
+    {
+      "global_episode": 187,
+      "root_index": 0,
+      "episode_index": 187,
+      "frames": 397,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 70892,
+      "split": "train"
+    },
+    {
+      "global_episode": 188,
+      "root_index": 0,
+      "episode_index": 188,
+      "frames": 315,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 71289,
+      "split": "train"
+    },
+    {
+      "global_episode": 189,
+      "root_index": 0,
+      "episode_index": 189,
+      "frames": 326,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 71604,
+      "split": "train"
+    },
+    {
+      "global_episode": 190,
+      "root_index": 0,
+      "episode_index": 190,
+      "frames": 316,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 71930,
+      "split": "train"
+    },
+    {
+      "global_episode": 191,
+      "root_index": 0,
+      "episode_index": 191,
+      "frames": 393,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 72246,
+      "split": "train"
+    },
+    {
+      "global_episode": 192,
+      "root_index": 0,
+      "episode_index": 192,
+      "frames": 389,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 72639,
+      "split": "train"
+    },
+    {
+      "global_episode": 193,
+      "root_index": 0,
+      "episode_index": 193,
+      "frames": 359,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 73028,
+      "split": "train"
+    },
+    {
+      "global_episode": 194,
+      "root_index": 0,
+      "episode_index": 194,
+      "frames": 438,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 73387,
+      "split": "train"
+    },
+    {
+      "global_episode": 195,
+      "root_index": 0,
+      "episode_index": 195,
+      "frames": 365,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 73825,
+      "split": "train"
+    },
+    {
+      "global_episode": 196,
+      "root_index": 0,
+      "episode_index": 196,
+      "frames": 377,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 74190,
+      "split": "train"
+    },
+    {
+      "global_episode": 199,
+      "root_index": 0,
+      "episode_index": 199,
+      "frames": 368,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 74567,
+      "split": "train"
+    },
+    {
+      "global_episode": 200,
+      "root_index": 1,
+      "episode_index": 0,
+      "frames": 475,
+      "task": "clean the pens on the table",
+      "offset": 74935,
+      "split": "train"
+    },
+    {
+      "global_episode": 201,
+      "root_index": 1,
+      "episode_index": 1,
+      "frames": 449,
+      "task": "clean the pens on the table",
+      "offset": 75410,
+      "split": "train"
+    },
+    {
+      "global_episode": 202,
+      "root_index": 1,
+      "episode_index": 2,
+      "frames": 639,
+      "task": "clean the pens on the table",
+      "offset": 75859,
+      "split": "train"
+    },
+    {
+      "global_episode": 203,
+      "root_index": 1,
+      "episode_index": 3,
+      "frames": 602,
+      "task": "clean the pens on the table",
+      "offset": 76498,
+      "split": "train"
+    },
+    {
+      "global_episode": 204,
+      "root_index": 1,
+      "episode_index": 4,
+      "frames": 584,
+      "task": "clean the pens on the table",
+      "offset": 77100,
+      "split": "train"
+    },
+    {
+      "global_episode": 205,
+      "root_index": 1,
+      "episode_index": 5,
+      "frames": 397,
+      "task": "clean the pens on the table",
+      "offset": 77684,
+      "split": "train"
+    },
+    {
+      "global_episode": 207,
+      "root_index": 1,
+      "episode_index": 7,
+      "frames": 340,
+      "task": "clean the pens on the table",
+      "offset": 78081,
+      "split": "train"
+    },
+    {
+      "global_episode": 209,
+      "root_index": 1,
+      "episode_index": 9,
+      "frames": 605,
+      "task": "clean the pens on the table",
+      "offset": 78421,
+      "split": "train"
+    },
+    {
+      "global_episode": 210,
+      "root_index": 1,
+      "episode_index": 10,
+      "frames": 528,
+      "task": "clean the pens on the table",
+      "offset": 79026,
+      "split": "train"
+    },
+    {
+      "global_episode": 211,
+      "root_index": 1,
+      "episode_index": 11,
+      "frames": 729,
+      "task": "clean the pens on the table",
+      "offset": 79554,
+      "split": "train"
+    },
+    {
+      "global_episode": 212,
+      "root_index": 1,
+      "episode_index": 12,
+      "frames": 430,
+      "task": "clean the pens on the table",
+      "offset": 80283,
+      "split": "train"
+    },
+    {
+      "global_episode": 213,
+      "root_index": 1,
+      "episode_index": 13,
+      "frames": 385,
+      "task": "clean the pens on the table",
+      "offset": 80713,
+      "split": "train"
+    },
+    {
+      "global_episode": 214,
+      "root_index": 1,
+      "episode_index": 14,
+      "frames": 406,
+      "task": "clean the pens on the table",
+      "offset": 81098,
+      "split": "train"
+    },
+    {
+      "global_episode": 215,
+      "root_index": 1,
+      "episode_index": 15,
+      "frames": 360,
+      "task": "clean the pens on the table",
+      "offset": 81504,
+      "split": "train"
+    },
+    {
+      "global_episode": 216,
+      "root_index": 1,
+      "episode_index": 16,
+      "frames": 367,
+      "task": "clean the pens on the table",
+      "offset": 81864,
+      "split": "train"
+    },
+    {
+      "global_episode": 217,
+      "root_index": 1,
+      "episode_index": 17,
+      "frames": 537,
+      "task": "clean the pens on the table",
+      "offset": 82231,
+      "split": "train"
+    },
+    {
+      "global_episode": 218,
+      "root_index": 1,
+      "episode_index": 18,
+      "frames": 488,
+      "task": "clean the pens on the table",
+      "offset": 82768,
+      "split": "train"
+    },
+    {
+      "global_episode": 219,
+      "root_index": 1,
+      "episode_index": 19,
+      "frames": 600,
+      "task": "clean the pens on the table",
+      "offset": 83256,
+      "split": "train"
+    },
+    {
+      "global_episode": 220,
+      "root_index": 1,
+      "episode_index": 20,
+      "frames": 537,
+      "task": "clean the pens on the table",
+      "offset": 83856,
+      "split": "train"
+    },
+    {
+      "global_episode": 221,
+      "root_index": 1,
+      "episode_index": 21,
+      "frames": 626,
+      "task": "clean the pens on the table",
+      "offset": 84393,
+      "split": "train"
+    },
+    {
+      "global_episode": 222,
+      "root_index": 1,
+      "episode_index": 22,
+      "frames": 311,
+      "task": "clean the pens on the table",
+      "offset": 85019,
+      "split": "train"
+    },
+    {
+      "global_episode": 223,
+      "root_index": 1,
+      "episode_index": 23,
+      "frames": 396,
+      "task": "clean the pens on the table",
+      "offset": 85330,
+      "split": "train"
+    },
+    {
+      "global_episode": 224,
+      "root_index": 1,
+      "episode_index": 24,
+      "frames": 343,
+      "task": "clean the pens on the table",
+      "offset": 85726,
+      "split": "train"
+    },
+    {
+      "global_episode": 225,
+      "root_index": 1,
+      "episode_index": 25,
+      "frames": 342,
+      "task": "clean the pens on the table",
+      "offset": 86069,
+      "split": "train"
+    },
+    {
+      "global_episode": 226,
+      "root_index": 1,
+      "episode_index": 26,
+      "frames": 125,
+      "task": "clean the pens on the table",
+      "offset": 86411,
+      "split": "train"
+    },
+    {
+      "global_episode": 227,
+      "root_index": 1,
+      "episode_index": 27,
+      "frames": 509,
+      "task": "clean the pens on the table",
+      "offset": 86536,
+      "split": "train"
+    },
+    {
+      "global_episode": 228,
+      "root_index": 1,
+      "episode_index": 28,
+      "frames": 533,
+      "task": "clean the pens on the table",
+      "offset": 87045,
+      "split": "train"
+    },
+    {
+      "global_episode": 229,
+      "root_index": 1,
+      "episode_index": 29,
+      "frames": 430,
+      "task": "clean the pens on the table",
+      "offset": 87578,
+      "split": "train"
+    },
+    {
+      "global_episode": 230,
+      "root_index": 1,
+      "episode_index": 30,
+      "frames": 447,
+      "task": "clean the pens on the table",
+      "offset": 88008,
+      "split": "train"
+    },
+    {
+      "global_episode": 231,
+      "root_index": 1,
+      "episode_index": 31,
+      "frames": 465,
+      "task": "clean the pens on the table",
+      "offset": 88455,
+      "split": "train"
+    },
+    {
+      "global_episode": 232,
+      "root_index": 1,
+      "episode_index": 32,
+      "frames": 412,
+      "task": "clean the pens on the table",
+      "offset": 88920,
+      "split": "train"
+    },
+    {
+      "global_episode": 233,
+      "root_index": 1,
+      "episode_index": 33,
+      "frames": 368,
+      "task": "clean the pens on the table",
+      "offset": 89332,
+      "split": "train"
+    },
+    {
+      "global_episode": 234,
+      "root_index": 1,
+      "episode_index": 34,
+      "frames": 462,
+      "task": "clean the pens on the table",
+      "offset": 89700,
+      "split": "train"
+    },
+    {
+      "global_episode": 235,
+      "root_index": 1,
+      "episode_index": 35,
+      "frames": 379,
+      "task": "clean the pens on the table",
+      "offset": 90162,
+      "split": "train"
+    },
+    {
+      "global_episode": 236,
+      "root_index": 1,
+      "episode_index": 36,
+      "frames": 486,
+      "task": "clean the pens on the table",
+      "offset": 90541,
+      "split": "train"
+    },
+    {
+      "global_episode": 237,
+      "root_index": 1,
+      "episode_index": 37,
+      "frames": 497,
+      "task": "clean the pens on the table",
+      "offset": 91027,
+      "split": "train"
+    },
+    {
+      "global_episode": 238,
+      "root_index": 1,
+      "episode_index": 38,
+      "frames": 451,
+      "task": "clean the pens on the table",
+      "offset": 91524,
+      "split": "train"
+    },
+    {
+      "global_episode": 239,
+      "root_index": 1,
+      "episode_index": 39,
+      "frames": 310,
+      "task": "clean the pens on the table",
+      "offset": 91975,
+      "split": "train"
+    },
+    {
+      "global_episode": 240,
+      "root_index": 1,
+      "episode_index": 40,
+      "frames": 336,
+      "task": "clean the pens on the table",
+      "offset": 92285,
+      "split": "train"
+    },
+    {
+      "global_episode": 242,
+      "root_index": 1,
+      "episode_index": 42,
+      "frames": 344,
+      "task": "clean the pens on the table",
+      "offset": 92621,
+      "split": "train"
+    },
+    {
+      "global_episode": 243,
+      "root_index": 1,
+      "episode_index": 43,
+      "frames": 386,
+      "task": "clean the pens on the table",
+      "offset": 92965,
+      "split": "train"
+    },
+    {
+      "global_episode": 244,
+      "root_index": 1,
+      "episode_index": 44,
+      "frames": 490,
+      "task": "clean the pens on the table",
+      "offset": 93351,
+      "split": "train"
+    },
+    {
+      "global_episode": 245,
+      "root_index": 1,
+      "episode_index": 45,
+      "frames": 451,
+      "task": "clean the pens on the table",
+      "offset": 93841,
+      "split": "train"
+    },
+    {
+      "global_episode": 246,
+      "root_index": 1,
+      "episode_index": 46,
+      "frames": 390,
+      "task": "clean the pens on the table",
+      "offset": 94292,
+      "split": "train"
+    },
+    {
+      "global_episode": 247,
+      "root_index": 1,
+      "episode_index": 47,
+      "frames": 336,
+      "task": "clean the pens on the table",
+      "offset": 94682,
+      "split": "train"
+    },
+    {
+      "global_episode": 248,
+      "root_index": 1,
+      "episode_index": 48,
+      "frames": 355,
+      "task": "clean the pens on the table",
+      "offset": 95018,
+      "split": "train"
+    },
+    {
+      "global_episode": 249,
+      "root_index": 1,
+      "episode_index": 49,
+      "frames": 382,
+      "task": "clean the pens on the table",
+      "offset": 95373,
+      "split": "train"
+    },
+    {
+      "global_episode": 250,
+      "root_index": 1,
+      "episode_index": 50,
+      "frames": 488,
+      "task": "clean the pens on the table",
+      "offset": 95755,
+      "split": "train"
+    },
+    {
+      "global_episode": 251,
+      "root_index": 1,
+      "episode_index": 51,
+      "frames": 394,
+      "task": "clean the pens on the table",
+      "offset": 96243,
+      "split": "train"
+    },
+    {
+      "global_episode": 252,
+      "root_index": 1,
+      "episode_index": 52,
+      "frames": 434,
+      "task": "clean the pens on the table",
+      "offset": 96637,
+      "split": "train"
+    },
+    {
+      "global_episode": 253,
+      "root_index": 1,
+      "episode_index": 53,
+      "frames": 538,
+      "task": "clean the pens on the table",
+      "offset": 97071,
+      "split": "train"
+    },
+    {
+      "global_episode": 254,
+      "root_index": 1,
+      "episode_index": 54,
+      "frames": 473,
+      "task": "clean the pens on the table",
+      "offset": 97609,
+      "split": "train"
+    },
+    {
+      "global_episode": 255,
+      "root_index": 1,
+      "episode_index": 55,
+      "frames": 420,
+      "task": "clean the pens on the table",
+      "offset": 98082,
+      "split": "train"
+    },
+    {
+      "global_episode": 256,
+      "root_index": 1,
+      "episode_index": 56,
+      "frames": 292,
+      "task": "clean the pens on the table",
+      "offset": 98502,
+      "split": "train"
+    },
+    {
+      "global_episode": 257,
+      "root_index": 1,
+      "episode_index": 57,
+      "frames": 408,
+      "task": "clean the pens on the table",
+      "offset": 98794,
+      "split": "train"
+    },
+    {
+      "global_episode": 258,
+      "root_index": 1,
+      "episode_index": 58,
+      "frames": 334,
+      "task": "clean the pens on the table",
+      "offset": 99202,
+      "split": "train"
+    },
+    {
+      "global_episode": 259,
+      "root_index": 1,
+      "episode_index": 59,
+      "frames": 359,
+      "task": "clean the pens on the table",
+      "offset": 99536,
+      "split": "train"
+    },
+    {
+      "global_episode": 260,
+      "root_index": 1,
+      "episode_index": 60,
+      "frames": 487,
+      "task": "clean the pens on the table",
+      "offset": 99895,
+      "split": "train"
+    },
+    {
+      "global_episode": 261,
+      "root_index": 1,
+      "episode_index": 61,
+      "frames": 554,
+      "task": "clean the pens on the table",
+      "offset": 100382,
+      "split": "train"
+    },
+    {
+      "global_episode": 262,
+      "root_index": 1,
+      "episode_index": 62,
+      "frames": 420,
+      "task": "clean the pens on the table",
+      "offset": 100936,
+      "split": "train"
+    },
+    {
+      "global_episode": 263,
+      "root_index": 1,
+      "episode_index": 63,
+      "frames": 438,
+      "task": "clean the pens on the table",
+      "offset": 101356,
+      "split": "train"
+    },
+    {
+      "global_episode": 264,
+      "root_index": 1,
+      "episode_index": 64,
+      "frames": 425,
+      "task": "clean the pens on the table",
+      "offset": 101794,
+      "split": "train"
+    },
+    {
+      "global_episode": 265,
+      "root_index": 1,
+      "episode_index": 65,
+      "frames": 412,
+      "task": "clean the pens on the table",
+      "offset": 102219,
+      "split": "train"
+    },
+    {
+      "global_episode": 266,
+      "root_index": 1,
+      "episode_index": 66,
+      "frames": 346,
+      "task": "clean the pens on the table",
+      "offset": 102631,
+      "split": "train"
+    },
+    {
+      "global_episode": 267,
+      "root_index": 1,
+      "episode_index": 67,
+      "frames": 570,
+      "task": "clean the pens on the table",
+      "offset": 102977,
+      "split": "train"
+    },
+    {
+      "global_episode": 268,
+      "root_index": 1,
+      "episode_index": 68,
+      "frames": 403,
+      "task": "clean the pens on the table",
+      "offset": 103547,
+      "split": "train"
+    },
+    {
+      "global_episode": 269,
+      "root_index": 1,
+      "episode_index": 69,
+      "frames": 514,
+      "task": "clean the pens on the table",
+      "offset": 103950,
+      "split": "train"
+    },
+    {
+      "global_episode": 270,
+      "root_index": 1,
+      "episode_index": 70,
+      "frames": 524,
+      "task": "clean the pens on the table",
+      "offset": 104464,
+      "split": "train"
+    },
+    {
+      "global_episode": 271,
+      "root_index": 1,
+      "episode_index": 71,
+      "frames": 365,
+      "task": "clean the pens on the table",
+      "offset": 104988,
+      "split": "train"
+    },
+    {
+      "global_episode": 272,
+      "root_index": 1,
+      "episode_index": 72,
+      "frames": 322,
+      "task": "clean the pens on the table",
+      "offset": 105353,
+      "split": "train"
+    },
+    {
+      "global_episode": 273,
+      "root_index": 1,
+      "episode_index": 73,
+      "frames": 374,
+      "task": "clean the pens on the table",
+      "offset": 105675,
+      "split": "train"
+    },
+    {
+      "global_episode": 274,
+      "root_index": 1,
+      "episode_index": 74,
+      "frames": 332,
+      "task": "clean the pens on the table",
+      "offset": 106049,
+      "split": "train"
+    },
+    {
+      "global_episode": 275,
+      "root_index": 1,
+      "episode_index": 75,
+      "frames": 335,
+      "task": "clean the pens on the table",
+      "offset": 106381,
+      "split": "train"
+    },
+    {
+      "global_episode": 276,
+      "root_index": 1,
+      "episode_index": 76,
+      "frames": 547,
+      "task": "clean the pens on the table",
+      "offset": 106716,
+      "split": "train"
+    },
+    {
+      "global_episode": 277,
+      "root_index": 1,
+      "episode_index": 77,
+      "frames": 415,
+      "task": "clean the pens on the table",
+      "offset": 107263,
+      "split": "train"
+    },
+    {
+      "global_episode": 278,
+      "root_index": 1,
+      "episode_index": 78,
+      "frames": 508,
+      "task": "clean the pens on the table",
+      "offset": 107678,
+      "split": "train"
+    },
+    {
+      "global_episode": 279,
+      "root_index": 1,
+      "episode_index": 79,
+      "frames": 346,
+      "task": "clean the pens on the table",
+      "offset": 108186,
+      "split": "train"
+    },
+    {
+      "global_episode": 280,
+      "root_index": 1,
+      "episode_index": 80,
+      "frames": 279,
+      "task": "clean the pens on the table",
+      "offset": 108532,
+      "split": "train"
+    },
+    {
+      "global_episode": 281,
+      "root_index": 1,
+      "episode_index": 81,
+      "frames": 376,
+      "task": "clean the pens on the table",
+      "offset": 108811,
+      "split": "train"
+    },
+    {
+      "global_episode": 282,
+      "root_index": 1,
+      "episode_index": 82,
+      "frames": 340,
+      "task": "clean the pens on the table",
+      "offset": 109187,
+      "split": "train"
+    },
+    {
+      "global_episode": 283,
+      "root_index": 1,
+      "episode_index": 83,
+      "frames": 531,
+      "task": "clean the pens on the table",
+      "offset": 109527,
+      "split": "train"
+    },
+    {
+      "global_episode": 284,
+      "root_index": 1,
+      "episode_index": 84,
+      "frames": 486,
+      "task": "clean the pens on the table",
+      "offset": 110058,
+      "split": "train"
+    },
+    {
+      "global_episode": 286,
+      "root_index": 1,
+      "episode_index": 86,
+      "frames": 601,
+      "task": "clean the pens on the table",
+      "offset": 110544,
+      "split": "train"
+    },
+    {
+      "global_episode": 287,
+      "root_index": 1,
+      "episode_index": 87,
+      "frames": 515,
+      "task": "clean the pens on the table",
+      "offset": 111145,
+      "split": "train"
+    },
+    {
+      "global_episode": 288,
+      "root_index": 1,
+      "episode_index": 88,
+      "frames": 382,
+      "task": "clean the pens on the table",
+      "offset": 111660,
+      "split": "train"
+    },
+    {
+      "global_episode": 289,
+      "root_index": 1,
+      "episode_index": 89,
+      "frames": 409,
+      "task": "clean the pens on the table",
+      "offset": 112042,
+      "split": "train"
+    },
+    {
+      "global_episode": 290,
+      "root_index": 1,
+      "episode_index": 90,
+      "frames": 324,
+      "task": "clean the pens on the table",
+      "offset": 112451,
+      "split": "train"
+    },
+    {
+      "global_episode": 291,
+      "root_index": 1,
+      "episode_index": 91,
+      "frames": 329,
+      "task": "clean the pens on the table",
+      "offset": 112775,
+      "split": "train"
+    },
+    {
+      "global_episode": 292,
+      "root_index": 1,
+      "episode_index": 92,
+      "frames": 324,
+      "task": "clean the pens on the table",
+      "offset": 113104,
+      "split": "train"
+    },
+    {
+      "global_episode": 293,
+      "root_index": 1,
+      "episode_index": 93,
+      "frames": 476,
+      "task": "clean the pens on the table",
+      "offset": 113428,
+      "split": "train"
+    },
+    {
+      "global_episode": 294,
+      "root_index": 1,
+      "episode_index": 94,
+      "frames": 573,
+      "task": "clean the pens on the table",
+      "offset": 113904,
+      "split": "train"
+    },
+    {
+      "global_episode": 295,
+      "root_index": 1,
+      "episode_index": 95,
+      "frames": 355,
+      "task": "clean the pens on the table",
+      "offset": 114477,
+      "split": "train"
+    },
+    {
+      "global_episode": 296,
+      "root_index": 1,
+      "episode_index": 96,
+      "frames": 409,
+      "task": "clean the pens on the table",
+      "offset": 114832,
+      "split": "train"
+    },
+    {
+      "global_episode": 297,
+      "root_index": 1,
+      "episode_index": 97,
+      "frames": 309,
+      "task": "clean the pens on the table",
+      "offset": 115241,
+      "split": "train"
+    },
+    {
+      "global_episode": 298,
+      "root_index": 1,
+      "episode_index": 98,
+      "frames": 368,
+      "task": "clean the pens on the table",
+      "offset": 115550,
+      "split": "train"
+    },
+    {
+      "global_episode": 299,
+      "root_index": 1,
+      "episode_index": 99,
+      "frames": 406,
+      "task": "clean the pens on the table",
+      "offset": 115918,
+      "split": "train"
+    },
+    {
+      "global_episode": 300,
+      "root_index": 1,
+      "episode_index": 100,
+      "frames": 373,
+      "task": "clean the pens on the table",
+      "offset": 116324,
+      "split": "train"
+    },
+    {
+      "global_episode": 301,
+      "root_index": 1,
+      "episode_index": 101,
+      "frames": 477,
+      "task": "clean the pens on the table",
+      "offset": 116697,
+      "split": "train"
+    },
+    {
+      "global_episode": 302,
+      "root_index": 1,
+      "episode_index": 102,
+      "frames": 622,
+      "task": "clean the pens on the table",
+      "offset": 117174,
+      "split": "train"
+    },
+    {
+      "global_episode": 303,
+      "root_index": 1,
+      "episode_index": 103,
+      "frames": 513,
+      "task": "clean the pens on the table",
+      "offset": 117796,
+      "split": "train"
+    },
+    {
+      "global_episode": 304,
+      "root_index": 1,
+      "episode_index": 104,
+      "frames": 434,
+      "task": "clean the pens on the table",
+      "offset": 118309,
+      "split": "train"
+    },
+    {
+      "global_episode": 305,
+      "root_index": 1,
+      "episode_index": 105,
+      "frames": 330,
+      "task": "clean the pens on the table",
+      "offset": 118743,
+      "split": "train"
+    },
+    {
+      "global_episode": 306,
+      "root_index": 1,
+      "episode_index": 106,
+      "frames": 468,
+      "task": "clean the pens on the table",
+      "offset": 119073,
+      "split": "train"
+    },
+    {
+      "global_episode": 307,
+      "root_index": 1,
+      "episode_index": 107,
+      "frames": 367,
+      "task": "clean the pens on the table",
+      "offset": 119541,
+      "split": "train"
+    },
+    {
+      "global_episode": 308,
+      "root_index": 1,
+      "episode_index": 108,
+      "frames": 301,
+      "task": "clean the pens on the table",
+      "offset": 119908,
+      "split": "train"
+    },
+    {
+      "global_episode": 309,
+      "root_index": 1,
+      "episode_index": 109,
+      "frames": 574,
+      "task": "clean the pens on the table",
+      "offset": 120209,
+      "split": "train"
+    },
+    {
+      "global_episode": 310,
+      "root_index": 1,
+      "episode_index": 110,
+      "frames": 580,
+      "task": "clean the pens on the table",
+      "offset": 120783,
+      "split": "train"
+    },
+    {
+      "global_episode": 311,
+      "root_index": 1,
+      "episode_index": 111,
+      "frames": 510,
+      "task": "clean the pens on the table",
+      "offset": 121363,
+      "split": "train"
+    },
+    {
+      "global_episode": 312,
+      "root_index": 1,
+      "episode_index": 112,
+      "frames": 467,
+      "task": "clean the pens on the table",
+      "offset": 121873,
+      "split": "train"
+    },
+    {
+      "global_episode": 313,
+      "root_index": 1,
+      "episode_index": 113,
+      "frames": 377,
+      "task": "clean the pens on the table",
+      "offset": 122340,
+      "split": "train"
+    },
+    {
+      "global_episode": 314,
+      "root_index": 1,
+      "episode_index": 114,
+      "frames": 394,
+      "task": "clean the pens on the table",
+      "offset": 122717,
+      "split": "train"
+    },
+    {
+      "global_episode": 315,
+      "root_index": 1,
+      "episode_index": 115,
+      "frames": 408,
+      "task": "clean the pens on the table",
+      "offset": 123111,
+      "split": "train"
+    },
+    {
+      "global_episode": 316,
+      "root_index": 1,
+      "episode_index": 116,
+      "frames": 345,
+      "task": "clean the pens on the table",
+      "offset": 123519,
+      "split": "train"
+    },
+    {
+      "global_episode": 317,
+      "root_index": 1,
+      "episode_index": 117,
+      "frames": 411,
+      "task": "clean the pens on the table",
+      "offset": 123864,
+      "split": "train"
+    },
+    {
+      "global_episode": 318,
+      "root_index": 1,
+      "episode_index": 118,
+      "frames": 501,
+      "task": "clean the pens on the table",
+      "offset": 124275,
+      "split": "train"
+    },
+    {
+      "global_episode": 319,
+      "root_index": 1,
+      "episode_index": 119,
+      "frames": 396,
+      "task": "clean the pens on the table",
+      "offset": 124776,
+      "split": "train"
+    },
+    {
+      "global_episode": 320,
+      "root_index": 1,
+      "episode_index": 120,
+      "frames": 501,
+      "task": "clean the pens on the table",
+      "offset": 125172,
+      "split": "train"
+    },
+    {
+      "global_episode": 321,
+      "root_index": 1,
+      "episode_index": 121,
+      "frames": 523,
+      "task": "clean the pens on the table",
+      "offset": 125673,
+      "split": "train"
+    },
+    {
+      "global_episode": 322,
+      "root_index": 1,
+      "episode_index": 122,
+      "frames": 371,
+      "task": "clean the pens on the table",
+      "offset": 126196,
+      "split": "train"
+    },
+    {
+      "global_episode": 323,
+      "root_index": 1,
+      "episode_index": 123,
+      "frames": 333,
+      "task": "clean the pens on the table",
+      "offset": 126567,
+      "split": "train"
+    },
+    {
+      "global_episode": 324,
+      "root_index": 1,
+      "episode_index": 124,
+      "frames": 341,
+      "task": "clean the pens on the table",
+      "offset": 126900,
+      "split": "train"
+    },
+    {
+      "global_episode": 325,
+      "root_index": 1,
+      "episode_index": 125,
+      "frames": 403,
+      "task": "clean the pens on the table",
+      "offset": 127241,
+      "split": "train"
+    },
+    {
+      "global_episode": 326,
+      "root_index": 1,
+      "episode_index": 126,
+      "frames": 337,
+      "task": "clean the pens on the table",
+      "offset": 127644,
+      "split": "train"
+    },
+    {
+      "global_episode": 327,
+      "root_index": 1,
+      "episode_index": 127,
+      "frames": 609,
+      "task": "clean the pens on the table",
+      "offset": 127981,
+      "split": "train"
+    },
+    {
+      "global_episode": 328,
+      "root_index": 1,
+      "episode_index": 128,
+      "frames": 508,
+      "task": "clean the pens on the table",
+      "offset": 128590,
+      "split": "train"
+    },
+    {
+      "global_episode": 329,
+      "root_index": 1,
+      "episode_index": 129,
+      "frames": 373,
+      "task": "clean the pens on the table",
+      "offset": 129098,
+      "split": "train"
+    },
+    {
+      "global_episode": 330,
+      "root_index": 1,
+      "episode_index": 130,
+      "frames": 330,
+      "task": "clean the pens on the table",
+      "offset": 129471,
+      "split": "train"
+    },
+    {
+      "global_episode": 331,
+      "root_index": 1,
+      "episode_index": 131,
+      "frames": 441,
+      "task": "clean the pens on the table",
+      "offset": 129801,
+      "split": "train"
+    },
+    {
+      "global_episode": 332,
+      "root_index": 1,
+      "episode_index": 132,
+      "frames": 418,
+      "task": "clean the pens on the table",
+      "offset": 130242,
+      "split": "train"
+    },
+    {
+      "global_episode": 333,
+      "root_index": 1,
+      "episode_index": 133,
+      "frames": 345,
+      "task": "clean the pens on the table",
+      "offset": 130660,
+      "split": "train"
+    },
+    {
+      "global_episode": 334,
+      "root_index": 1,
+      "episode_index": 134,
+      "frames": 515,
+      "task": "clean the pens on the table",
+      "offset": 131005,
+      "split": "train"
+    },
+    {
+      "global_episode": 335,
+      "root_index": 1,
+      "episode_index": 135,
+      "frames": 421,
+      "task": "clean the pens on the table",
+      "offset": 131520,
+      "split": "train"
+    },
+    {
+      "global_episode": 336,
+      "root_index": 1,
+      "episode_index": 136,
+      "frames": 407,
+      "task": "clean the pens on the table",
+      "offset": 131941,
+      "split": "train"
+    },
+    {
+      "global_episode": 337,
+      "root_index": 1,
+      "episode_index": 137,
+      "frames": 544,
+      "task": "clean the pens on the table",
+      "offset": 132348,
+      "split": "train"
+    },
+    {
+      "global_episode": 338,
+      "root_index": 1,
+      "episode_index": 138,
+      "frames": 402,
+      "task": "clean the pens on the table",
+      "offset": 132892,
+      "split": "train"
+    },
+    {
+      "global_episode": 339,
+      "root_index": 1,
+      "episode_index": 139,
+      "frames": 311,
+      "task": "clean the pens on the table",
+      "offset": 133294,
+      "split": "train"
+    },
+    {
+      "global_episode": 340,
+      "root_index": 1,
+      "episode_index": 140,
+      "frames": 445,
+      "task": "clean the pens on the table",
+      "offset": 133605,
+      "split": "train"
+    },
+    {
+      "global_episode": 341,
+      "root_index": 1,
+      "episode_index": 141,
+      "frames": 320,
+      "task": "clean the pens on the table",
+      "offset": 134050,
+      "split": "train"
+    },
+    {
+      "global_episode": 342,
+      "root_index": 1,
+      "episode_index": 142,
+      "frames": 422,
+      "task": "clean the pens on the table",
+      "offset": 134370,
+      "split": "train"
+    },
+    {
+      "global_episode": 343,
+      "root_index": 1,
+      "episode_index": 143,
+      "frames": 524,
+      "task": "clean the pens on the table",
+      "offset": 134792,
+      "split": "train"
+    },
+    {
+      "global_episode": 344,
+      "root_index": 1,
+      "episode_index": 144,
+      "frames": 589,
+      "task": "clean the pens on the table",
+      "offset": 135316,
+      "split": "train"
+    },
+    {
+      "global_episode": 345,
+      "root_index": 1,
+      "episode_index": 145,
+      "frames": 494,
+      "task": "clean the pens on the table",
+      "offset": 135905,
+      "split": "train"
+    },
+    {
+      "global_episode": 346,
+      "root_index": 1,
+      "episode_index": 146,
+      "frames": 386,
+      "task": "clean the pens on the table",
+      "offset": 136399,
+      "split": "train"
+    },
+    {
+      "global_episode": 347,
+      "root_index": 1,
+      "episode_index": 147,
+      "frames": 344,
+      "task": "clean the pens on the table",
+      "offset": 136785,
+      "split": "train"
+    },
+    {
+      "global_episode": 348,
+      "root_index": 1,
+      "episode_index": 148,
+      "frames": 360,
+      "task": "clean the pens on the table",
+      "offset": 137129,
+      "split": "train"
+    },
+    {
+      "global_episode": 349,
+      "root_index": 1,
+      "episode_index": 149,
+      "frames": 424,
+      "task": "clean the pens on the table",
+      "offset": 137489,
+      "split": "train"
+    },
+    {
+      "global_episode": 350,
+      "root_index": 1,
+      "episode_index": 150,
+      "frames": 434,
+      "task": "clean the pens on the table",
+      "offset": 137913,
+      "split": "train"
+    },
+    {
+      "global_episode": 351,
+      "root_index": 1,
+      "episode_index": 151,
+      "frames": 422,
+      "task": "clean the pens on the table",
+      "offset": 138347,
+      "split": "train"
+    },
+    {
+      "global_episode": 352,
+      "root_index": 1,
+      "episode_index": 152,
+      "frames": 504,
+      "task": "clean the pens on the table",
+      "offset": 138769,
+      "split": "train"
+    },
+    {
+      "global_episode": 353,
+      "root_index": 1,
+      "episode_index": 153,
+      "frames": 523,
+      "task": "clean the pens on the table",
+      "offset": 139273,
+      "split": "train"
+    },
+    {
+      "global_episode": 354,
+      "root_index": 1,
+      "episode_index": 154,
+      "frames": 465,
+      "task": "clean the pens on the table",
+      "offset": 139796,
+      "split": "train"
+    },
+    {
+      "global_episode": 355,
+      "root_index": 1,
+      "episode_index": 155,
+      "frames": 335,
+      "task": "clean the pens on the table",
+      "offset": 140261,
+      "split": "train"
+    },
+    {
+      "global_episode": 356,
+      "root_index": 1,
+      "episode_index": 156,
+      "frames": 372,
+      "task": "clean the pens on the table",
+      "offset": 140596,
+      "split": "train"
+    },
+    {
+      "global_episode": 357,
+      "root_index": 1,
+      "episode_index": 157,
+      "frames": 322,
+      "task": "clean the pens on the table",
+      "offset": 140968,
+      "split": "train"
+    },
+    {
+      "global_episode": 358,
+      "root_index": 1,
+      "episode_index": 158,
+      "frames": 317,
+      "task": "clean the pens on the table",
+      "offset": 141290,
+      "split": "train"
+    },
+    {
+      "global_episode": 359,
+      "root_index": 1,
+      "episode_index": 159,
+      "frames": 541,
+      "task": "clean the pens on the table",
+      "offset": 141607,
+      "split": "train"
+    },
+    {
+      "global_episode": 360,
+      "root_index": 1,
+      "episode_index": 160,
+      "frames": 592,
+      "task": "clean the pens on the table",
+      "offset": 142148,
+      "split": "train"
+    },
+    {
+      "global_episode": 361,
+      "root_index": 1,
+      "episode_index": 161,
+      "frames": 522,
+      "task": "clean the pens on the table",
+      "offset": 142740,
+      "split": "train"
+    },
+    {
+      "global_episode": 362,
+      "root_index": 1,
+      "episode_index": 162,
+      "frames": 400,
+      "task": "clean the pens on the table",
+      "offset": 143262,
+      "split": "train"
+    },
+    {
+      "global_episode": 363,
+      "root_index": 1,
+      "episode_index": 163,
+      "frames": 343,
+      "task": "clean the pens on the table",
+      "offset": 143662,
+      "split": "train"
+    },
+    {
+      "global_episode": 364,
+      "root_index": 1,
+      "episode_index": 164,
+      "frames": 409,
+      "task": "clean the pens on the table",
+      "offset": 144005,
+      "split": "train"
+    },
+    {
+      "global_episode": 365,
+      "root_index": 1,
+      "episode_index": 165,
+      "frames": 359,
+      "task": "clean the pens on the table",
+      "offset": 144414,
+      "split": "train"
+    },
+    {
+      "global_episode": 366,
+      "root_index": 1,
+      "episode_index": 166,
+      "frames": 438,
+      "task": "clean the pens on the table",
+      "offset": 144773,
+      "split": "train"
+    },
+    {
+      "global_episode": 367,
+      "root_index": 1,
+      "episode_index": 167,
+      "frames": 491,
+      "task": "clean the pens on the table",
+      "offset": 145211,
+      "split": "train"
+    },
+    {
+      "global_episode": 368,
+      "root_index": 1,
+      "episode_index": 168,
+      "frames": 503,
+      "task": "clean the pens on the table",
+      "offset": 145702,
+      "split": "train"
+    },
+    {
+      "global_episode": 369,
+      "root_index": 1,
+      "episode_index": 169,
+      "frames": 400,
+      "task": "clean the pens on the table",
+      "offset": 146205,
+      "split": "train"
+    },
+    {
+      "global_episode": 370,
+      "root_index": 1,
+      "episode_index": 170,
+      "frames": 507,
+      "task": "clean the pens on the table",
+      "offset": 146605,
+      "split": "train"
+    },
+    {
+      "global_episode": 371,
+      "root_index": 1,
+      "episode_index": 171,
+      "frames": 385,
+      "task": "clean the pens on the table",
+      "offset": 147112,
+      "split": "train"
+    },
+    {
+      "global_episode": 373,
+      "root_index": 1,
+      "episode_index": 173,
+      "frames": 349,
+      "task": "clean the pens on the table",
+      "offset": 147497,
+      "split": "train"
+    },
+    {
+      "global_episode": 374,
+      "root_index": 1,
+      "episode_index": 174,
+      "frames": 307,
+      "task": "clean the pens on the table",
+      "offset": 147846,
+      "split": "train"
+    },
+    {
+      "global_episode": 375,
+      "root_index": 1,
+      "episode_index": 175,
+      "frames": 378,
+      "task": "clean the pens on the table",
+      "offset": 148153,
+      "split": "train"
+    },
+    {
+      "global_episode": 376,
+      "root_index": 1,
+      "episode_index": 176,
+      "frames": 341,
+      "task": "clean the pens on the table",
+      "offset": 148531,
+      "split": "train"
+    },
+    {
+      "global_episode": 377,
+      "root_index": 1,
+      "episode_index": 177,
+      "frames": 626,
+      "task": "clean the pens on the table",
+      "offset": 148872,
+      "split": "train"
+    },
+    {
+      "global_episode": 378,
+      "root_index": 1,
+      "episode_index": 178,
+      "frames": 594,
+      "task": "clean the pens on the table",
+      "offset": 149498,
+      "split": "train"
+    },
+    {
+      "global_episode": 379,
+      "root_index": 1,
+      "episode_index": 179,
+      "frames": 399,
+      "task": "clean the pens on the table",
+      "offset": 150092,
+      "split": "train"
+    },
+    {
+      "global_episode": 380,
+      "root_index": 1,
+      "episode_index": 180,
+      "frames": 436,
+      "task": "clean the pens on the table",
+      "offset": 150491,
+      "split": "train"
+    },
+    {
+      "global_episode": 381,
+      "root_index": 1,
+      "episode_index": 181,
+      "frames": 339,
+      "task": "clean the pens on the table",
+      "offset": 150927,
+      "split": "train"
+    },
+    {
+      "global_episode": 382,
+      "root_index": 1,
+      "episode_index": 182,
+      "frames": 401,
+      "task": "clean the pens on the table",
+      "offset": 151266,
+      "split": "train"
+    },
+    {
+      "global_episode": 383,
+      "root_index": 1,
+      "episode_index": 183,
+      "frames": 386,
+      "task": "clean the pens on the table",
+      "offset": 151667,
+      "split": "train"
+    },
+    {
+      "global_episode": 384,
+      "root_index": 1,
+      "episode_index": 184,
+      "frames": 356,
+      "task": "clean the pens on the table",
+      "offset": 152053,
+      "split": "train"
+    },
+    {
+      "global_episode": 385,
+      "root_index": 1,
+      "episode_index": 185,
+      "frames": 438,
+      "task": "clean the pens on the table",
+      "offset": 152409,
+      "split": "train"
+    },
+    {
+      "global_episode": 386,
+      "root_index": 1,
+      "episode_index": 186,
+      "frames": 401,
+      "task": "clean the pens on the table",
+      "offset": 152847,
+      "split": "train"
+    },
+    {
+      "global_episode": 387,
+      "root_index": 1,
+      "episode_index": 187,
+      "frames": 482,
+      "task": "clean the pens on the table",
+      "offset": 153248,
+      "split": "train"
+    },
+    {
+      "global_episode": 388,
+      "root_index": 1,
+      "episode_index": 188,
+      "frames": 511,
+      "task": "clean the pens on the table",
+      "offset": 153730,
+      "split": "train"
+    },
+    {
+      "global_episode": 389,
+      "root_index": 1,
+      "episode_index": 189,
+      "frames": 347,
+      "task": "clean the pens on the table",
+      "offset": 154241,
+      "split": "train"
+    },
+    {
+      "global_episode": 390,
+      "root_index": 1,
+      "episode_index": 190,
+      "frames": 356,
+      "task": "clean the pens on the table",
+      "offset": 154588,
+      "split": "train"
+    },
+    {
+      "global_episode": 391,
+      "root_index": 1,
+      "episode_index": 191,
+      "frames": 275,
+      "task": "clean the pens on the table",
+      "offset": 154944,
+      "split": "train"
+    },
+    {
+      "global_episode": 392,
+      "root_index": 1,
+      "episode_index": 192,
+      "frames": 333,
+      "task": "clean the pens on the table",
+      "offset": 155219,
+      "split": "train"
+    },
+    {
+      "global_episode": 393,
+      "root_index": 1,
+      "episode_index": 193,
+      "frames": 279,
+      "task": "clean the pens on the table",
+      "offset": 155552,
+      "split": "train"
+    },
+    {
+      "global_episode": 395,
+      "root_index": 1,
+      "episode_index": 195,
+      "frames": 653,
+      "task": "clean the pens on the table",
+      "offset": 155831,
+      "split": "train"
+    },
+    {
+      "global_episode": 396,
+      "root_index": 1,
+      "episode_index": 196,
+      "frames": 395,
+      "task": "clean the pens on the table",
+      "offset": 156484,
+      "split": "train"
+    },
+    {
+      "global_episode": 397,
+      "root_index": 1,
+      "episode_index": 197,
+      "frames": 391,
+      "task": "clean the pens on the table",
+      "offset": 156879,
+      "split": "train"
+    },
+    {
+      "global_episode": 398,
+      "root_index": 1,
+      "episode_index": 198,
+      "frames": 373,
+      "task": "clean the pens on the table",
+      "offset": 157270,
+      "split": "train"
+    },
+    {
+      "global_episode": 400,
+      "root_index": 1,
+      "episode_index": 200,
+      "frames": 335,
+      "task": "clean the pens on the table",
+      "offset": 157643,
+      "split": "train"
+    },
+    {
+      "global_episode": 401,
+      "root_index": 1,
+      "episode_index": 201,
+      "frames": 438,
+      "task": "clean the pens on the table",
+      "offset": 157978,
+      "split": "train"
+    },
+    {
+      "global_episode": 402,
+      "root_index": 1,
+      "episode_index": 202,
+      "frames": 490,
+      "task": "clean the pens on the table",
+      "offset": 158416,
+      "split": "train"
+    },
+    {
+      "global_episode": 403,
+      "root_index": 1,
+      "episode_index": 203,
+      "frames": 470,
+      "task": "clean the pens on the table",
+      "offset": 158906,
+      "split": "train"
+    },
+    {
+      "global_episode": 404,
+      "root_index": 1,
+      "episode_index": 204,
+      "frames": 443,
+      "task": "clean the pens on the table",
+      "offset": 159376,
+      "split": "train"
+    },
+    {
+      "global_episode": 405,
+      "root_index": 1,
+      "episode_index": 205,
+      "frames": 500,
+      "task": "clean the pens on the table",
+      "offset": 159819,
+      "split": "train"
+    },
+    {
+      "global_episode": 406,
+      "root_index": 1,
+      "episode_index": 206,
+      "frames": 380,
+      "task": "clean the pens on the table",
+      "offset": 160319,
+      "split": "train"
+    },
+    {
+      "global_episode": 408,
+      "root_index": 1,
+      "episode_index": 208,
+      "frames": 302,
+      "task": "clean the pens on the table",
+      "offset": 160699,
+      "split": "train"
+    },
+    {
+      "global_episode": 409,
+      "root_index": 1,
+      "episode_index": 209,
+      "frames": 367,
+      "task": "clean the pens on the table",
+      "offset": 161001,
+      "split": "train"
+    },
+    {
+      "global_episode": 410,
+      "root_index": 1,
+      "episode_index": 210,
+      "frames": 320,
+      "task": "clean the pens on the table",
+      "offset": 161368,
+      "split": "train"
+    },
+    {
+      "global_episode": 411,
+      "root_index": 1,
+      "episode_index": 211,
+      "frames": 556,
+      "task": "clean the pens on the table",
+      "offset": 161688,
+      "split": "train"
+    },
+    {
+      "global_episode": 412,
+      "root_index": 1,
+      "episode_index": 212,
+      "frames": 547,
+      "task": "clean the pens on the table",
+      "offset": 162244,
+      "split": "train"
+    },
+    {
+      "global_episode": 413,
+      "root_index": 1,
+      "episode_index": 213,
+      "frames": 342,
+      "task": "clean the pens on the table",
+      "offset": 162791,
+      "split": "train"
+    },
+    {
+      "global_episode": 414,
+      "root_index": 1,
+      "episode_index": 214,
+      "frames": 360,
+      "task": "clean the pens on the table",
+      "offset": 163133,
+      "split": "train"
+    },
+    {
+      "global_episode": 415,
+      "root_index": 1,
+      "episode_index": 215,
+      "frames": 332,
+      "task": "clean the pens on the table",
+      "offset": 163493,
+      "split": "train"
+    },
+    {
+      "global_episode": 416,
+      "root_index": 1,
+      "episode_index": 216,
+      "frames": 387,
+      "task": "clean the pens on the table",
+      "offset": 163825,
+      "split": "train"
+    },
+    {
+      "global_episode": 417,
+      "root_index": 1,
+      "episode_index": 217,
+      "frames": 429,
+      "task": "clean the pens on the table",
+      "offset": 164212,
+      "split": "train"
+    },
+    {
+      "global_episode": 418,
+      "root_index": 1,
+      "episode_index": 218,
+      "frames": 474,
+      "task": "clean the pens on the table",
+      "offset": 164641,
+      "split": "train"
+    },
+    {
+      "global_episode": 419,
+      "root_index": 1,
+      "episode_index": 219,
+      "frames": 449,
+      "task": "clean the pens on the table",
+      "offset": 165115,
+      "split": "train"
+    },
+    {
+      "global_episode": 420,
+      "root_index": 1,
+      "episode_index": 220,
+      "frames": 602,
+      "task": "clean the pens on the table",
+      "offset": 165564,
+      "split": "train"
+    },
+    {
+      "global_episode": 421,
+      "root_index": 1,
+      "episode_index": 221,
+      "frames": 552,
+      "task": "clean the pens on the table",
+      "offset": 166166,
+      "split": "train"
+    },
+    {
+      "global_episode": 422,
+      "root_index": 1,
+      "episode_index": 222,
+      "frames": 557,
+      "task": "clean the pens on the table",
+      "offset": 166718,
+      "split": "train"
+    },
+    {
+      "global_episode": 423,
+      "root_index": 1,
+      "episode_index": 223,
+      "frames": 336,
+      "task": "clean the pens on the table",
+      "offset": 167275,
+      "split": "train"
+    },
+    {
+      "global_episode": 424,
+      "root_index": 1,
+      "episode_index": 224,
+      "frames": 441,
+      "task": "clean the pens on the table",
+      "offset": 167611,
+      "split": "train"
+    },
+    {
+      "global_episode": 425,
+      "root_index": 1,
+      "episode_index": 225,
+      "frames": 422,
+      "task": "clean the pens on the table",
+      "offset": 168052,
+      "split": "train"
+    },
+    {
+      "global_episode": 426,
+      "root_index": 1,
+      "episode_index": 226,
+      "frames": 352,
+      "task": "clean the pens on the table",
+      "offset": 168474,
+      "split": "train"
+    },
+    {
+      "global_episode": 427,
+      "root_index": 1,
+      "episode_index": 227,
+      "frames": 546,
+      "task": "clean the pens on the table",
+      "offset": 168826,
+      "split": "train"
+    },
+    {
+      "global_episode": 428,
+      "root_index": 1,
+      "episode_index": 228,
+      "frames": 523,
+      "task": "clean the pens on the table",
+      "offset": 169372,
+      "split": "train"
+    },
+    {
+      "global_episode": 429,
+      "root_index": 1,
+      "episode_index": 229,
+      "frames": 530,
+      "task": "clean the pens on the table",
+      "offset": 169895,
+      "split": "train"
+    },
+    {
+      "global_episode": 430,
+      "root_index": 1,
+      "episode_index": 230,
+      "frames": 409,
+      "task": "clean the pens on the table",
+      "offset": 170425,
+      "split": "train"
+    },
+    {
+      "global_episode": 431,
+      "root_index": 1,
+      "episode_index": 231,
+      "frames": 458,
+      "task": "clean the pens on the table",
+      "offset": 170834,
+      "split": "train"
+    },
+    {
+      "global_episode": 432,
+      "root_index": 1,
+      "episode_index": 232,
+      "frames": 450,
+      "task": "clean the pens on the table",
+      "offset": 171292,
+      "split": "train"
+    },
+    {
+      "global_episode": 433,
+      "root_index": 1,
+      "episode_index": 233,
+      "frames": 363,
+      "task": "clean the pens on the table",
+      "offset": 171742,
+      "split": "train"
+    },
+    {
+      "global_episode": 434,
+      "root_index": 1,
+      "episode_index": 234,
+      "frames": 374,
+      "task": "clean the pens on the table",
+      "offset": 172105,
+      "split": "train"
+    },
+    {
+      "global_episode": 435,
+      "root_index": 1,
+      "episode_index": 235,
+      "frames": 537,
+      "task": "clean the pens on the table",
+      "offset": 172479,
+      "split": "train"
+    },
+    {
+      "global_episode": 436,
+      "root_index": 1,
+      "episode_index": 236,
+      "frames": 434,
+      "task": "clean the pens on the table",
+      "offset": 173016,
+      "split": "train"
+    },
+    {
+      "global_episode": 437,
+      "root_index": 1,
+      "episode_index": 237,
+      "frames": 569,
+      "task": "clean the pens on the table",
+      "offset": 173450,
+      "split": "train"
+    },
+    {
+      "global_episode": 438,
+      "root_index": 1,
+      "episode_index": 238,
+      "frames": 484,
+      "task": "clean the pens on the table",
+      "offset": 174019,
+      "split": "train"
+    },
+    {
+      "global_episode": 439,
+      "root_index": 1,
+      "episode_index": 239,
+      "frames": 289,
+      "task": "clean the pens on the table",
+      "offset": 174503,
+      "split": "train"
+    },
+    {
+      "global_episode": 440,
+      "root_index": 1,
+      "episode_index": 240,
+      "frames": 274,
+      "task": "clean the pens on the table",
+      "offset": 174792,
+      "split": "train"
+    },
+    {
+      "global_episode": 441,
+      "root_index": 1,
+      "episode_index": 241,
+      "frames": 296,
+      "task": "clean the pens on the table",
+      "offset": 175066,
+      "split": "train"
+    },
+    {
+      "global_episode": 442,
+      "root_index": 1,
+      "episode_index": 242,
+      "frames": 367,
+      "task": "clean the pens on the table",
+      "offset": 175362,
+      "split": "train"
+    },
+    {
+      "global_episode": 443,
+      "root_index": 1,
+      "episode_index": 243,
+      "frames": 333,
+      "task": "clean the pens on the table",
+      "offset": 175729,
+      "split": "train"
+    },
+    {
+      "global_episode": 444,
+      "root_index": 1,
+      "episode_index": 244,
+      "frames": 487,
+      "task": "clean the pens on the table",
+      "offset": 176062,
+      "split": "train"
+    },
+    {
+      "global_episode": 445,
+      "root_index": 1,
+      "episode_index": 245,
+      "frames": 481,
+      "task": "clean the pens on the table",
+      "offset": 176549,
+      "split": "train"
+    },
+    {
+      "global_episode": 446,
+      "root_index": 1,
+      "episode_index": 246,
+      "frames": 449,
+      "task": "clean the pens on the table",
+      "offset": 177030,
+      "split": "train"
+    },
+    {
+      "global_episode": 447,
+      "root_index": 1,
+      "episode_index": 247,
+      "frames": 376,
+      "task": "clean the pens on the table",
+      "offset": 177479,
+      "split": "train"
+    },
+    {
+      "global_episode": 448,
+      "root_index": 1,
+      "episode_index": 248,
+      "frames": 472,
+      "task": "clean the pens on the table",
+      "offset": 177855,
+      "split": "train"
+    },
+    {
+      "global_episode": 449,
+      "root_index": 1,
+      "episode_index": 249,
+      "frames": 346,
+      "task": "clean the pens on the table",
+      "offset": 178327,
+      "split": "train"
+    },
+    {
+      "global_episode": 450,
+      "root_index": 1,
+      "episode_index": 250,
+      "frames": 353,
+      "task": "clean the pens on the table",
+      "offset": 178673,
+      "split": "train"
+    },
+    {
+      "global_episode": 451,
+      "root_index": 1,
+      "episode_index": 251,
+      "frames": 463,
+      "task": "clean the pens on the table",
+      "offset": 179026,
+      "split": "train"
+    },
+    {
+      "global_episode": 452,
+      "root_index": 1,
+      "episode_index": 252,
+      "frames": 433,
+      "task": "clean the pens on the table",
+      "offset": 179489,
+      "split": "train"
+    },
+    {
+      "global_episode": 453,
+      "root_index": 1,
+      "episode_index": 253,
+      "frames": 425,
+      "task": "clean the pens on the table",
+      "offset": 179922,
+      "split": "train"
+    },
+    {
+      "global_episode": 454,
+      "root_index": 1,
+      "episode_index": 254,
+      "frames": 469,
+      "task": "clean the pens on the table",
+      "offset": 180347,
+      "split": "train"
+    },
+    {
+      "global_episode": 455,
+      "root_index": 1,
+      "episode_index": 255,
+      "frames": 472,
+      "task": "clean the pens on the table",
+      "offset": 180816,
+      "split": "train"
+    },
+    {
+      "global_episode": 457,
+      "root_index": 1,
+      "episode_index": 257,
+      "frames": 414,
+      "task": "clean the pens on the table",
+      "offset": 181288,
+      "split": "train"
+    },
+    {
+      "global_episode": 459,
+      "root_index": 1,
+      "episode_index": 259,
+      "frames": 315,
+      "task": "clean the pens on the table",
+      "offset": 181702,
+      "split": "train"
+    },
+    {
+      "global_episode": 460,
+      "root_index": 1,
+      "episode_index": 260,
+      "frames": 415,
+      "task": "clean the pens on the table",
+      "offset": 182017,
+      "split": "train"
+    },
+    {
+      "global_episode": 461,
+      "root_index": 1,
+      "episode_index": 261,
+      "frames": 487,
+      "task": "clean the pens on the table",
+      "offset": 182432,
+      "split": "train"
+    },
+    {
+      "global_episode": 462,
+      "root_index": 1,
+      "episode_index": 262,
+      "frames": 473,
+      "task": "clean the pens on the table",
+      "offset": 182919,
+      "split": "train"
+    },
+    {
+      "global_episode": 463,
+      "root_index": 1,
+      "episode_index": 263,
+      "frames": 411,
+      "task": "clean the pens on the table",
+      "offset": 183392,
+      "split": "train"
+    },
+    {
+      "global_episode": 464,
+      "root_index": 1,
+      "episode_index": 264,
+      "frames": 392,
+      "task": "clean the pens on the table",
+      "offset": 183803,
+      "split": "train"
+    },
+    {
+      "global_episode": 465,
+      "root_index": 1,
+      "episode_index": 265,
+      "frames": 372,
+      "task": "clean the pens on the table",
+      "offset": 184195,
+      "split": "train"
+    },
+    {
+      "global_episode": 466,
+      "root_index": 1,
+      "episode_index": 266,
+      "frames": 364,
+      "task": "clean the pens on the table",
+      "offset": 184567,
+      "split": "train"
+    },
+    {
+      "global_episode": 467,
+      "root_index": 1,
+      "episode_index": 267,
+      "frames": 348,
+      "task": "clean the pens on the table",
+      "offset": 184931,
+      "split": "train"
+    },
+    {
+      "global_episode": 469,
+      "root_index": 1,
+      "episode_index": 269,
+      "frames": 381,
+      "task": "clean the pens on the table",
+      "offset": 185279,
+      "split": "train"
+    },
+    {
+      "global_episode": 470,
+      "root_index": 1,
+      "episode_index": 270,
+      "frames": 471,
+      "task": "clean the pens on the table",
+      "offset": 185660,
+      "split": "train"
+    },
+    {
+      "global_episode": 471,
+      "root_index": 1,
+      "episode_index": 271,
+      "frames": 538,
+      "task": "clean the pens on the table",
+      "offset": 186131,
+      "split": "train"
+    },
+    {
+      "global_episode": 472,
+      "root_index": 1,
+      "episode_index": 272,
+      "frames": 439,
+      "task": "clean the pens on the table",
+      "offset": 186669,
+      "split": "train"
+    },
+    {
+      "global_episode": 473,
+      "root_index": 1,
+      "episode_index": 273,
+      "frames": 343,
+      "task": "clean the pens on the table",
+      "offset": 187108,
+      "split": "train"
+    },
+    {
+      "global_episode": 474,
+      "root_index": 1,
+      "episode_index": 274,
+      "frames": 340,
+      "task": "clean the pens on the table",
+      "offset": 187451,
+      "split": "train"
+    },
+    {
+      "global_episode": 475,
+      "root_index": 1,
+      "episode_index": 275,
+      "frames": 344,
+      "task": "clean the pens on the table",
+      "offset": 187791,
+      "split": "train"
+    },
+    {
+      "global_episode": 476,
+      "root_index": 1,
+      "episode_index": 276,
+      "frames": 322,
+      "task": "clean the pens on the table",
+      "offset": 188135,
+      "split": "train"
+    },
+    {
+      "global_episode": 477,
+      "root_index": 1,
+      "episode_index": 277,
+      "frames": 581,
+      "task": "clean the pens on the table",
+      "offset": 188457,
+      "split": "train"
+    },
+    {
+      "global_episode": 478,
+      "root_index": 1,
+      "episode_index": 278,
+      "frames": 495,
+      "task": "clean the pens on the table",
+      "offset": 189038,
+      "split": "train"
+    },
+    {
+      "global_episode": 479,
+      "root_index": 1,
+      "episode_index": 279,
+      "frames": 488,
+      "task": "clean the pens on the table",
+      "offset": 189533,
+      "split": "train"
+    },
+    {
+      "global_episode": 480,
+      "root_index": 1,
+      "episode_index": 280,
+      "frames": 366,
+      "task": "clean the pens on the table",
+      "offset": 190021,
+      "split": "train"
+    },
+    {
+      "global_episode": 481,
+      "root_index": 1,
+      "episode_index": 281,
+      "frames": 325,
+      "task": "clean the pens on the table",
+      "offset": 190387,
+      "split": "train"
+    },
+    {
+      "global_episode": 482,
+      "root_index": 1,
+      "episode_index": 282,
+      "frames": 383,
+      "task": "clean the pens on the table",
+      "offset": 190712,
+      "split": "train"
+    },
+    {
+      "global_episode": 483,
+      "root_index": 1,
+      "episode_index": 283,
+      "frames": 352,
+      "task": "clean the pens on the table",
+      "offset": 191095,
+      "split": "train"
+    },
+    {
+      "global_episode": 484,
+      "root_index": 1,
+      "episode_index": 284,
+      "frames": 500,
+      "task": "clean the pens on the table",
+      "offset": 191447,
+      "split": "train"
+    },
+    {
+      "global_episode": 485,
+      "root_index": 1,
+      "episode_index": 285,
+      "frames": 449,
+      "task": "clean the pens on the table",
+      "offset": 191947,
+      "split": "train"
+    },
+    {
+      "global_episode": 486,
+      "root_index": 1,
+      "episode_index": 286,
+      "frames": 532,
+      "task": "clean the pens on the table",
+      "offset": 192396,
+      "split": "train"
+    },
+    {
+      "global_episode": 487,
+      "root_index": 1,
+      "episode_index": 287,
+      "frames": 339,
+      "task": "clean the pens on the table",
+      "offset": 192928,
+      "split": "train"
+    },
+    {
+      "global_episode": 488,
+      "root_index": 1,
+      "episode_index": 288,
+      "frames": 372,
+      "task": "clean the pens on the table",
+      "offset": 193267,
+      "split": "train"
+    },
+    {
+      "global_episode": 489,
+      "root_index": 1,
+      "episode_index": 289,
+      "frames": 327,
+      "task": "clean the pens on the table",
+      "offset": 193639,
+      "split": "train"
+    },
+    {
+      "global_episode": 490,
+      "root_index": 1,
+      "episode_index": 290,
+      "frames": 399,
+      "task": "clean the pens on the table",
+      "offset": 193966,
+      "split": "train"
+    },
+    {
+      "global_episode": 491,
+      "root_index": 1,
+      "episode_index": 291,
+      "frames": 329,
+      "task": "clean the pens on the table",
+      "offset": 194365,
+      "split": "train"
+    },
+    {
+      "global_episode": 492,
+      "root_index": 1,
+      "episode_index": 292,
+      "frames": 375,
+      "task": "clean the pens on the table",
+      "offset": 194694,
+      "split": "train"
+    },
+    {
+      "global_episode": 493,
+      "root_index": 1,
+      "episode_index": 293,
+      "frames": 576,
+      "task": "clean the pens on the table",
+      "offset": 195069,
+      "split": "train"
+    },
+    {
+      "global_episode": 494,
+      "root_index": 1,
+      "episode_index": 294,
+      "frames": 504,
+      "task": "clean the pens on the table",
+      "offset": 195645,
+      "split": "train"
+    },
+    {
+      "global_episode": 495,
+      "root_index": 1,
+      "episode_index": 295,
+      "frames": 454,
+      "task": "clean the pens on the table",
+      "offset": 196149,
+      "split": "train"
+    },
+    {
+      "global_episode": 496,
+      "root_index": 1,
+      "episode_index": 296,
+      "frames": 390,
+      "task": "clean the pens on the table",
+      "offset": 196603,
+      "split": "train"
+    },
+    {
+      "global_episode": 498,
+      "root_index": 1,
+      "episode_index": 298,
+      "frames": 340,
+      "task": "clean the pens on the table",
+      "offset": 196993,
+      "split": "train"
+    },
+    {
+      "global_episode": 499,
+      "root_index": 1,
+      "episode_index": 299,
+      "frames": 386,
+      "task": "clean the pens on the table",
+      "offset": 197333,
+      "split": "train"
+    },
+    {
+      "global_episode": 500,
+      "root_index": 1,
+      "episode_index": 300,
+      "frames": 465,
+      "task": "clean the pens on the table",
+      "offset": 197719,
+      "split": "train"
+    },
+    {
+      "global_episode": 501,
+      "root_index": 1,
+      "episode_index": 301,
+      "frames": 481,
+      "task": "clean the pens on the table",
+      "offset": 198184,
+      "split": "train"
+    },
+    {
+      "global_episode": 502,
+      "root_index": 1,
+      "episode_index": 302,
+      "frames": 420,
+      "task": "clean the pens on the table",
+      "offset": 198665,
+      "split": "train"
+    },
+    {
+      "global_episode": 503,
+      "root_index": 1,
+      "episode_index": 303,
+      "frames": 583,
+      "task": "clean the pens on the table",
+      "offset": 199085,
+      "split": "train"
+    },
+    {
+      "global_episode": 504,
+      "root_index": 1,
+      "episode_index": 304,
+      "frames": 539,
+      "task": "clean the pens on the table",
+      "offset": 199668,
+      "split": "train"
+    },
+    {
+      "global_episode": 505,
+      "root_index": 1,
+      "episode_index": 305,
+      "frames": 341,
+      "task": "clean the pens on the table",
+      "offset": 200207,
+      "split": "train"
+    },
+    {
+      "global_episode": 506,
+      "root_index": 1,
+      "episode_index": 306,
+      "frames": 339,
+      "task": "clean the pens on the table",
+      "offset": 200548,
+      "split": "train"
+    },
+    {
+      "global_episode": 507,
+      "root_index": 1,
+      "episode_index": 307,
+      "frames": 324,
+      "task": "clean the pens on the table",
+      "offset": 200887,
+      "split": "train"
+    },
+    {
+      "global_episode": 508,
+      "root_index": 1,
+      "episode_index": 308,
+      "frames": 348,
+      "task": "clean the pens on the table",
+      "offset": 201211,
+      "split": "train"
+    },
+    {
+      "global_episode": 509,
+      "root_index": 1,
+      "episode_index": 309,
+      "frames": 337,
+      "task": "clean the pens on the table",
+      "offset": 201559,
+      "split": "train"
+    },
+    {
+      "global_episode": 510,
+      "root_index": 1,
+      "episode_index": 310,
+      "frames": 476,
+      "task": "clean the pens on the table",
+      "offset": 201896,
+      "split": "train"
+    },
+    {
+      "global_episode": 511,
+      "root_index": 1,
+      "episode_index": 311,
+      "frames": 514,
+      "task": "clean the pens on the table",
+      "offset": 202372,
+      "split": "train"
+    },
+    {
+      "global_episode": 512,
+      "root_index": 1,
+      "episode_index": 312,
+      "frames": 419,
+      "task": "clean the pens on the table",
+      "offset": 202886,
+      "split": "train"
+    },
+    {
+      "global_episode": 513,
+      "root_index": 1,
+      "episode_index": 313,
+      "frames": 360,
+      "task": "clean the pens on the table",
+      "offset": 203305,
+      "split": "train"
+    },
+    {
+      "global_episode": 514,
+      "root_index": 1,
+      "episode_index": 314,
+      "frames": 406,
+      "task": "clean the pens on the table",
+      "offset": 203665,
+      "split": "train"
+    },
+    {
+      "global_episode": 515,
+      "root_index": 1,
+      "episode_index": 315,
+      "frames": 386,
+      "task": "clean the pens on the table",
+      "offset": 204071,
+      "split": "train"
+    },
+    {
+      "global_episode": 516,
+      "root_index": 1,
+      "episode_index": 316,
+      "frames": 341,
+      "task": "clean the pens on the table",
+      "offset": 204457,
+      "split": "train"
+    },
+    {
+      "global_episode": 517,
+      "root_index": 1,
+      "episode_index": 317,
+      "frames": 559,
+      "task": "clean the pens on the table",
+      "offset": 204798,
+      "split": "train"
+    },
+    {
+      "global_episode": 518,
+      "root_index": 1,
+      "episode_index": 318,
+      "frames": 422,
+      "task": "clean the pens on the table",
+      "offset": 205357,
+      "split": "train"
+    },
+    {
+      "global_episode": 519,
+      "root_index": 1,
+      "episode_index": 319,
+      "frames": 371,
+      "task": "clean the pens on the table",
+      "offset": 205779,
+      "split": "train"
+    },
+    {
+      "global_episode": 520,
+      "root_index": 1,
+      "episode_index": 320,
+      "frames": 465,
+      "task": "clean the pens on the table",
+      "offset": 206150,
+      "split": "train"
+    },
+    {
+      "global_episode": 521,
+      "root_index": 1,
+      "episode_index": 321,
+      "frames": 609,
+      "task": "clean the pens on the table",
+      "offset": 206615,
+      "split": "train"
+    },
+    {
+      "global_episode": 523,
+      "root_index": 1,
+      "episode_index": 323,
+      "frames": 311,
+      "task": "clean the pens on the table",
+      "offset": 207224,
+      "split": "train"
+    },
+    {
+      "global_episode": 524,
+      "root_index": 1,
+      "episode_index": 324,
+      "frames": 395,
+      "task": "clean the pens on the table",
+      "offset": 207535,
+      "split": "train"
+    },
+    {
+      "global_episode": 525,
+      "root_index": 1,
+      "episode_index": 325,
+      "frames": 321,
+      "task": "clean the pens on the table",
+      "offset": 207930,
+      "split": "train"
+    },
+    {
+      "global_episode": 526,
+      "root_index": 1,
+      "episode_index": 326,
+      "frames": 331,
+      "task": "clean the pens on the table",
+      "offset": 208251,
+      "split": "train"
+    },
+    {
+      "global_episode": 527,
+      "root_index": 1,
+      "episode_index": 327,
+      "frames": 572,
+      "task": "clean the pens on the table",
+      "offset": 208582,
+      "split": "train"
+    },
+    {
+      "global_episode": 528,
+      "root_index": 1,
+      "episode_index": 328,
+      "frames": 363,
+      "task": "clean the pens on the table",
+      "offset": 209154,
+      "split": "train"
+    },
+    {
+      "global_episode": 529,
+      "root_index": 1,
+      "episode_index": 329,
+      "frames": 390,
+      "task": "clean the pens on the table",
+      "offset": 209517,
+      "split": "train"
+    },
+    {
+      "global_episode": 530,
+      "root_index": 1,
+      "episode_index": 330,
+      "frames": 523,
+      "task": "clean the pens on the table",
+      "offset": 209907,
+      "split": "train"
+    },
+    {
+      "global_episode": 531,
+      "root_index": 1,
+      "episode_index": 331,
+      "frames": 335,
+      "task": "clean the pens on the table",
+      "offset": 210430,
+      "split": "train"
+    },
+    {
+      "global_episode": 532,
+      "root_index": 1,
+      "episode_index": 332,
+      "frames": 441,
+      "task": "clean the pens on the table",
+      "offset": 210765,
+      "split": "train"
+    },
+    {
+      "global_episode": 533,
+      "root_index": 1,
+      "episode_index": 333,
+      "frames": 352,
+      "task": "clean the pens on the table",
+      "offset": 211206,
+      "split": "train"
+    },
+    {
+      "global_episode": 535,
+      "root_index": 1,
+      "episode_index": 335,
+      "frames": 430,
+      "task": "clean the pens on the table",
+      "offset": 211558,
+      "split": "train"
+    },
+    {
+      "global_episode": 536,
+      "root_index": 1,
+      "episode_index": 336,
+      "frames": 579,
+      "task": "clean the pens on the table",
+      "offset": 211988,
+      "split": "train"
+    },
+    {
+      "global_episode": 537,
+      "root_index": 1,
+      "episode_index": 337,
+      "frames": 528,
+      "task": "clean the pens on the table",
+      "offset": 212567,
+      "split": "train"
+    },
+    {
+      "global_episode": 538,
+      "root_index": 1,
+      "episode_index": 338,
+      "frames": 458,
+      "task": "clean the pens on the table",
+      "offset": 213095,
+      "split": "train"
+    },
+    {
+      "global_episode": 539,
+      "root_index": 1,
+      "episode_index": 339,
+      "frames": 500,
+      "task": "clean the pens on the table",
+      "offset": 213553,
+      "split": "train"
+    },
+    {
+      "global_episode": 540,
+      "root_index": 1,
+      "episode_index": 340,
+      "frames": 424,
+      "task": "clean the pens on the table",
+      "offset": 214053,
+      "split": "train"
+    },
+    {
+      "global_episode": 541,
+      "root_index": 1,
+      "episode_index": 341,
+      "frames": 324,
+      "task": "clean the pens on the table",
+      "offset": 214477,
+      "split": "train"
+    },
+    {
+      "global_episode": 542,
+      "root_index": 1,
+      "episode_index": 342,
+      "frames": 329,
+      "task": "clean the pens on the table",
+      "offset": 214801,
+      "split": "train"
+    },
+    {
+      "global_episode": 543,
+      "root_index": 1,
+      "episode_index": 343,
+      "frames": 594,
+      "task": "clean the pens on the table",
+      "offset": 215130,
+      "split": "train"
+    },
+    {
+      "global_episode": 544,
+      "root_index": 1,
+      "episode_index": 344,
+      "frames": 498,
+      "task": "clean the pens on the table",
+      "offset": 215724,
+      "split": "train"
+    },
+    {
+      "global_episode": 545,
+      "root_index": 1,
+      "episode_index": 345,
+      "frames": 350,
+      "task": "clean the pens on the table",
+      "offset": 216222,
+      "split": "train"
+    },
+    {
+      "global_episode": 546,
+      "root_index": 1,
+      "episode_index": 346,
+      "frames": 395,
+      "task": "clean the pens on the table",
+      "offset": 216572,
+      "split": "train"
+    },
+    {
+      "global_episode": 547,
+      "root_index": 1,
+      "episode_index": 347,
+      "frames": 377,
+      "task": "clean the pens on the table",
+      "offset": 216967,
+      "split": "train"
+    },
+    {
+      "global_episode": 548,
+      "root_index": 1,
+      "episode_index": 348,
+      "frames": 404,
+      "task": "clean the pens on the table",
+      "offset": 217344,
+      "split": "train"
+    },
+    {
+      "global_episode": 549,
+      "root_index": 1,
+      "episode_index": 349,
+      "frames": 313,
+      "task": "clean the pens on the table",
+      "offset": 217748,
+      "split": "train"
+    },
+    {
+      "global_episode": 550,
+      "root_index": 1,
+      "episode_index": 350,
+      "frames": 380,
+      "task": "clean the pens on the table",
+      "offset": 218061,
+      "split": "train"
+    },
+    {
+      "global_episode": 551,
+      "root_index": 1,
+      "episode_index": 351,
+      "frames": 511,
+      "task": "clean the pens on the table",
+      "offset": 218441,
+      "split": "train"
+    },
+    {
+      "global_episode": 552,
+      "root_index": 1,
+      "episode_index": 352,
+      "frames": 322,
+      "task": "clean the pens on the table",
+      "offset": 218952,
+      "split": "train"
+    },
+    {
+      "global_episode": 553,
+      "root_index": 1,
+      "episode_index": 353,
+      "frames": 638,
+      "task": "clean the pens on the table",
+      "offset": 219274,
+      "split": "train"
+    },
+    {
+      "global_episode": 554,
+      "root_index": 1,
+      "episode_index": 354,
+      "frames": 453,
+      "task": "clean the pens on the table",
+      "offset": 219912,
+      "split": "train"
+    },
+    {
+      "global_episode": 555,
+      "root_index": 1,
+      "episode_index": 355,
+      "frames": 333,
+      "task": "clean the pens on the table",
+      "offset": 220365,
+      "split": "train"
+    },
+    {
+      "global_episode": 556,
+      "root_index": 1,
+      "episode_index": 356,
+      "frames": 281,
+      "task": "clean the pens on the table",
+      "offset": 220698,
+      "split": "train"
+    },
+    {
+      "global_episode": 557,
+      "root_index": 1,
+      "episode_index": 357,
+      "frames": 282,
+      "task": "clean the pens on the table",
+      "offset": 220979,
+      "split": "train"
+    },
+    {
+      "global_episode": 558,
+      "root_index": 1,
+      "episode_index": 358,
+      "frames": 411,
+      "task": "clean the pens on the table",
+      "offset": 221261,
+      "split": "train"
+    },
+    {
+      "global_episode": 559,
+      "root_index": 1,
+      "episode_index": 359,
+      "frames": 354,
+      "task": "clean the pens on the table",
+      "offset": 221672,
+      "split": "train"
+    },
+    {
+      "global_episode": 560,
+      "root_index": 1,
+      "episode_index": 360,
+      "frames": 523,
+      "task": "clean the pens on the table",
+      "offset": 222026,
+      "split": "train"
+    },
+    {
+      "global_episode": 561,
+      "root_index": 1,
+      "episode_index": 361,
+      "frames": 550,
+      "task": "clean the pens on the table",
+      "offset": 222549,
+      "split": "train"
+    },
+    {
+      "global_episode": 562,
+      "root_index": 1,
+      "episode_index": 362,
+      "frames": 405,
+      "task": "clean the pens on the table",
+      "offset": 223099,
+      "split": "train"
+    },
+    {
+      "global_episode": 563,
+      "root_index": 1,
+      "episode_index": 363,
+      "frames": 402,
+      "task": "clean the pens on the table",
+      "offset": 223504,
+      "split": "train"
+    },
+    {
+      "global_episode": 564,
+      "root_index": 1,
+      "episode_index": 364,
+      "frames": 383,
+      "task": "clean the pens on the table",
+      "offset": 223906,
+      "split": "train"
+    },
+    {
+      "global_episode": 565,
+      "root_index": 1,
+      "episode_index": 365,
+      "frames": 374,
+      "task": "clean the pens on the table",
+      "offset": 224289,
+      "split": "train"
+    },
+    {
+      "global_episode": 566,
+      "root_index": 1,
+      "episode_index": 366,
+      "frames": 382,
+      "task": "clean the pens on the table",
+      "offset": 224663,
+      "split": "train"
+    },
+    {
+      "global_episode": 567,
+      "root_index": 1,
+      "episode_index": 367,
+      "frames": 457,
+      "task": "clean the pens on the table",
+      "offset": 225045,
+      "split": "train"
+    },
+    {
+      "global_episode": 568,
+      "root_index": 1,
+      "episode_index": 368,
+      "frames": 391,
+      "task": "clean the pens on the table",
+      "offset": 225502,
+      "split": "train"
+    },
+    {
+      "global_episode": 569,
+      "root_index": 1,
+      "episode_index": 369,
+      "frames": 516,
+      "task": "clean the pens on the table",
+      "offset": 225893,
+      "split": "train"
+    },
+    {
+      "global_episode": 570,
+      "root_index": 1,
+      "episode_index": 370,
+      "frames": 536,
+      "task": "clean the pens on the table",
+      "offset": 226409,
+      "split": "train"
+    },
+    {
+      "global_episode": 571,
+      "root_index": 1,
+      "episode_index": 371,
+      "frames": 386,
+      "task": "clean the pens on the table",
+      "offset": 226945,
+      "split": "train"
+    },
+    {
+      "global_episode": 572,
+      "root_index": 1,
+      "episode_index": 372,
+      "frames": 308,
+      "task": "clean the pens on the table",
+      "offset": 227331,
+      "split": "train"
+    },
+    {
+      "global_episode": 573,
+      "root_index": 1,
+      "episode_index": 373,
+      "frames": 353,
+      "task": "clean the pens on the table",
+      "offset": 227639,
+      "split": "train"
+    },
+    {
+      "global_episode": 574,
+      "root_index": 1,
+      "episode_index": 374,
+      "frames": 325,
+      "task": "clean the pens on the table",
+      "offset": 227992,
+      "split": "train"
+    },
+    {
+      "global_episode": 575,
+      "root_index": 1,
+      "episode_index": 375,
+      "frames": 349,
+      "task": "clean the pens on the table",
+      "offset": 228317,
+      "split": "train"
+    },
+    {
+      "global_episode": 576,
+      "root_index": 1,
+      "episode_index": 376,
+      "frames": 486,
+      "task": "clean the pens on the table",
+      "offset": 228666,
+      "split": "train"
+    },
+    {
+      "global_episode": 577,
+      "root_index": 1,
+      "episode_index": 377,
+      "frames": 549,
+      "task": "clean the pens on the table",
+      "offset": 229152,
+      "split": "train"
+    },
+    {
+      "global_episode": 578,
+      "root_index": 1,
+      "episode_index": 378,
+      "frames": 388,
+      "task": "clean the pens on the table",
+      "offset": 229701,
+      "split": "train"
+    },
+    {
+      "global_episode": 579,
+      "root_index": 1,
+      "episode_index": 379,
+      "frames": 386,
+      "task": "clean the pens on the table",
+      "offset": 230089,
+      "split": "train"
+    },
+    {
+      "global_episode": 580,
+      "root_index": 1,
+      "episode_index": 380,
+      "frames": 326,
+      "task": "clean the pens on the table",
+      "offset": 230475,
+      "split": "train"
+    },
+    {
+      "global_episode": 581,
+      "root_index": 1,
+      "episode_index": 381,
+      "frames": 403,
+      "task": "clean the pens on the table",
+      "offset": 230801,
+      "split": "train"
+    },
+    {
+      "global_episode": 582,
+      "root_index": 1,
+      "episode_index": 382,
+      "frames": 358,
+      "task": "clean the pens on the table",
+      "offset": 231204,
+      "split": "train"
+    },
+    {
+      "global_episode": 583,
+      "root_index": 1,
+      "episode_index": 383,
+      "frames": 507,
+      "task": "clean the pens on the table",
+      "offset": 231562,
+      "split": "train"
+    },
+    {
+      "global_episode": 584,
+      "root_index": 1,
+      "episode_index": 384,
+      "frames": 439,
+      "task": "clean the pens on the table",
+      "offset": 232069,
+      "split": "train"
+    },
+    {
+      "global_episode": 585,
+      "root_index": 1,
+      "episode_index": 385,
+      "frames": 407,
+      "task": "clean the pens on the table",
+      "offset": 232508,
+      "split": "train"
+    },
+    {
+      "global_episode": 586,
+      "root_index": 1,
+      "episode_index": 386,
+      "frames": 479,
+      "task": "clean the pens on the table",
+      "offset": 232915,
+      "split": "train"
+    },
+    {
+      "global_episode": 587,
+      "root_index": 1,
+      "episode_index": 387,
+      "frames": 481,
+      "task": "clean the pens on the table",
+      "offset": 233394,
+      "split": "train"
+    },
+    {
+      "global_episode": 588,
+      "root_index": 1,
+      "episode_index": 388,
+      "frames": 364,
+      "task": "clean the pens on the table",
+      "offset": 233875,
+      "split": "train"
+    },
+    {
+      "global_episode": 590,
+      "root_index": 1,
+      "episode_index": 390,
+      "frames": 332,
+      "task": "clean the pens on the table",
+      "offset": 234239,
+      "split": "train"
+    },
+    {
+      "global_episode": 591,
+      "root_index": 1,
+      "episode_index": 391,
+      "frames": 326,
+      "task": "clean the pens on the table",
+      "offset": 234571,
+      "split": "train"
+    },
+    {
+      "global_episode": 592,
+      "root_index": 1,
+      "episode_index": 392,
+      "frames": 406,
+      "task": "clean the pens on the table",
+      "offset": 234897,
+      "split": "train"
+    },
+    {
+      "global_episode": 593,
+      "root_index": 1,
+      "episode_index": 393,
+      "frames": 589,
+      "task": "clean the pens on the table",
+      "offset": 235303,
+      "split": "train"
+    },
+    {
+      "global_episode": 594,
+      "root_index": 1,
+      "episode_index": 394,
+      "frames": 497,
+      "task": "clean the pens on the table",
+      "offset": 235892,
+      "split": "train"
+    },
+    {
+      "global_episode": 595,
+      "root_index": 1,
+      "episode_index": 395,
+      "frames": 404,
+      "task": "clean the pens on the table",
+      "offset": 236389,
+      "split": "train"
+    },
+    {
+      "global_episode": 596,
+      "root_index": 1,
+      "episode_index": 396,
+      "frames": 337,
+      "task": "clean the pens on the table",
+      "offset": 236793,
+      "split": "train"
+    },
+    {
+      "global_episode": 597,
+      "root_index": 1,
+      "episode_index": 397,
+      "frames": 432,
+      "task": "clean the pens on the table",
+      "offset": 237130,
+      "split": "train"
+    },
+    {
+      "global_episode": 598,
+      "root_index": 1,
+      "episode_index": 398,
+      "frames": 347,
+      "task": "clean the pens on the table",
+      "offset": 237562,
+      "split": "train"
+    },
+    {
+      "global_episode": 599,
+      "root_index": 1,
+      "episode_index": 399,
+      "frames": 347,
+      "task": "clean the pens on the table",
+      "offset": 237909,
+      "split": "train"
+    },
+    {
+      "global_episode": 600,
+      "root_index": 2,
+      "episode_index": 0,
+      "frames": 388,
+      "task": "clean the pens on the table",
+      "offset": 238256,
+      "split": "train"
+    },
+    {
+      "global_episode": 601,
+      "root_index": 2,
+      "episode_index": 1,
+      "frames": 313,
+      "task": "clean the pens on the table",
+      "offset": 238644,
+      "split": "train"
+    },
+    {
+      "global_episode": 602,
+      "root_index": 2,
+      "episode_index": 2,
+      "frames": 454,
+      "task": "clean the pens on the table",
+      "offset": 238957,
+      "split": "train"
+    },
+    {
+      "global_episode": 603,
+      "root_index": 2,
+      "episode_index": 3,
+      "frames": 444,
+      "task": "clean the pens on the table",
+      "offset": 239411,
+      "split": "train"
+    },
+    {
+      "global_episode": 604,
+      "root_index": 2,
+      "episode_index": 4,
+      "frames": 325,
+      "task": "clean the pens on the table",
+      "offset": 239855,
+      "split": "train"
+    },
+    {
+      "global_episode": 605,
+      "root_index": 2,
+      "episode_index": 5,
+      "frames": 305,
+      "task": "clean the pens on the table",
+      "offset": 240180,
+      "split": "train"
+    },
+    {
+      "global_episode": 606,
+      "root_index": 2,
+      "episode_index": 6,
+      "frames": 270,
+      "task": "clean the pens on the table",
+      "offset": 240485,
+      "split": "train"
+    },
+    {
+      "global_episode": 607,
+      "root_index": 2,
+      "episode_index": 7,
+      "frames": 311,
+      "task": "clean the pens on the table",
+      "offset": 240755,
+      "split": "train"
+    },
+    {
+      "global_episode": 608,
+      "root_index": 2,
+      "episode_index": 8,
+      "frames": 274,
+      "task": "clean the pens on the table",
+      "offset": 241066,
+      "split": "train"
+    },
+    {
+      "global_episode": 609,
+      "root_index": 2,
+      "episode_index": 9,
+      "frames": 412,
+      "task": "clean the pens on the table",
+      "offset": 241340,
+      "split": "train"
+    },
+    {
+      "global_episode": 610,
+      "root_index": 2,
+      "episode_index": 10,
+      "frames": 446,
+      "task": "clean the pens on the table",
+      "offset": 241752,
+      "split": "train"
+    },
+    {
+      "global_episode": 611,
+      "root_index": 2,
+      "episode_index": 11,
+      "frames": 452,
+      "task": "clean the pens on the table",
+      "offset": 242198,
+      "split": "train"
+    },
+    {
+      "global_episode": 612,
+      "root_index": 2,
+      "episode_index": 12,
+      "frames": 393,
+      "task": "clean the pens on the table",
+      "offset": 242650,
+      "split": "train"
+    },
+    {
+      "global_episode": 613,
+      "root_index": 2,
+      "episode_index": 13,
+      "frames": 351,
+      "task": "clean the pens on the table",
+      "offset": 243043,
+      "split": "train"
+    },
+    {
+      "global_episode": 614,
+      "root_index": 2,
+      "episode_index": 14,
+      "frames": 312,
+      "task": "clean the pens on the table",
+      "offset": 243394,
+      "split": "train"
+    },
+    {
+      "global_episode": 615,
+      "root_index": 2,
+      "episode_index": 15,
+      "frames": 296,
+      "task": "clean the pens on the table",
+      "offset": 243706,
+      "split": "train"
+    },
+    {
+      "global_episode": 616,
+      "root_index": 2,
+      "episode_index": 16,
+      "frames": 308,
+      "task": "clean the pens on the table",
+      "offset": 244002,
+      "split": "train"
+    },
+    {
+      "global_episode": 617,
+      "root_index": 2,
+      "episode_index": 17,
+      "frames": 267,
+      "task": "clean the pens on the table",
+      "offset": 244310,
+      "split": "train"
+    },
+    {
+      "global_episode": 618,
+      "root_index": 2,
+      "episode_index": 18,
+      "frames": 309,
+      "task": "clean the pens on the table",
+      "offset": 244577,
+      "split": "train"
+    },
+    {
+      "global_episode": 619,
+      "root_index": 2,
+      "episode_index": 19,
+      "frames": 465,
+      "task": "clean the pens on the table",
+      "offset": 244886,
+      "split": "train"
+    },
+    {
+      "global_episode": 620,
+      "root_index": 2,
+      "episode_index": 20,
+      "frames": 421,
+      "task": "clean the pens on the table",
+      "offset": 245351,
+      "split": "train"
+    },
+    {
+      "global_episode": 621,
+      "root_index": 2,
+      "episode_index": 21,
+      "frames": 322,
+      "task": "clean the pens on the table",
+      "offset": 245772,
+      "split": "train"
+    },
+    {
+      "global_episode": 622,
+      "root_index": 2,
+      "episode_index": 22,
+      "frames": 325,
+      "task": "clean the pens on the table",
+      "offset": 246094,
+      "split": "train"
+    },
+    {
+      "global_episode": 623,
+      "root_index": 2,
+      "episode_index": 23,
+      "frames": 292,
+      "task": "clean the pens on the table",
+      "offset": 246419,
+      "split": "train"
+    },
+    {
+      "global_episode": 624,
+      "root_index": 2,
+      "episode_index": 24,
+      "frames": 326,
+      "task": "clean the pens on the table",
+      "offset": 246711,
+      "split": "train"
+    },
+    {
+      "global_episode": 625,
+      "root_index": 2,
+      "episode_index": 25,
+      "frames": 295,
+      "task": "clean the pens on the table",
+      "offset": 247037,
+      "split": "train"
+    },
+    {
+      "global_episode": 626,
+      "root_index": 2,
+      "episode_index": 26,
+      "frames": 321,
+      "task": "clean the pens on the table",
+      "offset": 247332,
+      "split": "train"
+    },
+    {
+      "global_episode": 627,
+      "root_index": 2,
+      "episode_index": 27,
+      "frames": 385,
+      "task": "clean the pens on the table",
+      "offset": 247653,
+      "split": "train"
+    },
+    {
+      "global_episode": 628,
+      "root_index": 2,
+      "episode_index": 28,
+      "frames": 385,
+      "task": "clean the pens on the table",
+      "offset": 248038,
+      "split": "train"
+    },
+    {
+      "global_episode": 629,
+      "root_index": 2,
+      "episode_index": 29,
+      "frames": 387,
+      "task": "clean the pens on the table",
+      "offset": 248423,
+      "split": "train"
+    },
+    {
+      "global_episode": 630,
+      "root_index": 2,
+      "episode_index": 30,
+      "frames": 338,
+      "task": "clean the pens on the table",
+      "offset": 248810,
+      "split": "train"
+    },
+    {
+      "global_episode": 631,
+      "root_index": 2,
+      "episode_index": 31,
+      "frames": 335,
+      "task": "clean the pens on the table",
+      "offset": 249148,
+      "split": "train"
+    },
+    {
+      "global_episode": 632,
+      "root_index": 2,
+      "episode_index": 32,
+      "frames": 307,
+      "task": "clean the pens on the table",
+      "offset": 249483,
+      "split": "train"
+    },
+    {
+      "global_episode": 633,
+      "root_index": 2,
+      "episode_index": 33,
+      "frames": 310,
+      "task": "clean the pens on the table",
+      "offset": 249790,
+      "split": "train"
+    },
+    {
+      "global_episode": 634,
+      "root_index": 2,
+      "episode_index": 34,
+      "frames": 295,
+      "task": "clean the pens on the table",
+      "offset": 250100,
+      "split": "train"
+    },
+    {
+      "global_episode": 635,
+      "root_index": 2,
+      "episode_index": 35,
+      "frames": 422,
+      "task": "clean the pens on the table",
+      "offset": 250395,
+      "split": "train"
+    },
+    {
+      "global_episode": 636,
+      "root_index": 2,
+      "episode_index": 36,
+      "frames": 398,
+      "task": "clean the pens on the table",
+      "offset": 250817,
+      "split": "train"
+    },
+    {
+      "global_episode": 637,
+      "root_index": 2,
+      "episode_index": 37,
+      "frames": 339,
+      "task": "clean the pens on the table",
+      "offset": 251215,
+      "split": "train"
+    },
+    {
+      "global_episode": 638,
+      "root_index": 2,
+      "episode_index": 38,
+      "frames": 341,
+      "task": "clean the pens on the table",
+      "offset": 251554,
+      "split": "train"
+    },
+    {
+      "global_episode": 639,
+      "root_index": 2,
+      "episode_index": 39,
+      "frames": 462,
+      "task": "clean the pens on the table",
+      "offset": 251895,
+      "split": "train"
+    },
+    {
+      "global_episode": 641,
+      "root_index": 2,
+      "episode_index": 41,
+      "frames": 334,
+      "task": "clean the pens on the table",
+      "offset": 252357,
+      "split": "train"
+    },
+    {
+      "global_episode": 642,
+      "root_index": 2,
+      "episode_index": 42,
+      "frames": 284,
+      "task": "clean the pens on the table",
+      "offset": 252691,
+      "split": "train"
+    },
+    {
+      "global_episode": 643,
+      "root_index": 2,
+      "episode_index": 43,
+      "frames": 416,
+      "task": "clean the pens on the table",
+      "offset": 252975,
+      "split": "train"
+    },
+    {
+      "global_episode": 644,
+      "root_index": 2,
+      "episode_index": 44,
+      "frames": 307,
+      "task": "clean the pens on the table",
+      "offset": 253391,
+      "split": "train"
+    },
+    {
+      "global_episode": 645,
+      "root_index": 2,
+      "episode_index": 45,
+      "frames": 401,
+      "task": "clean the pens on the table",
+      "offset": 253698,
+      "split": "train"
+    },
+    {
+      "global_episode": 646,
+      "root_index": 2,
+      "episode_index": 46,
+      "frames": 355,
+      "task": "clean the pens on the table",
+      "offset": 254099,
+      "split": "train"
+    },
+    {
+      "global_episode": 647,
+      "root_index": 2,
+      "episode_index": 47,
+      "frames": 395,
+      "task": "clean the pens on the table",
+      "offset": 254454,
+      "split": "train"
+    },
+    {
+      "global_episode": 648,
+      "root_index": 2,
+      "episode_index": 48,
+      "frames": 279,
+      "task": "clean the pens on the table",
+      "offset": 254849,
+      "split": "train"
+    },
+    {
+      "global_episode": 649,
+      "root_index": 2,
+      "episode_index": 49,
+      "frames": 288,
+      "task": "clean the pens on the table",
+      "offset": 255128,
+      "split": "train"
+    },
+    {
+      "global_episode": 650,
+      "root_index": 2,
+      "episode_index": 50,
+      "frames": 268,
+      "task": "clean the pens on the table",
+      "offset": 255416,
+      "split": "train"
+    },
+    {
+      "global_episode": 651,
+      "root_index": 2,
+      "episode_index": 51,
+      "frames": 460,
+      "task": "clean the pens on the table",
+      "offset": 255684,
+      "split": "train"
+    },
+    {
+      "global_episode": 652,
+      "root_index": 2,
+      "episode_index": 52,
+      "frames": 371,
+      "task": "clean the pens on the table",
+      "offset": 256144,
+      "split": "train"
+    },
+    {
+      "global_episode": 653,
+      "root_index": 2,
+      "episode_index": 53,
+      "frames": 437,
+      "task": "clean the pens on the table",
+      "offset": 256515,
+      "split": "train"
+    },
+    {
+      "global_episode": 654,
+      "root_index": 2,
+      "episode_index": 54,
+      "frames": 311,
+      "task": "clean the pens on the table",
+      "offset": 256952,
+      "split": "train"
+    },
+    {
+      "global_episode": 655,
+      "root_index": 2,
+      "episode_index": 55,
+      "frames": 317,
+      "task": "clean the pens on the table",
+      "offset": 257263,
+      "split": "train"
+    },
+    {
+      "global_episode": 656,
+      "root_index": 2,
+      "episode_index": 56,
+      "frames": 345,
+      "task": "clean the pens on the table",
+      "offset": 257580,
+      "split": "train"
+    },
+    {
+      "global_episode": 657,
+      "root_index": 2,
+      "episode_index": 57,
+      "frames": 341,
+      "task": "clean the pens on the table",
+      "offset": 257925,
+      "split": "train"
+    },
+    {
+      "global_episode": 658,
+      "root_index": 2,
+      "episode_index": 58,
+      "frames": 302,
+      "task": "clean the pens on the table",
+      "offset": 258266,
+      "split": "train"
+    },
+    {
+      "global_episode": 659,
+      "root_index": 2,
+      "episode_index": 59,
+      "frames": 459,
+      "task": "clean the pens on the table",
+      "offset": 258568,
+      "split": "train"
+    },
+    {
+      "global_episode": 660,
+      "root_index": 2,
+      "episode_index": 60,
+      "frames": 334,
+      "task": "clean the pens on the table",
+      "offset": 259027,
+      "split": "train"
+    },
+    {
+      "global_episode": 661,
+      "root_index": 2,
+      "episode_index": 61,
+      "frames": 406,
+      "task": "clean the pens on the table",
+      "offset": 259361,
+      "split": "train"
+    },
+    {
+      "global_episode": 662,
+      "root_index": 2,
+      "episode_index": 62,
+      "frames": 362,
+      "task": "clean the pens on the table",
+      "offset": 259767,
+      "split": "train"
+    },
+    {
+      "global_episode": 664,
+      "root_index": 2,
+      "episode_index": 64,
+      "frames": 288,
+      "task": "clean the pens on the table",
+      "offset": 260129,
+      "split": "train"
+    },
+    {
+      "global_episode": 665,
+      "root_index": 2,
+      "episode_index": 65,
+      "frames": 332,
+      "task": "clean the pens on the table",
+      "offset": 260417,
+      "split": "train"
+    },
+    {
+      "global_episode": 667,
+      "root_index": 2,
+      "episode_index": 67,
+      "frames": 386,
+      "task": "clean the pens on the table",
+      "offset": 260749,
+      "split": "train"
+    },
+    {
+      "global_episode": 668,
+      "root_index": 2,
+      "episode_index": 68,
+      "frames": 444,
+      "task": "clean the pens on the table",
+      "offset": 261135,
+      "split": "train"
+    },
+    {
+      "global_episode": 669,
+      "root_index": 2,
+      "episode_index": 69,
+      "frames": 384,
+      "task": "clean the pens on the table",
+      "offset": 261579,
+      "split": "train"
+    },
+    {
+      "global_episode": 671,
+      "root_index": 2,
+      "episode_index": 71,
+      "frames": 448,
+      "task": "clean the pens on the table",
+      "offset": 261963,
+      "split": "train"
+    },
+    {
+      "global_episode": 672,
+      "root_index": 2,
+      "episode_index": 72,
+      "frames": 310,
+      "task": "clean the pens on the table",
+      "offset": 262411,
+      "split": "train"
+    },
+    {
+      "global_episode": 673,
+      "root_index": 2,
+      "episode_index": 73,
+      "frames": 330,
+      "task": "clean the pens on the table",
+      "offset": 262721,
+      "split": "train"
+    },
+    {
+      "global_episode": 674,
+      "root_index": 2,
+      "episode_index": 74,
+      "frames": 300,
+      "task": "clean the pens on the table",
+      "offset": 263051,
+      "split": "train"
+    },
+    {
+      "global_episode": 675,
+      "root_index": 2,
+      "episode_index": 75,
+      "frames": 520,
+      "task": "clean the pens on the table",
+      "offset": 263351,
+      "split": "train"
+    },
+    {
+      "global_episode": 676,
+      "root_index": 2,
+      "episode_index": 76,
+      "frames": 329,
+      "task": "clean the pens on the table",
+      "offset": 263871,
+      "split": "train"
+    },
+    {
+      "global_episode": 677,
+      "root_index": 2,
+      "episode_index": 77,
+      "frames": 414,
+      "task": "clean the pens on the table",
+      "offset": 264200,
+      "split": "train"
+    },
+    {
+      "global_episode": 678,
+      "root_index": 2,
+      "episode_index": 78,
+      "frames": 300,
+      "task": "clean the pens on the table",
+      "offset": 264614,
+      "split": "train"
+    },
+    {
+      "global_episode": 679,
+      "root_index": 2,
+      "episode_index": 79,
+      "frames": 373,
+      "task": "clean the pens on the table",
+      "offset": 264914,
+      "split": "train"
+    },
+    {
+      "global_episode": 680,
+      "root_index": 2,
+      "episode_index": 80,
+      "frames": 275,
+      "task": "clean the pens on the table",
+      "offset": 265287,
+      "split": "train"
+    },
+    {
+      "global_episode": 682,
+      "root_index": 2,
+      "episode_index": 82,
+      "frames": 356,
+      "task": "clean the pens on the table",
+      "offset": 265562,
+      "split": "train"
+    },
+    {
+      "global_episode": 683,
+      "root_index": 2,
+      "episode_index": 83,
+      "frames": 403,
+      "task": "clean the pens on the table",
+      "offset": 265918,
+      "split": "train"
+    },
+    {
+      "global_episode": 684,
+      "root_index": 2,
+      "episode_index": 84,
+      "frames": 341,
+      "task": "clean the pens on the table",
+      "offset": 266321,
+      "split": "train"
+    },
+    {
+      "global_episode": 685,
+      "root_index": 2,
+      "episode_index": 85,
+      "frames": 408,
+      "task": "clean the pens on the table",
+      "offset": 266662,
+      "split": "train"
+    },
+    {
+      "global_episode": 686,
+      "root_index": 2,
+      "episode_index": 86,
+      "frames": 355,
+      "task": "clean the pens on the table",
+      "offset": 267070,
+      "split": "train"
+    },
+    {
+      "global_episode": 687,
+      "root_index": 2,
+      "episode_index": 87,
+      "frames": 286,
+      "task": "clean the pens on the table",
+      "offset": 267425,
+      "split": "train"
+    },
+    {
+      "global_episode": 688,
+      "root_index": 2,
+      "episode_index": 88,
+      "frames": 264,
+      "task": "clean the pens on the table",
+      "offset": 267711,
+      "split": "train"
+    },
+    {
+      "global_episode": 689,
+      "root_index": 2,
+      "episode_index": 89,
+      "frames": 319,
+      "task": "clean the pens on the table",
+      "offset": 267975,
+      "split": "train"
+    },
+    {
+      "global_episode": 690,
+      "root_index": 2,
+      "episode_index": 90,
+      "frames": 300,
+      "task": "clean the pens on the table",
+      "offset": 268294,
+      "split": "train"
+    },
+    {
+      "global_episode": 691,
+      "root_index": 2,
+      "episode_index": 91,
+      "frames": 398,
+      "task": "clean the pens on the table",
+      "offset": 268594,
+      "split": "train"
+    },
+    {
+      "global_episode": 692,
+      "root_index": 2,
+      "episode_index": 92,
+      "frames": 366,
+      "task": "clean the pens on the table",
+      "offset": 268992,
+      "split": "train"
+    },
+    {
+      "global_episode": 693,
+      "root_index": 2,
+      "episode_index": 93,
+      "frames": 426,
+      "task": "clean the pens on the table",
+      "offset": 269358,
+      "split": "train"
+    },
+    {
+      "global_episode": 694,
+      "root_index": 2,
+      "episode_index": 94,
+      "frames": 309,
+      "task": "clean the pens on the table",
+      "offset": 269784,
+      "split": "train"
+    },
+    {
+      "global_episode": 695,
+      "root_index": 2,
+      "episode_index": 95,
+      "frames": 369,
+      "task": "clean the pens on the table",
+      "offset": 270093,
+      "split": "train"
+    },
+    {
+      "global_episode": 696,
+      "root_index": 2,
+      "episode_index": 96,
+      "frames": 291,
+      "task": "clean the pens on the table",
+      "offset": 270462,
+      "split": "train"
+    },
+    {
+      "global_episode": 697,
+      "root_index": 2,
+      "episode_index": 97,
+      "frames": 277,
+      "task": "clean the pens on the table",
+      "offset": 270753,
+      "split": "train"
+    },
+    {
+      "global_episode": 698,
+      "root_index": 2,
+      "episode_index": 98,
+      "frames": 399,
+      "task": "clean the pens on the table",
+      "offset": 271030,
+      "split": "train"
+    },
+    {
+      "global_episode": 699,
+      "root_index": 2,
+      "episode_index": 99,
+      "frames": 421,
+      "task": "clean the pens on the table",
+      "offset": 271429,
+      "split": "train"
+    },
+    {
+      "global_episode": 700,
+      "root_index": 2,
+      "episode_index": 100,
+      "frames": 409,
+      "task": "clean the pens on the table",
+      "offset": 271850,
+      "split": "train"
+    },
+    {
+      "global_episode": 701,
+      "root_index": 2,
+      "episode_index": 101,
+      "frames": 461,
+      "task": "clean the pens on the table",
+      "offset": 272259,
+      "split": "train"
+    },
+    {
+      "global_episode": 702,
+      "root_index": 2,
+      "episode_index": 102,
+      "frames": 395,
+      "task": "clean the pens on the table",
+      "offset": 272720,
+      "split": "train"
+    },
+    {
+      "global_episode": 703,
+      "root_index": 2,
+      "episode_index": 103,
+      "frames": 385,
+      "task": "clean the pens on the table",
+      "offset": 273115,
+      "split": "train"
+    },
+    {
+      "global_episode": 704,
+      "root_index": 2,
+      "episode_index": 104,
+      "frames": 302,
+      "task": "clean the pens on the table",
+      "offset": 273500,
+      "split": "train"
+    },
+    {
+      "global_episode": 705,
+      "root_index": 2,
+      "episode_index": 105,
+      "frames": 268,
+      "task": "clean the pens on the table",
+      "offset": 273802,
+      "split": "train"
+    },
+    {
+      "global_episode": 706,
+      "root_index": 2,
+      "episode_index": 106,
+      "frames": 287,
+      "task": "clean the pens on the table",
+      "offset": 274070,
+      "split": "train"
+    },
+    {
+      "global_episode": 707,
+      "root_index": 2,
+      "episode_index": 107,
+      "frames": 290,
+      "task": "clean the pens on the table",
+      "offset": 274357,
+      "split": "train"
+    },
+    {
+      "global_episode": 708,
+      "root_index": 2,
+      "episode_index": 108,
+      "frames": 389,
+      "task": "clean the pens on the table",
+      "offset": 274647,
+      "split": "train"
+    },
+    {
+      "global_episode": 710,
+      "root_index": 2,
+      "episode_index": 110,
+      "frames": 433,
+      "task": "clean the pens on the table",
+      "offset": 275036,
+      "split": "train"
+    },
+    {
+      "global_episode": 711,
+      "root_index": 2,
+      "episode_index": 111,
+      "frames": 302,
+      "task": "clean the pens on the table",
+      "offset": 275469,
+      "split": "train"
+    },
+    {
+      "global_episode": 712,
+      "root_index": 2,
+      "episode_index": 112,
+      "frames": 345,
+      "task": "clean the pens on the table",
+      "offset": 275771,
+      "split": "train"
+    },
+    {
+      "global_episode": 716,
+      "root_index": 2,
+      "episode_index": 116,
+      "frames": 411,
+      "task": "clean the pens on the table",
+      "offset": 276116,
+      "split": "train"
+    },
+    {
+      "global_episode": 717,
+      "root_index": 2,
+      "episode_index": 117,
+      "frames": 436,
+      "task": "clean the pens on the table",
+      "offset": 276527,
+      "split": "train"
+    },
+    {
+      "global_episode": 718,
+      "root_index": 2,
+      "episode_index": 118,
+      "frames": 443,
+      "task": "clean the pens on the table",
+      "offset": 276963,
+      "split": "train"
+    },
+    {
+      "global_episode": 719,
+      "root_index": 2,
+      "episode_index": 119,
+      "frames": 356,
+      "task": "clean the pens on the table",
+      "offset": 277406,
+      "split": "train"
+    },
+    {
+      "global_episode": 720,
+      "root_index": 2,
+      "episode_index": 120,
+      "frames": 357,
+      "task": "clean the pens on the table",
+      "offset": 277762,
+      "split": "train"
+    },
+    {
+      "global_episode": 722,
+      "root_index": 2,
+      "episode_index": 122,
+      "frames": 263,
+      "task": "clean the pens on the table",
+      "offset": 278119,
+      "split": "train"
+    },
+    {
+      "global_episode": 723,
+      "root_index": 2,
+      "episode_index": 123,
+      "frames": 304,
+      "task": "clean the pens on the table",
+      "offset": 278382,
+      "split": "train"
+    },
+    {
+      "global_episode": 724,
+      "root_index": 2,
+      "episode_index": 124,
+      "frames": 425,
+      "task": "clean the pens on the table",
+      "offset": 278686,
+      "split": "train"
+    },
+    {
+      "global_episode": 725,
+      "root_index": 2,
+      "episode_index": 125,
+      "frames": 402,
+      "task": "clean the pens on the table",
+      "offset": 279111,
+      "split": "train"
+    },
+    {
+      "global_episode": 726,
+      "root_index": 2,
+      "episode_index": 126,
+      "frames": 418,
+      "task": "clean the pens on the table",
+      "offset": 279513,
+      "split": "train"
+    },
+    {
+      "global_episode": 727,
+      "root_index": 2,
+      "episode_index": 127,
+      "frames": 390,
+      "task": "clean the pens on the table",
+      "offset": 279931,
+      "split": "train"
+    },
+    {
+      "global_episode": 728,
+      "root_index": 2,
+      "episode_index": 128,
+      "frames": 346,
+      "task": "clean the pens on the table",
+      "offset": 280321,
+      "split": "train"
+    },
+    {
+      "global_episode": 730,
+      "root_index": 2,
+      "episode_index": 130,
+      "frames": 258,
+      "task": "clean the pens on the table",
+      "offset": 280667,
+      "split": "train"
+    },
+    {
+      "global_episode": 731,
+      "root_index": 2,
+      "episode_index": 131,
+      "frames": 348,
+      "task": "clean the pens on the table",
+      "offset": 280925,
+      "split": "train"
+    },
+    {
+      "global_episode": 732,
+      "root_index": 2,
+      "episode_index": 132,
+      "frames": 297,
+      "task": "clean the pens on the table",
+      "offset": 281273,
+      "split": "train"
+    },
+    {
+      "global_episode": 733,
+      "root_index": 2,
+      "episode_index": 133,
+      "frames": 368,
+      "task": "clean the pens on the table",
+      "offset": 281570,
+      "split": "train"
+    },
+    {
+      "global_episode": 734,
+      "root_index": 2,
+      "episode_index": 134,
+      "frames": 425,
+      "task": "clean the pens on the table",
+      "offset": 281938,
+      "split": "train"
+    },
+    {
+      "global_episode": 736,
+      "root_index": 2,
+      "episode_index": 136,
+      "frames": 451,
+      "task": "clean the pens on the table",
+      "offset": 282363,
+      "split": "train"
+    },
+    {
+      "global_episode": 737,
+      "root_index": 2,
+      "episode_index": 137,
+      "frames": 363,
+      "task": "clean the pens on the table",
+      "offset": 282814,
+      "split": "train"
+    },
+    {
+      "global_episode": 738,
+      "root_index": 2,
+      "episode_index": 138,
+      "frames": 284,
+      "task": "clean the pens on the table",
+      "offset": 283177,
+      "split": "train"
+    },
+    {
+      "global_episode": 739,
+      "root_index": 2,
+      "episode_index": 139,
+      "frames": 353,
+      "task": "clean the pens on the table",
+      "offset": 283461,
+      "split": "train"
+    },
+    {
+      "global_episode": 741,
+      "root_index": 2,
+      "episode_index": 141,
+      "frames": 337,
+      "task": "clean the pens on the table",
+      "offset": 283814,
+      "split": "train"
+    },
+    {
+      "global_episode": 742,
+      "root_index": 2,
+      "episode_index": 142,
+      "frames": 456,
+      "task": "clean the pens on the table",
+      "offset": 284151,
+      "split": "train"
+    },
+    {
+      "global_episode": 744,
+      "root_index": 2,
+      "episode_index": 144,
+      "frames": 399,
+      "task": "clean the pens on the table",
+      "offset": 284607,
+      "split": "train"
+    },
+    {
+      "global_episode": 745,
+      "root_index": 2,
+      "episode_index": 145,
+      "frames": 384,
+      "task": "clean the pens on the table",
+      "offset": 285006,
+      "split": "train"
+    },
+    {
+      "global_episode": 746,
+      "root_index": 2,
+      "episode_index": 146,
+      "frames": 343,
+      "task": "clean the pens on the table",
+      "offset": 285390,
+      "split": "train"
+    },
+    {
+      "global_episode": 747,
+      "root_index": 2,
+      "episode_index": 147,
+      "frames": 279,
+      "task": "clean the pens on the table",
+      "offset": 285733,
+      "split": "train"
+    },
+    {
+      "global_episode": 748,
+      "root_index": 2,
+      "episode_index": 148,
+      "frames": 334,
+      "task": "clean the pens on the table",
+      "offset": 286012,
+      "split": "train"
+    },
+    {
+      "global_episode": 749,
+      "root_index": 2,
+      "episode_index": 149,
+      "frames": 288,
+      "task": "clean the pens on the table",
+      "offset": 286346,
+      "split": "train"
+    },
+    {
+      "global_episode": 750,
+      "root_index": 2,
+      "episode_index": 150,
+      "frames": 431,
+      "task": "clean the pens on the table",
+      "offset": 286634,
+      "split": "train"
+    },
+    {
+      "global_episode": 751,
+      "root_index": 2,
+      "episode_index": 151,
+      "frames": 497,
+      "task": "clean the pens on the table",
+      "offset": 287065,
+      "split": "train"
+    },
+    {
+      "global_episode": 753,
+      "root_index": 2,
+      "episode_index": 153,
+      "frames": 360,
+      "task": "clean the pens on the table",
+      "offset": 287562,
+      "split": "train"
+    },
+    {
+      "global_episode": 754,
+      "root_index": 2,
+      "episode_index": 154,
+      "frames": 353,
+      "task": "clean the pens on the table",
+      "offset": 287922,
+      "split": "train"
+    },
+    {
+      "global_episode": 755,
+      "root_index": 2,
+      "episode_index": 155,
+      "frames": 379,
+      "task": "clean the pens on the table",
+      "offset": 288275,
+      "split": "train"
+    },
+    {
+      "global_episode": 757,
+      "root_index": 2,
+      "episode_index": 157,
+      "frames": 256,
+      "task": "clean the pens on the table",
+      "offset": 288654,
+      "split": "train"
+    },
+    {
+      "global_episode": 758,
+      "root_index": 2,
+      "episode_index": 158,
+      "frames": 395,
+      "task": "clean the pens on the table",
+      "offset": 288910,
+      "split": "train"
+    },
+    {
+      "global_episode": 759,
+      "root_index": 2,
+      "episode_index": 159,
+      "frames": 492,
+      "task": "clean the pens on the table",
+      "offset": 289305,
+      "split": "train"
+    },
+    {
+      "global_episode": 760,
+      "root_index": 2,
+      "episode_index": 160,
+      "frames": 423,
+      "task": "clean the pens on the table",
+      "offset": 289797,
+      "split": "train"
+    },
+    {
+      "global_episode": 761,
+      "root_index": 2,
+      "episode_index": 161,
+      "frames": 335,
+      "task": "clean the pens on the table",
+      "offset": 290220,
+      "split": "train"
+    },
+    {
+      "global_episode": 762,
+      "root_index": 2,
+      "episode_index": 162,
+      "frames": 295,
+      "task": "clean the pens on the table",
+      "offset": 290555,
+      "split": "train"
+    },
+    {
+      "global_episode": 764,
+      "root_index": 2,
+      "episode_index": 164,
+      "frames": 286,
+      "task": "clean the pens on the table",
+      "offset": 290850,
+      "split": "train"
+    },
+    {
+      "global_episode": 765,
+      "root_index": 2,
+      "episode_index": 165,
+      "frames": 292,
+      "task": "clean the pens on the table",
+      "offset": 291136,
+      "split": "train"
+    },
+    {
+      "global_episode": 766,
+      "root_index": 2,
+      "episode_index": 166,
+      "frames": 379,
+      "task": "clean the pens on the table",
+      "offset": 291428,
+      "split": "train"
+    },
+    {
+      "global_episode": 767,
+      "root_index": 2,
+      "episode_index": 167,
+      "frames": 425,
+      "task": "clean the pens on the table",
+      "offset": 291807,
+      "split": "train"
+    },
+    {
+      "global_episode": 768,
+      "root_index": 2,
+      "episode_index": 168,
+      "frames": 402,
+      "task": "clean the pens on the table",
+      "offset": 292232,
+      "split": "train"
+    },
+    {
+      "global_episode": 769,
+      "root_index": 2,
+      "episode_index": 169,
+      "frames": 357,
+      "task": "clean the pens on the table",
+      "offset": 292634,
+      "split": "train"
+    },
+    {
+      "global_episode": 771,
+      "root_index": 2,
+      "episode_index": 171,
+      "frames": 264,
+      "task": "clean the pens on the table",
+      "offset": 292991,
+      "split": "train"
+    },
+    {
+      "global_episode": 772,
+      "root_index": 2,
+      "episode_index": 172,
+      "frames": 357,
+      "task": "clean the pens on the table",
+      "offset": 293255,
+      "split": "train"
+    },
+    {
+      "global_episode": 773,
+      "root_index": 2,
+      "episode_index": 173,
+      "frames": 330,
+      "task": "clean the pens on the table",
+      "offset": 293612,
+      "split": "train"
+    },
+    {
+      "global_episode": 774,
+      "root_index": 2,
+      "episode_index": 174,
+      "frames": 444,
+      "task": "clean the pens on the table",
+      "offset": 293942,
+      "split": "train"
+    },
+    {
+      "global_episode": 775,
+      "root_index": 2,
+      "episode_index": 175,
+      "frames": 409,
+      "task": "clean the pens on the table",
+      "offset": 294386,
+      "split": "train"
+    },
+    {
+      "global_episode": 776,
+      "root_index": 2,
+      "episode_index": 176,
+      "frames": 318,
+      "task": "clean the pens on the table",
+      "offset": 294795,
+      "split": "train"
+    },
+    {
+      "global_episode": 777,
+      "root_index": 2,
+      "episode_index": 177,
+      "frames": 352,
+      "task": "clean the pens on the table",
+      "offset": 295113,
+      "split": "train"
+    },
+    {
+      "global_episode": 778,
+      "root_index": 2,
+      "episode_index": 178,
+      "frames": 335,
+      "task": "clean the pens on the table",
+      "offset": 295465,
+      "split": "train"
+    },
+    {
+      "global_episode": 779,
+      "root_index": 2,
+      "episode_index": 179,
+      "frames": 300,
+      "task": "clean the pens on the table",
+      "offset": 295800,
+      "split": "train"
+    },
+    {
+      "global_episode": 780,
+      "root_index": 2,
+      "episode_index": 180,
+      "frames": 293,
+      "task": "clean the pens on the table",
+      "offset": 296100,
+      "split": "train"
+    },
+    {
+      "global_episode": 781,
+      "root_index": 2,
+      "episode_index": 181,
+      "frames": 330,
+      "task": "clean the pens on the table",
+      "offset": 296393,
+      "split": "train"
+    },
+    {
+      "global_episode": 782,
+      "root_index": 2,
+      "episode_index": 182,
+      "frames": 415,
+      "task": "clean the pens on the table",
+      "offset": 296723,
+      "split": "train"
+    },
+    {
+      "global_episode": 783,
+      "root_index": 2,
+      "episode_index": 183,
+      "frames": 409,
+      "task": "clean the pens on the table",
+      "offset": 297138,
+      "split": "train"
+    },
+    {
+      "global_episode": 785,
+      "root_index": 2,
+      "episode_index": 185,
+      "frames": 387,
+      "task": "clean the pens on the table",
+      "offset": 297547,
+      "split": "train"
+    },
+    {
+      "global_episode": 786,
+      "root_index": 2,
+      "episode_index": 186,
+      "frames": 306,
+      "task": "clean the pens on the table",
+      "offset": 297934,
+      "split": "train"
+    },
+    {
+      "global_episode": 787,
+      "root_index": 2,
+      "episode_index": 187,
+      "frames": 273,
+      "task": "clean the pens on the table",
+      "offset": 298240,
+      "split": "train"
+    },
+    {
+      "global_episode": 788,
+      "root_index": 2,
+      "episode_index": 188,
+      "frames": 280,
+      "task": "clean the pens on the table",
+      "offset": 298513,
+      "split": "train"
+    },
+    {
+      "global_episode": 789,
+      "root_index": 2,
+      "episode_index": 189,
+      "frames": 277,
+      "task": "clean the pens on the table",
+      "offset": 298793,
+      "split": "train"
+    },
+    {
+      "global_episode": 790,
+      "root_index": 2,
+      "episode_index": 190,
+      "frames": 315,
+      "task": "clean the pens on the table",
+      "offset": 299070,
+      "split": "train"
+    },
+    {
+      "global_episode": 791,
+      "root_index": 2,
+      "episode_index": 191,
+      "frames": 396,
+      "task": "clean the pens on the table",
+      "offset": 299385,
+      "split": "train"
+    },
+    {
+      "global_episode": 792,
+      "root_index": 2,
+      "episode_index": 192,
+      "frames": 403,
+      "task": "clean the pens on the table",
+      "offset": 299781,
+      "split": "train"
+    },
+    {
+      "global_episode": 794,
+      "root_index": 2,
+      "episode_index": 194,
+      "frames": 367,
+      "task": "clean the pens on the table",
+      "offset": 300184,
+      "split": "train"
+    },
+    {
+      "global_episode": 795,
+      "root_index": 2,
+      "episode_index": 195,
+      "frames": 324,
+      "task": "clean the pens on the table",
+      "offset": 300551,
+      "split": "train"
+    },
+    {
+      "global_episode": 796,
+      "root_index": 2,
+      "episode_index": 196,
+      "frames": 266,
+      "task": "clean the pens on the table",
+      "offset": 300875,
+      "split": "train"
+    },
+    {
+      "global_episode": 797,
+      "root_index": 2,
+      "episode_index": 197,
+      "frames": 319,
+      "task": "clean the pens on the table",
+      "offset": 301141,
+      "split": "train"
+    },
+    {
+      "global_episode": 798,
+      "root_index": 2,
+      "episode_index": 198,
+      "frames": 272,
+      "task": "clean the pens on the table",
+      "offset": 301460,
+      "split": "train"
+    },
+    {
+      "global_episode": 0,
+      "root_index": 0,
+      "episode_index": 0,
+      "frames": 404,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 301732,
+      "split": "validation"
+    },
+    {
+      "global_episode": 3,
+      "root_index": 0,
+      "episode_index": 3,
+      "frames": 468,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 302136,
+      "split": "validation"
+    },
+    {
+      "global_episode": 24,
+      "root_index": 0,
+      "episode_index": 24,
+      "frames": 292,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 302604,
+      "split": "validation"
+    },
+    {
+      "global_episode": 44,
+      "root_index": 0,
+      "episode_index": 44,
+      "frames": 333,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 302896,
+      "split": "validation"
+    },
+    {
+      "global_episode": 62,
+      "root_index": 0,
+      "episode_index": 62,
+      "frames": 472,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 303229,
+      "split": "validation"
+    },
+    {
+      "global_episode": 65,
+      "root_index": 0,
+      "episode_index": 65,
+      "frames": 363,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 303701,
+      "split": "validation"
+    },
+    {
+      "global_episode": 90,
+      "root_index": 0,
+      "episode_index": 90,
+      "frames": 322,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 304064,
+      "split": "validation"
+    },
+    {
+      "global_episode": 120,
+      "root_index": 0,
+      "episode_index": 120,
+      "frames": 577,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 304386,
+      "split": "validation"
+    },
+    {
+      "global_episode": 137,
+      "root_index": 0,
+      "episode_index": 137,
+      "frames": 393,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 304963,
+      "split": "validation"
+    },
+    {
+      "global_episode": 149,
+      "root_index": 0,
+      "episode_index": 149,
+      "frames": 321,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 305356,
+      "split": "validation"
+    },
+    {
+      "global_episode": 150,
+      "root_index": 0,
+      "episode_index": 150,
+      "frames": 314,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 305677,
+      "split": "validation"
+    },
+    {
+      "global_episode": 156,
+      "root_index": 0,
+      "episode_index": 156,
+      "frames": 394,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 305991,
+      "split": "validation"
+    },
+    {
+      "global_episode": 167,
+      "root_index": 0,
+      "episode_index": 167,
+      "frames": 321,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 306385,
+      "split": "validation"
+    },
+    {
+      "global_episode": 197,
+      "root_index": 0,
+      "episode_index": 197,
+      "frames": 367,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 306706,
+      "split": "validation"
+    },
+    {
+      "global_episode": 198,
+      "root_index": 0,
+      "episode_index": 198,
+      "frames": 360,
+      "task": "put the brushes and pens into the good luck pen holder",
+      "offset": 307073,
+      "split": "validation"
+    },
+    {
+      "global_episode": 206,
+      "root_index": 1,
+      "episode_index": 6,
+      "frames": 390,
+      "task": "clean the pens on the table",
+      "offset": 307433,
+      "split": "validation"
+    },
+    {
+      "global_episode": 208,
+      "root_index": 1,
+      "episode_index": 8,
+      "frames": 306,
+      "task": "clean the pens on the table",
+      "offset": 307823,
+      "split": "validation"
+    },
+    {
+      "global_episode": 241,
+      "root_index": 1,
+      "episode_index": 41,
+      "frames": 328,
+      "task": "clean the pens on the table",
+      "offset": 308129,
+      "split": "validation"
+    },
+    {
+      "global_episode": 285,
+      "root_index": 1,
+      "episode_index": 85,
+      "frames": 431,
+      "task": "clean the pens on the table",
+      "offset": 308457,
+      "split": "validation"
+    },
+    {
+      "global_episode": 372,
+      "root_index": 1,
+      "episode_index": 172,
+      "frames": 364,
+      "task": "clean the pens on the table",
+      "offset": 308888,
+      "split": "validation"
+    },
+    {
+      "global_episode": 394,
+      "root_index": 1,
+      "episode_index": 194,
+      "frames": 538,
+      "task": "clean the pens on the table",
+      "offset": 309252,
+      "split": "validation"
+    },
+    {
+      "global_episode": 399,
+      "root_index": 1,
+      "episode_index": 199,
+      "frames": 408,
+      "task": "clean the pens on the table",
+      "offset": 309790,
+      "split": "validation"
+    },
+    {
+      "global_episode": 407,
+      "root_index": 1,
+      "episode_index": 207,
+      "frames": 422,
+      "task": "clean the pens on the table",
+      "offset": 310198,
+      "split": "validation"
+    },
+    {
+      "global_episode": 456,
+      "root_index": 1,
+      "episode_index": 256,
+      "frames": 397,
+      "task": "clean the pens on the table",
+      "offset": 310620,
+      "split": "validation"
+    },
+    {
+      "global_episode": 458,
+      "root_index": 1,
+      "episode_index": 258,
+      "frames": 380,
+      "task": "clean the pens on the table",
+      "offset": 311017,
+      "split": "validation"
+    },
+    {
+      "global_episode": 468,
+      "root_index": 1,
+      "episode_index": 268,
+      "frames": 427,
+      "task": "clean the pens on the table",
+      "offset": 311397,
+      "split": "validation"
+    },
+    {
+      "global_episode": 497,
+      "root_index": 1,
+      "episode_index": 297,
+      "frames": 363,
+      "task": "clean the pens on the table",
+      "offset": 311824,
+      "split": "validation"
+    },
+    {
+      "global_episode": 522,
+      "root_index": 1,
+      "episode_index": 322,
+      "frames": 455,
+      "task": "clean the pens on the table",
+      "offset": 312187,
+      "split": "validation"
+    },
+    {
+      "global_episode": 534,
+      "root_index": 1,
+      "episode_index": 334,
+      "frames": 390,
+      "task": "clean the pens on the table",
+      "offset": 312642,
+      "split": "validation"
+    },
+    {
+      "global_episode": 589,
+      "root_index": 1,
+      "episode_index": 389,
+      "frames": 376,
+      "task": "clean the pens on the table",
+      "offset": 313032,
+      "split": "validation"
+    },
+    {
+      "global_episode": 640,
+      "root_index": 2,
+      "episode_index": 40,
+      "frames": 286,
+      "task": "clean the pens on the table",
+      "offset": 313408,
+      "split": "validation"
+    },
+    {
+      "global_episode": 663,
+      "root_index": 2,
+      "episode_index": 63,
+      "frames": 339,
+      "task": "clean the pens on the table",
+      "offset": 313694,
+      "split": "validation"
+    },
+    {
+      "global_episode": 666,
+      "root_index": 2,
+      "episode_index": 66,
+      "frames": 300,
+      "task": "clean the pens on the table",
+      "offset": 314033,
+      "split": "validation"
+    },
+    {
+      "global_episode": 670,
+      "root_index": 2,
+      "episode_index": 70,
+      "frames": 372,
+      "task": "clean the pens on the table",
+      "offset": 314333,
+      "split": "validation"
+    },
+    {
+      "global_episode": 681,
+      "root_index": 2,
+      "episode_index": 81,
+      "frames": 293,
+      "task": "clean the pens on the table",
+      "offset": 314705,
+      "split": "validation"
+    },
+    {
+      "global_episode": 709,
+      "root_index": 2,
+      "episode_index": 109,
+      "frames": 368,
+      "task": "clean the pens on the table",
+      "offset": 314998,
+      "split": "validation"
+    },
+    {
+      "global_episode": 713,
+      "root_index": 2,
+      "episode_index": 113,
+      "frames": 275,
+      "task": "clean the pens on the table",
+      "offset": 315366,
+      "split": "validation"
+    },
+    {
+      "global_episode": 714,
+      "root_index": 2,
+      "episode_index": 114,
+      "frames": 269,
+      "task": "clean the pens on the table",
+      "offset": 315641,
+      "split": "validation"
+    },
+    {
+      "global_episode": 715,
+      "root_index": 2,
+      "episode_index": 115,
+      "frames": 284,
+      "task": "clean the pens on the table",
+      "offset": 315910,
+      "split": "validation"
+    },
+    {
+      "global_episode": 721,
+      "root_index": 2,
+      "episode_index": 121,
+      "frames": 301,
+      "task": "clean the pens on the table",
+      "offset": 316194,
+      "split": "validation"
+    },
+    {
+      "global_episode": 729,
+      "root_index": 2,
+      "episode_index": 129,
+      "frames": 305,
+      "task": "clean the pens on the table",
+      "offset": 316495,
+      "split": "validation"
+    },
+    {
+      "global_episode": 735,
+      "root_index": 2,
+      "episode_index": 135,
+      "frames": 442,
+      "task": "clean the pens on the table",
+      "offset": 316800,
+      "split": "validation"
+    },
+    {
+      "global_episode": 740,
+      "root_index": 2,
+      "episode_index": 140,
+      "frames": 273,
+      "task": "clean the pens on the table",
+      "offset": 317242,
+      "split": "validation"
+    },
+    {
+      "global_episode": 743,
+      "root_index": 2,
+      "episode_index": 143,
+      "frames": 404,
+      "task": "clean the pens on the table",
+      "offset": 317515,
+      "split": "validation"
+    },
+    {
+      "global_episode": 752,
+      "root_index": 2,
+      "episode_index": 152,
+      "frames": 463,
+      "task": "clean the pens on the table",
+      "offset": 317919,
+      "split": "validation"
+    },
+    {
+      "global_episode": 756,
+      "root_index": 2,
+      "episode_index": 156,
+      "frames": 286,
+      "task": "clean the pens on the table",
+      "offset": 318382,
+      "split": "validation"
+    },
+    {
+      "global_episode": 763,
+      "root_index": 2,
+      "episode_index": 163,
+      "frames": 272,
+      "task": "clean the pens on the table",
+      "offset": 318668,
+      "split": "validation"
+    },
+    {
+      "global_episode": 770,
+      "root_index": 2,
+      "episode_index": 170,
+      "frames": 314,
+      "task": "clean the pens on the table",
+      "offset": 318940,
+      "split": "validation"
+    },
+    {
+      "global_episode": 784,
+      "root_index": 2,
+      "episode_index": 184,
+      "frames": 406,
+      "task": "clean the pens on the table",
+      "offset": 319254,
+      "split": "validation"
+    },
+    {
+      "global_episode": 793,
+      "root_index": 2,
+      "episode_index": 193,
+      "frames": 421,
+      "task": "clean the pens on the table",
+      "offset": 319660,
+      "split": "validation"
+    }
+  ],
+  "split_counts": {
+    "train": {
+      "windows": 301732,
+      "two_d_any_valid": 295189,
+      "three_d_valid": 55150
+    },
+    "validation": {
+      "windows": 18349,
+      "two_d_any_valid": 18065,
+      "three_d_valid": 3872
+    }
+  },
+  "note": "2D: saved values[:9]; 3D: candidate_xyz_normalized. Same exported confidence/validity; all image/action windows retained. Target role only, including pack_gift; container role not added."
+}

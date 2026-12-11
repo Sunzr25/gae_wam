@@ -1,0 +1,8 @@
+{
+  "status": "FAILED_SKIP_EXPERIMENT",
+  "source": "initial_state_plus_validated_mujoco_3_3_2_filtered_action_replay",
+  "extraction_passes": 1,
+  "full_dataset_replay_validation": false,
+  "training_started": false,
+  "error": "CalledProcessError: Command '['curl', '--silent', '--show-error', '--location', '--fail', '--connect-timeout', '15', '--max-time', '1800', '--retry', '1', '--output', '/data/user/mask3dimagewam/maskimagewam/artifacts/libero_gt_displacement_full_20260911_r3/raw/libero_10__03.hdf5', 'https://huggingface.co/datasets/yifengzhu-hf/LIBERO-datasets/resolve/main/libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_demo.hdf5']' returned non-zero exit status 28."
+}

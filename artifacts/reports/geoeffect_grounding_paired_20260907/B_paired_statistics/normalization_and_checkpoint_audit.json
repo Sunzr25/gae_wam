@@ -1,0 +1,34 @@
+{
+  "normalization": {
+    "ImageWAM": "Used min/max statistics exactly equal; unused means/std differ by float summation roundoff",
+    "DirectAlign": "Used min/max statistics exactly equal; unused means/std differ by float summation roundoff",
+    "2D-only": "Used min/max statistics exactly equal; unused means/std differ by float summation roundoff",
+    "2D+3D": "Used min/max statistics exactly equal; unused means/std differ by float summation roundoff"
+  },
+  "checkpoint_constant_across_benchmarks_and_eval_seeds": {
+    "ImageWAM": [
+      [
+        "/data/user/gae_wam/ImageWAM/runs/libero-imagewam-paper-repro-e10-seed42-r1/checkpoints/weights/step_034720.pt",
+        "sha256-sampled-v1:07e8aed5a29479f62a55f260f60ab04a9e2a9400d926d1fe024979e4a9b2c89a"
+      ]
+    ],
+    "DirectAlign": [
+      [
+        "/data/user/gae_wam/ImageWAM/runs/libero-geoeffect-direct-paper-matched-e10-lw0p02-seed42-r1/checkpoints/weights/step_034720.pt",
+        "sha256-sampled-v1:a6e264a86249673a6e881f913eb6255ec86d862504631f23e2608c1c49313dc5"
+      ]
+    ],
+    "2D-only": [
+      [
+        "/data/user/gae_wam/ImageWAM/runs/libero-geoeffect-2d-paper-matched-e10-lw0p02-seed42-r2/checkpoints/weights/step_034720.pt",
+        "sha256-sampled-v1:1408ba7f6ea4a2fab78db2f6322b6c95815ebe0bed728ae8eb7804be642bec76"
+      ]
+    ],
+    "2D+3D": [
+      [
+        "/data/user/gae_wam/ImageWAM/runs/libero-geoeffect-paper-matched-e10-lw0p02-seed42-r1/checkpoints/weights/step_034720.pt",
+        "sha256-sampled-v1:92721508baee5efbc9c1cdcbad05de2720c9f6f4f338daad1ef881992cd5b9b0"
+      ]
+    ]
+  }
+}

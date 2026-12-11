@@ -1,0 +1,110 @@
+{
+  "groups": {
+    "grasp_pose": [
+      "抓取、抬升与朝向调整",
+      [
+        "adjust_bottle",
+        "grab_roller",
+        "lift_pot",
+        "pick_diverse_bottles",
+        "pick_dual_bottles",
+        "rotate_qrcode"
+      ]
+    ],
+    "transport_place": [
+      "搬运、放置与收纳（含复合操作）",
+      [
+        "hanging_mug",
+        "move_can_pot",
+        "move_pillbottle_pad",
+        "move_playingcard_away",
+        "move_stapler_pad",
+        "place_a2b_left",
+        "place_a2b_right",
+        "place_bread_basket",
+        "place_bread_skillet",
+        "place_burger_fries",
+        "place_can_basket",
+        "place_cans_plasticbox",
+        "place_container_plate",
+        "place_dual_shoes",
+        "place_empty_cup",
+        "place_fan",
+        "place_mouse_pad",
+        "place_object_basket",
+        "place_object_scale",
+        "place_object_stand",
+        "place_phone_stand",
+        "place_shoe",
+        "put_bottles_dustbin",
+        "put_object_cabinet"
+      ]
+    ],
+    "stack_rank": [
+      "堆叠与排序",
+      [
+        "blocks_ranking_rgb",
+        "blocks_ranking_size",
+        "stack_blocks_three",
+        "stack_blocks_two",
+        "stack_bowls_three",
+        "stack_bowls_two"
+      ]
+    ],
+    "handover": [
+      "显式双臂交接",
+      [
+        "handover_block",
+        "handover_mic"
+      ]
+    ],
+    "shake": [
+      "摇瓶任务（成功判据仅抬升高度）",
+      [
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ]
+    ],
+    "pour": [
+      "倾倒垃圾",
+      [
+        "dump_bin_bigbin"
+      ]
+    ],
+    "tool": [
+      "工具操作／工具-目标对位",
+      [
+        "beat_block_hammer",
+        "stamp_seal",
+        "scan_object"
+      ]
+    ],
+    "contact": [
+      "原位按压／接触",
+      [
+        "click_alarmclock",
+        "click_bell",
+        "press_stapler"
+      ]
+    ],
+    "articulated": [
+      "关节物体开合／拨动",
+      [
+        "open_laptop",
+        "open_microwave",
+        "turn_switch"
+      ]
+    ]
+  },
+  "rules": [
+    "事后任务语义分组，不是官方分类或预注册分析；类别依据冻结任务代码，而非按胜负分组。",
+    "每个方法仅一个训练seed42、一个评测seed42；不能估计独立训练seed方差。",
+    "相同任务及名义评测seed，但历史expert-admission并非固定配对场景；这里只做同任务描述比较，不做paired推断。",
+    "保留历史evaluator已知clutter-reset限制；数值只代表本地记录的这套协议。",
+    "分组互斥但真实技能可重叠：挂杯含交接、入柜含开抽屉、入篮任务可能还要求提篮；不将同一任务重复计数。",
+    "成功标志来自实际check_success；摇瓶仅判瓶子高度，不能据此声称完整摇动轨迹更好。",
+    "任务时限只是预设控制步预算，不是实测动作序列长度；不能以此证明长时序因果机制。",
+    "净成功差是两组边际计数相减，不是已逐条证实修复的失败数；未做显著性检验。"
+  ],
+  "selection": "post-hoc semantic partition; no performance threshold"
+}

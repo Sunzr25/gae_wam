@@ -1,0 +1,7 @@
+{
+  "step": 30000,
+  "final_weights": "/data/user/mask3dimagewam/runs/astribot-towel-fluxinit-30k-20260921/fold_towel-geoeffect-s30000-seed42-r1/checkpoints/weights/step_030000.pt",
+  "save_training_state": false,
+  "completed_run_resumable": false,
+  "initialization": "FLUX.2 visual-to-action copy/interpolation; fresh 34D IO"
+}

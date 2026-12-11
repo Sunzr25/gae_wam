@@ -1,0 +1,72 @@
+defaults:
+  - target3d_v54_geometry_contrast_imagewam_flux2_klein_4b
+  - _self_
+
+target_module:
+
+
+  target_action_interface: explicit_xyz_late_adapter_v1
+  target_action_xyz_adapter_enabled: true
+  target_action_xyz_adapter_dim: 128
+  target_action_xyz_num_heads: 4
+  target_action_xyz_workspace_scale: [0.5, 0.5, 0.5]
+  target_action_xyz_coordinate_clip: 4.0
+  target_action_xyz_reference_frame: agent_relative_world_xyz
+  target_action_xyz_use_target_tokens: false
+
+
+  target_action_residual_enabled: false
+  target_action_conditional_minus_null_enabled: false
+  target_action_geometry_contrast_enabled: false
+  target_action_counterfactual_decomposition_enabled: false
+  target_action_local_reference_probe_enabled: false
+  target_kv_enabled: false
+  target_film_enabled: false
+
+
+  target_action_residual_cap_fraction: 0.05
+  target_action_residual_base_rms_floor: 0.001
+
+
+  target_action_supervision_scope: geometry_valid
+  target_action_xyz_continuous_quality_enabled: true
+  target_action_xyz_quality_floor: 0.25
+  target_action_xyz_global_weighted_mean_enabled: true
+
+
+  target_action_xyz_fit_weight: 1.0
+  target_action_xyz_on_weight: 0.25
+  target_action_advantage_weight: 0.20
+  target_action_shuffled_weight: 0.10
+  target_action_xyz_pair_ranking_weight: 0.25
+  target_action_xyz_local_reference_weight: 0.10
+
+
+  target_action_shuffled_objective: fallback
+  target_action_xyz_pair_ranking_enabled: true
+  target_action_xyz_pair_ranking_wrong_stop_gradient: true
+  target_action_xyz_local_reference_training_enabled: true
+  target_action_xyz_local_reference_offsets_m: [0.01, 0.02, 0.05]
+
+
+  temporal_reference_mode: fuse
+  temporal_state_augmentation_prob: 0.0
+  temporal_bridge_curriculum_enabled: true
+  temporal_curriculum_current_only_fraction: 0.15
+  temporal_curriculum_both_valid_fraction: 0.20
+  temporal_curriculum_bridge_fraction: 0.65
+  temporal_curriculum_seed: ${seed}
+  temporal_curriculum_history_age: 1.0
+  temporal_history_confidence_enabled: true
+
+
+  predict_future_tokens: false
+  runtime_predict_future_tokens: false
+  joint_target3d_stream_enabled: false
+  joint_stream_runtime_enabled: false
+  target_kv_pad_missing_future: false
+
+
+  target_action_global_masked_mean_enabled: false
+  target_geometry_global_masked_mean_enabled: true
+  joint_stream_global_masked_mean_enabled: false

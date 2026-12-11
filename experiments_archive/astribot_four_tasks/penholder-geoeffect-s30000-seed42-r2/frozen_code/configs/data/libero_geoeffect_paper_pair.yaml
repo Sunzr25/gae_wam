@@ -1,0 +1,31 @@
+defaults:
+  - libero_geoeffect_pair
+  - _self_
+
+
+train:
+
+
+  context_len: 128
+  video_augmentation:
+    _target_: gae_wam.datasets.lerobot.transforms.image.VideoAugmentation
+    p: 0.65
+    augment_types: [corrupt_only, color_only, both, both]
+    color_jitter:
+      brightness: 0.3
+      contrast: 0.3
+      saturation: 0.25
+      hue: 0.04
+    gamma:
+      range: [0.8, 1.25]
+    gaussian_noise:
+      std: 0.015
+    random_resized_crop:
+      scale: [0.92, 1.0]
+      ratio: preserve
+    rotate:
+      degrees: 8.0
+      fill: mean
+    exposure:
+      ev_range: [-0.25, 0.25]
+    geometry_consistent_spatial: true

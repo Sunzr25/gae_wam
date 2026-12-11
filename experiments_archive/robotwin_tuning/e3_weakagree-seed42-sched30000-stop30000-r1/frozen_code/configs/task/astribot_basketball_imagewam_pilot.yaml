@@ -1,0 +1,75 @@
+# @package _global_
+defaults:
+  - override /model: imagewam_flux2_klein_4b_base
+  - _self_
+
+output_dir: /data/user/mask3dimagewam/runs/astribot-basketball-imagewam-e10-seed42-20260907-r1
+batch_size: 8
+num_workers: 4
+prefetch_factor: 2
+persistent_workers: true
+num_epochs: 10
+max_steps: 16620
+warmup_steps: 500
+lr_scheduler_type: cosine
+learning_rate: 5.0e-5
+action_learning_rate: 5.0e-5
+video_learning_rate: 1.0e-5
+proprio_learning_rate: 5.0e-5
+gradient_accumulation_steps: 1
+mixed_precision: bf16
+weight_decay: 0.01
+max_grad_norm: 1.0
+seed: 42
+resume: null
+log_every: 10
+log_window_aggregation_enabled: true
+save_every: 2000
+eval_every: 2000
+eval_num_samples: 8
+eval_num_inference_steps: 10
+keep_latest_state_only: true
+max_wall_time_seconds: 115200
+precache_arrow: false
+build_lerobot_meta_cache: false
+build_norm_stats: false
+
+model:
+  flux2_src_path: /data/user/gae_wam/ImageWAM/third_party/flux2
+  flux2_model_path: /data/user/gae_wam/ImageWAM/checkpoints/flux2/FLUX.2-klein-base-4B/flux-2-klein-base-4b.safetensors
+  ae_model_path: /data/user/gae_wam/ImageWAM/checkpoints/flux2/FLUX.2-dev/ae.safetensors
+  qwen3_model_spec: /data/user/gae_wam/ImageWAM/checkpoints/qwen/Qwen3-4B
+  qwen_context_len: 512
+  proprio_dim: 34
+
+  action_dit_pretrained_path: null
+  action_dit_config:
+    action_dim: 34
+  mask_enabled: false
+
+data:
+  train:
+    _target_: gae_wam.datasets.astribot_basketball.AstribotBasketballDataset
+    prepared_root: /data/user/mask3dimagewam/data/astribot_basketball_imagewam_20260907_v1
+    split: train
+    pretrained_norm_stats: /data/user/mask3dimagewam/data/astribot_basketball_imagewam_20260907_v1/dataset_stats.json
+    is_training_set: true
+    augment: true
+    dataset_dirs:
+      - /data/user/mask3dimagewam/data/astribot_real_selected_sources_v3/basketball/root-001
+    override_instruction: put the toy basketball in toy basket frame
+    qwen_text_cache_dir: /data/user/mask3dimagewam/data/astribot_basketball_imagewam_20260907_v1/qwen512
+    qwen_context_len: 512
+  val:
+    _target_: gae_wam.datasets.astribot_basketball.AstribotBasketballDataset
+    prepared_root: ${data.train.prepared_root}
+    split: validation
+    pretrained_norm_stats: ${data.train.pretrained_norm_stats}
+    is_training_set: false
+    augment: false
+    qwen_text_cache_dir: ${data.train.qwen_text_cache_dir}
+    qwen_context_len: 512
+
+wandb:
+  enabled: false
+  name: astribot_basketball_imagewam_e10_seed42

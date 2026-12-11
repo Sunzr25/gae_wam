@@ -1,0 +1,10 @@
+# @package _global_
+
+defaults:
+  - robotwin_full50_geoeffect_20260907
+  - _self_
+
+output_dir: /data/user/mask3dimagewam/runs/robotwin-full50-foundation-e5-seed42-16gpu-20260907-r1/geoeffect
+gradient_accumulation_steps: 3
+wandb:
+  name: robotwin_full50_geoeffect_16gpu_20260907

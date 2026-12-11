@@ -1,0 +1,17 @@
+{
+  "job": "penholder_geoeffect",
+  "phase": "pilot",
+  "started_utc": "2026-09-18T08:52:07.570579+00:00",
+  "state": "complete",
+  "frames_done": 3,
+  "expected_frames": 3,
+  "robot_connected": false,
+  "episode_number": 0,
+  "episode_index": 0,
+  "updated_utc": "2026-09-18T08:52:50.156718+00:00",
+  "elapsed_seconds": 39.28277508914471,
+  "mean_inference_seconds": 0.8596504777669907,
+  "invalid_predictions": 0,
+  "episodes_done": 1,
+  "wall_seconds": 42.58145509660244
+}

@@ -1,0 +1,743 @@
+{
+  "package": "gae_wam",
+  "display_method": "Gae-WAM",
+  "created_utc": "2026-09-25T20:16:02.403851+00:00",
+  "naming": "EffectWAM / GeoEffect / 2D+3D are retained in original provenance; new display name is Gae-WAM.",
+  "libero_formal_pooled": [
+    {
+      "benchmark": "LIBERO",
+      "method": "ImageWAM",
+      "training_seed": 42,
+      "evaluation_seeds": [
+        42,
+        43,
+        44
+      ],
+      "successes": 2938,
+      "trials": 3000,
+      "success_percent": 97.93333333333334
+    },
+    {
+      "benchmark": "LIBERO",
+      "method": "Gae-WAM",
+      "training_seed": 42,
+      "evaluation_seeds": [
+        42,
+        43,
+        44
+      ],
+      "successes": 2943,
+      "trials": 3000,
+      "success_percent": 98.1
+    },
+    {
+      "benchmark": "LIBERO",
+      "method": "Grounding-only",
+      "training_seed": 42,
+      "evaluation_seeds": [
+        42,
+        43,
+        44
+      ],
+      "successes": 2945,
+      "trials": 3000,
+      "success_percent": 98.16666666666667
+    },
+    {
+      "benchmark": "LIBERO",
+      "method": "DirectAlign",
+      "training_seed": 42,
+      "evaluation_seeds": [
+        42,
+        43,
+        44
+      ],
+      "successes": 2925,
+      "trials": 3000,
+      "success_percent": 97.5
+    },
+    {
+      "benchmark": "LIBERO",
+      "method": "FullAlign",
+      "training_seed": 42,
+      "evaluation_seeds": [
+        42,
+        43,
+        44
+      ],
+      "successes": 2930,
+      "trials": 3000,
+      "success_percent": 97.66666666666667
+    },
+    {
+      "benchmark": "LIBERO",
+      "method": "2D-only",
+      "training_seed": 42,
+      "evaluation_seeds": [
+        42,
+        43,
+        44
+      ],
+      "successes": 2926,
+      "trials": 3000,
+      "success_percent": 97.53333333333333
+    },
+    {
+      "benchmark": "LIBERO-Plus",
+      "method": "ImageWAM",
+      "training_seed": 42,
+      "evaluation_seeds": [
+        42,
+        43,
+        44
+      ],
+      "successes": 24165,
+      "trials": 30090,
+      "success_percent": 80.30907278165503
+    },
+    {
+      "benchmark": "LIBERO-Plus",
+      "method": "Gae-WAM",
+      "training_seed": 42,
+      "evaluation_seeds": [
+        42,
+        43,
+        44
+      ],
+      "successes": 24428,
+      "trials": 30090,
+      "success_percent": 81.1831173147225
+    },
+    {
+      "benchmark": "LIBERO-Plus",
+      "method": "Grounding-only",
+      "training_seed": 42,
+      "evaluation_seeds": [
+        42,
+        43,
+        44
+      ],
+      "successes": 24263,
+      "trials": 30090,
+      "success_percent": 80.63476237952808
+    },
+    {
+      "benchmark": "LIBERO-Plus",
+      "method": "DirectAlign",
+      "training_seed": 42,
+      "evaluation_seeds": [
+        42,
+        43,
+        44
+      ],
+      "successes": 24360,
+      "trials": 30090,
+      "success_percent": 80.95712861415753
+    },
+    {
+      "benchmark": "LIBERO-Plus",
+      "method": "FullAlign",
+      "training_seed": 42,
+      "evaluation_seeds": [
+        42,
+        43,
+        44
+      ],
+      "successes": 24330,
+      "trials": 30090,
+      "success_percent": 80.85742771684946
+    },
+    {
+      "benchmark": "LIBERO-Plus",
+      "method": "2D-only",
+      "training_seed": 42,
+      "evaluation_seeds": [
+        42,
+        43,
+        44
+      ],
+      "successes": 24287,
+      "trials": 30090,
+      "success_percent": 80.71452309737454
+    }
+  ],
+  "libero_formal_by_seed": [
+    {
+      "benchmark": "LIBERO",
+      "method": "2D-only",
+      "training_seed": 42,
+      "evaluation_seed": 42,
+      "successes": 983,
+      "N": 1000,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO/2D-only/42/summary.json"
+    },
+    {
+      "benchmark": "LIBERO",
+      "method": "DirectAlign",
+      "training_seed": 42,
+      "evaluation_seed": 42,
+      "successes": 972,
+      "N": 1000,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO/DirectAlign/42/summary.json"
+    },
+    {
+      "benchmark": "LIBERO",
+      "method": "Gae-WAM",
+      "training_seed": 42,
+      "evaluation_seed": 42,
+      "successes": 982,
+      "N": 1000,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO/EffectWAM/42/summary.json"
+    },
+    {
+      "benchmark": "LIBERO",
+      "method": "FullAlign",
+      "training_seed": 42,
+      "evaluation_seed": 42,
+      "successes": 976,
+      "N": 1000,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO/FullAlign/42/summary.json"
+    },
+    {
+      "benchmark": "LIBERO",
+      "method": "Grounding-only",
+      "training_seed": 42,
+      "evaluation_seed": 42,
+      "successes": 980,
+      "N": 1000,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO/Grounding-only/42/summary.json"
+    },
+    {
+      "benchmark": "LIBERO",
+      "method": "ImageWAM",
+      "training_seed": 42,
+      "evaluation_seed": 42,
+      "successes": 980,
+      "N": 1000,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO/ImageWAM/42/summary.json"
+    },
+    {
+      "benchmark": "LIBERO",
+      "method": "2D-only",
+      "training_seed": 42,
+      "evaluation_seed": 43,
+      "successes": 970,
+      "N": 1000,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO/2D-only/43/summary.json"
+    },
+    {
+      "benchmark": "LIBERO",
+      "method": "DirectAlign",
+      "training_seed": 42,
+      "evaluation_seed": 43,
+      "successes": 982,
+      "N": 1000,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO/DirectAlign/43/summary.json"
+    },
+    {
+      "benchmark": "LIBERO",
+      "method": "Gae-WAM",
+      "training_seed": 42,
+      "evaluation_seed": 43,
+      "successes": 976,
+      "N": 1000,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO/EffectWAM/43/summary.json"
+    },
+    {
+      "benchmark": "LIBERO",
+      "method": "FullAlign",
+      "training_seed": 42,
+      "evaluation_seed": 43,
+      "successes": 981,
+      "N": 1000,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO/FullAlign/43/summary.json"
+    },
+    {
+      "benchmark": "LIBERO",
+      "method": "Grounding-only",
+      "training_seed": 42,
+      "evaluation_seed": 43,
+      "successes": 984,
+      "N": 1000,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO/Grounding-only/43/summary.json"
+    },
+    {
+      "benchmark": "LIBERO",
+      "method": "ImageWAM",
+      "training_seed": 42,
+      "evaluation_seed": 43,
+      "successes": 977,
+      "N": 1000,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO/ImageWAM/43/summary.json"
+    },
+    {
+      "benchmark": "LIBERO",
+      "method": "2D-only",
+      "training_seed": 42,
+      "evaluation_seed": 44,
+      "successes": 973,
+      "N": 1000,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO/2D-only/44/summary.json"
+    },
+    {
+      "benchmark": "LIBERO",
+      "method": "DirectAlign",
+      "training_seed": 42,
+      "evaluation_seed": 44,
+      "successes": 971,
+      "N": 1000,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO/DirectAlign/44/summary.json"
+    },
+    {
+      "benchmark": "LIBERO",
+      "method": "Gae-WAM",
+      "training_seed": 42,
+      "evaluation_seed": 44,
+      "successes": 985,
+      "N": 1000,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO/EffectWAM/44/summary.json"
+    },
+    {
+      "benchmark": "LIBERO",
+      "method": "FullAlign",
+      "training_seed": 42,
+      "evaluation_seed": 44,
+      "successes": 973,
+      "N": 1000,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO/FullAlign/44/summary.json"
+    },
+    {
+      "benchmark": "LIBERO",
+      "method": "Grounding-only",
+      "training_seed": 42,
+      "evaluation_seed": 44,
+      "successes": 981,
+      "N": 1000,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO/Grounding-only/44/summary.json"
+    },
+    {
+      "benchmark": "LIBERO",
+      "method": "ImageWAM",
+      "training_seed": 42,
+      "evaluation_seed": 44,
+      "successes": 981,
+      "N": 1000,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO/ImageWAM/44/summary.json"
+    },
+    {
+      "benchmark": "LIBERO-Plus",
+      "method": "2D-only",
+      "training_seed": 42,
+      "evaluation_seed": 42,
+      "successes": 8065,
+      "N": 10030,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO-Plus/2D-only/42/summary.json"
+    },
+    {
+      "benchmark": "LIBERO-Plus",
+      "method": "DirectAlign",
+      "training_seed": 42,
+      "evaluation_seed": 42,
+      "successes": 8100,
+      "N": 10030,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO-Plus/DirectAlign/42/summary.json"
+    },
+    {
+      "benchmark": "LIBERO-Plus",
+      "method": "Gae-WAM",
+      "training_seed": 42,
+      "evaluation_seed": 42,
+      "successes": 8152,
+      "N": 10030,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO-Plus/EffectWAM/42/summary.json"
+    },
+    {
+      "benchmark": "LIBERO-Plus",
+      "method": "FullAlign",
+      "training_seed": 42,
+      "evaluation_seed": 42,
+      "successes": 8125,
+      "N": 10030,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO-Plus/FullAlign/42/summary.json"
+    },
+    {
+      "benchmark": "LIBERO-Plus",
+      "method": "Grounding-only",
+      "training_seed": 42,
+      "evaluation_seed": 42,
+      "successes": 8064,
+      "N": 10030,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO-Plus/Grounding-only/42/summary.json"
+    },
+    {
+      "benchmark": "LIBERO-Plus",
+      "method": "ImageWAM",
+      "training_seed": 42,
+      "evaluation_seed": 42,
+      "successes": 8078,
+      "N": 10030,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO-Plus/ImageWAM/42/summary.json"
+    },
+    {
+      "benchmark": "LIBERO-Plus",
+      "method": "2D-only",
+      "training_seed": 42,
+      "evaluation_seed": 43,
+      "successes": 8107,
+      "N": 10030,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO-Plus/2D-only/43/summary.json"
+    },
+    {
+      "benchmark": "LIBERO-Plus",
+      "method": "DirectAlign",
+      "training_seed": 42,
+      "evaluation_seed": 43,
+      "successes": 8127,
+      "N": 10030,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO-Plus/DirectAlign/43/summary.json"
+    },
+    {
+      "benchmark": "LIBERO-Plus",
+      "method": "Gae-WAM",
+      "training_seed": 42,
+      "evaluation_seed": 43,
+      "successes": 8156,
+      "N": 10030,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO-Plus/EffectWAM/43/summary.json"
+    },
+    {
+      "benchmark": "LIBERO-Plus",
+      "method": "FullAlign",
+      "training_seed": 42,
+      "evaluation_seed": 43,
+      "successes": 8149,
+      "N": 10030,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO-Plus/FullAlign/43/summary.json"
+    },
+    {
+      "benchmark": "LIBERO-Plus",
+      "method": "Grounding-only",
+      "training_seed": 42,
+      "evaluation_seed": 43,
+      "successes": 8118,
+      "N": 10030,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO-Plus/Grounding-only/43/summary.json"
+    },
+    {
+      "benchmark": "LIBERO-Plus",
+      "method": "ImageWAM",
+      "training_seed": 42,
+      "evaluation_seed": 43,
+      "successes": 8023,
+      "N": 10030,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO-Plus/ImageWAM/43/summary.json"
+    },
+    {
+      "benchmark": "LIBERO-Plus",
+      "method": "2D-only",
+      "training_seed": 42,
+      "evaluation_seed": 44,
+      "successes": 8115,
+      "N": 10030,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO-Plus/2D-only/44/summary.json"
+    },
+    {
+      "benchmark": "LIBERO-Plus",
+      "method": "DirectAlign",
+      "training_seed": 42,
+      "evaluation_seed": 44,
+      "successes": 8133,
+      "N": 10030,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO-Plus/DirectAlign/44/summary.json"
+    },
+    {
+      "benchmark": "LIBERO-Plus",
+      "method": "Gae-WAM",
+      "training_seed": 42,
+      "evaluation_seed": 44,
+      "successes": 8120,
+      "N": 10030,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO-Plus/EffectWAM/44/summary.json"
+    },
+    {
+      "benchmark": "LIBERO-Plus",
+      "method": "FullAlign",
+      "training_seed": 42,
+      "evaluation_seed": 44,
+      "successes": 8056,
+      "N": 10030,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO-Plus/FullAlign/44/summary.json"
+    },
+    {
+      "benchmark": "LIBERO-Plus",
+      "method": "Grounding-only",
+      "training_seed": 42,
+      "evaluation_seed": 44,
+      "successes": 8081,
+      "N": 10030,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO-Plus/Grounding-only/44/summary.json"
+    },
+    {
+      "benchmark": "LIBERO-Plus",
+      "method": "ImageWAM",
+      "training_seed": 42,
+      "evaluation_seed": 44,
+      "successes": 8064,
+      "N": 10030,
+      "checkpoint_step": 34720,
+      "archived_summary": "results/libero/original_summaries/LIBERO-Plus/ImageWAM/44/summary.json"
+    }
+  ],
+  "libero_all_axes_tasks_and_suites": "results/libero/all_statistics.json",
+  "libero_additional": [
+    {
+      "schema_version": 1,
+      "complete": true,
+      "result_dir": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_gt3d_eval_seed42_20260912_r1/standard/results/libero-geoeffect-gt-displacement-e10-lw0p02-seed42-r2/gt3d-standard-eval-seed42-step34720-r1",
+      "task_file": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_gt3d_eval_seed42_20260912_r1/standard/code/configs/eval/libero_all_40_tasks.list",
+      "expected_tasks": 40,
+      "completed_tasks": 40,
+      "expected_episodes": 1000,
+      "completed_episodes": 1000,
+      "trial_start": 0,
+      "num_trials": 25,
+      "action_mode": "baseline",
+      "checkpoint_fingerprint": "sha256-sampled-v1:69783ebe731540e0861cf97d3ff48035ec9d2d319feb37acc4c082e7021af4d4",
+      "errors": [],
+      "method": "GT3D displacement",
+      "benchmark": "standard",
+      "evaluation_seed": 42,
+      "training_seed": 42,
+      "successes": 978,
+      "success_rate": 0.978,
+      "archived_summary": "results/libero/additional/GT3D_displacement/42/standard/summary.json"
+    },
+    {
+      "schema_version": 1,
+      "complete": true,
+      "result_dir": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_gt3d_eval_seed42_20260912_r1/plus/results/libero-geoeffect-gt-displacement-e10-lw0p02-seed42-r2/gt3d-plus-eval-seed42-step34720-r1",
+      "task_file": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_gt3d_eval_seed42_20260912_r1/plus/code/artifacts/libero_plus/protocol/full10030_v1/tasks.list",
+      "expected_tasks": 10030,
+      "completed_tasks": 10030,
+      "expected_episodes": 10030,
+      "completed_episodes": 10030,
+      "trial_start": 0,
+      "num_trials": 1,
+      "action_mode": "baseline",
+      "checkpoint_fingerprint": "sha256-sampled-v1:69783ebe731540e0861cf97d3ff48035ec9d2d319feb37acc4c082e7021af4d4",
+      "errors": [],
+      "method": "GT3D displacement",
+      "benchmark": "plus",
+      "evaluation_seed": 42,
+      "training_seed": 42,
+      "successes": 8189,
+      "success_rate": 0.8164506480558325,
+      "archived_summary": "results/libero/additional/GT3D_displacement/42/plus/summary.json"
+    },
+    {
+      "schema_version": 1,
+      "complete": true,
+      "result_dir": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_mask_imagewam_eval_20260915_r1/seed43/standard/results/libero-mask-imagewam-paper-matched-e10-seed42-20260913-r1/mask-imagewam-standard-seed43-step34720-r1",
+      "task_file": "/data/user/mask3dimagewam/maskimagewam/artifacts/launch_bundles/libero_mask_imagewam_eval_20260915_r1/code/configs/eval/libero_all_40_tasks.list",
+      "expected_tasks": 40,
+      "completed_tasks": 40,
+      "expected_episodes": 1000,
+      "completed_episodes": 1000,
+      "trial_start": 0,
+      "num_trials": 25,
+      "action_mode": "baseline",
+      "checkpoint_fingerprint": "sha256-sampled-v1:42ed91b1c1d889365e488e6c797518ade84a3f1653869e79e87981b05b88d12d",
+      "errors": [],
+      "method": "Mask-ImageWAM",
+      "benchmark": "standard",
+      "training_seed": 42,
+      "evaluation_seed": 43,
+      "successes": 846,
+      "success_rate": 0.846,
+      "archived_summary": "results/libero/additional/Mask-ImageWAM/43/standard/summary.json"
+    },
+    {
+      "schema_version": 1,
+      "complete": true,
+      "result_dir": "/data/user/mask3dimagewam/maskimagewam/evaluate_results/libero_mask_imagewam_eval_20260915_r1/seed43/plus/results/libero-mask-imagewam-paper-matched-e10-seed42-20260913-r1/mask-imagewam-plus-seed43-step34720-r1",
+      "task_file": "/data/user/mask3dimagewam/maskimagewam/artifacts/launch_bundles/libero_mask_imagewam_eval_20260915_r1/code/artifacts/libero_plus/protocol/full10030_v1/tasks.list",
+      "expected_tasks": 10030,
+      "completed_tasks": 10030,
+      "expected_episodes": 10030,
+      "completed_episodes": 10030,
+      "trial_start": 0,
+      "num_trials": 1,
+      "action_mode": "baseline",
+      "checkpoint_fingerprint": "sha256-sampled-v1:42ed91b1c1d889365e488e6c797518ade84a3f1653869e79e87981b05b88d12d",
+      "errors": [],
+      "method": "Mask-ImageWAM",
+      "benchmark": "plus",
+      "training_seed": 42,
+      "evaluation_seed": 43,
+      "successes": 6286,
+      "success_rate": 0.6267198404785643,
+      "archived_summary": "results/libero/additional/Mask-ImageWAM/43/plus/summary.json"
+    }
+  ],
+  "robotwin_e3_i1_eval42": {
+    "clean": {
+      "tasks": 50,
+      "N_per_method": 5000,
+      "e3_success": 4072,
+      "i1_success": 4010,
+      "e3_pct": 81.44,
+      "i1_pct": 80.2,
+      "delta_pp": 1.24,
+      "net_success": 62,
+      "e3_wins": 24,
+      "i1_wins": 15,
+      "ties": 11,
+      "positive_task_delta_sum": 124,
+      "negative_task_delta_sum": -62,
+      "contribution_to_overall_pp": 1.24
+    },
+    "random": {
+      "tasks": 50,
+      "N_per_method": 5000,
+      "e3_success": 651,
+      "i1_success": 666,
+      "e3_pct": 13.02,
+      "i1_pct": 13.32,
+      "delta_pp": -0.3,
+      "net_success": -15,
+      "e3_wins": 13,
+      "i1_wins": 23,
+      "ties": 14,
+      "positive_task_delta_sum": 44,
+      "negative_task_delta_sum": -59,
+      "contribution_to_overall_pp": -0.3
+    },
+    "average": {
+      "tasks": 50,
+      "N_per_method": 10000,
+      "e3_success": 4723,
+      "i1_success": 4676,
+      "e3_pct": 47.23,
+      "i1_pct": 46.76,
+      "delta_pp": 0.47,
+      "net_success": 47,
+      "e3_wins": 24,
+      "i1_wins": 19,
+      "ties": 7,
+      "positive_task_delta_sum": 133,
+      "negative_task_delta_sum": -86,
+      "contribution_to_overall_pp": 0.47
+    }
+  },
+  "robotwin_original_eval43": {
+    "imagewam": {
+      "clean": {
+        "N": 5000,
+        "success": 4101,
+        "success_percent": 82.02
+      },
+      "random": {
+        "N": 5000,
+        "success": 858,
+        "success_percent": 17.16
+      }
+    },
+    "effectwam": {
+      "clean": {
+        "N": 5000,
+        "success": 4201,
+        "success_percent": 84.02
+      },
+      "random": {
+        "N": 5000,
+        "success": 738,
+        "success_percent": 14.76
+      }
+    }
+  },
+  "astribot_open_loop": [
+    {
+      "job": "basketball_geoeffect",
+      "summary": "results/astribot/open_loop/basketball_geoeffect/summary.json",
+      "metric_type": "held-out open-loop action error, not task success"
+    },
+    {
+      "job": "basketball_imagewam",
+      "summary": "results/astribot/open_loop/basketball_imagewam/summary.json",
+      "metric_type": "held-out open-loop action error, not task success"
+    },
+    {
+      "job": "fold_towel_geoeffect",
+      "summary": "results/astribot/open_loop/fold_towel_geoeffect/summary.json",
+      "metric_type": "held-out open-loop action error, not task success"
+    },
+    {
+      "job": "fold_towel_imagewam",
+      "summary": "results/astribot/open_loop/fold_towel_imagewam/summary.json",
+      "metric_type": "held-out open-loop action error, not task success"
+    },
+    {
+      "job": "pack_gift_geoeffect",
+      "summary": "results/astribot/open_loop/pack_gift_geoeffect/summary.json",
+      "metric_type": "held-out open-loop action error, not task success"
+    },
+    {
+      "job": "pack_gift_imagewam",
+      "summary": "results/astribot/open_loop/pack_gift_imagewam/summary.json",
+      "metric_type": "held-out open-loop action error, not task success"
+    },
+    {
+      "job": "penholder_geoeffect",
+      "summary": "results/astribot/open_loop/penholder_geoeffect/summary.json",
+      "metric_type": "held-out open-loop action error, not task success"
+    },
+    {
+      "job": "penholder_imagewam",
+      "summary": "results/astribot/open_loop/penholder_imagewam/summary.json",
+      "metric_type": "held-out open-loop action error, not task success"
+    }
+  ],
+  "physical_robot_success_rates": null,
+  "limitations": [
+    "Eval seeds are not independent training seeds.",
+    "RoboTwin historical expert admission does not guarantee episode-level pairing.",
+    "Legacy and partial results are not merged into the main table.",
+    "No checkpoints, datasets, teacher tensors or simulator asset packs are included.",
+    "Some historical runs have no frozen code; current source cannot establish exact old provenance."
+  ]
+}

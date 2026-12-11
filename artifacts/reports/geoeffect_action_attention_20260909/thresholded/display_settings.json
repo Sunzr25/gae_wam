@@ -1,0 +1,27 @@
+{
+  "scope": "Display only: no inference, source-array edits, or statistics changes",
+  "source_manifest": "/data/user/mask3dimagewam/maskimagewam/artifacts/reports/geoeffect_action_attention_20260909/source_manifest.json",
+  "selection": [
+    "libero_spatial__task00__no_effect_approach__s1",
+    "libero_object__task00__contact_onset__s1",
+    "libero_goal__task00__active_manipulation__s1",
+    "libero_10__task00__placement_late_effect__s1"
+  ],
+  "threshold_population": "All 160 observations x both methods x all 14x28 RGB patch probabilities; shared threshold, not per-model/per-image/per-camera quantiles",
+  "normalization": "P(patch | all RGB tokens), unchanged from original figure; no renormalization after thresholding",
+  "difference": "GeoEffect minus ImageWAM before any threshold; symmetric display threshold on absolute difference",
+  "versions": {
+    "90": {
+      "attention_threshold": 0.006663924246241082,
+      "absolute_difference_threshold": 0.004612500237699171,
+      "vmax": 0.05065696219072763,
+      "difference_vmax": 0.04366724374635782
+    },
+    "95": {
+      "attention_threshold": 0.010392820234111274,
+      "absolute_difference_threshold": 0.007619923950234923,
+      "vmax": 0.05065696219072763,
+      "difference_vmax": 0.04366724374635782
+    }
+  }
+}

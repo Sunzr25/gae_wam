@@ -1,0 +1,49 @@
+{
+  "contract": {
+    "checkpoint": "/data/user/gae_wam/ImageWAM/runs/robotwin_geoproof/robotwin-geoproof-fourway-s500-seed42-r1/geoalign_imagewam/checkpoints/weights/step_000500.pt",
+    "seed": 42,
+    "eval_num_episodes": 5,
+    "instruction_type": "unseen",
+    "action_horizon": 16,
+    "replan_steps": 16,
+    "num_inference_steps": 10,
+    "robotwin_camera_layout": "compact_288x256",
+    "task_configs": {
+      "clean": "demo_clean"
+    }
+  },
+  "phases": [
+    "clean"
+  ],
+  "per_task": [
+    {
+      "task_name": "adjust_bottle",
+      "clean_success_rate": 1.0,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "beat_block_hammer",
+      "clean_success_rate": 1.0,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "handover_block",
+      "clean_success_rate": 1.0,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "open_microwave",
+      "clean_success_rate": 0.2,
+      "random_success_rate": null
+    },
+    {
+      "task_name": "scan_object",
+      "clean_success_rate": 0.6,
+      "random_success_rate": null
+    }
+  ],
+  "overall": {
+    "clean_mean_success_rate": 0.76,
+    "random_mean_success_rate": null
+  }
+}

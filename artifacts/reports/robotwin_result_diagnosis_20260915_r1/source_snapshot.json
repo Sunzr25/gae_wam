@@ -1,0 +1,739 @@
+{
+  "captured_utc": "2026-09-15T02:57:14.864829+00:00",
+  "models": {
+    "imagewam": {
+      "manifest": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/manifest.json",
+      "source": {
+        "checkpoint": "/data/user/mask3dimagewam/runs/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1/checkpoints/weights/step_030000.pt",
+        "config": "/data/user/mask3dimagewam/runs/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1/config.yaml",
+        "stats": "/data/user/mask3dimagewam/runs/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1/dataset_stats.json",
+        "step": 30000,
+        "label": "local_full50_clean_only_30000"
+      },
+      "training_seed": 42,
+      "evaluation_seed": 42
+    },
+    "effectwam": {
+      "manifest": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/manifest.json",
+      "source": {
+        "checkpoint": "/data/user/mask3dimagewam/runs/robotwin-partial-training-20260909/geoeffect-30k-8gpu-seed42-r1/checkpoints/weights/step_030000.pt",
+        "config": "/data/user/mask3dimagewam/runs/robotwin-partial-training-20260909/geoeffect-30k-8gpu-seed42-r1/config.yaml",
+        "stats": "/data/user/mask3dimagewam/runs/robotwin-partial-training-20260909/geoeffect-30k-8gpu-seed42-r1/dataset_stats.json",
+        "step": 30000,
+        "label": "geoeffect_full50_clean_only_30000"
+      },
+      "training_seed": 42,
+      "evaluation_seed": 42
+    }
+  },
+  "per_task": [
+    {
+      "task": "adjust_bottle",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 15,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/adjust_bottle/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 11,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/adjust_bottle/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "beat_block_hammer",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 5,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/beat_block_hammer/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 13,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/beat_block_hammer/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "blocks_ranking_rgb",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 8,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/blocks_ranking_rgb/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 6,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/blocks_ranking_rgb/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "blocks_ranking_size",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 1,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/blocks_ranking_size/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 1,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/blocks_ranking_size/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "click_alarmclock",
+      "group": "static_contact",
+      "imagewam": {
+        "N": 100,
+        "success": 56,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/click_alarmclock/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 31,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/click_alarmclock/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "click_bell",
+      "group": "static_contact",
+      "imagewam": {
+        "N": 100,
+        "success": 43,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/click_bell/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 30,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/click_bell/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "dump_bin_bigbin",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 80,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/dump_bin_bigbin/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 70,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/dump_bin_bigbin/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "grab_roller",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 14,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/grab_roller/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 12,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/grab_roller/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "handover_block",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 3,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/handover_block/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 2,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/handover_block/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "handover_mic",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 1,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/handover_mic/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 4,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/handover_mic/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "lift_pot",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 0,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/lift_pot/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 0,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/lift_pot/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "move_can_pot",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 0,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/move_can_pot/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 2,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/move_can_pot/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "move_playingcard_away",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 3,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/move_playingcard_away/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 6,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/move_playingcard_away/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "move_stapler_pad",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 0,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/move_stapler_pad/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 0,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/move_stapler_pad/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "hanging_mug",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 0,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/hanging_mug/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 1,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/hanging_mug/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "open_laptop",
+      "group": "fixed_base_articulated",
+      "imagewam": {
+        "N": 100,
+        "success": 12,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/open_laptop/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 7,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/open_laptop/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "open_microwave",
+      "group": "fixed_base_articulated",
+      "imagewam": {
+        "N": 100,
+        "success": 7,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/open_microwave/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 97,
+        "success": 7,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/open_microwave/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "pick_diverse_bottles",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 29,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/pick_diverse_bottles/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 36,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/pick_diverse_bottles/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "pick_dual_bottles",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 43,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/pick_dual_bottles/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 49,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/pick_dual_bottles/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "place_a2b_left",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 9,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/place_a2b_left/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 11,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/place_a2b_left/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "place_a2b_right",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 4,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/place_a2b_right/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 3,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/place_a2b_right/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "place_bread_basket",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 21,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/place_bread_basket/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 19,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/place_bread_basket/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "place_bread_skillet",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 15,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/place_bread_skillet/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 8,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/place_bread_skillet/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "place_can_basket",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 12,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/place_can_basket/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 10,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/place_can_basket/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "place_cans_plasticbox",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 12,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/place_cans_plasticbox/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 5,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/place_cans_plasticbox/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "place_container_plate",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 39,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/place_container_plate/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 36,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/place_container_plate/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "place_dual_shoes",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 12,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/place_dual_shoes/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 10,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/place_dual_shoes/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "place_empty_cup",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 8,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/place_empty_cup/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 3,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/place_empty_cup/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "place_fan",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 1,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/place_fan/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 0,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/place_fan/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "place_burger_fries",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 9,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/place_burger_fries/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 4,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/place_burger_fries/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "place_mouse_pad",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 0,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/place_mouse_pad/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 100,
+        "success": 1,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/place_mouse_pad/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "place_object_basket",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 12,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/place_object_basket/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 44,
+        "success": 6,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/place_object_basket/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "place_object_scale",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 14,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/place_object_scale/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 59,
+        "success": 6,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/place_object_scale/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "place_object_stand",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 49,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/place_object_stand/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 49,
+        "success": 15,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/place_object_stand/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "place_phone_stand",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 3,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/place_phone_stand/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 34,
+        "success": 0,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/place_phone_stand/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "move_pillbottle_pad",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 5,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/move_pillbottle_pad/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 28,
+        "success": 1,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/move_pillbottle_pad/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "place_shoe",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 15,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/place_shoe/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 17,
+        "success": 0,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/place_shoe/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "press_stapler",
+      "group": "static_contact",
+      "imagewam": {
+        "N": 100,
+        "success": 26,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/press_stapler/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 17,
+        "success": 2,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/press_stapler/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "put_bottles_dustbin",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 52,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/put_bottles_dustbin/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 0,
+        "success": 0,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/put_bottles_dustbin/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "put_object_cabinet",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 1,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/put_object_cabinet/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 0,
+        "success": 0,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/put_object_cabinet/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "rotate_qrcode",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 1,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/rotate_qrcode/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 0,
+        "success": 0,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/rotate_qrcode/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "scan_object",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 24,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/scan_object/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 0,
+        "success": 0,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/scan_object/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "shake_bottle",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 85,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/shake_bottle/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 0,
+        "success": 0,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/shake_bottle/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "shake_bottle_horizontally",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 86,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/shake_bottle_horizontally/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 0,
+        "success": 0,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/shake_bottle_horizontally/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "stack_blocks_three",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 3,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/stack_blocks_three/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 0,
+        "success": 0,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/stack_blocks_three/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "stack_blocks_two",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 12,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/stack_blocks_two/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 0,
+        "success": 0,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/stack_blocks_two/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "stack_bowls_three",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 24,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/stack_bowls_three/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 0,
+        "success": 0,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/stack_bowls_three/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "stack_bowls_two",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 29,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/stack_bowls_two/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 0,
+        "success": 0,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/stack_bowls_two/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "stamp_seal",
+      "group": "movable_target",
+      "imagewam": {
+        "N": 100,
+        "success": 4,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/stamp_seal/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 0,
+        "success": 0,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/stamp_seal/episode_end_states.jsonl"
+      }
+    },
+    {
+      "task": "turn_switch",
+      "group": "fixed_base_articulated",
+      "imagewam": {
+        "N": 100,
+        "success": 9,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-imagewam-full50-eval-20260910/clean30k-eval-EKjLttKm/evaluation/code/evaluate_results/robotwin/robotwin-v3-clean-imagewam-30k-8gpu-seed42-20260908-r1_checkpoints/random/turn_switch/episode_end_states.jsonl"
+      },
+      "effectwam": {
+        "N": 0,
+        "success": 0,
+        "path": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/evaluate_results/robotwin/robotwin-partial-training-20260909_geoeffect-30k-8gpu-seed42-r1/random/turn_switch/episode_end_states.jsonl"
+      }
+    }
+  ],
+  "classification": "Target physics: static rigid contact / fixed-root articulation / movable target",
+  "classification_source": "/data/user/mask3dimagewam/runs/robotwin-geoeffect-full50-eval-20260911/eval-miMag5xH/evaluation/code/third_party/RoboTwin/envs",
+  "limitations": [
+    "Post-hoc decomposition; not preregistered.",
+    "Same task set, not strictly matched rollout seeds/instructions.",
+    "One training seed; unfinished tasks are not a random sample.",
+    "Linear scenarios are not winning probabilities or confidence intervals."
+  ]
+}

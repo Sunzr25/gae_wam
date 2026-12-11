@@ -1,0 +1,45 @@
+{
+  "date": "2026-09-17",
+  "protocol": "independent_6000_step_screen_then_fresh_30000_step_retraining",
+  "training_data": "unified-v3 full50 clean-only; no random training data",
+  "checkpoint_policy": "one final weights checkpoint per independent run; no intermediate weights; no optimizer state",
+  "cpu_tests": {"passed": 34, "seconds": 8.29, "file": "tests/test_robotwin_h_tuning_20260917.py"},
+  "bash_syntax_checks": 7,
+  "launcher_modes": "0755",
+  "new_output_parent_mode": "01777",
+  "nonroot_preflight_uid": 65534,
+  "nonroot_preflight_gid": 65534,
+  "nonroot_preflights": {
+    "e0_reference_6000": "/data/user/mask3dimagewam/runs/robotwin-h-tuning-clean-20260917/e0_reference-6000steps-preflight-FlleqzEW/prepared",
+    "e1_balanced_6000": "/data/user/mask3dimagewam/runs/robotwin-h-tuning-clean-20260917/e1_balanced-6000steps-preflight-iQlagfCJ/prepared",
+    "e2_weakgeo_6000": "/data/user/mask3dimagewam/runs/robotwin-h-tuning-clean-20260917/e2_weakgeo-6000steps-preflight-nwFijRcE/prepared",
+    "e3_weakagree_6000": "/data/user/mask3dimagewam/runs/robotwin-h-tuning-clean-20260917/e3_weakagree-6000steps-preflight-Fe7uqFZO/prepared",
+    "e4_lowlr_6000": "/data/user/mask3dimagewam/runs/robotwin-h-tuning-clean-20260917/e4_lowlr-6000steps-preflight-x4gqdgB6/prepared",
+    "i1_matched_6000": "/data/user/mask3dimagewam/runs/robotwin-h-tuning-clean-20260917/i1_matched-6000steps-preflight-R5EFab3i/prepared",
+    "e1_balanced_30000": "/data/user/mask3dimagewam/runs/robotwin-h-tuning-clean-20260917/e1_balanced-30000steps-preflight-DgfPa3op/prepared"
+  },
+  "eval_cpu_plans": ["queue_plan_shard0/plan.json", "queue_plan_shard1/plan.json"],
+  "eval_plan_scope": "Historical reference protocol, planning only: 100 task-condition jobs / 10000 episode placeholders; not new checkpoint evaluation",
+  "historical_worker_timing": {
+    "imagewam_clean": {"wall_hours": 33.05, "worker_hours": 222.74, "slot_occupancy": 0.842},
+    "imagewam_random": {"wall_hours": 68.08, "worker_hours": 500.85, "slot_occupancy": 0.920},
+    "effectwam_clean": {"wall_hours": 30.34, "worker_hours": 213.19, "slot_occupancy": 0.878},
+    "effectwam_random": {"wall_hours": 70.20, "worker_hours": 504.38, "slot_occupancy": 0.898}
+  },
+  "not_performed": [
+    "GPU or full-model smoke",
+    "H-GPU throughput benchmark",
+    "one-versus-two-workers/GPU concurrency benchmark",
+    "creation of new expert scene/instruction manifests",
+    "new policy rollout",
+    "training or inference",
+    "any checkpoint deletion",
+    "modification or cancellation of existing experiments"
+  ],
+  "evaluation_blockers_before_run": [
+    "Selected new final checkpoint must exist",
+    "Shared full50 clean/random expert-approved manifests must exist",
+    "Allocated node must pass the existing SAPIEN/Vulkan runtime checks",
+    "Two workers per GPU need a measured pilot before full use"
+  ]
+}

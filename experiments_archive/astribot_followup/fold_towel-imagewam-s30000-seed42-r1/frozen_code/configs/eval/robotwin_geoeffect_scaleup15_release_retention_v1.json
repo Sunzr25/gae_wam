@@ -1,0 +1,50 @@
+{
+  "format": "robotwin_geoeffect_scaleup15_release_retention_v1",
+  "status": "preregistered_before_release_control_evaluation",
+  "created_utc": "2026-08-19T04:58:00Z",
+  "purpose": "Measure whether clean-only 15-task adaptation improves over or forgets the untouched released ImageWAM policy on the exact frozen clean and randomized rollout seeds.",
+  "parent_training_protocol": {
+    "path": "artifacts/robotwin_geoeffect/scaleup15_fallback_resolution_v2/resolved_training_protocol.json",
+    "sha256": "060c771d3e69529d717d83bfa7a2ef8f3dbad750aa8b27dc6d286f435c4c5e07"
+  },
+  "control": {
+    "id": "imagewam_release_unadapted",
+    "checkpoint": "/data/user/gae_wam/ImageWAM/checkpoints/imagewam_release/robotwin/flux2_klein_4b/model.pt",
+    "checkpoint_sha256": "f405b144f14bfb7a82ad6e4fea70d266b5526c9bb4e1e985a6e03f0c18da50f1",
+    "training_on_scaleup15": false
+  },
+  "candidate": {
+    "id": "imagewam_clean_adapted",
+    "checkpoint_from_parent_arm": "imagewam",
+    "training_on_scaleup15": true
+  },
+  "evaluation": {
+    "task_count": 15,
+    "episodes_per_task_per_phase": 20,
+    "phases": {
+      "clean": "demo_clean",
+      "random": "demo_randomized"
+    },
+    "exact_parent_seed_manifests": true,
+    "same_instruction_and_model_seed": 42,
+    "mask_provider": "none",
+    "online_depth_or_geometry": false,
+    "statistics": [
+      "task_macro_success_rate",
+      "paired_wins_losses_ties",
+      "task_cluster_bootstrap_confidence_interval",
+      "exact_mcnemar"
+    ]
+  },
+  "comparison": {
+    "primary": "imagewam_clean_adapted_minus_imagewam_release_unadapted",
+    "interpretation": "A negative delta identifies adaptation-induced forgetting; this control is diagnostic and does not replace the preregistered three-arm primary comparison."
+  },
+  "guardrails": {
+    "no_additional_training": true,
+    "parent_threeway_evaluation_must_complete_first": true,
+    "no_task_or_seed_substitution": true,
+    "no_checkpoint_selection_from_rollout": true,
+    "failure_blocks_release_retention_report": true
+  }
+}

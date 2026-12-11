@@ -1,0 +1,98 @@
+{
+  "source_npz": "/data/user/mask3dimagewam/maskimagewam/artifacts/astribot_open_loop/20260918_r2/full/penholder_imagewam/root001_episode000006.npz",
+  "frame": 374,
+  "prompt": "clean the pens on the table",
+  "prediction_seed": 20266993,
+  "image_shapes": {
+    "cam_high": [
+      720,
+      1280,
+      3
+    ],
+    "cam_left_wrist": [
+      360,
+      640,
+      3
+    ],
+    "cam_right_wrist": [
+      360,
+      640,
+      3
+    ]
+  },
+  "local_end_to_end_seconds": 0.2775423554703593,
+  "output_shape": [
+    16,
+    34
+  ],
+  "finite": true,
+  "gripper_range": [
+    0.0,
+    0.5859375
+  ],
+  "torso_plane_residual_max_m": 0.0,
+  "max_abs_diff_from_saved_prediction_after_same_postprocessing": 5.19114442543156e-08,
+  "rtg": {
+    "samples": 21,
+    "control_hz": 100.0,
+    "speed_rate": 0.25,
+    "failures": [],
+    "finite": true,
+    "stub_commands": 21,
+    "raw_interpolation_failures": [
+      {
+        "dt": 0.0,
+        "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+      },
+      {
+        "dt": 0.01,
+        "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+      },
+      {
+        "dt": 0.02,
+        "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+      },
+      {
+        "dt": 0.03,
+        "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+      },
+      {
+        "dt": 0.04,
+        "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+      },
+      {
+        "dt": 0.05,
+        "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+      },
+      {
+        "dt": 0.06,
+        "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+      },
+      {
+        "dt": 0.07,
+        "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+      },
+      {
+        "dt": 0.08,
+        "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+      },
+      {
+        "dt": 0.09,
+        "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+      },
+      {
+        "dt": 0.1,
+        "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+      }
+    ],
+    "raw_gripper_range": [
+      -0.005272858286854383,
+      0.19956496035477167
+    ],
+    "unchanged_other_31_dimensions": true,
+    "gripper_min": 0.0,
+    "gripper_max": 0.19956496035477167,
+    "torso_plane_residual_max_m": 0.0,
+    "scope": "Compiled RTG and pickle only; not physical execution, full IK or WBC."
+  }
+}

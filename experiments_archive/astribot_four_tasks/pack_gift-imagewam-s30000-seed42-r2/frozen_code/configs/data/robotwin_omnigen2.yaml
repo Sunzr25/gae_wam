@@ -1,0 +1,167 @@
+train:
+  _target_: gae_wam.datasets.lerobot.robot_video_dataset.RobotVideoDataset
+  dataset_dirs: ???
+  shape_meta:
+    images:
+      - key: cam_high
+        raw_shape: [3, 480, 640]
+        shape: [3, 240, 320]
+      - key: cam_left_wrist
+        raw_shape: [3, 480, 640]
+        shape: [3, 240, 320]
+      - key: cam_right_wrist
+        raw_shape: [3, 480, 640]
+        shape: [3, 240, 320]
+    action:
+      - key: default
+        raw_shape: 14 
+        shape: 14 
+    state:
+      - key: default
+        raw_shape: 14 
+        shape: 14 
+  num_frames: 17
+  global_sample_stride: 1
+  action_video_freq_ratio: 1 
+  video_size: [288, 256] 
+  camera_key: null
+  val_set_proportion: 0.01
+  is_training_set: true
+  lerobot_backend: v3
+  lerobot_v3_init_num_workers: 1
+  lerobot_v3_index_cache: null
+  lerobot_v3_video_backend: pyav
+  lerobot_tolerance_s: 0.04
+  pretrained_norm_stats: ./data/robotwin2.0/dataset_stats.json
+  skip_padding_as_possible: false
+  concat_multi_camera: "robotwin"
+  robotwin_camera_layout: "compact_288x256"
+  video_augmentation:
+    _target_: gae_wam.datasets.lerobot.transforms.image.VideoAugmentation
+    p: 0.5
+    augment_types: [corrupt_only, color_only, both]
+    color_jitter:
+      brightness: 0.2
+      contrast: 0.2
+      saturation: 0.2
+      hue: 0.03
+    gamma:
+      range: [0.9, 1.1]
+    gaussian_noise:
+      std: 0.01
+    random_resized_crop:
+      scale: [0.95, 1.0]
+      ratio: preserve
+    rotate:
+      degrees: 5.0
+      fill: mean
+  require_text_cache: false
+  endpoint_frames_only: true
+  nonidle_filter_path: null
+  qwen_text_cache_dir: ???
+  qwen_context_len: 512
+  processor:
+    _target_: gae_wam.datasets.lerobot.processors.imagewam_processor.ImageWAMProcessor
+    shape_meta: ${data.train.shape_meta}
+    num_obs_steps: ${data.train.num_frames}
+    image_obs_steps: 2
+    num_output_cameras: 3
+    action_output_dim: 14
+    proprio_output_dim: 14
+
+
+    action_state_transforms: null
+
+
+    use_stepwise_action_norm: False
+    norm_default_mode: "z-score"
+    norm_exception_mode: null
+
+    action_state_merger:
+      _target_: gae_wam.datasets.lerobot.transforms.action_state_merger.ConcatLeftAlign
+
+    train_transforms:
+      - _target_: gae_wam.datasets.lerobot.transforms.image.ToTensor
+      - _target_: torchvision.transforms.Resize
+        size: [240, 320]
+    val_transforms:
+      - _target_: gae_wam.datasets.lerobot.transforms.image.ToTensor
+      - _target_: torchvision.transforms.Resize
+        size: [240, 320]
+  text_embedding_cache_dir: null
+  context_len: 128
+
+val:
+  _target_: gae_wam.datasets.lerobot.robot_video_dataset.RobotVideoDataset
+  dataset_dirs: ???
+  shape_meta:
+    images:
+      - key: cam_high
+        raw_shape: [3, 480, 640]
+        shape: [3, 240, 320]
+      - key: cam_left_wrist
+        raw_shape: [3, 480, 640]
+        shape: [3, 240, 320]
+      - key: cam_right_wrist
+        raw_shape: [3, 480, 640]
+        shape: [3, 240, 320]
+    action:
+      - key: default
+        raw_shape: 14 
+        shape: 14 
+    state:
+      - key: default
+        raw_shape: 14 
+        shape: 14 
+  num_frames: 17
+  global_sample_stride: 1
+  action_video_freq_ratio: 1 
+  video_size: [288, 256] 
+  camera_key: null
+  val_set_proportion: 0.01
+  is_training_set: false
+  lerobot_backend: ${data.train.lerobot_backend}
+  lerobot_v3_init_num_workers: ${data.train.lerobot_v3_init_num_workers}
+  lerobot_v3_index_cache: null
+  lerobot_v3_video_backend: ${data.train.lerobot_v3_video_backend}
+  lerobot_tolerance_s: ${data.train.lerobot_tolerance_s}
+  pretrained_norm_stats: null
+  skip_padding_as_possible: false
+  concat_multi_camera: "robotwin"
+  robotwin_camera_layout: "compact_288x256"
+  video_augmentation: null
+  require_text_cache: false
+  endpoint_frames_only: true
+  nonidle_filter_path: null
+  qwen_text_cache_dir: ???
+  qwen_context_len: ${data.train.qwen_context_len}
+  processor:
+    _target_: gae_wam.datasets.lerobot.processors.imagewam_processor.ImageWAMProcessor
+    shape_meta: ${data.train.shape_meta}
+    num_obs_steps: ${data.train.num_frames}
+    image_obs_steps: 2
+    num_output_cameras: 3
+    action_output_dim: 14
+    proprio_output_dim: 14
+
+
+    action_state_transforms: null
+
+
+    use_stepwise_action_norm: False
+    norm_default_mode: "z-score"
+    norm_exception_mode: null
+
+    action_state_merger:
+      _target_: gae_wam.datasets.lerobot.transforms.action_state_merger.ConcatLeftAlign
+
+    train_transforms:
+      - _target_: gae_wam.datasets.lerobot.transforms.image.ToTensor
+      - _target_: torchvision.transforms.Resize
+        size: [240, 320]
+    val_transforms:
+      - _target_: gae_wam.datasets.lerobot.transforms.image.ToTensor
+      - _target_: torchvision.transforms.Resize
+        size: [240, 320]
+  text_embedding_cache_dir: null
+  context_len: 128

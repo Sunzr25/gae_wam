@@ -1,0 +1,115 @@
+{
+  "created_utc": "2026-09-15T18:13:11.157639+00:00",
+  "output": "/data/user/mask3dimagewam/maskimagewam/artifacts/mechanism_analysis/20260915_paper_r2",
+  "bootstrap_samples": 20000,
+  "bootstrap_seed": 20260907,
+  "selection_seed": 20260913,
+  "official_axis_denominators_verified": true,
+  "all_marginals_verified": true,
+  "duplicate_missing_keys": 0,
+  "full_method_records_equal_across_controls": true,
+  "original_clusters_combined_seeds": 40,
+  "source_provenance": "Log-matched exploratory analysis, conditional on a shared historical protocol. Historical simulator binaries, complete evaluator snapshots and unlogged retries are not fully verified. Fixed checkpoints; no independent training-seed variance estimate.",
+  "exported_figures": [
+    {
+      "path": "figures/mechanism_viewpoint_main.pdf",
+      "bytes": 22229
+    },
+    {
+      "path": "figures/mechanism_viewpoint_main.svg",
+      "bytes": 22086
+    },
+    {
+      "path": "figures/mechanism_viewpoint_main.png",
+      "bytes": 273293,
+      "pixels": [
+        4296,
+        1920
+      ]
+    },
+    {
+      "path": "figures/supp_all_seven_axes.pdf",
+      "bytes": 21300
+    },
+    {
+      "path": "figures/supp_all_seven_axes.svg",
+      "bytes": 32080
+    },
+    {
+      "path": "figures/supp_all_seven_axes.png",
+      "bytes": 249297,
+      "pixels": [
+        4296,
+        2100
+      ]
+    },
+    {
+      "path": "figures/supp_per_task_heterogeneity.pdf",
+      "bytes": 55259
+    },
+    {
+      "path": "figures/supp_per_task_heterogeneity.svg",
+      "bytes": 152840
+    },
+    {
+      "path": "figures/supp_per_task_heterogeneity.png",
+      "bytes": 1454419,
+      "pixels": [
+        4296,
+        4560
+      ]
+    },
+    {
+      "path": "figures/supp_evaluation_seed_sensitivity.pdf",
+      "bytes": 18366
+    },
+    {
+      "path": "figures/supp_evaluation_seed_sensitivity.svg",
+      "bytes": 22160
+    },
+    {
+      "path": "figures/supp_evaluation_seed_sensitivity.png",
+      "bytes": 152574,
+      "pixels": [
+        4296,
+        1860
+      ]
+    },
+    {
+      "path": "figures/supp_teacher_availability_context.pdf",
+      "bytes": 21837
+    },
+    {
+      "path": "figures/supp_teacher_availability_context.svg",
+      "bytes": 31305
+    },
+    {
+      "path": "figures/supp_teacher_availability_context.png",
+      "bytes": 286384,
+      "pixels": [
+        4296,
+        1860
+      ]
+    }
+  ],
+  "view_probe": {
+    "locked_states": 80,
+    "original_tasks": 40,
+    "directly_archived_snapshots": 0,
+    "executed_queries": 0,
+    "planned_queries": 960,
+    "gpu_allocation_confirmed": false
+  },
+  "publication_sampling_budget": true,
+  "visual_review": "PASS: all five final r2 PNG figures opened and visually reviewed; labels, zero reference, negative values, confidence intervals, and common heatmap scale retained. Task-cell fonts increased from 6.1 to 7.2 pt after first review.",
+  "cpu_tests": {"passed": 18, "failed": 0, "junit_xml": "cpu_tests.xml"},
+  "legacy_numerical_regression": {"rows": 63, "maximum_absolute_difference": 0.0},
+  "pdf_validation": {"files": 5, "embedded_true_type_fonts": true, "text_within_page_bounds": true, "main_width_inches": 7.16},
+  "offline_html_links": "PASS",
+  "permission_check": "UID/GID65534 read every one of 40 delivered files before this review-note addition; output files 0644, directories 0755",
+  "new_training": 0,
+  "new_policy_inference": 0,
+  "new_rendering": 0,
+  "new_rollouts": 0,
+  "existing_experiment_modifications": 0
+}

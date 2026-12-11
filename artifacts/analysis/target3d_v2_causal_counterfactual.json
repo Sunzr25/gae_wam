@@ -1,0 +1,47 @@
+{
+  "checkpoint": "/data/user/gae_wam/ImageWAM/runs/target3d/libero/target3d-v2-libero-seed42/checkpoints/weights/step_008000.pt",
+  "protocol": {
+    "real_libero_samples": true,
+    "same_checkpoint_and_observation_within_each_comparison": true,
+    "same_noise_seed": 42,
+    "num_inference_steps": 10,
+    "inference_uses_masks": false,
+    "inference_uses_depth": false,
+    "note": "Offline action MSE is diagnostic only and is not a rollout-success measurement."
+  },
+  "target_on_vs_off": {
+    "sample_indices": [0, 40000, 80000, 120000, 160000, 200000, 240000, 277000],
+    "relative_l2_action_delta": [
+      0.0245948638767004,
+      0.03507104143500328,
+      0.018821371719241142,
+      0.0180185716599226,
+      0.029859451577067375,
+      0.020399345085024834,
+      0.02034512721002102,
+      0.01588273234665394
+    ],
+    "mean_relative_l2_action_delta": 0.022874063113704324,
+    "range_relative_l2_action_delta": [0.01588273234665394, 0.03507104143500328],
+    "offline_mse_target_on_better_count": 4,
+    "num_samples": 8,
+    "fallback_observation": "The only sample with 100% triangulation fallback had the largest action delta and the largest offline-MSE degradation when Target3D was enabled."
+  },
+  "correct_vs_shuffled_target": {
+    "sample_pairs": [[0, 40000], [80000, 120000], [160000, 200000], [240000, 277000]],
+    "relative_l2_action_delta": [
+      0.007099767215549946,
+      0.00796809233725071,
+      0.007936953566968441,
+      0.007539872080087662
+    ],
+    "mean_relative_l2_action_delta": 0.0076361712999641895,
+    "offline_mse_correct_target_better_count": 2,
+    "num_pairs": 4
+  },
+  "comparison_to_proof": {
+    "proof_target_on_vs_off_range": [0.0020878834184259176, 0.004190345760434866],
+    "v2_mean_is_about_times_proof_mean": 7.3
+  },
+  "conclusion": "V2 makes Target3D materially affect actions, unlike Proof, but correct-vs-shuffled sensitivity is much smaller than on-vs-off sensitivity. The route is active while target-specific content use remains weak."
+}

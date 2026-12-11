@@ -1,0 +1,28 @@
+{
+    "run_id": "diagnostic-single-task-20260807_041853",
+    "ckpt": "/data/user/gae_wam/ImageWAM/runs/target3d/libero/target3d-v5-matched-base-libero-formal-s42-r1/checkpoints/weights/step_030000.pt",
+    "config": "libero_flux2_klein_4b_target3d_v5_matched_base_imagewam",
+    "suite_stats": {
+        "libero_spatial": {
+            "total_tasks": 1,
+            "total_trials": 1,
+            "total_successes": 1,
+            "total_time": 97.6626148223877,
+            "max_time": 97.6626148223877
+        }
+    },
+    "task_results": {
+        "libero_spatial_0": {
+            "success_rate": 100.0,
+            "duration": 97.6626148223877,
+            "total_episodes": 1,
+            "successes": 1,
+            "task_description": "pick up the black bowl between the plate and the ramekin and place it on the plate"
+        }
+    },
+    "overall": {
+        "average_success_rate": 100.0,
+        "total_time": 97.6626148223877,
+        "average_task_time": 97.6626148223877
+    }
+}

@@ -1,0 +1,63 @@
+{
+  "mother_run": "/data/user/gae_wam/ImageWAM/runs/libero-geoeffect-paper-matched-e10-lw0p02-seed42-r1",
+  "mother_checkpoint": "/data/user/gae_wam/ImageWAM/runs/libero-geoeffect-paper-matched-e10-lw0p02-seed42-r1/checkpoints/weights/step_034720.pt",
+  "child_run": "/data/user/gae_wam/ImageWAM/runs/libero-geoeffect-gt-displacement-e10-lw0p02-seed42-r2",
+  "child_config": "/data/user/mask3dimagewam/maskimagewam/artifacts/launch_bundles/libero_gt_displacement_20260911_r2/code/configs/standalone/libero_geoeffect_gt_displacement_e10_seed42.yaml",
+  "source_bundle": "/data/user/mask3dimagewam/maskimagewam/artifacts/launch_bundles/libero_gt_displacement_20260911_r2",
+  "training_seed": 42,
+  "steps": 34720,
+  "epochs": 10,
+  "global_batch": 80,
+  "base_initialization": true,
+  "resume": null,
+  "teacher": "same V1 reconstruction support/confidence; only world XYZ values replaced",
+  "label_source": "sample-validated simulation reproduction, not recovered preprocessor-recorded object poses",
+  "inference": "unchanged action-only; no GT input",
+  "full_dataset_replay_validation": false,
+  "initialization": "same constructor code and configuration; new reader executes only after construction, no RNG",
+  "historical_provenance_limit": "Exact original untracked Aug24 source cannot be reconstructed; same current compatible implementation as audited Grounding-only",
+  "checkpoint_selection": "fixed step_034720; never selected by eval",
+  "checkpoint_retention": "save every 1000 as parent; in this NEW run only retain multiples of 5000 plus latest weights; keep latest optimizer state",
+  "config_diff": [
+    {
+      "key": "model.geometric_effect.gt_world_displacement_sidecar",
+      "parent": null,
+      "child": "/data/user/mask3dimagewam/maskimagewam/artifacts/libero_gt_displacement_full_20260911_r3"
+    },
+    {
+      "key": "output_dir",
+      "parent": "/data/user/gae_wam/ImageWAM/runs/libero-geoeffect-paper-matched-e10-lw0p02-seed42-r1",
+      "child": "/data/user/gae_wam/ImageWAM/runs/libero-geoeffect-gt-displacement-e10-lw0p02-seed42-r2"
+    },
+    {
+      "key": "wandb.name",
+      "parent": "libero_flux2_klein_4b_geoeffect_paper_matched_imagewam",
+      "child": "libero_geoeffect_gt_displacement_e10_seed42_r2"
+    }
+  ],
+  "training_started": false,
+  "failed_run_preserved": "/data/user/gae_wam/ImageWAM/runs/libero-geoeffect-gt-displacement-e10-lw0p02-seed42-r1",
+  "restart_reason": "first validation at step100 dropped the actual GT sample index",
+  "r1_r2_config_diff": [
+    {
+      "key": "output_dir",
+      "parent": "/data/user/gae_wam/ImageWAM/runs/libero-geoeffect-gt-displacement-e10-lw0p02-seed42-r1",
+      "child": "/data/user/gae_wam/ImageWAM/runs/libero-geoeffect-gt-displacement-e10-lw0p02-seed42-r2"
+    },
+    {
+      "key": "wandb.name",
+      "parent": "libero_geoeffect_gt_displacement_e10_seed42_r1",
+      "child": "libero_geoeffect_gt_displacement_e10_seed42_r2"
+    }
+  ],
+  "code_changes_from_r1": [
+    "src/gae_wam/trainer.py",
+    "configs/standalone/libero_geoeffect_gt_displacement_e10_seed42.yaml"
+  ],
+  "regression": {
+    "tests": 44,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  }
+}

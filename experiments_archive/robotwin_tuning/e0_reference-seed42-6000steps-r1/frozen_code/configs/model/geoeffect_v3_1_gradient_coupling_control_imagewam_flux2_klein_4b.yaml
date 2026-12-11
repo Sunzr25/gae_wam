@@ -1,0 +1,8 @@
+defaults:
+  - geoeffect_v3_1_gradient_coupling_imagewam_flux2_klein_4b
+  - _self_
+
+
+geometric_effect:
+  training:
+    control_after_shared_prefix: true

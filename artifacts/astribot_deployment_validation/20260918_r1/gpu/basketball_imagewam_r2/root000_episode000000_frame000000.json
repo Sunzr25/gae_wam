@@ -1,0 +1,63 @@
+{
+  "source_npz": "/data/user/mask3dimagewam/maskimagewam/artifacts/astribot_open_loop/20260918_r2/full/basketball_imagewam/root000_episode000000.npz",
+  "frame": 0,
+  "prompt": "put the toy basketball in toy basket frame",
+  "prediction_seed": 20260918,
+  "image_shapes": {
+    "cam_high": [
+      720,
+      1280,
+      3
+    ],
+    "cam_left_wrist": [
+      360,
+      640,
+      3
+    ],
+    "cam_right_wrist": [
+      360,
+      640,
+      3
+    ]
+  },
+  "local_end_to_end_seconds": 0.2889430867508054,
+  "output_shape": [
+    16,
+    34
+  ],
+  "finite": true,
+  "gripper_range": [
+    0.0,
+    0.00390625
+  ],
+  "torso_plane_residual_max_m": 0.0,
+  "max_abs_diff_from_saved_prediction_after_same_postprocessing": 5.538543113026151e-08,
+  "rtg": {
+    "samples": 21,
+    "control_hz": 100.0,
+    "speed_rate": 0.25,
+    "failures": [
+      {
+        "dt": 0.17,
+        "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+      },
+      {
+        "dt": 0.18,
+        "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+      },
+      {
+        "dt": 0.19,
+        "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+      },
+      {
+        "dt": 0.2,
+        "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+      }
+    ],
+    "finite": true,
+    "gripper_min": -7.35859978480103e-223,
+    "gripper_max": 5.460869148995611e-221,
+    "torso_plane_residual_max_m": 3.877282728144719e-16,
+    "scope": "Compiled RTG and pickle only; not physical execution, full IK or WBC."
+  }
+}

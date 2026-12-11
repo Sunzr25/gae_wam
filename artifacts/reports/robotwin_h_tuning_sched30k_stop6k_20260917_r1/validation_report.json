@@ -1,0 +1,44 @@
+{
+  "protocol": "clean_only_sched30000_stop6000_fresh_init_final_weights_only",
+  "cpu_tests": {"file": "tests/test_robotwin_h_tuning_20260917.py", "passed": 51, "seconds": 14.46},
+  "actual_training_steps": 6000,
+  "scheduler_horizon": 30000,
+  "warmup_steps": 1500,
+  "regression_checks": [
+    "All six screening configs match their full30k config except stop_after_steps and wandb name",
+    "Every parameter-group LR matches the full30k scheduler at every one of the first6000 steps using actual frozen scheduler code",
+    "Actual frozen early-stop branch saves and returns at6000",
+    "Actual stop step, rather than scheduler horizon, selects the evaluation checkpoint",
+    "Completion validation rejects intermediate weights and optimizer state",
+    "Legacy independent6k and full30k tests remain passing"
+  ],
+  "bash_syntax_passed": 7,
+  "new_bash_mode": "0755",
+  "preflight_uid": 65534,
+  "preflight_gid": 65534,
+  "preflight_run_root": "/data/user/mask3dimagewam/runs/robotwin-h-tuning-clean-20260917",
+  "preflight_runs": [
+    "e0_reference-sched30000-stop6000-preflight-a8rTEnB2",
+    "e1_balanced-sched30000-stop6000-preflight-mLoba25G",
+    "e2_weakgeo-sched30000-stop6000-preflight-1ooe15VK",
+    "e3_weakagree-sched30000-stop6000-preflight-xHQiBLr8",
+    "e4_lowlr-sched30000-stop6000-preflight-i0R502Or",
+    "i1_matched-sched30000-stop6000-preflight-M3Mk02w5",
+    "e1_balanced-sched30000-stop30000-preflight-GwmPkjSR"
+  ],
+  "old_e0_cancelled_with_user_approval": true,
+  "old_e0_task_id": "20260917T061649550835Z__robotwin-e0-reference-clean6k-seed42-20260917__40c0",
+  "old_e0_finished_at": "2026-09-17T06:52:06Z",
+  "queue_worker_state_after_cancel": "idle",
+  "scheduler_allocation": "retained",
+  "new_training_started": false,
+  "evaluation_started": false,
+  "gpu_smoke_performed": false,
+  "historical_outputs_modified_or_deleted": false,
+  "limitations": [
+    "CPU scheduler and early-stop regression is not a full4B GPU training run",
+    "GPU training nondeterminism can prevent bit-identical independent runs even under the same settings",
+    "A6000-step checkpoint under a30000-step schedule is an early, not fully annealed, checkpoint",
+    "Training scripts do not automatically submit evaluation or full30k retraining"
+  ]
+}

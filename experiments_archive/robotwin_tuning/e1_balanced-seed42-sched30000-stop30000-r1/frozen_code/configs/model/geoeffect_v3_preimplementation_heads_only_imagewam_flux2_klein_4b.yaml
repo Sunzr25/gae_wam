@@ -1,0 +1,8 @@
+defaults:
+  - geoeffect_v3_preimplementation_imagewam_flux2_klein_4b
+  - _self_
+
+
+geometric_effect:
+  gradient_routing:
+    mode: effect_heads_only

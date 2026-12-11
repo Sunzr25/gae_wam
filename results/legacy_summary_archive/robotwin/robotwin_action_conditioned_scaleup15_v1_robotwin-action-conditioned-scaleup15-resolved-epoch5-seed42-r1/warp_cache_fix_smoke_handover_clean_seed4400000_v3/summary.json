@@ -1,0 +1,31 @@
+{
+  "contract": {
+    "checkpoint": "/data/user/gae_wam/ImageWAM/runs/robotwin_action_conditioned_scaleup15_v1/robotwin-action-conditioned-scaleup15-resolved-epoch5-seed42-r1/action_conditioned_imagewam/checkpoints/weights/step_002345.pt",
+    "seed": 42,
+    "eval_num_episodes": 1,
+    "instruction_type": "unseen",
+    "action_horizon": 16,
+    "replan_steps": 16,
+    "num_inference_steps": 10,
+    "robotwin_camera_layout": "compact_288x256",
+    "eval_seed_manifest": "/data/user/mask3dimagewam/maskimagewam/artifacts/smoke/action_conditioned_warp_cache_fix/handover_block_clean_seed4400000_v1.json",
+    "eval_seed_manifest_sha256": "5199acf3653cd3e5e3165089f85d35ca095e6a941b97cba0aa42db7c036a421c",
+    "task_configs": {
+      "clean": "demo_clean"
+    }
+  },
+  "phases": [
+    "clean"
+  ],
+  "per_task": [
+    {
+      "task_name": "handover_block",
+      "clean_success_rate": 1.0,
+      "random_success_rate": null
+    }
+  ],
+  "overall": {
+    "clean_mean_success_rate": 1.0,
+    "random_mean_success_rate": null
+  }
+}

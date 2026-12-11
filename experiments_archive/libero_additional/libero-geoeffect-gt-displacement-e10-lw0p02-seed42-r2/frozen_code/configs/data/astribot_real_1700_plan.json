@@ -1,0 +1,20 @@
+{
+  "status": "source_success_filtered_where_available_pending_visual_review",
+  "seed": 42,
+  "train_episode_budget": 1700,
+  "first_basketball_train_episodes": 200,
+  "profiles": {
+    "pnp": {"source_root": "/data/datasets/s1_data/pnp_bak2/pnp_all/pnp_all", "train": 300, "validation": 50, "object_families": 8},
+    "basketball": {"source_root": "/data/mycroft/stable_vla_data/big_basketball", "train": 350, "validation": 50},
+    "test_tubes": {"source_root": "/data/mycroft/rldata/no08_transferring_test_tubes", "train": 300, "validation": 59, "require_success_label": true},
+    "unpack_parcel": {"source_root": "/data/user/open_packaging_box", "train": 300, "validation": 40, "require_success_label": true,
+      "validation_batches": ["20260421_Cognition_Open_packaging_box_S1_30_1", "20260423_Cognition_Open_packaging_box_S1_30_tape_1", "20260424_Cognition_Open_packaging_box_S1_42_tape_1"]},
+    "pen_cap": {"source_root": "/data/user/cover_the_pen_cap", "train": 150, "validation": 20, "require_success_label": true, "exclude_root_substrings": ["not_aligne", "202608"]},
+    "fold_towel": {"source_root": "/data/user/lumo1-sft/fold_towel", "train": 100, "validation": 20},
+    "penholder": {"source_root": "/data/user/lumo1-sft/penholder", "train": 100, "validation": 20},
+    "pack_gift": {"source_root": "/data/user/lumo1-sft/pack_gift", "train": 100, "validation": 20}
+  },
+  "task_sampling_weights_all": {"pnp": 0.15, "basketball": 0.20, "test_tubes": 0.18, "unpack_parcel": 0.17, "pen_cap": 0.12, "fold_towel": 0.06, "penholder": 0.06, "pack_gift": 0.06},
+  "mask_scope": "selected_train_and_validation_only",
+  "notes": ["Sampling weights are a training contract, not yet wired into an Astribot trainer.", "Test tubes provisionally stand for the user's needle/tube task; syringe data has not been confirmed.", "Source success labels are not independent visual verification. Unlabelled tasks remain candidates, not certified successful demonstrations.", "All splits hold entire collection roots out; this does not prove cross-root content deduplication or deployment compatibility.", "Mask generation is authorized for this bounded selection; policy training and robot execution are not launched."]
+}

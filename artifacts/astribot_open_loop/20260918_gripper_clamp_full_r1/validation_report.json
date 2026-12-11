@@ -1,0 +1,61 @@
+{
+  "created_utc": "2026-09-18T11:58:24.045422+00:00",
+  "source": "/data/user/mask3dimagewam/maskimagewam/artifacts/astribot_open_loop/20260918_r2/full",
+  "complete": true,
+  "scope": "full",
+  "total_queries": 121918,
+  "raw_metric_rows_reproduced": 360,
+  "scalar_contract_checks": 2396,
+  "all_chunks_checked_vectorized": true,
+  "non_gripper_actions_unchanged": true,
+  "input_state_and_gt_unchanged": true,
+  "paired_frame_seed_gt_checked": true,
+  "protocol": {
+    "position_cm": [
+      1.0,
+      2.0,
+      5.0
+    ],
+    "rotation_deg": [
+      5.0,
+      10.0,
+      15.0
+    ],
+    "gripper_units": 10.0,
+    "joint_position_cm": 2.0,
+    "joint_rotation_deg": 10.0,
+    "gripper_scale": [
+      0.0,
+      100.0
+    ],
+    "reported_steps": [
+      1,
+      4,
+      8,
+      16
+    ],
+    "moving_window": {
+      "position_cm": 1.0,
+      "rotation_deg": 5.0,
+      "gripper_units": 10.0
+    },
+    "motion_definition": "Any demonstrated arm/gripper changes by the threshold within the valid 16-command window relative to its first GT command.",
+    "joint_definition": "Both arms simultaneously within 2 cm and 10 degrees, both grippers within 10/100; not a collision or safety certificate.",
+    "time_alignment": "prediction slot k=0..15 targets command[t+k]; padded tail excluded",
+    "invalid_predictions": "Count as incorrect; never remove from accuracy denominators.",
+    "scope": "Open-loop imitation agreement on existing validation trajectories, not independent test-set accuracy, closed-loop success or safety approval."
+  },
+  "clamped_rejected_chunks": 0,
+  "original_files_modified": false,
+  "new_model_inference": false,
+  "gpu_used": false,
+  "robot_connected": false,
+  "training_started": false,
+  "limitations": [
+    "Same stored model predictions; deterministic CPU postprocessing, not new inference.",
+    "Existing validation trajectories, not closed-loop task success or robot safety certification.",
+    "Vectorized static contract on all chunks; scalar conversion on first/last/max-adjustment chunks per trajectory.",
+    "Synthetic timestamp for CPU contract checks; no live transport, latency or RTG/SDK execution test."
+  ],
+  "command": "/data/user/mask3dimagewam/.target3d_venv/bin/python -m scripts.analysis.recheck_astribot_gripper_clamp_20260918 --source artifacts/astribot_open_loop/20260918_r2/full --output artifacts/astribot_open_loop/20260918_gripper_clamp_full_r1"
+}

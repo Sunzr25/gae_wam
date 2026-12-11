@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "input_record_files": 200,
+  "rollout_records": 20000,
+  "all_tasks_complete": true,
+  "no_duplicate_or_missing_indices": true,
+  "source_task_code_identical": true,
+  "group_sums_match_overall": true,
+  "official_counts_match": true,
+  "original_failed_shard4_outcomes": 0,
+  "same_seed_instruction_sequences": 0,
+  "total_task_phase_pairs": 100,
+  "strict_rollout_pairing_claimed": false,
+  "gpu_jobs_started": 0,
+  "rollouts_started": 0,
+  "historical_outputs_modified": false
+}

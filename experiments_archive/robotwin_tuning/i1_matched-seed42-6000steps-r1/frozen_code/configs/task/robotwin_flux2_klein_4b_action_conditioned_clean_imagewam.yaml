@@ -1,0 +1,19 @@
+# @package _global_
+
+defaults:
+  - robotwin_flux2_klein_4b_base_clean_imagewam
+  - override /model: action_conditioned_imagewam_flux2_klein_4b
+  - _self_
+
+model:
+  proprio_dim: ${data.train.processor.proprio_output_dim}
+
+wandb:
+  enabled: false
+  project: action-conditioned-imagewam
+  name: robotwin_flux2_klein_4b_action_conditioned_clean
+
+tensorboard:
+
+
+  enabled: false

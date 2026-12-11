@@ -1,0 +1,250 @@
+{
+  "complete": true,
+  "profile": "fold_towel",
+  "method": "geoeffect",
+  "run": "/data/user/mask3dimagewam/runs/astribot-four-single-30k-20260910-r1/fold_towel-geoeffect-s30000-seed42-r2",
+  "checkpoint": "/data/user/mask3dimagewam/runs/astribot-four-single-30k-20260910-r1/fold_towel-geoeffect-s30000-seed42-r2/checkpoints/weights/step_030000.pt",
+  "frozen_module": "/data/user/mask3dimagewam/runs/astribot-four-single-30k-20260910-r1/fold_towel-geoeffect-s30000-seed42-r2/code/src/gae_wam/__init__.py",
+  "gpu": "NVIDIA A800-SXM4-80GB",
+  "cuda_visible_devices": "0",
+  "training_seed": 42,
+  "websockets_version": "16.1",
+  "websockets_source": "/data/user/mask3dimagewam/maskimagewam/artifacts/runtime/astribot-deployment-py311/websockets/__init__.py",
+  "load_seconds": 22.302037170156837,
+  "warmup_seconds": [
+    0.7745138825848699,
+    0.25752249732613564
+  ],
+  "cases": [
+    {
+      "source_npz": "/data/user/mask3dimagewam/maskimagewam/artifacts/astribot_open_loop/20260918_r2/full/fold_towel_geoeffect/root000_episode000003.npz",
+      "frame": 0,
+      "prompt": "fold towel",
+      "prediction_seed": 20260918,
+      "image_shapes": {
+        "cam_high": [
+          720,
+          1280,
+          3
+        ],
+        "cam_left_wrist": [
+          360,
+          640,
+          3
+        ],
+        "cam_right_wrist": [
+          360,
+          640,
+          3
+        ]
+      },
+      "local_end_to_end_seconds": 0.2795287724584341,
+      "output_shape": [
+        16,
+        34
+      ],
+      "finite": true,
+      "gripper_range": [
+        0.0,
+        0.5859375
+      ],
+      "torso_plane_residual_max_m": 0.0,
+      "max_abs_diff_from_saved_prediction_after_same_postprocessing": 5.95489186849818e-08,
+      "rtg": {
+        "samples": 21,
+        "control_hz": 100.0,
+        "speed_rate": 0.25,
+        "failures": [],
+        "finite": true,
+        "stub_commands": 21,
+        "raw_interpolation_failures": [
+          {
+            "dt": 0.0,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.13,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.14,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.15,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.16,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.17,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.18,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.19,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.2,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          }
+        ],
+        "raw_gripper_range": [
+          -0.0022439703873403105,
+          0.35554431349982
+        ],
+        "unchanged_other_31_dimensions": true,
+        "gripper_min": 0.0,
+        "gripper_max": 0.35554431349982,
+        "torso_plane_residual_max_m": 0.0,
+        "scope": "Compiled RTG and pickle only; not physical execution, full IK or WBC."
+      }
+    },
+    {
+      "source_npz": "/data/user/mask3dimagewam/maskimagewam/artifacts/astribot_open_loop/20260918_r2/full/fold_towel_geoeffect/root000_episode000003.npz",
+      "frame": 144,
+      "prompt": "fold towel",
+      "prediction_seed": 20261062,
+      "image_shapes": {
+        "cam_high": [
+          720,
+          1280,
+          3
+        ],
+        "cam_left_wrist": [
+          360,
+          640,
+          3
+        ],
+        "cam_right_wrist": [
+          360,
+          640,
+          3
+        ]
+      },
+      "local_end_to_end_seconds": 0.28058248572051525,
+      "output_shape": [
+        16,
+        34
+      ],
+      "finite": true,
+      "gripper_range": [
+        0.0,
+        1.3671875
+      ],
+      "torso_plane_residual_max_m": 2.117582368135751e-22,
+      "max_abs_diff_from_saved_prediction_after_same_postprocessing": 5.793789137342742e-08,
+      "rtg": {
+        "samples": 21,
+        "control_hz": 100.0,
+        "speed_rate": 0.25,
+        "failures": [],
+        "finite": true,
+        "stub_commands": 21,
+        "raw_interpolation_failures": [
+          {
+            "dt": 0.0,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          }
+        ],
+        "raw_gripper_range": [
+          -8.574652837928171e-05,
+          0.7420973058963369
+        ],
+        "unchanged_other_31_dimensions": true,
+        "gripper_min": 0.0,
+        "gripper_max": 0.7420973058963369,
+        "torso_plane_residual_max_m": 2.117582368135751e-22,
+        "scope": "Compiled RTG and pickle only; not physical execution, full IK or WBC."
+      }
+    },
+    {
+      "source_npz": "/data/user/mask3dimagewam/maskimagewam/artifacts/astribot_open_loop/20260918_r2/full/fold_towel_geoeffect/root000_episode000003.npz",
+      "frame": 273,
+      "prompt": "fold towel",
+      "prediction_seed": 20261191,
+      "image_shapes": {
+        "cam_high": [
+          720,
+          1280,
+          3
+        ],
+        "cam_left_wrist": [
+          360,
+          640,
+          3
+        ],
+        "cam_right_wrist": [
+          360,
+          640,
+          3
+        ]
+      },
+      "local_end_to_end_seconds": 0.27328474540263414,
+      "output_shape": [
+        16,
+        34
+      ],
+      "finite": true,
+      "gripper_range": [
+        0.0,
+        0.5859375
+      ],
+      "torso_plane_residual_max_m": 2.117582368135751e-22,
+      "max_abs_diff_from_saved_prediction_after_same_postprocessing": 5.949784465109076e-08,
+      "rtg": {
+        "samples": 21,
+        "control_hz": 100.0,
+        "speed_rate": 0.25,
+        "failures": [],
+        "finite": true,
+        "stub_commands": 21,
+        "raw_interpolation_failures": [
+          {
+            "dt": 0.17,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.18,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.19,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          },
+          {
+            "dt": 0.2,
+            "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+          }
+        ],
+        "raw_gripper_range": [
+          -2.6056241607785135e-56,
+          0.18001630601527915
+        ],
+        "unchanged_other_31_dimensions": true,
+        "gripper_min": 0.0,
+        "gripper_max": 0.18001630601527915,
+        "torso_plane_residual_max_m": 0.0,
+        "scope": "Compiled RTG and pickle only; not physical execution, full IK or WBC."
+      }
+    }
+  ],
+  "peak_gpu_allocated_gib": 9.783710479736328,
+  "static_model_and_wire_checks_passed": true,
+  "rtg_checks_passed": true,
+  "training_started": false,
+  "robot_connected": false,
+  "hardware_commands_sent": 0,
+  "limitations": [
+    "Native ROS1/Python3.8 hardware SDK not instantiated.",
+    "Localhost latency is not the real robot network latency.",
+    "Limited fixed recorded-observation smoke, not new task success evaluation.",
+    "No complete IK/collision or live WBC validation; not cleared for unattended robot execution."
+  ]
+}

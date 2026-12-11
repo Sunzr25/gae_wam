@@ -1,0 +1,12 @@
+# @package _global_
+
+defaults:
+  - libero_flux2_klein_4b_target3d_imagewam
+  - _self_
+
+model:
+  target_module:
+    predict_future_tokens: false
+
+wandb:
+  name: libero_flux2_klein_4b_current_only_3d

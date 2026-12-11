@@ -1,0 +1,17 @@
+{
+  "job": "pack_gift_geoeffect",
+  "phase": "pilot",
+  "started_utc": "2026-09-18T08:52:07.556119+00:00",
+  "state": "complete",
+  "frames_done": 3,
+  "expected_frames": 3,
+  "robot_connected": false,
+  "episode_number": 0,
+  "episode_index": 18,
+  "updated_utc": "2026-09-18T08:52:51.546819+00:00",
+  "elapsed_seconds": 42.01809515804052,
+  "mean_inference_seconds": 0.7905738055706024,
+  "invalid_predictions": 0,
+  "episodes_done": 1,
+  "wall_seconds": 43.98652184009552
+}

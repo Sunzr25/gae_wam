@@ -1,0 +1,28 @@
+{
+    "run_id": "target3d-v5-discordant-replay-20260807-r1-baseline-trial17",
+    "ckpt": "/data/user/gae_wam/ImageWAM/runs/target3d/libero/target3d-v5-matched-base-libero-formal-s42-r1/checkpoints/weights/step_030000.pt",
+    "config": "libero_flux2_klein_4b_target3d_v5_matched_base_imagewam",
+    "suite_stats": {
+        "libero_10": {
+            "total_tasks": 1,
+            "total_trials": 5,
+            "total_successes": 5,
+            "total_time": 497.4834840297699,
+            "max_time": 497.4834840297699
+        }
+    },
+    "task_results": {
+        "libero_10_8": {
+            "success_rate": 100.0,
+            "duration": 497.4834840297699,
+            "total_episodes": 5,
+            "successes": 5,
+            "task_description": "put both moka pots on the stove"
+        }
+    },
+    "overall": {
+        "average_success_rate": 100.0,
+        "total_time": 497.4834840297699,
+        "average_task_time": 497.4834840297699
+    }
+}

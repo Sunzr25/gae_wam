@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "rows": 1680,
+  "unique_group_keys": 1680,
+  "raw_result_files": 60180,
+  "total_trials": 60180,
+  "groups_per_method_seed": 280,
+  "original_task_clusters": 40,
+  "raw_coverage_and_trial_ids_verified": true,
+  "duplicate_keys_rejected": true,
+  "raw_seeds_and_recorded_checkpoint_fingerprints_verified": true,
+  "overall_suite_task_axis_and_axis_suite_margins_match_previous_report": true,
+  "new_training": false,
+  "new_inference": false,
+  "new_rollouts": false,
+  "gpu_work": false,
+  "totals": [
+    {
+      "method": "EffectWAM",
+      "eval_seed": 42,
+      "successes": 8152,
+      "trials": 10030
+    },
+    {
+      "method": "EffectWAM",
+      "eval_seed": 43,
+      "successes": 8156,
+      "trials": 10030
+    },
+    {
+      "method": "EffectWAM",
+      "eval_seed": 44,
+      "successes": 8120,
+      "trials": 10030
+    },
+    {
+      "method": "Grounding-only",
+      "eval_seed": 42,
+      "successes": 8064,
+      "trials": 10030
+    },
+    {
+      "method": "Grounding-only",
+      "eval_seed": 43,
+      "successes": 8118,
+      "trials": 10030
+    },
+    {
+      "method": "Grounding-only",
+      "eval_seed": 44,
+      "successes": 8081,
+      "trials": 10030
+    }
+  ]
+}

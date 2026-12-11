@@ -1,0 +1,45 @@
+{
+  "ready": true,
+  "blockers": [],
+  "profile": "basketball",
+  "method": "2D+3D",
+  "checkpoint": "/data/user/mask3dimagewam/runs/astribot-four-single-30k-20260910-r1/basketball-geoeffect-s30000-seed42-r2/checkpoints/weights/step_030000.pt",
+  "step": 30000,
+  "state_dim": 34,
+  "action_shape": [
+    16,
+    34
+  ],
+  "action_fps": 30,
+  "video_size": [
+    288,
+    320
+  ],
+  "qwen_context": 512,
+  "prompts": [
+    "put the toy basketball in toy basket frame"
+  ],
+  "mask_or_teacher_at_runtime": false,
+  "output_postprocessing": {
+    "gripper_indices": [
+      18,
+      28
+    ],
+    "gripper_bounds": [
+      0.0,
+      100.0
+    ],
+    "torso_lateral_projection": {
+      "frame": "chassis",
+      "index": 1,
+      "normal": [
+        -3.6732051032495328e-06,
+        0.9999999999932536,
+        1.349240164039145e-11
+      ],
+      "offset": -1.2663345315228267e-06
+    }
+  },
+  "gpu_model_tested": false,
+  "robot_connected": false
+}

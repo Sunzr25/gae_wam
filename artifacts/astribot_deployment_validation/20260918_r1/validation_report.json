@@ -1,0 +1,54 @@
+{
+  "deployment_ready": false,
+  "physical_execution_cleared": false,
+  "gpu_models": 8,
+  "gpu_cases": 30,
+  "gpu_smoke_passed": true,
+  "prediction_reproduction_max_abs_error": 5.9562131449197864e-08,
+  "local_single_exchange_seconds": [
+    0.26984992157667875,
+    0.3360163290053606
+  ],
+  "peak_gpu_allocated_gib": 9.783710479736328,
+  "cpu_test_returncode": 0,
+  "server_nonroot_preflights_passed": true,
+  "rtg_trajectories": 400,
+  "rtg_chunks": 4000,
+  "rtg_samples": 84000,
+  "rtg_raw_gripper_violations": 18093,
+  "rtg_final_contract_failures": 0,
+  "rtg_head_limit_violations": 0,
+  "rtg_other31_unchanged": true,
+  "rtg_max_torso_residual_m": 2.117582368135751e-22,
+  "continuous_checks": [
+    {
+      "method": "imagewam",
+      "responses": 10,
+      "failed_age_checks": 113,
+      "controller_samples": 255,
+      "max_age_seconds": 0.6488402578979731,
+      "uninterrupted": false
+    },
+    {
+      "method": "geoeffect",
+      "responses": 10,
+      "failed_age_checks": 95,
+      "controller_samples": 245,
+      "max_age_seconds": 0.6312946751713753,
+      "uninterrupted": false
+    }
+  ],
+  "blockers": [
+    "Continuous inference trips the unchanged 0.5s controller age guard before the next response.",
+    "Robot Python3.8/ROS Noetic/installed SDK and its RTG binary not validated on the device.",
+    "Task-specific reviewed initial joint poses and measured/desired state-source provenance need onsite confirmation.",
+    "No full IK, joint reachability, collision or live WBC test; torso orientation manifold not projected."
+  ],
+  "hardware_commands_sent": 0,
+  "training_started": false,
+  "simulation_rollouts": 0,
+  "used_local_gpu": "A800-SXM4-80GB:0; sequential",
+  "eight_gpu_hold_node_used": false,
+  "other_jobs_modified": false,
+  "checkpoints_modified": false
+}

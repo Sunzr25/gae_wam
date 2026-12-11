@@ -1,0 +1,361 @@
+{
+  "overall": {
+    "clean": {
+      "N": 5000,
+      "success": 4199,
+      "success_rate": 0.8398
+    }
+  },
+  "per_task": [
+    {
+      "phase": "clean",
+      "task": "adjust_bottle",
+      "N": 100,
+      "success": 99,
+      "success_rate": 0.99
+    },
+    {
+      "phase": "clean",
+      "task": "beat_block_hammer",
+      "N": 100,
+      "success": 100,
+      "success_rate": 1.0
+    },
+    {
+      "phase": "clean",
+      "task": "blocks_ranking_rgb",
+      "N": 100,
+      "success": 99,
+      "success_rate": 0.99
+    },
+    {
+      "phase": "clean",
+      "task": "blocks_ranking_size",
+      "N": 100,
+      "success": 82,
+      "success_rate": 0.82
+    },
+    {
+      "phase": "clean",
+      "task": "click_alarmclock",
+      "N": 100,
+      "success": 99,
+      "success_rate": 0.99
+    },
+    {
+      "phase": "clean",
+      "task": "click_bell",
+      "N": 100,
+      "success": 100,
+      "success_rate": 1.0
+    },
+    {
+      "phase": "clean",
+      "task": "dump_bin_bigbin",
+      "N": 100,
+      "success": 96,
+      "success_rate": 0.96
+    },
+    {
+      "phase": "clean",
+      "task": "grab_roller",
+      "N": 100,
+      "success": 100,
+      "success_rate": 1.0
+    },
+    {
+      "phase": "clean",
+      "task": "handover_block",
+      "N": 100,
+      "success": 58,
+      "success_rate": 0.58
+    },
+    {
+      "phase": "clean",
+      "task": "handover_mic",
+      "N": 100,
+      "success": 97,
+      "success_rate": 0.97
+    },
+    {
+      "phase": "clean",
+      "task": "lift_pot",
+      "N": 100,
+      "success": 98,
+      "success_rate": 0.98
+    },
+    {
+      "phase": "clean",
+      "task": "move_can_pot",
+      "N": 100,
+      "success": 75,
+      "success_rate": 0.75
+    },
+    {
+      "phase": "clean",
+      "task": "move_playingcard_away",
+      "N": 100,
+      "success": 97,
+      "success_rate": 0.97
+    },
+    {
+      "phase": "clean",
+      "task": "move_stapler_pad",
+      "N": 100,
+      "success": 40,
+      "success_rate": 0.4
+    },
+    {
+      "phase": "clean",
+      "task": "hanging_mug",
+      "N": 100,
+      "success": 31,
+      "success_rate": 0.31
+    },
+    {
+      "phase": "clean",
+      "task": "open_laptop",
+      "N": 100,
+      "success": 81,
+      "success_rate": 0.81
+    },
+    {
+      "phase": "clean",
+      "task": "open_microwave",
+      "N": 100,
+      "success": 79,
+      "success_rate": 0.79
+    },
+    {
+      "phase": "clean",
+      "task": "pick_diverse_bottles",
+      "N": 100,
+      "success": 90,
+      "success_rate": 0.9
+    },
+    {
+      "phase": "clean",
+      "task": "pick_dual_bottles",
+      "N": 100,
+      "success": 100,
+      "success_rate": 1.0
+    },
+    {
+      "phase": "clean",
+      "task": "place_a2b_left",
+      "N": 100,
+      "success": 73,
+      "success_rate": 0.73
+    },
+    {
+      "phase": "clean",
+      "task": "place_a2b_right",
+      "N": 100,
+      "success": 67,
+      "success_rate": 0.67
+    },
+    {
+      "phase": "clean",
+      "task": "place_bread_basket",
+      "N": 100,
+      "success": 91,
+      "success_rate": 0.91
+    },
+    {
+      "phase": "clean",
+      "task": "place_bread_skillet",
+      "N": 100,
+      "success": 89,
+      "success_rate": 0.89
+    },
+    {
+      "phase": "clean",
+      "task": "place_can_basket",
+      "N": 100,
+      "success": 79,
+      "success_rate": 0.79
+    },
+    {
+      "phase": "clean",
+      "task": "place_cans_plasticbox",
+      "N": 100,
+      "success": 93,
+      "success_rate": 0.93
+    },
+    {
+      "phase": "clean",
+      "task": "place_container_plate",
+      "N": 100,
+      "success": 100,
+      "success_rate": 1.0
+    },
+    {
+      "phase": "clean",
+      "task": "place_dual_shoes",
+      "N": 100,
+      "success": 81,
+      "success_rate": 0.81
+    },
+    {
+      "phase": "clean",
+      "task": "place_empty_cup",
+      "N": 100,
+      "success": 99,
+      "success_rate": 0.99
+    },
+    {
+      "phase": "clean",
+      "task": "place_fan",
+      "N": 100,
+      "success": 73,
+      "success_rate": 0.73
+    },
+    {
+      "phase": "clean",
+      "task": "place_burger_fries",
+      "N": 100,
+      "success": 99,
+      "success_rate": 0.99
+    },
+    {
+      "phase": "clean",
+      "task": "place_mouse_pad",
+      "N": 100,
+      "success": 60,
+      "success_rate": 0.6
+    },
+    {
+      "phase": "clean",
+      "task": "place_object_basket",
+      "N": 100,
+      "success": 69,
+      "success_rate": 0.69
+    },
+    {
+      "phase": "clean",
+      "task": "place_object_scale",
+      "N": 100,
+      "success": 80,
+      "success_rate": 0.8
+    },
+    {
+      "phase": "clean",
+      "task": "place_object_stand",
+      "N": 100,
+      "success": 91,
+      "success_rate": 0.91
+    },
+    {
+      "phase": "clean",
+      "task": "place_phone_stand",
+      "N": 100,
+      "success": 89,
+      "success_rate": 0.89
+    },
+    {
+      "phase": "clean",
+      "task": "move_pillbottle_pad",
+      "N": 100,
+      "success": 97,
+      "success_rate": 0.97
+    },
+    {
+      "phase": "clean",
+      "task": "place_shoe",
+      "N": 100,
+      "success": 87,
+      "success_rate": 0.87
+    },
+    {
+      "phase": "clean",
+      "task": "press_stapler",
+      "N": 100,
+      "success": 77,
+      "success_rate": 0.77
+    },
+    {
+      "phase": "clean",
+      "task": "put_bottles_dustbin",
+      "N": 100,
+      "success": 84,
+      "success_rate": 0.84
+    },
+    {
+      "phase": "clean",
+      "task": "put_object_cabinet",
+      "N": 100,
+      "success": 50,
+      "success_rate": 0.5
+    },
+    {
+      "phase": "clean",
+      "task": "rotate_qrcode",
+      "N": 100,
+      "success": 81,
+      "success_rate": 0.81
+    },
+    {
+      "phase": "clean",
+      "task": "scan_object",
+      "N": 100,
+      "success": 80,
+      "success_rate": 0.8
+    },
+    {
+      "phase": "clean",
+      "task": "shake_bottle",
+      "N": 100,
+      "success": 100,
+      "success_rate": 1.0
+    },
+    {
+      "phase": "clean",
+      "task": "shake_bottle_horizontally",
+      "N": 100,
+      "success": 100,
+      "success_rate": 1.0
+    },
+    {
+      "phase": "clean",
+      "task": "stack_blocks_three",
+      "N": 100,
+      "success": 97,
+      "success_rate": 0.97
+    },
+    {
+      "phase": "clean",
+      "task": "stack_blocks_two",
+      "N": 100,
+      "success": 100,
+      "success_rate": 1.0
+    },
+    {
+      "phase": "clean",
+      "task": "stack_bowls_three",
+      "N": 100,
+      "success": 80,
+      "success_rate": 0.8
+    },
+    {
+      "phase": "clean",
+      "task": "stack_bowls_two",
+      "N": 100,
+      "success": 94,
+      "success_rate": 0.94
+    },
+    {
+      "phase": "clean",
+      "task": "stamp_seal",
+      "N": 100,
+      "success": 68,
+      "success_rate": 0.68
+    },
+    {
+      "phase": "clean",
+      "task": "turn_switch",
+      "N": 100,
+      "success": 50,
+      "success_rate": 0.5
+    }
+  ]
+}

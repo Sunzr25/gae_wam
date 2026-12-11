@@ -1,0 +1,139 @@
+{
+  "profile": "e1_balanced_independent_full30k",
+  "shard_id": "shard2",
+  "packet": "/data/user/mask3dimagewam/runs/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard2/evaluation",
+  "training_seed": 42,
+  "evaluation_seed": 43,
+  "source": {
+    "checkpoint": "/data/user/mask3dimagewam/runs/robotwin-h-tuning-clean-20260917/e1_balanced-seed42-sched30000-stop30000-r1/checkpoints/weights/step_030000.pt",
+    "config": "/data/user/mask3dimagewam/runs/robotwin-h-tuning-clean-20260917/e1_balanced-seed42-sched30000-stop30000-r1/config.yaml",
+    "stats": "/data/user/mask3dimagewam/runs/robotwin-h-tuning-clean-20260917/e1_balanced-seed42-sched30000-stop30000-r1/dataset_stats.json",
+    "step": 30000
+  },
+  "tasks": [
+    "open_microwave",
+    "hanging_mug",
+    "handover_block",
+    "place_bread_basket",
+    "shake_bottle",
+    "place_burger_fries",
+    "scan_object",
+    "lift_pot",
+    "move_stapler_pad",
+    "place_a2b_right",
+    "place_object_scale",
+    "rotate_qrcode",
+    "turn_switch"
+  ],
+  "task_step_limits": {
+    "open_microwave": 1500,
+    "hanging_mug": 900,
+    "handover_block": 800,
+    "place_bread_basket": 700,
+    "shake_bottle": 700,
+    "place_burger_fries": 500,
+    "scan_object": 500,
+    "lift_pot": 400,
+    "move_stapler_pad": 400,
+    "place_a2b_right": 400,
+    "place_object_scale": 400,
+    "rotate_qrcode": 400,
+    "turn_switch": 400
+  },
+  "episodes_per_task": {
+    "clean": 100,
+    "random": 100
+  },
+  "phase_task_configs": {
+    "clean": "demo_clean",
+    "random": "demo_randomized"
+  },
+  "expected_rollouts": {
+    "clean": 1300,
+    "random": 1300,
+    "total": 2600
+  },
+  "command_overrides": {
+    "clean": [
+      "task=robotwin_imagewam_full50_eval_20260910",
+      "ckpt=/data/user/mask3dimagewam/runs/robotwin-h-tuning-clean-20260917/e1_balanced-seed42-sched30000-stop30000-r1/checkpoints/weights/step_030000.pt",
+      "seed=43",
+      "EVALUATION.robotwin_root=/data/user/mask3dimagewam/runs/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard2/evaluation/code/third_party/RoboTwin",
+      "EVALUATION.output_dir=/data/user/mask3dimagewam/runs/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard2/evaluation/clean",
+      "EVALUATION.task_config=demo_clean",
+      "EVALUATION.dataset_stats_path=/data/user/mask3dimagewam/runs/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard2/evaluation/assets/dataset_stats.json",
+      "EVALUATION.task_name=\"open_microwave,hanging_mug,handover_block,place_bread_basket,shake_bottle,place_burger_fries,scan_object,lift_pot,move_stapler_pad,place_a2b_right,place_object_scale,rotate_qrcode,turn_switch\"",
+      "EVALUATION.eval_num_episodes=100",
+      "EVALUATION.instruction_type=unseen",
+      "EVALUATION.action_horizon=16",
+      "EVALUATION.replan_steps=16",
+      "EVALUATION.num_inference_steps=10",
+      "EVALUATION.text_cfg_scale=1.0",
+      "EVALUATION.skip_get_obs_within_replan=false",
+      "EVALUATION.robotwin_camera_layout=compact_288x256",
+      "EVALUATION.eval_seed_manifest=null",
+      "EVALUATION.target3d_runtime.log_diagnostics=false",
+      "MULTIRUN.phases=[clean]",
+      "MULTIRUN.num_gpus=8",
+      "MULTIRUN.gpu_ids=[0,1,2,3,4,5,6,7]",
+      "MULTIRUN.max_tasks_per_gpu=1"
+    ],
+    "random": [
+      "task=robotwin_imagewam_full50_eval_20260910",
+      "ckpt=/data/user/mask3dimagewam/runs/robotwin-h-tuning-clean-20260917/e1_balanced-seed42-sched30000-stop30000-r1/checkpoints/weights/step_030000.pt",
+      "seed=43",
+      "EVALUATION.robotwin_root=/data/user/mask3dimagewam/runs/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard2/evaluation/code/third_party/RoboTwin",
+      "EVALUATION.output_dir=/data/user/mask3dimagewam/runs/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard2/evaluation/random",
+      "EVALUATION.task_config=demo_randomized",
+      "EVALUATION.dataset_stats_path=/data/user/mask3dimagewam/runs/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard2/evaluation/assets/dataset_stats.json",
+      "EVALUATION.task_name=\"open_microwave,hanging_mug,handover_block,place_bread_basket,shake_bottle,place_burger_fries,scan_object,lift_pot,move_stapler_pad,place_a2b_right,place_object_scale,rotate_qrcode,turn_switch\"",
+      "EVALUATION.eval_num_episodes=100",
+      "EVALUATION.instruction_type=unseen",
+      "EVALUATION.action_horizon=16",
+      "EVALUATION.replan_steps=16",
+      "EVALUATION.num_inference_steps=10",
+      "EVALUATION.text_cfg_scale=1.0",
+      "EVALUATION.skip_get_obs_within_replan=false",
+      "EVALUATION.robotwin_camera_layout=compact_288x256",
+      "EVALUATION.eval_seed_manifest=null",
+      "EVALUATION.target3d_runtime.log_diagnostics=false",
+      "MULTIRUN.phases=[random]",
+      "MULTIRUN.num_gpus=8",
+      "MULTIRUN.gpu_ids=[0,1,2,3,4,5,6,7]",
+      "MULTIRUN.max_tasks_per_gpu=1"
+    ]
+  },
+  "result_dirs": {
+    "clean": "/data/user/mask3dimagewam/runs/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard2/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_e1_balanced-seed42-sched30000-stop30000-r1/clean",
+    "random": "/data/user/mask3dimagewam/runs/robotwin-e1-full30k-eval-seed43-4x8gpu-20260919-r1/shard2/evaluation/code/evaluate_results/robotwin/robotwin-h-tuning-clean-20260917_e1_balanced-seed42-sched30000-stop30000-r1/random"
+  },
+  "preparation_final_gate": {
+    "ready": false,
+    "awaiting": [
+      "/data/user/mask3dimagewam/runs/robotwin-h-tuning-clean-20260917/e1_balanced-seed42-sched30000-stop30000-r1/checkpoints/weights/step_030000.pt",
+      "/data/user/mask3dimagewam/runs/robotwin-h-tuning-clean-20260917/e1_balanced-seed42-sched30000-stop30000-r1/completion.json"
+    ]
+  },
+  "source_bundle": "/data/user/mask3dimagewam/maskimagewam/artifacts/launch_bundles/robotwin_imagewam_full50_eval_20260910_r2_official/source.tar",
+  "reference_packet": "/data/user/mask3dimagewam/runs/robotwin-seed43-full50-eval-20260916/imagewam-eval-4eDvE9d4/evaluation",
+  "inference": "action-only; horizon=16, replan=16, denoise=10; bf16; no masks/teacher",
+  "seed_protocol": "Existing expert-solvable candidate filter starts at 4,400,000 (100000*(1+43)); policy inference seed also follows 43. Actual accepted seeds/instructions must be recorded. Not a frozen paired scene set.",
+  "candidate_seed_start": 4400000,
+  "failure_policy": "Official protocol: expert-check setup/planner rejection advances the candidate seed; after admission, rollout setup or policy exceptions propagate and stop the worker, without substituting a seed. Policy timeout is failure. Never pad missing records.",
+  "simulator_vendor_commit": "bf44be51cf5717a5595ce59447f2cf5263d2aa95",
+  "runtime_change": {
+    "curobo_path": "/data/user/mask3dimagewam/maskimagewam/artifacts/runtime/robotwin-h-dev/curobo-sm80-sm90-r1",
+    "source_commit": "d64c4b005459db10c5dd867d8b30a87d5bda9bdb",
+    "arch_list": "8.0;9.0+PTX",
+    "numerical_compiler_flags_unchanged": true
+  },
+  "historical_evaluator_unchanged": true,
+  "hpo_fixed_panel_patch_applied": false,
+  "limitations": [
+    "Same historical expert-admission protocol, not a strictly paired scene panel.",
+    "Retains the existing main-table simulator code including its known clutter-reset limitation; no HPO r2 patch.",
+    "This allocation CUDA/Vulkan/planner checks occur at launch, before evaluation.",
+    "No intermediate checkpoint fallback; no automatic retry or resume."
+  ],
+  "evaluation_started": false
+}

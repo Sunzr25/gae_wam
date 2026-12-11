@@ -1,0 +1,58 @@
+{
+  "source_npz": "/data/user/mask3dimagewam/maskimagewam/artifacts/astribot_open_loop/20260918_r2/full/penholder_imagewam/root000_episode000000.npz",
+  "frame": 202,
+  "prompt": "put the brushes and pens into the good luck pen holder",
+  "prediction_seed": 20261120,
+  "image_shapes": {
+    "cam_high": [
+      720,
+      1280,
+      3
+    ],
+    "cam_left_wrist": [
+      360,
+      640,
+      3
+    ],
+    "cam_right_wrist": [
+      360,
+      640,
+      3
+    ]
+  },
+  "local_end_to_end_seconds": 0.2782149286940694,
+  "output_shape": [
+    16,
+    34
+  ],
+  "finite": true,
+  "gripper_range": [
+    0.0,
+    97.8515625
+  ],
+  "torso_plane_residual_max_m": 0.0,
+  "max_abs_diff_from_saved_prediction_after_same_postprocessing": 5.431846972214771e-08,
+  "rtg": {
+    "samples": 21,
+    "control_hz": 100.0,
+    "speed_rate": 0.25,
+    "failures": [],
+    "finite": true,
+    "stub_commands": 21,
+    "raw_interpolation_failures": [
+      {
+        "dt": 0.0,
+        "reason": "Gripper commands outside SDK 0..100 range; refuse, do not silently clip"
+      }
+    ],
+    "raw_gripper_range": [
+      0.0,
+      100.00053045490773
+    ],
+    "unchanged_other_31_dimensions": true,
+    "gripper_min": 0.0,
+    "gripper_max": 100.0,
+    "torso_plane_residual_max_m": 2.117582368135751e-22,
+    "scope": "Compiled RTG and pickle only; not physical execution, full IK or WBC."
+  }
+}

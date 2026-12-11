@@ -1,0 +1,101 @@
+{
+  "format": "robotwin_geoeffect_scaleup15_2d_attribution_v1",
+  "status": "preregistered_before_2d_training",
+  "created_utc": "2026-08-19T04:50:00Z",
+  "purpose": "Architecture-matched falsification test for whether the resolved 15-task GeoEffect result requires world-space 3D supervision rather than only per-view 2D effect binding.",
+  "parent_training_protocol": {
+    "path": "artifacts/robotwin_geoeffect/scaleup15_fallback_resolution_v2/resolved_training_protocol.json",
+    "sha256": "060c771d3e69529d717d83bfa7a2ef8f3dbad750aa8b27dc6d286f435c4c5e07"
+  },
+  "required_parent_arms": [
+    "mask_imagewam",
+    "geoeffect_imagewam"
+  ],
+  "candidate_arm": {
+    "id": "geoeffect_2d_imagewam",
+    "task_config": "robotwin_flux2_klein_4b_mask_geoeffect_2d_clean_imagewam",
+    "architecture_match": "The 12-dimensional effect heads and all trainable parameters are retained; only teacher.enable_3d=false, so the final xyz slots receive zero teacher weight.",
+    "initialization": "/data/user/gae_wam/ImageWAM/checkpoints/imagewam_release/robotwin/flux2_klein_4b/model.pt"
+  },
+  "dataset_contract": {
+    "task_names": [
+      "adjust_bottle",
+      "beat_block_hammer",
+      "blocks_ranking_size",
+      "dump_bin_bigbin",
+      "handover_block",
+      "open_microwave",
+      "pick_dual_bottles",
+      "place_can_basket",
+      "place_cans_plasticbox",
+      "place_dual_shoes",
+      "place_phone_stand",
+      "press_stapler",
+      "scan_object",
+      "stack_blocks_three",
+      "stack_bowls_three"
+    ],
+    "task_indices": [0, 1, 3, 6, 8, 17, 19, 25, 26, 28, 35, 37, 41, 44, 46],
+    "episodes": 750,
+    "train_windows": 180033,
+    "val_set_proportion": 0.1,
+    "split_level": "episode",
+    "augmentation": "photometric_only_no_crop_no_rotation",
+    "mask_store": "/data/user/gae_wam/ImageWAM/data/robotwin2.0/imagewam_prepared/robotwin_native_target_masks_geoeffect_scaleup15_resolved_v2",
+    "geometry_store": "/data/user/gae_wam/ImageWAM/data/robotwin2.0/imagewam_prepared/robotwin_target_geometry_geoeffect_scaleup15_resolved_v2"
+  },
+  "training_contract": {
+    "seed": 42,
+    "num_gpus": 8,
+    "micro_batch_per_gpu": 6,
+    "gradient_accumulation_steps": 8,
+    "effective_global_batch": 384,
+    "data_epochs": 5,
+    "optimizer_steps": 2345,
+    "steps_per_epoch": 469,
+    "checkpoint_steps": [469, 938, 1407, 1876, 2345],
+    "primary_checkpoint_step": 2345,
+    "warmup_steps": 117,
+    "scheduler": "cosine",
+    "main_learning_rate": 0.00005,
+    "action_learning_rate": 0.00005,
+    "video_learning_rate": 0.00001,
+    "proprio_learning_rate": 0.00005,
+    "geometric_effect_learning_rate": 0.0001,
+    "checkpoint_selection": "fixed epoch-5 checkpoint; rollout outcomes may not select a different checkpoint"
+  },
+  "evaluation_contract": {
+    "phases": {
+      "clean": "demo_clean",
+      "random": "demo_randomized"
+    },
+    "episodes_per_task": 20,
+    "exact_seed_replay": true,
+    "clean_seed_manifest": "/data/user/gae_wam/ImageWAM/runs/robotwin_geoeffect_scaleup15_resolved_v2/protocol_prep/clean_seed_manifest/robotwin_expert_eval_seeds_v1.json",
+    "random_seed_manifest": "/data/user/gae_wam/ImageWAM/runs/robotwin_geoeffect_scaleup15_resolved_v2/robotwin-geoeffect-scaleup15-resolved-epoch5-seed42-r1/frozen_seed_manifests/random_demo_randomized_v1/robotwin_expert_eval_seeds_v1.json",
+    "instruction_type": "unseen",
+    "action_horizon": 16,
+    "replan_steps": 16,
+    "num_inference_steps": 10,
+    "mask_provider": "none",
+    "online_depth_or_geometry": false
+  },
+  "comparisons": {
+    "primary_3d_attribution": "geoeffect_imagewam_minus_geoeffect_2d_imagewam",
+    "secondary_2d_effect": "geoeffect_2d_imagewam_minus_mask_imagewam",
+    "statistics": [
+      "task_macro_success_rate",
+      "paired_wins_losses_ties",
+      "task_cluster_bootstrap_confidence_interval",
+      "exact_mcnemar"
+    ]
+  },
+  "guardrails": {
+    "parent_threeway_training_and_evaluation_must_complete_first": true,
+    "same_ordered_seed_list": true,
+    "no_task_or_seed_substitution": true,
+    "no_checkpoint_selection_from_rollout": true,
+    "no_online_mask_depth_or_geometry": true,
+    "failure_blocks_final_attribution_report": true
+  }
+}

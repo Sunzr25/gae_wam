@@ -1,0 +1,17 @@
+{
+  "job": "fold_towel_geoeffect",
+  "phase": "full",
+  "started_utc": "2026-09-18T08:54:20.985535+00:00",
+  "state": "complete",
+  "frames_done": 14394,
+  "expected_frames": 14394,
+  "robot_connected": false,
+  "episode_number": 49,
+  "episode_index": 639,
+  "updated_utc": "2026-09-18T09:55:05.155031+00:00",
+  "elapsed_seconds": 3619.9021440669894,
+  "mean_inference_seconds": 0.24733546545142895,
+  "invalid_predictions": 0,
+  "episodes_done": 50,
+  "wall_seconds": 3644.16404684633
+}

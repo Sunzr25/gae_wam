@@ -1,0 +1,26 @@
+# @package _global_
+
+defaults:
+  - libero_flux2_klein_4b_target3d_v5_matched_base_imagewam
+  - override /data: libero_geoeffect_pair
+  - _self_
+
+
+max_steps: 2500
+save_every: 2500
+eval_every: 0
+keep_latest_state_only: true
+save_training_state: false
+warmup_steps: 100
+
+model:
+  mask_enabled: false
+
+wandb:
+  enabled: false
+  project: geoeffect-imagewam
+  name: libero_geoeffect_screen_base
+
+tensorboard:
+  enabled: false
+

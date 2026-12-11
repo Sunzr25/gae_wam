@@ -1,0 +1,139 @@
+{
+  "format": "robotwin_geoeffect_scaleup_v1",
+  "status": "preregistered_before_scaleup_collection",
+  "created_utc": "2026-08-18T04:08:00Z",
+  "purpose": "Expand the five-task GeoEffect mechanism study without choosing tasks from policy uplift.",
+  "dataset": {
+    "source": "lerobot/robotwin_unified",
+    "variant": "official_clean",
+    "task_stride": 550,
+    "episodes_per_task": 50,
+    "val_set_proportion": 0.1,
+    "val_split_level": "episode",
+    "full_clean": {
+      "task_count": 50,
+      "episode_count": 2500,
+      "frame_count": 549787,
+      "train_episode_count": 2475,
+      "train_frame_count": 545062,
+      "val_episode_count": 25,
+      "val_frame_count": 4725,
+      "expected_train_windows": 494571,
+      "expected_optimizer_steps_per_epoch": 1288,
+      "five_epoch_steps": 6440
+    }
+  },
+  "development_15": {
+    "selection_policy": "semantic_strata_preregistered_before_compatibility_and_model_results",
+    "task_indices": [0, 1, 3, 6, 8, 11, 17, 19, 26, 28, 35, 37, 41, 44, 46],
+    "task_names": [
+      "adjust_bottle",
+      "beat_block_hammer",
+      "blocks_ranking_size",
+      "dump_bin_bigbin",
+      "handover_block",
+      "lift_pot",
+      "open_microwave",
+      "pick_dual_bottles",
+      "place_cans_plasticbox",
+      "place_dual_shoes",
+      "place_phone_stand",
+      "press_stapler",
+      "scan_object",
+      "stack_blocks_three",
+      "stack_bowls_three"
+    ],
+    "existing_task_indices": [0, 1, 8, 17, 41],
+    "new_task_indices": [3, 6, 11, 19, 26, 28, 35, 37, 44, 46],
+    "expected_train_windows": 173990,
+    "expected_optimizer_steps_per_epoch": 454,
+    "five_epoch_steps": 2270,
+    "fallbacks_by_primary_task": {
+      "blocks_ranking_size": "blocks_ranking_rgb",
+      "dump_bin_bigbin": "hanging_mug",
+      "lift_pot": "place_can_basket",
+      "pick_dual_bottles": "pick_diverse_bottles",
+      "place_cans_plasticbox": "put_bottles_dustbin",
+      "place_dual_shoes": "place_burger_fries",
+      "place_phone_stand": "place_object_stand",
+      "press_stapler": "turn_switch",
+      "stack_blocks_three": "stack_blocks_two",
+      "stack_bowls_three": "stack_bowls_two"
+    },
+    "fallback_policy": "Fallback is allowed only after a recorded replay, asset, alignment, or target-semantic incompatibility; policy metrics must not be inspected."
+  },
+  "compatibility_gate": {
+    "pilot_clean_episodes_per_new_task": 1,
+    "clarified_before_first_new_task_pilot_utc": "2026-08-18T04:24:00Z",
+    "three_camera_coverage_definition": "All three camera arrays and RGB-alignment records must be present. A target may be physically outside one wrist view; positive pixels in every camera are not required.",
+    "multiview_visibility_gate": "At least one frame in the pilot episode must contain target support in at least two views.",
+    "required_checks": [
+      "official_raw_replay_available_and_hash_bound",
+      "rgb_frame_alignment",
+      "target_only_semantics",
+      "three_camera_mask_coverage",
+      "camera_intrinsics_and_extrinsics",
+      "episode_and_frame_alignment",
+      "no_robot_or_gripper_in_target_mask"
+    ],
+    "minimum_compatible_tasks_after_preregistered_fallback": 13,
+    "retain_all_failure_denominators": true,
+    "silent_task_exclusion_allowed": false
+  },
+  "training": {
+    "arms": ["imagewam", "mask_imagewam", "geoeffect_imagewam"],
+    "common_initialization": "released RoboTwin FLUX.2 Klein 4B ImageWAM checkpoint",
+    "data_epochs": 5,
+    "num_gpus": 8,
+    "micro_batch_per_gpu": 6,
+    "gradient_accumulation_steps": 8,
+    "effective_global_batch": 384,
+    "development_optimizer_steps_per_epoch": 454,
+    "development_total_optimizer_steps": 2270,
+    "development_checkpoint_steps": [454, 908, 1362, 1816, 2270],
+    "primary_checkpoint_step": 2270,
+    "checkpoint_selection_policy": "The primary three-arm comparison uses the fixed epoch-5 checkpoint for every arm; closed-loop results are never used to select different epochs per method.",
+    "scheduler": "cosine",
+    "warmup_policy": "five_percent_of_total_optimizer_steps",
+    "development_warmup_steps": 113,
+    "full_clean_optimizer_steps_per_epoch": 1288,
+    "full_clean_total_optimizer_steps": 6440,
+    "full_clean_warmup_steps": 322,
+    "same_episode_split": true,
+    "same_base_learning_rates_and_scheduler": true,
+    "same_photometric_only_augmentation": true,
+    "seed": 42,
+    "primary_comparison": "geoeffect_imagewam_minus_mask_imagewam",
+    "secondary_comparison": "mask_imagewam_minus_imagewam"
+  },
+  "evaluation": {
+    "development": {
+      "phases": ["clean", "random"],
+      "frozen_seeds_per_task": 20,
+      "task_macro_primary": true,
+      "phase_configs": {
+        "clean": "demo_clean",
+        "random": "demo_randomized"
+      }
+    },
+    "final": {
+      "task_count": 50,
+      "phases": ["clean", "random"],
+      "frozen_seeds_per_task": 100,
+      "minimum_full_coverage_arms": ["imagewam", "geoeffect_imagewam"]
+    },
+    "statistics": [
+      "task_macro_success_rate",
+      "paired_wins_losses_ties",
+      "task_cluster_bootstrap_confidence_interval",
+      "exact_mcnemar"
+    ]
+  },
+  "guardrails": {
+    "five_task_result_is_primary_benchmark": false,
+    "development_tasks_selected_from_uplift": false,
+    "sam_or_depth_model_called_at_inference": false,
+    "full_clean_scaleup_requires_15_task_primary_positive": true,
+    "clean_plus_randomized_requires_full_clean_primary_positive": true
+  }
+}
