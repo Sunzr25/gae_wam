@@ -1,6 +1,10 @@
-# gae_wam — Gae-WAM: Geometric Action Effect Modeling for World Action Models
+# gae_wam — Gae-WAM: Aligning Visual and Action Predictions through Geometric Action Effects
 
 本仓库为 **Gae-WAM** 的研究代码与实验结果归档，可直接阅读、追溯和复现。
+
+**作者**：Zhirui Sun<sup>1,*</sup>、Qin Wan<sup>1,*</sup>、Xulong Bai<sup>1</sup>、Chubin Zhang<sup>1</sup>、Jianan Wang<sup>2</sup>、Yansong Tang<sup>1,†</sup>
+
+<sup>1</sup> 清华大学 · <sup>2</sup> Astribot · <sup>*</sup> 共同一作 · <sup>†</sup> 通讯作者
 
 - Python 包名为 `gae_wam`。历史实验名、结果 JSON 与配置中的 `ImageWAM` / `imagewam` 指基线方法 ImageWAM，为保持实验身份未改名；`EffectWAM`、`GeoEffect/geoeffect`、`2D+3D` 同理保留。
 - 代码注释经过精简，保留短说明、版权和工具指令；第三方代码、实验记录与结果 JSON 保持原样。
@@ -159,3 +163,14 @@ python -m json.tool results/summary.json
 
 - 演示视频：[`gae_wam_demo.mp4`](gae_wam_demo.mp4)
 - 项目主页：[Gae-WAM project page](https://sunzr25.github.io/GaeWAM/)
+
+## 5. 引用
+
+```bibtex
+@misc{sun2026gaewam,
+  title  = {Gae-WAM: Aligning Visual and Action Predictions through Geometric Action Effects},
+  author = {Sun, Zhirui and Wan, Qin and Bai, Xulong and Zhang, Chubin and Wang, Jianan and Tang, Yansong},
+  year   = {2026},
+  note   = {Project page: https://sunzr25.github.io/GaeWAM/}
+}
+```

@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "gae_wam"
 version = "0.1.0"
-description = "Gae-WAM: Geometric Action Effect Modeling for World Action Models"
+description = "Gae-WAM: Aligning Visual and Action Predictions through Geometric Action Effects"
 requires-python = ">=3.10"
 dependencies = [
   "accelerate==1.12.0",
