@@ -8,7 +8,7 @@
 
 - Python 包名为 `gae_wam`。历史实验名、结果 JSON 与配置中的 `ImageWAM` / `imagewam` 指基线方法 ImageWAM，为保持实验身份未改名；`EffectWAM`、`GeoEffect/geoeffect`、`2D+3D` 同理保留。
 - 代码注释经过精简，保留短说明、版权和工具指令；第三方代码、实验记录与结果 JSON 保持原样。
-- 这是可阅读、可追溯的研究归档，不是含模型和数据的一键运行镜像：**不含 checkpoint、基础模型权重、训练数据、teacher/Qwen 张量缓存、原始视频和仿真大体积资产**。
+- 这是可阅读、可追溯的研究归档，不是含模型和数据的一键运行镜像：**不含 checkpoint、基础模型权重、训练数据、teacher/Qwen 张量缓存、原始采集视频和仿真大体积资产**（仅附一段演示视频 `gae_wam_demo.mp4`）。
 
 归档日期：2026-09-25。
 
@@ -118,7 +118,7 @@ E3/I1 实际配置：30k scheduler + 30k 完整基础初始化训练；2,500 条
 
 保留已有 paired statistics、16-step object-consequence diagnostics、320-state audit、attention 与闭环素材整理代码及轻量分析表。`artifacts/mechanism_analysis/`、`artifacts/mechanism_effect_validation/` 和对应 audit 是独立诊断，不能替代闭环主表。
 
-16步预测/执行诊断中并非所有指标都有优势；置信区间跨零和不利结果均保留。teacher-conditioned reconstruction 与从噪声自由采样的预测不能混称；具体来源看各次 manifest。Attention 是可视化，不是因果解释。为避免包过大，本包不含帧、视频、attention arrays；需要原始视频时另取已有素材包。
+16步预测/执行诊断中并非所有指标都有优势；置信区间跨零和不利结果均保留。teacher-conditioned reconstruction 与从噪声自由采样的预测不能混称；具体来源看各次 manifest。Attention 是可视化，不是因果解释。为避免包过大，本包不含逐帧素材、原始长视频和 attention arrays（仅附一段演示视频）；需要原始素材时另行获取。
 
 ## 3. 如何使用代码
 
@@ -161,6 +161,7 @@ python -m json.tool results/summary.json
 
 ## 4. Demo 与项目主页
 
+- 论文：[paper.pdf](https://sunzr25.github.io/GaeWAM/downloads/paper.pdf)
 - 演示视频：[`gae_wam_demo.mp4`](gae_wam_demo.mp4)
 - 项目主页：[Gae-WAM project page](https://sunzr25.github.io/GaeWAM/)
 
