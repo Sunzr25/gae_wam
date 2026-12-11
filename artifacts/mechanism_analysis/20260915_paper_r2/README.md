@@ -1,6 +1,6 @@
 # EffectWAM mechanism analysis: paper figure package
 
-Open [index.html](index.html). Main figure: `figures/mechanism_viewpoint_main.pdf`.
+Open the HTML report (not included in this archive). Main figure: `figures/mechanism_viewpoint_main.pdf`.
 
 All figures use existing records only. See [中文报告](report_zh.md), [captions](captions_en.md), [view probe blockers](view_probe/README.md), and `validation_report.json`.
 

@@ -45,9 +45,9 @@ CI：以 (suite, original_task_id) 为 cluster，suite 内有放回抽样，20,0
 
 ## 图与解读边界
 
-- [四阶段 attention 对比](attention_comparison.png)：固定各 suite 的 task00，依次展示四阶段。选择与结果无关；正负差异均保留。
-- [全体样本统计](attention_statistics.png)。
-- [逐层 × action 位置](attention_layer_action_position.png)。
+- 四阶段 attention 对比（`attention_comparison.png`）：固定各 suite 的 task00，依次展示四阶段。选择与结果无关；正负差异均保留。
+- 全体样本统计（`attention_statistics.png`）。
+- 逐层 × action 位置（`attention_layer_action_position.png`）。
 - 另有四个 suite/task00 的完整四阶段图，文件名 attention_*_task00_phases.png。
 
 图中的热力图以全部 RGB attention 归一化，色条在同一张图内两模型共享；标题另外给出实际 RGB attention 总质量。绿色轮廓为有效 SAM3 mask。标题目标占比在有效视角内计算，单视角有效时与整幅图的条件分母不同。

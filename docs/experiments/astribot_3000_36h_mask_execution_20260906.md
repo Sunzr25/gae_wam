@@ -42,7 +42,7 @@
 冻结产物：
 
 - 配置：[astribot_real_3000_36h_plan.json](../../configs/data/astribot_real_3000_36h_plan.json)。
-- 清单：[selection_3000_v3](../../artifacts/astribot_real_masks/selection_3000_v3)，含完整 train/validation、每任务新增训练清单、原根来源和 summary。
+- 清单：selection_3000_v3，含完整 train/validation、每任务新增训练清单、原根来源和 summary。
 - 旧 `selection_1700_v2`、旧配置及试点产物不覆盖。
 
 ## 36 小时约束的含义
@@ -58,7 +58,7 @@
 
 **目前不能保证真机三视角版本能在 36 小时内完成 20,000 步或充分收敛。** 已实现的是运行时上限；超时提前保存、甚至硬终止，都不能冒充训练完成。正式训练前仍需实际吞吐测试。异常机器或文件系统也可能使最终 checkpoint 保存失败，周期 checkpoint 用于降低损失。
 
-证据与估算见 [training_time_budget.json](../../artifacts/astribot_real_masks/selection_3000_v3/training_time_budget.json)：已有 LIBERO ImageWAM / GeoEffect / full-align 的 34,720 步日志，最终累计速度约 0.41 / 0.40 / 0.40 step/s。这是双视角、global batch 80 的参考，**不是星尘三视角实测**。
+证据与估算见 training_time_budget.json：已有 LIBERO ImageWAM / GeoEffect / full-align 的 34,720 步日志，最终累计速度约 0.41 / 0.40 / 0.40 step/s。这是双视角、global batch 80 的参考，**不是星尘三视角实测**。
 
 以新训练集直接按全部帧做十轮，参考 batch 80 要约 262,530 步；即使保持 0.40 step/s，也约 182.3 小时。因此不能只按 demonstration 数量说“和 LIBERO 差不多快”。
 
@@ -77,7 +77,7 @@
 - 本机：`/data/user/mask3dimagewam/data/astribot_real_selected_sources_v3`
 - 八卡可读路径：`/data/user/mask3dimagewam/data/astribot_real_selected_sources_v3`
 - 重映射清单：暂存根的 `selection/`；`original_root` 保留共享原始来源。
-- 日志：[staging.log](../../artifacts/astribot_real_masks/selection_3000_v3/staging.log)。
+- 日志：staging.log。
 
 已有 v2 的个人暂存文件以硬链接复用，新增文件才从共享源复制；元数据单独复制。原始共享数据只读，不在他人的数据上创建或覆盖派生产物。检查了所选轨迹 Parquet 长度、连续帧索引、有限且单调的时间戳、34D 笛卡尔/25D 关节状态动作、视频头部帧数和可解码首帧。逐帧视频解码在 mask 生成时完成；这些检查不等于控制协议、物理安全或任务成功已验收。
 

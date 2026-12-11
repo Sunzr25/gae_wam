@@ -8,9 +8,9 @@ Official codebase for **ImageWAM: Do World Action Models Really Need Video Gener
 
 ImageWAM is a family of world action models built on image-editing foundation models. This repository contains the training and evaluation code used in the paper experiments on LIBERO, LIBERO-plus, and RoboTwin.
 
-This working tree also contains the isolated [Mask-ImageWAM implementation](docs/mask_imagewam.md), including endpoint mask conditioning, future-mask supervision, packed LIBERO mask generation, and 512-token FLUX.2 training configs.
+This working tree also contains the isolated [Mask-ImageWAM implementation](../mask_imagewam.md), including endpoint mask conditioning, future-mask supervision, packed LIBERO mask generation, and 512-token FLUX.2 training configs.
 
-The Target3D development recipe is documented under `docs/`; verified execution state is tracked in [PROGRESS.md](PROGRESS.md).
+The Target3D development recipe is documented under `docs/`; verified execution state is tracked in PROGRESS.md.
 
 We recommend starting with **FLUX.2 ImageWAM**. It provides 4B and 9B variants based on FLUX.2 [klein] 4B/9B base models, and gives the strongest performance in the series. This repository also provides training and evaluation entrypoints for **OmniGen2 ImageWAM** and **Ovis-U1 ImageWAM**. These variants are built on OmniGen2 and Ovis-U1 and also perform well. The Ovis-U1 variant is the smallest model in the series, with only a 1.1B DiT for image editing, while remaining competitive with larger variants in many settings.
 

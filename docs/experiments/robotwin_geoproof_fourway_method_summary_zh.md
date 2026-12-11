@@ -422,7 +422,7 @@ teacher source 相同，ImageWAM 在 endpoint audit 中可以读取 mask sidecar
   action advantage、reference-only shuffled gap 和覆盖率均未达门槛。固定 batch 证明机制可
   优化，`off/current/ungated` 的两条闭环 trial 又全部同分；两者都不能冒充 policy 增益。
 
-完整历史证据见 [PROGRESS.md](../../PROGRESS.md) 和
+完整历史证据见 PROGRESS.md 和
 [target3d_v54_root_cause_20260809.md](target3d_v54_root_cause_20260809.md)。
 
 ### 11.2 当前 RoboTwin teacher 审计

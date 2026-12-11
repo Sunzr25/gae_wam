@@ -147,7 +147,7 @@ K_wrist_real = [[323.31, 0.0, 318.715],
 
 ## 1. 对选集做了实际检查
 
-入口：[audit_astribot_3d_inputs.py](../../scripts/analysis/audit_astribot_3d_inputs.py)。实测记录：[three_d_input_audit.json](../../artifacts/astribot_real_masks/selection_3000_v3/three_d_input_audit.json)。
+入口：[audit_astribot_3d_inputs.py](../../scripts/analysis/audit_astribot_3d_inputs.py)。实测记录：`three_d_input_audit.json`。
 
 逐条读取 3,279 条所选 Parquet 的 schema/footer，覆盖 143 个采集根；检查对应 `meta/info.json`。数据检查使用个人暂存副本，原共享数据保持不变。
 
