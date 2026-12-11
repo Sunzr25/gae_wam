@@ -155,6 +155,7 @@ python -m json.tool results/summary.json
 
 路径说明：归档中的集群路径已统一脱敏为 `/data/user/…`、`/data/…` 等占位符，仅用于说明来源结构，**不代表解压后自动可用**。请将对应路径映射到本机，并使用新的 run 名称和空输出目录。保留各第三方 LICENSE，不替第三方代码重新授权。
 
-## 4. Demo
+## 4. Demo 与项目主页
 
-演示视频：[`gae_wam_demo.mp4`](gae_wam_demo.mp4)
+- 演示视频：[`gae_wam_demo.mp4`](gae_wam_demo.mp4)
+- 项目主页：[Gae-WAM project page](https://sunzr25.github.io/GaeWAM/)
